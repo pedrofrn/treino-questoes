@@ -1,0 +1,67 @@
+{
+  "modulo": "administracao",
+  "disciplina": "Administração Geral e Pública",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "adm-001",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Funções administrativas (PODC)",
+      "banca": "FCC",
+      "enunciado": "Ao medir o desempenho de uma unidade, comparar os resultados obtidos com os padrões previamente estabelecidos e adotar ações corretivas diante dos desvios, o gestor exerce a função administrativa de",
+      "alternativas": [
+        "planejamento.",
+        "organização.",
+        "direção.",
+        "controle.",
+        "departamentalização."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O controle verifica se o executado corresponde ao planejado: estabelece padrões, mede o desempenho, compara com os padrões e aplica ações corretivas.",
+        "pegadinha": "Planejamento define objetivos e meios; organização estrutura tarefas e recursos; direção orienta e motiva pessoas. Departamentalização é um critério de organização, não uma função do PODC.",
+        "resumo": "PODC: Planejar, Organizar, Dirigir e Controlar (medir, comparar, corrigir)."
+      }
+    },
+    {
+      "id": "adm-002",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Modelos de administração pública",
+      "banca": "FCC",
+      "enunciado": "Acerca dos modelos de administração pública, é correto afirmar:",
+      "alternativas": [
+        "O modelo burocrático caracteriza-se pela confusão entre o patrimônio público e o privado e pelo nepotismo.",
+        "O modelo gerencial enfatiza o controle de resultados, a eficiência e a orientação ao cidadão, sem abandonar totalmente princípios burocráticos como a profissionalização e o mérito.",
+        "O modelo patrimonialista tem como fundamentos a impessoalidade, o formalismo e a meritocracia.",
+        "O modelo burocrático surgiu para superar a rigidez do gerencialismo, priorizando flexibilidade e descentralização.",
+        "O modelo gerencial privilegia o controle rígido e prévio dos procedimentos como principal forma de assegurar a eficiência."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O modelo gerencial desloca o foco dos processos para os resultados (controle a posteriori), busca eficiência e trata o cidadão como destinatário dos serviços, mas conserva conquistas burocráticas como mérito e profissionalização.",
+        "pegadinha": "Trocar as características: confusão entre público e privado e nepotismo são do patrimonialismo; impessoalidade, formalismo e controle prévio de procedimentos são da burocracia, que precedeu o gerencialismo.",
+        "resumo": "Patrimonialismo: confusão; burocracia: processos; gerencial: resultados e cidadão."
+      }
+    },
+    {
+      "id": "adm-003",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Planejamento estratégico (SWOT)",
+      "banca": "FCC",
+      "enunciado": "Na análise SWOT de um órgão público, a aprovação de lei que amplia recursos federais para modernização tecnológica e a existência de equipe interna com alta rotatividade e baixa capacitação em ferramentas digitais são classificadas, respectivamente, como",
+      "alternativas": [
+        "força e ameaça.",
+        "força e fraqueza.",
+        "oportunidade e ameaça.",
+        "fraqueza e oportunidade.",
+        "oportunidade e fraqueza."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Na SWOT, forças e fraquezas são fatores internos, controláveis pela organização; oportunidades e ameaças são fatores do ambiente externo. A nova lei é externa e favorável (oportunidade); a equipe pouco capacitada é interna e desfavorável (fraqueza).",
+        "pegadinha": "Classificar a lei como força por ser positiva, ou a deficiência da equipe como ameaça por ser negativa: o critério primeiro é interno × externo.",
+        "resumo": "Interno: forças e fraquezas; externo: oportunidades e ameaças."
+      }
+    }
+  ]
+}

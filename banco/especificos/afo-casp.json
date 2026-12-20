@@ -1,0 +1,67 @@
+{
+  "modulo": "afo-casp",
+  "disciplina": "AFO e Contabilidade Pública",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "afo-001",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Estágios da despesa (Lei 4.320/1964)",
+      "banca": "FCC",
+      "enunciado": "Sobre os estágios da despesa pública previstos na Lei nº 4.320/1964, é correto afirmar:",
+      "alternativas": [
+        "O empenho pode ser dispensado nas despesas de pequeno valor, hipótese em que a despesa é realizada sem prévio empenho.",
+        "O pagamento pode ser efetuado antes da liquidação, desde que haja empenho prévio e disponibilidade de caixa.",
+        "A ordem de pagamento é o ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição.",
+        "A liquidação consiste na verificação do direito adquirido pelo credor, tendo por base os títulos e documentos comprobatórios do respectivo crédito.",
+        "O empenho da despesa poderá exceder o limite dos créditos concedidos, desde que autorizado pelo ordenador de despesa."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Pelo art. 63 da Lei 4.320/1964, a liquidação é a verificação do direito adquirido pelo credor com base nos títulos e documentos comprobatórios do crédito. O art. 60 veda despesa sem prévio empenho, e o art. 62 só permite o pagamento após a regular liquidação.",
+        "pegadinha": "O conceito de 'ato que cria obrigação de pagamento pendente ou não de implemento de condição' é do empenho (art. 58), não da ordem de pagamento. O que pode ser dispensado em casos especiais é a nota de empenho, não o empenho.",
+        "resumo": "Empenho → liquidação (verifica direito do credor) → pagamento."
+      }
+    },
+    {
+      "id": "afo-002",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "LRF – Despesa com pessoal (LC 101/2000)",
+      "banca": "FCC",
+      "enunciado": "Nos termos da Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal), a despesa total com pessoal dos Estados, em cada período de apuração, não poderá exceder",
+      "alternativas": [
+        "60% da receita corrente líquida, cabendo ao Poder Executivo estadual o limite de 49%.",
+        "50% da receita corrente líquida, cabendo ao Poder Executivo estadual o limite de 40,9%.",
+        "60% da receita corrente líquida, cabendo ao Poder Judiciário estadual o limite de 3%.",
+        "54% da receita corrente líquida, cabendo ao Poder Legislativo estadual, incluído o Tribunal de Contas, o limite de 6%.",
+        "60% da receita corrente bruta, cabendo ao Ministério Público estadual o limite de 6%."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O art. 19, II, da LRF limita a despesa com pessoal dos Estados a 60% da RCL. O art. 20, II, reparte: Legislativo, incluído o TCE, 3%; Judiciário, 6%; Executivo, 49%; Ministério Público, 2%.",
+        "pegadinha": "50% é o limite da União (Executivo federal: 40,9%) e 54% é a parcela do Executivo municipal. A base de cálculo é a receita corrente líquida, não a bruta.",
+        "resumo": "Estados: 60% da RCL (Exec 49, Jud 6, Leg 3, MP 2)."
+      }
+    },
+    {
+      "id": "afo-003",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Regime contábil (MCASP)",
+      "banca": "FCC",
+      "enunciado": "De acordo com o Manual de Contabilidade Aplicada ao Setor Público (MCASP), sob o enfoque patrimonial, as variações patrimoniais aumentativas e diminutivas devem ser reconhecidas",
+      "alternativas": [
+        "pelo regime de caixa, no momento do efetivo recebimento ou pagamento.",
+        "pelo regime misto: caixa para as receitas e competência para as despesas, conforme o art. 35 da Lei nº 4.320/1964.",
+        "pelo regime de competência, independentemente de recebimento ou pagamento, sem prejuízo de, no enfoque orçamentário, pertencerem ao exercício as receitas nele arrecadadas e as despesas nele legalmente empenhadas.",
+        "pelo regime de competência apenas quando houver prévio empenho da despesa ou lançamento da receita.",
+        "pelo regime de caixa para as variações aumentativas e pelo regime de competência para as diminutivas."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O MCASP determina o reconhecimento das VPA e VPD pelo regime de competência, no enfoque patrimonial, independentemente de recebimento ou pagamento. O art. 35 da Lei 4.320/1964 rege o enfoque orçamentário: receitas arrecadadas e despesas legalmente empenhadas no exercício.",
+        "pegadinha": "O chamado 'regime misto' é leitura do art. 35 aplicada apenas ao aspecto orçamentário; não se aplica ao reconhecimento patrimonial, que é sempre por competência.",
+        "resumo": "Patrimonial: competência. Orçamentário: receita arrecadada, despesa empenhada."
+      }
+    }
+  ]
+}

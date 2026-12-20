@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Treino de Questões</title>
+  <meta name="description" content="Treino diário de questões para concursos públicos — offline, mobile-first, com revisão espaçada.">
+  <meta name="theme-color" content="#0f766e" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Questões">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script>
+    // Aplica o tema salvo antes da primeira pintura (evita "flash" de tema errado).
+    try {
+      var s = JSON.parse(localStorage.getItem('cq:v1') || '{}');
+      var t = s && s.prefs && s.prefs.tema;
+      if (t === 'claro' || t === 'escuro') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="app" class="app">
+    <main id="view" class="view" tabindex="-1" aria-live="polite">
+      <div class="boot">
+        <div class="boot-logo" aria-hidden="true">✓</div>
+        <p>Carregando…</p>
+      </div>
+    </main>
+
+    <nav id="tabbar" class="tabbar" aria-label="Navegação principal">
+      <a href="#/treinar" class="tab" data-tab="treinar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+        <span>Treinar</span>
+      </a>
+      <a href="#/trilha" class="tab" data-tab="trilha">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        <span>Trilha</span>
+      </a>
+      <a href="#/progresso" class="tab" data-tab="progresso">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+        <span>Progresso</span>
+      </a>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+
+  <noscript><p class="noscript">Este app precisa de JavaScript habilitado.</p></noscript>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

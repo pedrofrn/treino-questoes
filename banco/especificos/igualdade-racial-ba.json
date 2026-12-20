@@ -1,0 +1,247 @@
+{
+  "modulo": "igualdade-racial-ba",
+  "disciplina": "Igualdade Racial e de Gênero",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "ir-ba-001",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "enunciado": "Nos termos da Lei estadual nº 13.182/2014, o Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia destina-se a",
+      "alternativas": [
+        "garantir exclusivamente aos povos e comunidades tradicionais de terreiro a defesa de direitos coletivos, cabendo a legislação específica o combate à discriminação racial.",
+        "assegurar a toda a população baiana, indistintamente, a defesa de direitos individuais, vedada a tutela de direitos coletivos e difusos.",
+        "garantir à população negra a efetivação da igualdade de oportunidades, a defesa de direitos individuais, coletivos e difusos e o combate à discriminação e demais formas de intolerância racial e religiosa.",
+        "garantir à população negra a igualdade de oportunidades apenas no acesso a cargos públicos estaduais, sem abranger a intolerância religiosa.",
+        "regulamentar, no âmbito estadual, os crimes de preconceito de raça ou de cor previstos na legislação federal."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O art. 1º da Lei 13.182/2014 dispõe que o Estatuto se destina a garantir à população negra a efetivação da igualdade de oportunidades, a defesa de direitos individuais, coletivos e difusos e o combate à discriminação e demais formas de intolerância racial e religiosa.",
+        "pegadinha": "Restringir o alcance (só direitos individuais, só cargos públicos, sem intolerância religiosa) ou atribuir ao Estado competência para legislar sobre crimes, que é privativa da União.",
+        "resumo": "Lei 13.182: igualdade de oportunidades + direitos individuais, coletivos e difusos + intolerância racial e religiosa."
+      }
+    },
+    {
+      "id": "ir-ba-002",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "enunciado": "De acordo com a definição de intolerância religiosa adotada pela Lei estadual nº 13.182/2014, é correto afirmar que ela",
+      "alternativas": [
+        "restringe-se às condutas praticadas por agentes públicos no exercício de suas funções.",
+        "somente se configura quando houver dano material comprovado aos templos ou aos adeptos.",
+        "abrange apenas manifestações coletivas ou institucionais, excluídas as condutas individuais.",
+        "exige, para sua caracterização, a prática de violência física contra os adeptos da religião.",
+        "abrange manifestações individuais, coletivas ou institucionais de conteúdo depreciativo, baseadas em religião ou culto, que provoquem danos morais, materiais ou imateriais ou atentem contra os símbolos e valores das religiões afro-brasileiras."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A Lei 13.182/2014 (art. 2º) define intolerância religiosa como toda distinção, exclusão, restrição ou preferência, incluindo qualquer manifestação individual, coletiva ou institucional, de conteúdo depreciativo, baseada em religião, credo, culto ou práticas rituais, que provoque danos morais, materiais ou imateriais, atente contra os símbolos e valores das religiões afro-brasileiras ou seja capaz de fomentar ódio religioso.",
+        "pegadinha": "Excluir a conduta individual ou exigir dano material: a lei alcança também danos morais e imateriais.",
+        "resumo": "Intolerância religiosa: individual, coletiva ou institucional; dano moral, material ou imaterial."
+      }
+    },
+    {
+      "id": "ir-ba-003",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "enunciado": "Segundo a Lei estadual nº 13.182/2014, a reserva de vagas para a população negra nos concursos públicos e processos seletivos para provimento de pessoal no Estado da Bahia corresponde a",
+      "alternativas": [
+        "no mínimo, 30% das vagas, no âmbito da Administração Pública direta e indireta estadual.",
+        "no mínimo, 20% das vagas, no âmbito da Administração Pública direta e indireta estadual.",
+        "exatamente 30% das vagas, apenas no âmbito da Administração Pública direta estadual.",
+        "no máximo, 30% das vagas, apenas nos concursos para cargos de nível superior.",
+        "no mínimo, 50% das vagas, no âmbito dos três Poderes do Estado."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O art. 49 da Lei 13.182/2014 reserva à população negra, no mínimo, 30% das vagas nos concursos públicos e processos seletivos para provimento de pessoal da Administração Pública direta e indireta estadual.",
+        "pegadinha": "Trocar o percentual (20%, 50%), transformar o piso em teto (“no máximo”) ou excluir a Administração indireta.",
+        "resumo": "Bahia: cota mínima de 30% para negros, Administração direta e indireta."
+      }
+    },
+    {
+      "id": "ir-ba-004",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "enunciado": "Considere as afirmativas abaixo, à luz da Lei estadual nº 13.182/2014.\nI. É assegurada assistência religiosa aos adeptos de religiões de matriz africana internados em hospitais ou instituições de internação coletiva, inclusive aos submetidos a pena privativa de liberdade.\nII. O racismo institucional restringe-se a ações praticadas por órgãos públicos.\nIII. Considera-se população negra o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça do IBGE, ou que adotam autodefinição análoga.\nEstá correto o que se afirma APENAS em",
+      "alternativas": [
+        "I.",
+        "II.",
+        "I e II.",
+        "I e III.",
+        "II e III."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A Lei 13.182/2014 garante assistência religiosa aos praticantes de religiões de matriz africana em internação coletiva e no sistema prisional (I) e adota o conceito de população negra baseado na autodeclaração conforme o IBGE (III). O racismo institucional abrange ações ou omissões sistêmicas, de natureza pública e privada.",
+        "pegadinha": "O item II erra duas vezes: o racismo institucional inclui omissões e alcança também instituições privadas.",
+        "resumo": "Racismo institucional: ações ou omissões sistêmicas, públicas e privadas."
+      }
+    },
+    {
+      "id": "ir-ba-005",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Decreto estadual 15.353/2014 (reserva de vagas)",
+      "banca": "FCC",
+      "enunciado": "Um órgão estadual da Bahia abriu concurso público com 5 vagas para cargo efetivo. Nos termos do Decreto estadual nº 15.353/2014, que regulamenta a reserva de vagas prevista na Lei nº 13.182/2014,",
+      "alternativas": [
+        "serão reservadas 2 vagas, pois o resultado fracionado deve ser sempre arredondado para o número inteiro subsequente.",
+        "será reservada 1 vaga, pois a fração igual ou inferior a 0,5 é arredondada para o número inteiro antecedente.",
+        "não haverá reserva, pois ela somente se aplica a concursos com 10 ou mais vagas.",
+        "será reservada 1 vaga, e o candidato que optar pela reserva concorrerá exclusivamente às vagas reservadas.",
+        "serão reservadas 2 vagas, e a opção pela reserva poderá ser feita até a homologação do resultado final."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O Decreto 15.353/2014 aplica a reserva de 30% quando o número de vagas for igual ou superior a 3; a fração superior a 0,5 sobe para o inteiro subsequente, e a igual ou inferior a 0,5 desce para o antecedente. Com 5 vagas, 30% = 1,5, logo 1 vaga reservada.",
+        "pegadinha": "Arredondar 1,5 para cima. Além disso, o cotista concorre concomitantemente às vagas reservadas e às de ampla concorrência, e a opção ocorre no ato da inscrição.",
+        "resumo": "Reserva a partir de 3 vagas; fração até 0,5 desce, acima de 0,5 sobe."
+      }
+    },
+    {
+      "id": "ir-ba-006",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial federal (Lei 12.288/2010)",
+      "banca": "FCC",
+      "enunciado": "Para efeito do Estatuto da Igualdade Racial (Lei nº 12.288/2010), considera-se desigualdade de gênero e raça a",
+      "alternativas": [
+        "assimetria existente no âmbito da sociedade que acentua a distância social entre mulheres negras e os demais segmentos sociais.",
+        "situação injustificada de diferenciação de acesso e fruição de bens, serviços e oportunidades, nas esferas pública e privada, em virtude de raça ou cor.",
+        "distinção, exclusão, restrição ou preferência baseada em raça, cor, descendência ou origem nacional ou étnica que anule ou restrinja direitos.",
+        "diferença salarial entre homens e mulheres, independentemente da raça, verificada no mercado formal de trabalho.",
+        "ausência de programas especiais adotados pelo Estado para a promoção da igualdade de oportunidades entre homens negros e mulheres negras."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O art. 1º, parágrafo único, III, da Lei 12.288/2010 define desigualdade de gênero e raça como a assimetria existente no âmbito da sociedade que acentua a distância social entre mulheres negras e os demais segmentos sociais.",
+        "pegadinha": "Dois distratores reproduzem os conceitos legais de desigualdade racial (inciso II) e de discriminação racial (inciso I), e não o de desigualdade de gênero e raça.",
+        "resumo": "Gênero e raça: distância social entre mulheres negras e os demais segmentos."
+      }
+    },
+    {
+      "id": "ir-ba-007",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial federal (Lei 12.288/2010)",
+      "banca": "FCC",
+      "enunciado": "Considere as definições abaixo, à luz do art. 1º, parágrafo único, da Lei nº 12.288/2010.\nI. População negra: pessoas que se autodeclaram pretas e pardas, conforme o IBGE, ou que adotam autodefinição análoga.\nII. Ações afirmativas: programas e medidas especiais adotados exclusivamente pelo Estado.\nIII. Desigualdade racial: situação injustificada de diferenciação de acesso a bens, serviços e oportunidades, nas esferas pública e privada.\nIV. Políticas públicas: ações e programas adotados pelo Estado e pelas organizações da sociedade civil.\nEstá correto o que consta APENAS em",
+      "alternativas": [
+        "I e II.",
+        "II e IV.",
+        "III e IV.",
+        "I e III.",
+        "I, III e IV."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Os itens I e III reproduzem os incisos IV e II do parágrafo único do art. 1º. Ações afirmativas são adotadas pelo Estado e pela iniciativa privada (inciso VI), e políticas públicas são ações, iniciativas e programas adotados pelo Estado no cumprimento de suas atribuições institucionais (inciso V).",
+        "pegadinha": "Inverter os sujeitos: ações afirmativas também envolvem a iniciativa privada; políticas públicas são apenas do Estado.",
+        "resumo": "Ação afirmativa: Estado + iniciativa privada. Política pública: só Estado."
+      }
+    },
+    {
+      "id": "ir-ba-008",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Crimes de preconceito de raça ou de cor (Lei 7.716/1989)",
+      "banca": "FCC",
+      "enunciado": "Após a Lei nº 14.532/2023, a conduta de injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional",
+      "alternativas": [
+        "continua prevista no art. 140, § 3º, do Código Penal, com pena de reclusão de 1 a 3 anos e multa.",
+        "passou a constituir contravenção penal, punida com prisão simples e multa.",
+        "passou a ser tipificada no art. 2º-A da Lei nº 7.716/1989, com pena de reclusão de 2 a 5 anos e multa, aumentada de metade se cometida mediante concurso de duas ou mais pessoas.",
+        "passou a ser tipificada na Lei nº 7.716/1989, com pena de detenção de 1 a 3 anos, aumentada de um terço se cometida mediante concurso de pessoas.",
+        "deixou de ser crime autônomo, sendo absorvida pelo crime de praticar discriminação previsto no art. 20 da Lei nº 7.716/1989."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A Lei 14.532/2023 inseriu o art. 2º-A na Lei 7.716/1989, tipificando a injúria racial com pena de reclusão de 2 a 5 anos e multa; o parágrafo único aumenta a pena de metade se o crime for cometido mediante concurso de 2 ou mais pessoas.",
+        "pegadinha": "Manter a injúria racial no Código Penal com a pena antiga (1 a 3 anos) ou trocar a fração de aumento (metade, e não um terço).",
+        "resumo": "Injúria racial: art. 2º-A da Lei 7.716; reclusão de 2 a 5 anos."
+      }
+    },
+    {
+      "id": "ir-ba-009",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Crimes de preconceito de raça ou de cor (Lei 7.716/1989)",
+      "banca": "FCC",
+      "enunciado": "Um servidor público estadual, durante o atendimento ao público em sua repartição, ofende a dignidade de um cidadão em razão de sua cor. Nos termos da Lei nº 7.716/1989, com a redação dada pela Lei nº 14.532/2023, a conduta",
+      "alternativas": [
+        "configura apenas infração disciplinar, pois praticada no exercício da função pública.",
+        "configura injúria simples do Código Penal, de ação penal privada.",
+        "configura injúria racial, sem qualquer causa de aumento, pois a condição de funcionário público é irrelevante.",
+        "configura injúria racial, com pena aumentada de metade, por ter sido praticada em local público.",
+        "configura injúria racial, com pena aumentada de um terço até a metade, por ter sido praticada por funcionário público no exercício de suas funções."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O art. 20-B da Lei 7.716/1989 aumenta de 1/3 até a metade as penas dos crimes dos arts. 2º-A (injúria racial) e 20 quando praticados por funcionário público no exercício de suas funções ou a pretexto de exercê-las.",
+        "pegadinha": "Confundir com o aumento de metade do concurso de duas ou mais pessoas (art. 2º-A, parágrafo único) ou ignorar a esfera penal.",
+        "resumo": "Funcionário público no exercício: aumento de 1/3 até a metade (art. 20-B)."
+      }
+    },
+    {
+      "id": "ir-ba-010",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Lei Maria da Penha (Lei 11.340/2006)",
+      "banca": "FCC",
+      "enunciado": "Após a separação, o ex-companheiro de Ana retém os documentos pessoais e os instrumentos de trabalho dela, recusando-se a devolvê-los. Nos termos do art. 7º da Lei nº 11.340/2006, trata-se de violência",
+      "alternativas": [
+        "moral.",
+        "patrimonial.",
+        "psicológica.",
+        "sexual.",
+        "física."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O art. 7º, IV, da Lei 11.340/2006 define violência patrimonial como qualquer conduta que configure retenção, subtração, destruição parcial ou total de objetos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos econômicos da mulher.",
+        "pegadinha": "Classificar como violência moral, que corresponde a calúnia, difamação ou injúria (art. 7º, V).",
+        "resumo": "Reter documentos ou bens da mulher = violência patrimonial."
+      }
+    },
+    {
+      "id": "ir-ba-011",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Lei Maria da Penha (Lei 11.340/2006)",
+      "banca": "FCC",
+      "enunciado": "Sobre o crime de descumprimento de decisão judicial que defere medidas protetivas de urgência, previsto no art. 24-A da Lei nº 11.340/2006, incluído pela Lei nº 13.641/2018, é correto afirmar:",
+      "alternativas": [
+        "A configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas e, em caso de prisão em flagrante, apenas a autoridade judicial poderá conceder fiança.",
+        "Na hipótese de prisão em flagrante, a fiança poderá ser arbitrada pelo delegado de polícia.",
+        "Somente se configura se as medidas protetivas tiverem sido deferidas por juízo criminal.",
+        "Trata-se, atualmente, de infração de menor potencial ofensivo, punida com detenção de 3 meses a 2 anos.",
+        "A aplicação da pena prevista no art. 24-A exclui a aplicação de outras sanções cabíveis."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O art. 24-A, §§ 1º e 2º, prevê que o crime independe da competência civil ou criminal do juiz que deferiu as medidas e que, na prisão em flagrante, só a autoridade judicial pode conceder fiança. Desde a Lei 14.994/2024, a pena é de reclusão de 2 a 5 anos e multa.",
+        "pegadinha": "Usar a pena antiga (detenção de 3 meses a 2 anos) ou permitir fiança pelo delegado. O § 3º ressalva outras sanções cabíveis.",
+        "resumo": "Art. 24-A: independe do juízo; fiança só pelo juiz."
+      }
+    },
+    {
+      "id": "ir-ba-012",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Racismo estrutural e institucional (conceitos)",
+      "banca": "FCC",
+      "enunciado": "Na literatura sobre relações raciais (por exemplo, Silvio Almeida), distinguem-se as concepções individualista, institucional e estrutural do racismo. Segundo a concepção estrutural, o racismo",
+      "alternativas": [
+        "é um desvio ético ou patológico de indivíduos isolados, combatido essencialmente por meio de sanções penais.",
+        "decorre apenas do mau funcionamento pontual de determinadas instituições, corrigível por mudanças em seus regulamentos internos.",
+        "é decorrência da própria estrutura social, ou seja, do modo “normal” como se constituem as relações políticas, econômicas, jurídicas e até familiares.",
+        "só se manifesta por atos intencionais e explícitos de discriminação, dependendo sempre de prova do dolo do agente.",
+        "foi superado no Brasil com a abolição da escravatura e com a criminalização do racismo pela Constituição de 1988."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Na concepção estrutural, o racismo não é patologia individual nem desarranjo institucional, mas decorre do modo normal de funcionamento das relações sociais, políticas, econômicas e jurídicas. As instituições reproduzem o racismo porque a própria estrutura social é racista.",
+        "pegadinha": "Confundir com a concepção individualista (desvio de indivíduos) ou com uma visão restrita da institucional; o racismo estrutural independe de dolo explícito.",
+        "resumo": "Racismo estrutural: integra o funcionamento normal da sociedade, não é exceção."
+      }
+    }
+  ]
+}

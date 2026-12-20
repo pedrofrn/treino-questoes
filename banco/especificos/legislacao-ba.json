@@ -1,0 +1,207 @@
+{
+  "modulo": "legislacao-ba",
+  "disciplina": "Legislação Estadual da Bahia",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "lba-001",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "De acordo com a Lei estadual nº 6.677/1994, a posse do candidato nomeado para cargo público deverá ocorrer no prazo de",
+      "alternativas": [
+        "15 dias, contados da publicação do ato de nomeação, improrrogável.",
+        "30 dias, contados da publicação do ato de nomeação, improrrogável, sob pena de exoneração de ofício.",
+        "30 dias, contados da publicação do ato de nomeação, prorrogável por mais 30 dias a requerimento do interessado, tornando-se sem efeito a nomeação se a posse não ocorrer no prazo.",
+        "60 dias, contados da homologação do concurso, prorrogável uma única vez por igual período.",
+        "30 dias, contados da data da nomeação, prorrogável por mais 15 dias, a critério exclusivo da Administração."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Pela Lei 6.677/1994, a posse deve ocorrer em até 30 dias da publicação do ato de nomeação, prazo que pode ser prorrogado por mais 30 dias a requerimento do interessado. Se a posse não se der no prazo, o ato de nomeação é tornado sem efeito.",
+        "pegadinha": "Diferentemente da Lei federal 8.112/1990, o estatuto baiano admite prorrogação. Além disso, a falta de posse torna a nomeação sem efeito; a exoneração de ofício é a consequência de não entrar em exercício.",
+        "resumo": "Posse na BA: 30 + 30 dias; sem posse, nomeação sem efeito."
+      }
+    },
+    {
+      "id": "lba-002",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "Conforme a Lei estadual nº 6.677/1994, o servidor empossado que não entrar em exercício dentro do prazo legal",
+      "alternativas": [
+        "será exonerado de ofício, sendo de 30 dias, contados da data da posse, o prazo para entrar em exercício.",
+        "terá o ato de nomeação tornado sem efeito, sendo de 15 dias, contados da posse, o prazo para entrar em exercício.",
+        "será demitido, após processo administrativo disciplinar, por abandono de cargo.",
+        "terá sua posse anulada, sendo de 30 dias, contados da publicação da nomeação, o prazo para entrar em exercício.",
+        "será exonerado a pedido, presumindo-se sua desistência após 60 dias da posse."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Segundo a Lei 6.677/1994, é de 30 dias, contados da data da posse, o prazo para o servidor entrar em exercício. Quem não entra em exercício no prazo legal é exonerado de ofício.",
+        "pegadinha": "Não confundir as consequências: sem posse, a nomeação fica sem efeito; empossado sem exercício, exoneração de ofício. Não há demissão, pois não se trata de penalidade.",
+        "resumo": "Exercício: 30 dias da posse; senão, exoneração de ofício."
+      }
+    },
+    {
+      "id": "lba-003",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "Nos termos da Lei estadual nº 6.677/1994, ao entrar em exercício, o servidor nomeado para cargo de provimento permanente fica sujeito a estágio probatório, no qual são avaliados fatores como assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade. Esse estágio tem duração de",
+      "alternativas": [
+        "24 meses, adquirindo o servidor estabilidade ao final do período, independentemente de avaliação.",
+        "2 anos, após os quais o servidor adquire estabilidade se aprovado em avaliação de desempenho.",
+        "1 ano, prorrogável por igual período caso o servidor obtenha avaliação insuficiente.",
+        "5 anos, com avaliações anuais homologadas pelo chefe imediato.",
+        "3 anos, período em que sua aptidão e capacidade para o desempenho do cargo serão objeto de avaliação."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O estágio probatório do servidor estadual baiano é de 3 anos, em harmonia com o art. 41 da CF (redação da EC 19/1998), período em que aptidão e capacidade são avaliadas por fatores como assiduidade, disciplina, iniciativa, produtividade e responsabilidade.",
+        "pegadinha": "O prazo de 24 meses constava de redações antigas; após a EC 19/1998, o período é de 3 anos e a estabilidade exige avaliação especial de desempenho.",
+        "resumo": "Estágio probatório: 3 anos, com avaliação de desempenho."
+      }
+    },
+    {
+      "id": "lba-004",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "Segundo a Lei estadual nº 6.677/1994, a penalidade de suspensão, aplicada em caso de reincidência das faltas punidas com advertência e de violação das demais proibições que não tipifiquem infração sujeita a demissão,",
+      "alternativas": [
+        "não poderá exceder 30 dias.",
+        "não poderá exceder 90 dias.",
+        "não poderá exceder 120 dias.",
+        "não poderá exceder 180 dias.",
+        "não possui limite máximo, cabendo à autoridade fixá-la segundo a gravidade da falta."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A Lei 6.677/1994 prevê que a suspensão é aplicada na reincidência de faltas punidas com advertência e na violação das demais proibições que não tipifiquem infração sujeita a demissão, não podendo exceder 90 dias.",
+        "pegadinha": "Os distratores trocam o limite (30, 120, 180 dias) ou sugerem ausência de teto; a lei fixa expressamente o máximo de 90 dias.",
+        "resumo": "Suspensão: no máximo 90 dias."
+      }
+    },
+    {
+      "id": "lba-005",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "De acordo com a Lei estadual nº 6.677/1994, a ação disciplinar prescreverá",
+      "alternativas": [
+        "em 5 anos quanto às infrações puníveis com suspensão, contado o prazo da data em que o fato foi praticado.",
+        "em 2 anos quanto às infrações puníveis com demissão, contado o prazo da data em que o fato se tornou conhecido.",
+        "em 1 ano quanto às infrações puníveis com advertência, contado o prazo da instauração do processo disciplinar.",
+        "em 180 dias quanto às infrações puníveis com advertência, começando o prazo a correr da data em que o fato se tornou conhecido.",
+        "em 5 anos quanto a qualquer infração, independentemente da penalidade cabível."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A Lei 6.677/1994 fixa a prescrição da ação disciplinar em 5 anos (demissão, cassação de aposentadoria ou disponibilidade), 2 anos (suspensão) e 180 dias (advertência). O prazo começa a correr da data em que o fato se tornou conhecido.",
+        "pegadinha": "O termo inicial não é a data da prática do fato, e sim a do seu conhecimento. Os distratores também invertem os prazos de suspensão e demissão.",
+        "resumo": "Prescrição: 5 anos/2 anos/180 dias, a partir do conhecimento do fato."
+      }
+    },
+    {
+      "id": "lba-006",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "Considere, à luz da Lei estadual nº 6.677/1994: I. Ana ausentou-se intencionalmente do serviço por 35 dias consecutivos. II. Bruno faltou ao serviço, sem causa justificada, por 45 dias, interpoladamente, durante 12 meses. Configura(m) infração sujeita à pena de demissão",
+      "alternativas": [
+        "apenas a situação I, que caracteriza abandono de cargo.",
+        "apenas a situação II, que caracteriza inassiduidade habitual.",
+        "ambas as situações, que caracterizam, respectivamente, abandono de cargo e inassiduidade habitual.",
+        "nenhuma das situações, pois o abandono de cargo exige ausência superior a 60 dias consecutivos.",
+        "ambas as situações, que caracterizam inassiduidade habitual punível com suspensão."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Abandono de cargo é a ausência intencional por mais de 30 dias consecutivos; inassiduidade habitual é a falta injustificada por 60 dias, interpoladamente, em 12 meses. Ambos levam à demissão, mas Bruno não atingiu os 60 dias.",
+        "pegadinha": "Trocar os números: 30 dias consecutivos (abandono) x 60 dias interpolados em 12 meses (inassiduidade). 45 dias interpolados não bastam.",
+        "resumo": "Abandono: +30 dias seguidos; inassiduidade: 60 dias interpolados em 12 meses."
+      }
+    },
+    {
+      "id": "lba-007",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "enunciado": "De acordo com a Lei estadual nº 12.209/2011, que dispõe sobre o processo administrativo no âmbito da Administração Pública do Estado da Bahia, os atos administrativos ilegais de que decorram efeitos favoráveis ao administrado",
+      "alternativas": [
+        "podem ser invalidados a qualquer tempo, pois atos nulos não se convalidam pelo decurso do tempo.",
+        "devem ser invalidados no prazo de 10 anos, contados da ciência da ilegalidade pela Administração.",
+        "devem ser invalidados no prazo de 5 anos, contados da data em que foram praticados, salvo comprovada má-fé, hipótese em que a invalidação pode ocorrer a qualquer tempo.",
+        "devem ser invalidados no prazo de 5 anos, contados da data em que foram praticados, inclusive na hipótese de comprovada má-fé do administrado.",
+        "somente podem ser invalidados pelo Poder Judiciário, mediante provocação da Administração, no prazo de 2 anos."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A Lei 12.209/2011 estabelece que os atos ilegais favoráveis ao administrado devem ser invalidados em 5 anos, contados da data em que foram praticados. Comprovada a má-fé, a Administração invalida o ato a qualquer tempo e busca o ressarcimento ao erário.",
+        "pegadinha": "O prazo decadencial de 5 anos não protege quem age de má-fé. Também não se exige ação judicial: a invalidação decorre da autotutela.",
+        "resumo": "Anular ato favorável: 5 anos da prática, salvo má-fé."
+      }
+    },
+    {
+      "id": "lba-008",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "enunciado": "Nos termos da Lei estadual nº 12.209/2011, os atos administrativos que apresentarem defeitos sanáveis",
+      "alternativas": [
+        "deverão ser anulados, sendo vedada a convalidação no âmbito da Administração estadual.",
+        "poderão ser convalidados exclusivamente pelo Poder Judiciário.",
+        "deverão ser convalidados mesmo que acarretem prejuízo a terceiros, desde que preservado o interesse público.",
+        "poderão ser convalidados a qualquer tempo, inclusive quando sua legalidade já tiver sido impugnada perante a Administração.",
+        "deverão ser convalidados pela própria Administração, desde que não acarretem lesão ao interesse público, à moralidade administrativa ou prejuízo a terceiros."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A Lei 12.209/2011 determina que os atos com defeitos sanáveis deverão ser convalidados pela própria Administração, desde que não acarretem lesão ao interesse público, à moralidade administrativa ou prejuízo a terceiros. É vedada a convalidação de ato cuja legalidade tenha sido impugnada perante a Administração.",
+        "pegadinha": "Os requisitos são cumulativos: basta haver prejuízo a terceiros para afastar a convalidação. E a impugnação prévia da legalidade impede convalidar.",
+        "resumo": "Vício sanável: convalidar, sem lesão ao interesse público, à moralidade ou a terceiros."
+      }
+    },
+    {
+      "id": "lba-009",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "enunciado": "De acordo com a Lei estadual nº 12.209/2011, é impedido de atuar em processo administrativo o servidor ou a autoridade que",
+      "alternativas": [
+        "tenha amizade íntima com o postulante, hipótese que gera presunção absoluta de parcialidade.",
+        "seja parente até o quarto grau do postulante ou do notificado.",
+        "seja colega de repartição do notificado, ainda que sem vínculo de parentesco ou interesse no processo.",
+        "tenha participado ou venha a participar no processo como perito ou testemunha.",
+        "tenha emitido parecer técnico em processo diverso envolvendo o mesmo postulante."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A Lei 12.209/2011 prevê como impedimento, entre outras hipóteses, ser cônjuge, companheiro ou parente até o terceiro grau do postulante ou notificado e ter participado ou vir a participar no processo como perito, testemunha, pregoeiro, representante ou auditor.",
+        "pegadinha": "Amizade íntima ou inimizade notória é causa de suspeição, não de impedimento. O parentesco que gera impedimento vai até o terceiro grau, não o quarto.",
+        "resumo": "Impedimento: parente até 3º grau ou atuação como perito/testemunha."
+      }
+    },
+    {
+      "id": "lba-010",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "enunciado": "À luz da Lei estadual nº 12.209/2011, a Administração Pública estadual",
+      "alternativas": [
+        "pode revogar seus atos eivados de vício de legalidade, respeitados os direitos adquiridos.",
+        "tem o dever de invalidar seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+        "tem o dever de revogar seus atos inconvenientes, ainda que disso resulte ofensa a direitos adquiridos.",
+        "pode invalidar seus atos ilegais apenas mediante prévia autorização judicial.",
+        "deve anular seus atos por motivo de conveniência ou oportunidade, com efeitos apenas prospectivos."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A Lei 12.209/2011 consagra a autotutela: a Administração tem o dever de invalidar seus atos ilegais e pode revogá-los por conveniência ou oportunidade, respeitados os direitos adquiridos (no mesmo sentido da Súmula 473 do STF).",
+        "pegadinha": "Anulação decorre de ilegalidade e é um dever; revogação decorre de mérito (conveniência/oportunidade) e é uma faculdade. Os distratores trocam os dois institutos.",
+        "resumo": "Ilegal: anular (dever). Inconveniente: revogar (faculdade)."
+      }
+    }
+  ]
+}

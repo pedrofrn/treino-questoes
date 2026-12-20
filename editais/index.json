@@ -1,0 +1,12 @@
+{
+  "padrao": "pge-ba-b02",
+  "editais": [
+    {
+      "id": "pge-ba-b02",
+      "nome": "PGE-BA — Analista Apoio Administrativo (B02)",
+      "nomeCurto": "PGE-BA · Apoio Adm. (B02)",
+      "banca": "FCC",
+      "arquivo": "editais/pge-ba-b02.json"
+    }
+  ]
+}

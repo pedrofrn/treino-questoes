@@ -1,0 +1,67 @@
+{
+  "modulo": "direito-constitucional",
+  "disciplina": "Direito Constitucional",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "dc-001",
+      "disciplina": "Direito Constitucional",
+      "topico": "Direitos e garantias fundamentais (art. 5º)",
+      "banca": "FCC",
+      "enunciado": "Nos termos do art. 5º, XI, da Constituição Federal, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo",
+      "alternativas": [
+        "em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.",
+        "em caso de flagrante delito ou desastre, ou para prestar socorro, ou, a qualquer hora, por determinação judicial.",
+        "por determinação judicial ou de autoridade policial, durante o dia, ou em caso de flagrante delito.",
+        "em caso de flagrante delito, apenas durante o dia, ou por determinação de comissão parlamentar de inquérito.",
+        "para prestar socorro ou, durante a noite, por determinação judicial fundamentada."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O art. 5º, XI, da CF admite o ingresso sem consentimento em caso de flagrante delito ou desastre, ou para prestar socorro (a qualquer hora), ou, durante o dia, por determinação judicial.",
+        "pegadinha": "A ordem judicial só autoriza o ingresso durante o dia. Autoridade policial e CPI não podem determinar o ingresso, que está sob reserva de jurisdição.",
+        "resumo": "Flagrante, desastre, socorro: qualquer hora. Ordem judicial: só de dia."
+      }
+    },
+    {
+      "id": "dc-002",
+      "disciplina": "Direito Constitucional",
+      "topico": "Administração Pública (art. 37)",
+      "banca": "FCC",
+      "enunciado": "De acordo com o art. 37 da Constituição Federal, é correto afirmar:",
+      "alternativas": [
+        "O prazo de validade do concurso público será de até 2 anos, prorrogável por duas vezes, por igual período.",
+        "As funções de confiança podem ser exercidas por qualquer pessoa, servidora ou não, e destinam-se às atribuições de direção, chefia e assessoramento.",
+        "Os cargos em comissão serão preenchidos exclusivamente por servidores ocupantes de cargo efetivo.",
+        "As funções de confiança serão exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento.",
+        "A investidura em cargo em comissão depende de aprovação prévia em concurso público de provas ou de provas e títulos."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Pelo art. 37, V, da CF, funções de confiança são exclusivas de ocupantes de cargo efetivo; cargos em comissão devem ter percentuais mínimos de servidores de carreira, definidos em lei, e servem apenas a direção, chefia e assessoramento. A validade do concurso é de até 2 anos, prorrogável uma vez (inciso III).",
+        "pegadinha": "O 'exclusivamente' vale para as funções de confiança, não para os cargos em comissão, que são de livre nomeação e exoneração e dispensam concurso (inciso II).",
+        "resumo": "Função de confiança: só efetivos. Cargo em comissão: percentual mínimo de carreira."
+      }
+    },
+    {
+      "id": "dc-003",
+      "disciplina": "Direito Constitucional",
+      "topico": "Organização do Estado – Competências legislativas",
+      "banca": "FCC",
+      "enunciado": "Segundo a Constituição Federal, compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre",
+      "alternativas": [
+        "direito civil, comercial e processual.",
+        "direito tributário, financeiro, penitenciário, econômico e urbanístico, bem como sobre orçamento.",
+        "trânsito e transporte.",
+        "desapropriação e requisições civis e militares.",
+        "águas, energia, informática, telecomunicações e radiodifusão."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O art. 24, I e II, da CF inclui na competência concorrente o direito tributário, financeiro, penitenciário, econômico e urbanístico, além do orçamento. Nela, a União edita normas gerais e os Estados suplementam (§§ 1º a 4º).",
+        "pegadinha": "Direito civil, comercial, processual, trânsito, desapropriação e águas/energia/telecomunicações são de competência privativa da União (art. 22, I, II, IV e XI).",
+        "resumo": "Concorrente (art. 24): 'PUFETO' – Penitenciário, Urbanístico, Financeiro, Econômico, Tributário, Orçamento."
+      }
+    }
+  ]
+}

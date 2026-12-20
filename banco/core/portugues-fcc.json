@@ -1,0 +1,127 @@
+{
+  "modulo": "portugues-fcc",
+  "disciplina": "Língua Portuguesa",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "pt-001",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Crase",
+      "banca": "FCC",
+      "enunciado": "O sinal indicativo de crase está empregado corretamente em:",
+      "alternativas": [
+        "O servidor começou à analisar os autos logo pela manhã.",
+        "O relatório final foi entregue à uma comissão especial.",
+        "O parecer foi encaminhado à Procuradoria-Geral do Estado no prazo legal.",
+        "A reunião com a chefia ficou marcada para às 14 horas.",
+        "O analista referiu-se à Vossa Excelência durante a sessão."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Há crase quando se fundem a preposição “a” e o artigo “a”. “Encaminhar” exige a preposição “a” (encaminhar algo a alguém) e “Procuradoria” admite artigo feminino: encaminhado a + a Procuradoria = à Procuradoria.",
+        "pegadinha": "Não há crase antes de verbo (“começou a analisar”), de artigo indefinido (“a uma comissão”), de pronome de tratamento (“a Vossa Excelência”) nem depois de outra preposição (“para as 14 horas”).",
+        "resumo": "Crase = preposição “a” + artigo “a”; sem artigo, sem crase."
+      }
+    },
+    {
+      "id": "pt-002",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Concordância verbal",
+      "banca": "FCC",
+      "enunciado": "Está correta a concordância verbal em:",
+      "alternativas": [
+        "Devem existir alternativas para reduzir o tempo de tramitação dos processos.",
+        "Fazem dois anos que o setor adota o novo sistema de protocolo.",
+        "Houveram muitas reclamações sobre o atendimento ao público.",
+        "Aluga-se salas no edifício anexo à sede do órgão.",
+        "Cada um dos analistas apresentaram sua proposta à coordenação."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "“Existir” é verbo pessoal e concorda com o sujeito “alternativas”; em locução verbal, o auxiliar “dever” vai ao plural: “Devem existir alternativas”.",
+        "pegadinha": "“Fazer” (tempo decorrido) e “haver” (existir) são impessoais e ficam no singular; com “se” apassivador o verbo concorda com o sujeito (“Alugam-se salas”); “cada um” pede verbo no singular.",
+        "resumo": "Existir concorda; haver (existir) e fazer (tempo) ficam no singular."
+      }
+    },
+    {
+      "id": "pt-003",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Regência",
+      "banca": "FCC",
+      "enunciado": "Está correta, segundo a norma-padrão, a regência verbal em:",
+      "alternativas": [
+        "O analista preferia mais revisar os pareceres do que redigi-los.",
+        "Os servidores assistiram o seminário sobre gestão pública.",
+        "O técnico sempre aspirou o cargo de coordenador do setor.",
+        "A secretaria informou aos interessados que o prazo havia sido prorrogado.",
+        "É preciso que todos obedeçam o regimento interno da instituição."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "“Informar” admite a construção informar algo (objeto direto) a alguém (objeto indireto): “informou aos interessados que o prazo havia sido prorrogado”.",
+        "pegadinha": "“Preferir” rejeita “mais” e “do que” (prefere-se uma coisa a outra); “assistir” (ver), “aspirar” (desejar) e “obedecer” exigem a preposição “a”.",
+        "resumo": "Assistir (ver), aspirar (desejar) e obedecer pedem “a”; preferir X a Y."
+      }
+    },
+    {
+      "id": "pt-004",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Pontuação",
+      "banca": "FCC",
+      "enunciado": "Está plenamente adequada a pontuação do seguinte período:",
+      "alternativas": [
+        "Os relatórios que foram entregues ontem, serão analisados pela equipe técnica.",
+        "A Procuradoria, que representa judicialmente o Estado, publicou novas orientações aos servidores.",
+        "Os servidores, deverão apresentar os documentos até sexta-feira.",
+        "Embora o prazo fosse curto a equipe, concluiu o trabalho.",
+        "O diretor informou, que o sistema seria atualizado na próxima semana."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A oração adjetiva explicativa (“que representa judicialmente o Estado”) deve vir isolada por vírgulas, pois acrescenta informação acessória sobre o antecedente.",
+        "pegadinha": "Não se separa por vírgula o sujeito do verbo nem o verbo de seu complemento (oração objetiva “que o sistema...”); a oração adverbial anteposta (“Embora...”) é que deve ser seguida de vírgula.",
+        "resumo": "Explicativa entre vírgulas; nunca vírgula entre sujeito e verbo."
+      }
+    },
+    {
+      "id": "pt-005",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Reescrita de frases",
+      "banca": "FCC",
+      "enunciado": "Mantendo-se o sentido e a correção, o trecho “Embora o sistema tenha sido modernizado, os atrasos persistem” pode ser reescrito como:",
+      "alternativas": [
+        "Porque o sistema foi modernizado, os atrasos persistem.",
+        "Mesmo que o sistema foi modernizado, os atrasos persistem.",
+        "Caso o sistema tenha sido modernizado, os atrasos persistem.",
+        "Os atrasos persistem, visto que o sistema foi modernizado.",
+        "Apesar de o sistema ter sido modernizado, os atrasos persistem."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "“Embora” introduz ideia de concessão, preservada por “Apesar de” seguido de oração reduzida de infinitivo (“ter sido modernizado”), com o sujeito não contraído com a preposição (“de o sistema”).",
+        "pegadinha": "“Porque” e “visto que” indicam causa; “caso”, condição. “Mesmo que” é concessivo, mas exige subjuntivo (“tenha sido”), não indicativo (“foi”).",
+        "resumo": "Embora = apesar de = ainda que = mesmo que (com subjuntivo)."
+      }
+    },
+    {
+      "id": "pt-006",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Concordância nominal",
+      "banca": "FCC",
+      "enunciado": "Está correta a redação do que se encontra em:",
+      "alternativas": [
+        "Seguem anexo os documentos solicitados pela chefia do setor.",
+        "É proibido a entrada de pessoas não autorizadas no arquivo.",
+        "As servidoras ficaram meias preocupadas com o novo prazo.",
+        "As próprias analistas revisaram os pareceres, cujas conclusões seguem anexas ao processo.",
+        "Haviam menas pessoas na reunião do que o esperado pela coordenação."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "“Próprio” e “anexo” são adjetivos e concordam com o substantivo a que se referem: “as próprias analistas”, “conclusões anexas”.",
+        "pegadinha": "“Anexo” deve variar (“seguem anexos os documentos”); com artigo, “proibido” concorda (“É proibida a entrada”); “meio” como advérbio é invariável; “menos” não varia e “haver” (existir) fica no singular.",
+        "resumo": "Anexo e próprio variam; meio (advérbio) e menos não variam."
+      }
+    }
+  ]
+}

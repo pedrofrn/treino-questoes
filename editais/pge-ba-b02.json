@@ -1,0 +1,147 @@
+{
+  "id": "pge-ba-b02",
+  "nome": "PGE-BA — Analista Apoio Administrativo (B02)",
+  "nomeCurto": "PGE-BA · Apoio Adm. (B02)",
+  "banca": "FCC",
+  "dataProva": "2027-04-25",
+  "notaCorte": 70,
+  "grupos": [
+    "Conhecimentos Gerais",
+    "Conhecimentos Específicos"
+  ],
+  "modulos": [
+    {
+      "id": "portugues-fcc",
+      "nome": "Língua Portuguesa (FCC)",
+      "nomeCurto": "Português",
+      "arquivo": "banco/core/portugues-fcc.json",
+      "grupo": "Conhecimentos Gerais",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "Reescrita de frases",
+        "Concordância verbal e nominal",
+        "Regência verbal e nominal",
+        "Crase",
+        "Pontuação"
+      ]
+    },
+    {
+      "id": "dados-ia",
+      "nome": "Governança de Dados e IA",
+      "nomeCurto": "Dados e IA",
+      "arquivo": "banco/core/dados-ia.json",
+      "grupo": "Conhecimentos Gerais",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "Governança e qualidade de dados",
+        "IA generativa e LLMs",
+        "Engenharia de prompts",
+        "Vieses e supervisão humana",
+        "LGPD no setor público"
+      ]
+    },
+    {
+      "id": "direito-constitucional",
+      "nome": "Direito Constitucional",
+      "nomeCurto": "Constitucional",
+      "arquivo": "banco/core/direito-constitucional.json",
+      "grupo": "Conhecimentos Gerais",
+      "prioridade": 2,
+      "modo": "celular",
+      "topicos": [
+        "Direitos e garantias fundamentais",
+        "Administração Pública (art. 37)",
+        "Organização do Estado e competências"
+      ]
+    },
+    {
+      "id": "direito-administrativo",
+      "nome": "Direito Administrativo",
+      "nomeCurto": "Administrativo",
+      "arquivo": "banco/core/direito-administrativo.json",
+      "grupo": "Conhecimentos Gerais",
+      "prioridade": 2,
+      "modo": "celular",
+      "topicos": [
+        "Atos administrativos",
+        "Poderes administrativos",
+        "Licitações e Contratos (Lei 14.133/2021)",
+        "Improbidade Administrativa"
+      ]
+    },
+    {
+      "id": "administracao",
+      "nome": "Administração Geral e Pública",
+      "nomeCurto": "Administração",
+      "arquivo": "banco/core/administracao.json",
+      "grupo": "Conhecimentos Gerais",
+      "prioridade": 2,
+      "modo": "celular",
+      "topicos": [
+        "Funções administrativas (PODC)",
+        "Modelos de Administração Pública",
+        "Planejamento estratégico e SWOT"
+      ]
+    },
+    {
+      "id": "rlm",
+      "nome": "Raciocínio Lógico-Matemático",
+      "nomeCurto": "RLM",
+      "arquivo": "banco/core/rlm.json",
+      "grupo": "Conhecimentos Gerais",
+      "prioridade": 3,
+      "modo": "mesa",
+      "topicos": [
+        "Equivalências e negações lógicas",
+        "Porcentagem",
+        "Análise combinatória"
+      ]
+    },
+    {
+      "id": "igualdade-racial-ba",
+      "nome": "Igualdade Racial e de Gênero",
+      "nomeCurto": "Igualdade Racial",
+      "arquivo": "banco/especificos/igualdade-racial-ba.json",
+      "grupo": "Conhecimentos Específicos",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "Estatuto da Igualdade Racial da BA (Lei 13.182/2014)",
+        "Decreto BA 15.353/2014",
+        "Estatuto da Igualdade Racial (Lei 12.288/2010)",
+        "Lei 7.716/1989 e Injúria Racial",
+        "Lei Maria da Penha (Lei 11.340/2006)",
+        "Racismo estrutural e institucional"
+      ]
+    },
+    {
+      "id": "legislacao-ba",
+      "nome": "Legislação Estadual da Bahia",
+      "nomeCurto": "Legislação BA",
+      "arquivo": "banco/especificos/legislacao-ba.json",
+      "grupo": "Conhecimentos Específicos",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+        "Processo Administrativo da BA (Lei 12.209/2011)"
+      ]
+    },
+    {
+      "id": "afo-casp",
+      "nome": "AFO e Contabilidade Pública (CASP)",
+      "nomeCurto": "AFO e CASP",
+      "arquivo": "banco/especificos/afo-casp.json",
+      "grupo": "Conhecimentos Específicos",
+      "prioridade": 2,
+      "modo": "mesa",
+      "topicos": [
+        "Princípios orçamentários e PPA/LDO/LOA",
+        "Estágios da despesa e Lei 4.320/1964",
+        "LRF (LC 101/2000) e MCASP"
+      ]
+    }
+  ]
+}

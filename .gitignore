@@ -1,0 +1,7 @@
+# Editais em PDF e arquivos locais não versionados
+*.pdf
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.tmp-shots/

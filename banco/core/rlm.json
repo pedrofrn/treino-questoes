@@ -1,0 +1,67 @@
+{
+  "modulo": "rlm",
+  "disciplina": "Raciocínio Lógico-Matemático",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "rlm-001",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Negação de proposições",
+      "banca": "FCC",
+      "enunciado": "Uma negação lógica da proposição “Se o servidor concluiu o relatório, então ele entregou o processo no prazo” é:",
+      "alternativas": [
+        "Se o servidor não concluiu o relatório, então ele não entregou o processo no prazo.",
+        "O servidor não concluiu o relatório e entregou o processo no prazo.",
+        "O servidor concluiu o relatório e não entregou o processo no prazo.",
+        "O servidor não concluiu o relatório ou entregou o processo no prazo.",
+        "Se o servidor entregou o processo no prazo, então ele concluiu o relatório."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A negação de “Se P, então Q” é “P e não Q”: mantém-se o antecedente e nega-se o consequente. Logo: “O servidor concluiu o relatório e não entregou o processo no prazo”.",
+        "pegadinha": "“Não P ou Q” é equivalente à condicional original, não sua negação; “Se não P, então não Q” e “Se Q, então P” (inversa e recíproca) também não a negam.",
+        "resumo": "~(P → Q) ≡ P ∧ ~Q: mantém a primeira e nega a segunda."
+      }
+    },
+    {
+      "id": "rlm-002",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Porcentagem",
+      "banca": "FCC",
+      "enunciado": "Um setor tinha 1.500 processos digitais. Esse número aumentou 20% em um ano e, no ano seguinte, diminuiu 15%. Ao final dos dois anos, o setor tinha",
+      "alternativas": [
+        "1.575 processos.",
+        "1.470 processos.",
+        "1.500 processos.",
+        "1.545 processos.",
+        "1.530 processos."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Variações sucessivas se multiplicam: 1.500 × 1,20 = 1.800; 1.800 × 0,85 = 1.530. O fator acumulado é 1,20 × 0,85 = 1,02 (aumento de 2%).",
+        "pegadinha": "Somar as taxas (20% − 15% = 5%) leva a 1.575; a redução de 15% incide sobre 1.800, e não sobre 1.500.",
+        "resumo": "Percentuais sucessivos: multiplique os fatores, não some as taxas."
+      }
+    },
+    {
+      "id": "rlm-003",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Análise combinatória",
+      "banca": "FCC",
+      "enunciado": "Uma comissão de 3 membros será formada a partir de um grupo de 5 analistas e 4 técnicos, devendo conter exatamente 2 analistas. O número de comissões distintas que podem ser formadas é",
+      "alternativas": [
+        "40.",
+        "60.",
+        "80.",
+        "84.",
+        "20."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A ordem não importa (combinação): escolhem-se 2 dos 5 analistas, C(5,2) = 10, e 1 dos 4 técnicos, C(4,1) = 4. Pelo princípio multiplicativo: 10 × 4 = 40.",
+        "pegadinha": "Usar arranjo (5 × 4 × 4 = 80), que conta a mesma comissão duas vezes, ou C(9,3) = 84, que ignora a exigência de exatamente 2 analistas.",
+        "resumo": "Comissão não tem ordem: combinação de cada grupo, depois multiplique."
+      }
+    }
+  ]
+}

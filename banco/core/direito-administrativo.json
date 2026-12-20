@@ -1,0 +1,67 @@
+{
+  "modulo": "direito-administrativo",
+  "disciplina": "Direito Administrativo",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "da-001",
+      "disciplina": "Direito Administrativo",
+      "topico": "Atos administrativos – Convalidação",
+      "banca": "FCC",
+      "enunciado": "Acerca dos elementos do ato administrativo e da possibilidade de convalidação, segundo a doutrina majoritária, admitem convalidação os vícios relativos",
+      "alternativas": [
+        "à finalidade e ao motivo, desde que o ato ainda não tenha produzido efeitos.",
+        "ao objeto, quando ilícito, desde que o ato tenha sido praticado de boa-fé.",
+        "à competência, ainda que se trate de competência exclusiva.",
+        "ao motivo e à forma, independentemente de a forma ser essencial à validade do ato.",
+        "à competência, quando não se tratar de competência exclusiva, e à forma, quando esta não for essencial à validade do ato."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Dos cinco elementos do ato (competência, finalidade, forma, motivo e objeto), apenas os vícios de competência (não exclusiva) e de forma (não essencial) são considerados sanáveis e admitem convalidação.",
+        "pegadinha": "Vícios de finalidade, motivo e objeto são insanáveis. A competência exclusiva também não admite convalidação.",
+        "resumo": "Convalida-se 'FoCo': Forma não essencial e Competência não exclusiva."
+      }
+    },
+    {
+      "id": "da-002",
+      "disciplina": "Direito Administrativo",
+      "topico": "Poderes administrativos – Poder hierárquico e delegação",
+      "banca": "FCC",
+      "enunciado": "No exercício do poder hierárquico, a autoridade pode delegar parte de sua competência. De acordo com a Lei federal nº 9.784/1999, NÃO podem ser objeto de delegação",
+      "alternativas": [
+        "a prática de atos de mero expediente e a instrução de processos.",
+        "a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.",
+        "apenas a decisão de recursos administrativos, sendo admitida a delegação de atos normativos a órgãos subordinados.",
+        "quaisquer competências a órgãos que não sejam hierarquicamente subordinados ao delegante.",
+        "a assinatura de contratos e a aplicação de sanções a servidores."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O art. 13 da Lei 9.784/1999 veda a delegação da edição de atos normativos, da decisão de recursos administrativos e das matérias de competência exclusiva. O art. 12 admite delegação mesmo a órgãos ou titulares não subordinados hierarquicamente.",
+        "pegadinha": "A delegação não exige subordinação hierárquica (art. 12). Lembre o mnemônico 'CE-NO-RE': competência exclusiva, normativos e recursos.",
+        "resumo": "Indelegáveis: atos normativos, recursos e competência exclusiva (CE-NO-RE)."
+      }
+    },
+    {
+      "id": "da-003",
+      "disciplina": "Direito Administrativo",
+      "topico": "Improbidade administrativa (Lei 8.429/1992, com Lei 14.230/2021)",
+      "banca": "FCC",
+      "enunciado": "Considerando as alterações promovidas pela Lei nº 14.230/2021 na Lei nº 8.429/1992 (Lei de Improbidade Administrativa), é correto afirmar:",
+      "alternativas": [
+        "Os atos de improbidade que causam prejuízo ao erário podem ser praticados na modalidade culposa.",
+        "A ação para aplicação das sanções prescreve em 5 anos, contados do término do exercício do mandato, cargo em comissão ou função de confiança.",
+        "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, basta para a responsabilização por improbidade.",
+        "Consideram-se atos de improbidade as condutas dolosas tipificadas nos arts. 9º, 10 e 11 da Lei, ressalvados tipos previstos em leis especiais, e a ação prescreve em 8 anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
+        "A suspensão dos direitos políticos é aplicável a todas as modalidades de improbidade, inclusive aos atos que atentam contra os princípios da Administração."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Após a Lei 14.230/2021, só há improbidade dolosa (art. 1º, § 1º) e a ação prescreve em 8 anos da ocorrência do fato ou, nas infrações permanentes, da cessação da permanência (art. 23). O mero exercício da função sem dolo com fim ilícito afasta a responsabilização (art. 1º, § 3º).",
+        "pegadinha": "A modalidade culposa do art. 10 foi extinta, e o antigo prazo de 5 anos após o mandato não vale mais. Para os atos do art. 11, não há mais suspensão de direitos políticos.",
+        "resumo": "Improbidade: só dolosa; prescrição de 8 anos."
+      }
+    }
+  ]
+}
