@@ -1,0 +1,800 @@
+{
+  "modulo": "legislacao-ba",
+  "disciplina": "Legislação Estadual da Bahia",
+  "origem": "reais-e-lei-seca",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "ls-ba-001",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "De acordo com os arts. 49 e 50 da Lei estadual nº 6.677/1994, no tocante à relotação e à remoção de servidores públicos civis do Estado da Bahia, é correto afirmar que",
+      "alternativas": [
+        "a remoção é a movimentação do servidor, com o respectivo cargo, para outro órgão ou entidade de Poder distinto, independentemente de identidade entre os planos de cargos e vencimentos.",
+        "a relotação pode ocorrer a pedido do servidor ou de ofício, exigindo sempre mudança de sede e preenchimento de claro de lotação no mesmo quadro.",
+        "a relotação é a movimentação do servidor, com o respectivo cargo, com ou sem mudança de sede, para outro órgão ou entidade do mesmo Poder e natureza jurídica, cujos planos de cargos e vencimentos sejam idênticos, enquanto a remoção a pedido por motivo de saúde, comprovada por junta médica oficial, dispensa excepcionalmente a exigência de claro de lotação.",
+        "nos casos de extinção de órgãos ou entidades, os servidores estáveis que não puderem ser relotados serão exonerados de ofício mediante indenização proporcional ao tempo de serviço.",
+        "o servidor removido a pedido para acompanhar cônjuge ou companheiro tem direito absoluto à remoção imediata, ainda que inexistente claro de lotação, vedada a exigência de comprovação do deslocamento."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Conforme o art. 49 da Lei 6.677/1994, relotação é a movimentação do servidor, com o respectivo cargo, com ou sem mudança de sede, para outro órgão ou entidade do mesmo Poder e natureza jurídica, cujos planos de cargos e vencimentos sejam idênticos, de acordo com o interesse da administração (e, extinto o órgão, o estável não relotado vai para disponibilidade — § 2º). Já o art. 50 define remoção como deslocamento no mesmo quadro, com preenchimento de claro de lotação, mas o § 1º dispensa excepcionalmente o claro de lotação na remoção a pedido por motivo de saúde do servidor, cônjuge, companheiro ou dependente comprovada por junta médica oficial; o § 3º assegura preferência (não dispensa automática de claro) para acompanhar cônjuge.",
+        "pegadinha": "Na Lei federal 8.112/1990 o instituto equivalente à movimentação do cargo chama-se redistribuição; no estatuto baiano chama-se relotação (art. 49).",
+        "resumo": "Relotação (art. 49) move o cargo no mesmo Poder; remoção por saúde dispensa claro."
+      }
+    },
+    {
+      "id": "ls-ba-002",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Nos termos da Lei estadual nº 6.677/1994, o servidor público estadual designado para substituir titular de cargo de provimento temporário em suas ausências ou impedimentos",
+      "alternativas": [
+        "perceberá, a partir do 10º dia consecutivo, a remuneração do cargo do substituído, paga na proporção dos dias de efetiva substituição, devendo a designação recair apenas sobre servidor ou empregado público em exercício no respectivo órgão ou entidade.",
+        "perceberá a remuneração do cargo do substituído somente quando a substituição exceder 30 dias consecutivos, sendo livre a designação de pessoa estranha ao órgão ou entidade.",
+        "perceberá, desde o primeiro dia de substituição, a gratificação integral do cargo do substituído, vedada a acumulação das atribuições do cargo que originalmente ocupa.",
+        "ficará automaticamente dispensado dos requisitos estabelecidos para o provimento do cargo substituído quando a substituição for inferior a 60 dias.",
+        "não fará jus a qualquer acréscimo remuneratório durante o período de substituição, ainda que esta se prolongue por mais de 90 dias consecutivos."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O art. 78, parágrafo único, da Lei 6.677/1994 dispõe que o servidor substituto perceberá, a partir do 10º (décimo) dia consecutivo, a remuneração do cargo do substituído, paga na proporção dos dias de efetiva substituição. Ademais, o art. 26, § 5º, exige que a designação observe os mesmos requisitos de provimento do cargo substituído e recaia somente sobre servidor ou empregado público em exercício no respectivo órgão ou entidade, preferencialmente na unidade de lotação do substituído.",
+        "pegadinha": "Armadilha clássica federal x estadual: na Lei federal 8.112/1990 (art. 38, § 2º), a retribuição do substituto ocorre após 30 dias consecutivos; na Lei baiana 6.677/1994, a partir do 10º dia consecutivo.",
+        "resumo": "Substituição na BA: remuneração a partir do 10º dia consecutivo (art. 78, p.ú.)."
+      }
+    },
+    {
+      "id": "ls-ba-003",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Sobre o regime de férias previsto nos arts. 93 a 97 da Lei estadual nº 6.677/1994, considerando suas alterações vigentes, é correto afirmar que",
+      "alternativas": [
+        "é facultado ao servidor converter até um terço do período de férias em abono pecuniário, desde que requeira com antecedência mínima de 60 dias.",
+        "o servidor terá direito a 30 dias corridos de férias independentemente do número de faltas injustificadas registradas no período aquisitivo de 12 meses.",
+        "as férias poderão ser parceladas em até duas etapas, sendo o acréscimo constitucional de um terço pago proporcionalmente em cada período de gozo.",
+        "o pagamento do acréscimo de um terço da remuneração das férias será efetuado no mês subsequente ao término do período de gozo.",
+        "as férias poderão ser acumuladas, por necessidade do serviço, até o máximo de 2 períodos, parceladas em até 3 etapas a requerimento do servidor e sempre no interesse da administração pública, com pagamento dos acréscimos pecuniários no afastamento para o gozo do primeiro período."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Conforme o art. 93 da Lei 6.677/1994, as férias podem ser acumuladas, por necessidade do serviço, até o máximo de 2 períodos (caput) e parceladas em até 3 etapas a requerimento do servidor e sempre no interesse da administração pública, pagando-se os acréscimos pecuniários no afastamento do primeiro período (§ 3º). A duração varia conforme faltas (§ 1º: 30 dias até 5 faltas; 24 dias de 6 a 14; 18 dias de 15 a 23; 12 dias de 24 a 32). O art. 95 (abono pecuniário de 1/3) foi revogado pelo art. 15 da Lei nº 13.471/2015, e o art. 96 determina o pagamento do 1/3 no mês anterior ao início das férias.",
+        "pegadinha": "O art. 95 (conversão de 1/3 em abono pecuniário) foi revogado pela Lei 13.471/2015; além disso, a Bahia reduz os dias de férias conforme as faltas (art. 93, § 1º).",
+        "resumo": "Férias na BA: até 2 períodos, parceláveis em 3 etapas; abono pecuniário revogado."
+      }
+    },
+    {
+      "id": "ls-ba-004",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "À luz dos arts. 154 a 158 da Lei estadual nº 6.677/1994, relativamente à licença à gestante, à adotante e à licença-paternidade, é correto afirmar que",
+      "alternativas": [
+        "à servidora gestante é concedida licença de 120 dias consecutivos, podendo ser prorrogada por 60 dias apenas mediante requerimento protocolado até o primeiro mês após o parto.",
+        "à servidora gestante é concedida licença por 180 dias consecutivos; à servidora que adotar ou obtiver guarda judicial de criança de até 1 ano de idade são concedidos 180 dias (e 30 dias se a criança tiver mais de 1 ano); e ao servidor é assegurada licença-paternidade de 5 dias consecutivos pelo nascimento ou adoção de filho.",
+        "no caso de aborto não criminoso atestado por médico oficial, a servidora terá direito a 15 dias de repouso, e no caso de natimorto deverá retornar imediatamente ao exercício.",
+        "para amamentar o próprio filho até a idade de 1 ano, a servidora lactante tem direito a duas horas diárias de descanso, vedado o parcelamento.",
+        "a licença-paternidade é de 20 dias consecutivos, concedida exclusivamente em caso de nascimento biológico, não abrangendo a adoção."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Nos termos da Lei 6.677/1994 (com redação da Lei nº 12.214/2011): art. 154 concede à gestante licença de 180 dias consecutivos (natimorto: exame médico após 30 dias, § 3º; aborto não criminoso: 30 dias de repouso, § 4º); art. 155 assegura licença-paternidade de 5 dias consecutivos pelo nascimento ou adoção de filho; art. 156 prevê 1 hora de descanso (parcelável em 2 períodos de meia hora) para amamentação até 6 meses; art. 157 garante 180 dias para adoção/guarda judicial de criança de até 1 ano e 30 dias se maior de 1 ano (parágrafo único), todas sem prejuízo da remuneração (art. 158).",
+        "pegadinha": "A redação atual da Lei 6.677/1994 fixa diretamente 180 dias para gestante e adotante de criança até 1 ano (e não 120 dias como na redação original/8.112), mantendo 5 dias na paternidade (art. 155).",
+        "resumo": "Gestante/adotante (até 1 ano): 180 dias; adotante (+1 ano): 30 dias; paternidade: 5 dias."
+      }
+    },
+    {
+      "id": "ls-ba-005",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Sobre a licença para tratar de interesse particular e a licença-prêmio por assiduidade no texto vigente da Lei estadual nº 6.677/1994, é correto afirmar que",
+      "alternativas": [
+        "o servidor estadual faz jus a licença-prêmio de 3 meses a cada quinquênio de efetivo exercício ininterrupto, podendo computar em dobro para aposentadoria os períodos não gozados.",
+        "a licença para tratar de interesse particular é concedida pelo prazo máximo improrrogável de 2 anos consecutivos, com percepção de metade do vencimento básico.",
+        "o servidor nomeado, removido ou relotado poderá requerer licença para tratar de interesse particular imediatamente após a entrada em exercício, não precisando aguardar em serviço a sua concessão.",
+        "a licença-prêmio por assiduidade foi revogada pela Lei estadual nº 13.471/2015, e a licença para tratar de interesse particular poderá ser concedida, a critério da administração, pelo prazo de 3 anos consecutivos, sem remuneração, prorrogável uma única vez por igual período.",
+        "uma vez concedida a licença para tratar de interesse particular, ela não poderá ser interrompida pela Administração por motivo de interesse público antes do término do prazo fixado."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O art. 15 da Lei nº 13.471/2015 revogou expressamente o inciso V do art. 98 e os arts. 107 a 110 da Lei 6.677/1994 (licença-prêmio por assiduidade). Já o art. 111 (redação da Lei nº 7.023/1997) prevê que a licença para tratar de interesse particular poderá ser concedida, a critério da administração, por 3 anos consecutivos, sem remuneração, prorrogável uma única vez por igual período, devendo o servidor aguardar em serviço a concessão (§ 1º), podendo ser interrompida a qualquer tempo a pedido ou por interesse público (§ 2º), e vedada antes de 2 anos da nomeação, remoção, relotação ou término de licença anterior (§§ 3º e 4º).",
+        "pegadinha": "Dupla armadilha: (1) a licença-prêmio foi revogada na BA em 2015; (2) na licença para interesse particular, o prazo baiano é de 3 + 3 anos (na 8.112 federal é até 3 anos consecutivos).",
+        "resumo": "Licença-prêmio revogada (Lei 13.471/15); interesse particular: 3+3 anos sem remuneração."
+      }
+    },
+    {
+      "id": "ls-ba-006",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Nos termos dos arts. 40 e 118, inciso XII, da Lei estadual nº 6.677/1994, ao servidor estável eleito para diretoria de entidade sindical representativa do servidor público estadual é assegurado o direito à disponibilidade para o exercício do mandato,",
+      "alternativas": [
+        "sem remuneração, não se contando o período como de efetivo exercício para qualquer fim funcional.",
+        "com prejuízo da remuneração do cargo permanente, limitada a 3 servidores por entidade sindical, independentemente do tamanho da base.",
+        "sem prejuízo da remuneração do cargo permanente de que é titular, limitada a 6 servidores — acrescido de mais 1 para cada 20 mil servidores da base sindical —, vedada a relotação ou remoção de ofício durante o mandato e até 6 meses após o término, contando-se o afastamento como efetivo exercício, exceto para promoção por merecimento.",
+        "sem prejuízo da remuneração, inclusive para servidores em estágio probatório, contando-se o período como de efetivo exercício inclusive para efeito de promoção por merecimento.",
+        "sem prejuízo da remuneração, podendo o servidor ser removido de ofício no curso do mandato por conveniência da chefia imediata, desde que mantida a mesma sede."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O art. 40 da Lei 6.677/1994 assegura ao servidor estável disponibilidade para mandato eletivo em diretoria de entidade sindical representativa do servidor público estadual, sem prejuízo da remuneração do cargo permanente, limitada a 6 servidores (§ 1º), acrescida de 1 para cada 20 mil servidores da base sindical (§ 2º), sendo vedada relotação ou remoção de ofício durante o mandato e até 6 meses após o término (§ 4º). O art. 118, XII, considera tal disponibilidade como efetivo exercício, exceto para efeito de promoção por merecimento.",
+        "pegadinha": "Na Lei federal 8.112/1990 (art. 92), a licença para mandato classista é SEM remuneração; na Lei baiana 6.677/1994 (art. 40), a disponibilidade sindical é COM remuneração (sem prejuízo da remuneração do cargo permanente).",
+        "resumo": "Mandato sindical na BA (art. 40): remunerado, 6 (+1/20 mil), vedada remoção até +6m."
+      }
+    },
+    {
+      "id": "ls-ba-007",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "De acordo com os arts. 100, 101 e 146 da Lei estadual nº 6.677/1994, no que se refere à licença por motivo de doença em pessoa da família e à inspeção médica na licença para tratamento de saúde,",
+      "alternativas": [
+        "a licença por motivo de doença em pessoa da família é concedida com remuneração integral por até 60 dias e sem remuneração por até 90 dias, sendo dispensada a perícia oficial para licenças de saúde de até 15 dias.",
+        "a licença por motivo de doença em pessoa da família exige apenas declaração escrita do servidor, permitindo-lhe exercer atividade remunerada compatível durante o afastamento.",
+        "a licença para tratamento de saúde de qualquer duração depende obrigatoriamente de perícia prévia pela Junta Médica Oficial do Estado, mesmo quando inferior a 5 dias.",
+        "a licença por motivo de doença em pessoa da família assegura remuneração integral por até 12 meses consecutivos, prorrogáveis por mais 12 meses com metade da remuneração.",
+        "a licença por motivo de doença em pessoa da família será concedida com remuneração integral até 3 meses, com dois terços quando exceder 3 e não ultrapassar 6 meses, e com um terço quando exceder 6 e não ultrapassar 12 meses; já na licença para tratamento de saúde até 10 dias, a inspeção poderá ser feita por médico do SUS, do setor de assistência médica estadual ou de outros estabelecimentos da preferência do servidor, exigindo-se perícia pela Junta Médica Oficial do Estado a partir do 11º dia."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O art. 101 da Lei 6.677/1994 escalona a remuneração na licença por doença em pessoa da família: integral até 3 meses (I); 2/3 de 3 a 6 meses (II); 1/3 de 6 a 12 meses (III), sendo vedada atividade remunerada (art. 100, § 2º). Já o art. 146 (com redação dada pela Lei nº 13.725/2017) fixa que, para licença para tratamento de saúde até 10 dias, a inspeção pode ser feita por médico do SUS, assistência médica estadual ou estabelecimentos da preferência do servidor, exigindo perícia pela Junta Médica Oficial do Estado a partir do 11º dia.",
+        "pegadinha": "Duas pegadinhas atualizadas: o escalonamento baiano (3m integral / 3-6m 2/3 / 6-12m 1/3) difere totalmente da Lei 8.112/90, e o prazo do art. 146 caiu de 15 dias para 10 dias com a Lei 13.725/2017.",
+        "resumo": "Doença família: 3m 100%, 6m 2/3, 12m 1/3; saúde >10 dias exige Junta Médica."
+      }
+    },
+    {
+      "id": "ls-ba-008",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Sobre o regime de acumulação de cargos públicos disciplinado nos arts. 177 a 179 da Lei estadual nº 6.677/1994, é correto afirmar que",
+      "alternativas": [
+        "a denominação atribuída ao cargo é insuficiente para caracterizá-lo como técnico ou científico, e o servidor em regime de acumulação investido em cargo de provimento temporário ficará afastado de um dos cargos efetivos se houver compatibilidade de horários, ou de ambos se houver incompatibilidade.",
+        "a vedação de acumular abrange apenas os cargos públicos remunerados da Administração direta estadual, não se estendendo às empresas públicas e sociedades de economia mista.",
+        "a simples qualificação pessoal do servidor, como a posse de diploma de nível superior, basta para enquadrar o cargo efetivo ocupado como técnico ou científico para fins de acumulação.",
+        "o servidor em regime de acumulação lícita que assumir cargo em comissão ficará obrigatoriamente afastado de ambos os cargos efetivos, ainda que haja plena compatibilidade de horários com um deles.",
+        "a compatibilidade de horários exige apenas a ausência de sobreposição direta entre as jornadas, desconsiderando-se os intervalos de locomoção, refeições e repouso."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Nos termos da Lei 6.677/1994: o art. 178, § 1º, estabelece que a denominação atribuída ao cargo é insuficiente para caracterizá-lo como técnico ou científico (e o § 2º afasta a simples qualificação pessoal do servidor sem relação com o cargo); o art. 179 dispõe que o servidor em regime de acumulação investido em cargo temporário ficará afastado de um dos cargos efetivos se houver compatibilidade de horários, ou de ambos se houver incompatibilidade (parágrafo único). Ademais, o art. 177 veda a acumulação remunerada ou não, alcançando empresas públicas e sociedades de economia mista (§ 1º), e considera intervalos de locomoção, refeições e repouso na compatibilidade (§ 2º).",
+        "pegadinha": "O texto baiano do art. 177, § 2º, inclui expressamente os intervalos indispensáveis à locomoção, refeições e repouso; e o art. 178, §§ 1º e 2º, afasta tanto a mera nomenclatura do cargo quanto a titulação pessoal do servidor.",
+        "resumo": "Cargo técnico: não basta nome nem diploma; temporário afasta de 1 ou 2 efetivos."
+      }
+    },
+    {
+      "id": "ls-ba-009",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Conforme os arts. 191 e 202 da Lei estadual nº 6.677/1994, relativamente ao cancelamento de registros disciplinares e à competência para aplicação de penalidades,",
+      "alternativas": [
+        "as penalidades de advertência e de suspensão terão seus registros cancelados após o decurso de 3 e 5 anos de efetivo exercício, respectivamente, com efeitos retroativos.",
+        "compete ao chefe da repartição aplicar as penalidades de advertência e de suspensão de até 90 dias, independentemente de previsão regimental.",
+        "compete exclusivamente ao Governador do Estado aplicar a pena de demissão aos servidores de todos os Poderes, inclusive do Poder Judiciário e das autarquias estaduais.",
+        "as penalidades de advertência e de suspensão terão seus registros cancelados após 2 e 4 anos de efetivo exercício, respectivamente, sem efeitos retroativos, se não houver nova infração nesse período; e compete às autoridades administrativas de hierarquia imediatamente inferior às elencadas no inciso I do art. 202 aplicar a suspensão superior a 30 dias.",
+        "a destituição de cargo de provimento temporário compete exclusivamente ao Governador do Estado, mesmo quando a nomeação tiver sido realizada por outra autoridade."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O art. 191 da Lei 6.677/1994 fixa o cancelamento dos registros de advertência e suspensão após 2 e 4 anos de efetivo exercício, respectivamente, sem efeitos retroativos (parágrafo único). Quanto à competência (art. 202): inciso I — Governador, Presidentes do Legislativo e Tribunais Estaduais, PGJ e dirigente superior de autarquia/fundação aplicam demissão e cassação de aposentadoria/disponibilidade; inciso II — autoridades imediatamente inferiores aplicam suspensão superior a 30 dias; inciso III — chefe da repartição aplica advertência ou suspensão até 30 dias; inciso IV — autoridade nomeante aplica destituição de cargo temporário.",
+        "pegadinha": "Clássica pegadinha federal x estadual: na Lei 8.112/1990 (art. 131) o cancelamento ocorre em 3 e 5 anos; na Lei baiana 6.677/1994 (art. 191), em 2 e 4 anos! Além disso, dirigente superior de autarquia/fundação tem competência para demitir (art. 202, I).",
+        "resumo": "Cancelamento BA: 2 e 4 anos (sem retroagir); suspensão >30d: autoridade inferior."
+      }
+    },
+    {
+      "id": "ls-ba-010",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Considerando a redação atual da Lei estadual nº 6.677/1994, alterada pela Lei estadual nº 14.803/2024, no que tange aos efeitos da demissão ou cassação de aposentadoria e à interrupção da prescrição disciplinar, é correto afirmar que",
+      "alternativas": [
+        "a demissão por improbidade administrativa impede perpetuamente o retorno do servidor ao serviço público estadual, mediante a nota \"a bem do serviço público\", enquanto nas demais hipóteses a incompatibilização é de 5 anos.",
+        "a demissão ou a cassação de aposentadoria, em qualquer hipótese, incompatibilizará o ex-servidor para nova investidura no serviço público estadual pelo prazo de 8 anos, contados da publicação da decisão; e a publicação do ato instaurador do processo disciplinar interrompe a prescrição, que volta a correr integralmente após o transcurso dos prazos previstos nos arts. 216 e 235.",
+        "a abertura de sindicância investigativa interrompe definitivamente a prescrição disciplinar até o trânsito em julgado de eventual decisão judicial.",
+        "a recusa injustificada do servidor a submeter-se à inspeção médica determinada pela autoridade competente é punida com advertência escrita, sem possibilidade de suspensão.",
+        "os prazos de prescrição previstos na lei penal não se aplicam às infrações disciplinares capituladas também como crime, prevalecendo sempre o prazo máximo de 5 anos."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Com a Lei estadual nº 14.803/2024: (1) o art. 197 passou a dispor que a demissão ou cassação de aposentadoria, em qualquer hipótese, incompatibilizará o ex-servidor para nova investidura no serviço público estadual pelo prazo de 8 anos, contados da publicação da decisão (revogado o parágrafo único que previa impedimento perpétuo \"a bem do serviço público\"); (2) o art. 203, § 3º, prevê que a publicação do ato instaurador do processo disciplinar interrompe a contagem prescricional, que volta a correr integralmente após os prazos dos arts. 216 (conclusão do PAD) e 235 (julgamento). A recusa a inspeção médica gera suspensão de até 15 dias (art. 190, p.ú.) e o prazo penal aplica-se às infrações capituladas como crime (art. 203, § 2º).",
+        "pegadinha": "Novidade legislativa de dezembro/2024 (Lei 14.803/2024): acabou a vedação perpétua do parágrafo único do art. 197 e o prazo unificado de incompatibilização passou a ser de 8 anos!",
+        "resumo": "Lei 14.803/2024: demissão/cassação incompatibiliza por 8 anos; PAD interrompe prescrição."
+      }
+    },
+    {
+      "id": "ls-ba-011",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "De acordo com os arts. 204-A a 208 da Lei estadual nº 6.677/1994 (com as alterações da Lei estadual nº 14.803/2024), sobre a investigação preliminar, a sindicância, o Termo de Compromisso Disciplinar (TCD) e o afastamento preventivo, é correto afirmar:",
+      "alternativas": [
+        "O afastamento preventivo pode ser ordenado pela autoridade instauradora do processo disciplinar por até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo; a investigação preliminar tem prazo de 20 dias úteis (prorrogável uma vez por igual período) conduzida por 1 servidor designado; e o TCD, cabível para infrações puníveis com advertência ou suspensão de até 30 dias, suspende a fluência do prazo prescricional.",
+        "A sindicância, conduzida por 3 servidores estáveis no prazo de 30 dias corridos improrrogáveis, pode resultar na aplicação direta de advertência ou suspensão de até 30 dias pela própria comissão sindicante.",
+        "O afastamento preventivo é decretado pelo presidente da comissão processante por até 30 dias, com suspensão da remuneração até o julgamento final do processo.",
+        "O Termo de Compromisso Disciplinar (TCD) aplica-se a qualquer infração disciplinar, inclusive aquelas sujeitas à demissão, e sua celebração interrompe em definitivo o prazo prescricional.",
+        "O descumprimento das obrigações pactuadas no TCD implica a aplicação automática da penalidade máxima prevista para a infração, dispensada a deflagração de processo administrativo disciplinar."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Nos termos da Lei 6.677/1994: art. 208 (e p.ú.) autoriza a autoridade instauradora, de ofício ou mediante solicitação do presidente da comissão, a ordenar afastamento preventivo de até 60 dias sem prejuízo da remuneração, prorrogável por igual prazo; art. 204-A, p.ú. (Lei 14.803/2024) prevê investigação preliminar em 20 dias úteis (+20 dias úteis) por 1 servidor; art. 205, § 3º, fixa 30 dias úteis (+30 dias úteis) para a sindicância; art. 206-A define o TCD para infrações de menor potencial ofensivo (advertência ou suspensão até 30 dias — § 1º), cujo cumprimento extingue a punibilidade (§ 2º), o descumprimento deflagra PAD (§ 3º) e a celebração suspende a prescrição (§ 4º). Os §§ 1º a 3º do art. 206 foram revogados pela Lei 14.803/2024.",
+        "pegadinha": "A sindicância é em dias ÚTEIS (30 + 30) e, após a Lei 14.803/2024, não aplica mais pena diretamente; o TCD suspende (não interrompe) a prescrição e seu descumprimento deflagra PAD.",
+        "resumo": "Afastamento: 60+60d remunerado; inv. preliminar: 20+20du; TCD suspende prescrição."
+      }
+    },
+    {
+      "id": "ls-ba-012",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Relativamente ao rito e aos prazos do processo administrativo disciplinar (PAD) na Lei estadual nº 6.677/1994, é correto afirmar que",
+      "alternativas": [
+        "o prazo para a autoridade julgadora proferir sua decisão é de 20 dias, contados do recebimento do processo, vinculando-se obrigatoriamente ao relatório conclusivo da comissão.",
+        "na defesa inicial, o acusado poderá indicar rol de até 8 testemunhas, e o prazo para apresentação da defesa final é de 15 dias, mesmo quando houver dois ou mais acusados.",
+        "a comissão processante será composta por 3 servidores estáveis, podendo deliberar validamente com a presença da maioria absoluta de seus membros.",
+        "o processo disciplinar deverá ser iniciado no prazo de 10 dias da instauração e, uma vez apresentado o relatório final, a comissão não poderá mais ser convocada pela autoridade julgadora.",
+        "ultimada a instrução, o acusado será intimado, por meio de seu defensor, para apresentar defesa final no prazo de 10 dias (ou prazo comum de 20 dias havendo dois ou mais acusados), e a autoridade julgadora proferirá sua decisão no prazo de 60 dias contados do recebimento do processo, podendo motivadamente agravar, abrandar a pena proposta ou isentar o servidor de responsabilidade."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Na Lei 6.677/1994: art. 230 estabelece defesa final em 10 dias (ou prazo comum de 20 dias para 2+ acusados — parágrafo único); art. 235 fixa o prazo de 60 dias do recebimento do processo para julgamento; art. 236 permite à autoridade julgadora, motivadamente, agravar, abrandar ou isentar o servidor de responsabilidade. Além disso: início do PAD em 5 dias (art. 216); rol de até 5 testemunhas na defesa inicial (art. 217); comissão de 3 estáveis só delibera com a presença de TODOS os membros (art. 214); dissolvida após relatório, pode ser convocada para esclarecimentos ou diligência (art. 241).",
+        "pegadinha": "Clássica pegadinha federal x estadual: na Lei federal 8.112/1990 o prazo de julgamento é de 20 dias; na Lei baiana 6.677/1994 (art. 235), o prazo de julgamento é de 60 dias!",
+        "resumo": "PAD na BA: defesa final 10d (20d comum); julgamento em 60 dias (art. 235)."
+      }
+    },
+    {
+      "id": "ls-ba-013",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "De acordo com os arts. 49 a 53 da Lei estadual nº 12.209/2011, que disciplinam os atos de comunicação no processo administrativo do Estado da Bahia, é correto afirmar que",
+      "alternativas": [
+        "a notificação e a intimação por edital consideram-se efetivadas na própria data de sua publicação no Diário Oficial do Estado, dispensada a fixação do edital na sede da repartição.",
+        "os atos de comunicação serão realizados preferencialmente, nesta ordem, por via eletrônica (e-mail com confirmação de leitura ou fac-símile), por via postal com aviso de recebimento, pessoalmente e por edital no Diário Oficial, considerando-se efetivada a comunicação por edital três dias após sua publicação.",
+        "a falta de notificação constitui nulidade absoluta insanável, que não pode ser suprida nem mesmo pelo comparecimento espontâneo do notificado ao processo.",
+        "quando a notificação for enviada por via eletrônica e o sistema não registrar confirmação de leitura em 5 dias, o ato será considerado automaticamente efetivado por decurso de prazo.",
+        "a comunicação ao administrado credenciado é sempre pessoal, vedado o uso de meio eletrônico para agentes públicos cadastrados no sistema digital da Administração."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O art. 51 da Lei 12.209/2011 fixa a ordem preferencial: I - e-mail com confirmação de leitura ou fac-símile; II - via postal com AR; III - pessoalmente; IV - edital no DOE. Pelo § 2º, IV, a notificação e intimação por edital consideram-se efetivadas três dias após sua publicação (além de exigir fixação na sede da repartição — art. 53, p.ú., II). O comparecimento espontâneo supre a falta de notificação (art. 49, § 2º). E, na notificação eletrônica sem confirmação de leitura em 10 dias, determina-se notificação pessoal ou postal (art. 52, p.ú.).",
+        "pegadinha": "Não confundir a regra do art. 52, p.ú. (NOTIFICAÇÃO eletrônica sem leitura em 10 dias -> faz-se pessoal ou postal) com o art. 89, § 2º (INTIMAÇÃO eletrônica a credenciado sem leitura em 10 dias -> efetiva-se automaticamente). E no edital, a efetivação ocorre 3 dias após a publicação.",
+        "resumo": "Ordem (art. 51): e-mail/fax, AR, pessoal, edital (efetivação 3 dias após publicação)."
+      }
+    },
+    {
+      "id": "ls-ba-014",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "À luz dos arts. 55, 59 e 62 da Lei estadual nº 12.209/2011, sobre o recurso administrativo contra omissão, o efeito suspensivo e o julgamento de recursos no processo administrativo estadual, é correto afirmar:",
+      "alternativas": [
+        "O recurso interposto contra decisão administrativa tem efeito suspensivo automático, salvo quando a autoridade recorrida motivadamente o afastar no prazo de 10 dias.",
+        "O julgamento do recurso jamais poderá agravar a situação do recorrente, ainda que lhe seja facultada prévia manifestação ou que se trate de vício de legalidade.",
+        "Da decisão da autoridade recorrida que indeferir o requerimento de atribuição de efeito suspensivo ao recurso caberá novo recurso hierárquico no prazo de 5 dias.",
+        "Cabe recurso administrativo em 10 dias — contados a partir do 30º dia após a data fixada para decisão — para suprir omissão ou recusa da autoridade em decidir; requerida a concessão de efeito suspensivo por justo receio de prejuízo de difícil ou incerta reparação, a autoridade recorrida apreciará o pedido em 5 dias, em decisão irrecorrível; e o julgamento não poderá agravar a situação do recorrente sem prévia intimação para manifestação em 10 dias, salvo se o vício de legalidade envolver matéria já suscitada nas razões do recurso.",
+        "O recurso administrativo contra omissão da autoridade será dirigido à própria autoridade omissa, que disporá de 30 dias para exercer juízo de retratação."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Na Lei 12.209/2011: art. 55 (§§ 1º e 2º) prevê recurso administrativo para suprir omissão ou recusa em decidir, dirigido à autoridade imediatamente superior, no prazo de 10 dias contados a partir do 30º dia após a data fixada para decisão; art. 59 estabelece que o recurso em regra não suspende os efeitos da decisão, podendo receber efeito suspensivo motivadamente por justo receio de prejuízo de difícil ou incerta reparação (§ 1º), apreciado em 5 dias em decisão irrecorrível (§ 2º); art. 62, parágrafo único, veda agravamento sem intimação prévia por 10 dias, salvo se o vício de legalidade envolver matéria já suscitada nas razões recursais.",
+        "pegadinha": "Três detalhes literais da BA: o recurso contra omissão conta 10 dias a partir do 30º dia do atraso; o pedido de efeito suspensivo é decidido em 5 dias sem recurso; e há exceção expressa à intimação prévia no agravamento quando o vício já foi suscitado nas razões.",
+        "resumo": "Omissão: 10d após 30º dia; suspensivo: 5d irrecorrível; agravamento: 10d prévios."
+      }
+    },
+    {
+      "id": "ls-ba-015",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Nos termos do Capítulo XII do Título I (arts. 56 a 68) da Lei estadual nº 12.209/2011, é correto afirmar que",
+      "alternativas": [
+        "são irrecorríveis os atos de mero expediente e preparatórios de decisão; a interposição de recurso independe de caução ou depósito prévio; o recorrente pode desistir do recurso a qualquer tempo sem anuência da Administração; e o pedido de reconsideração é cabível em 10 dias das decisões de competência originária do Chefe do Poder Executivo ou dirigente máximo de entidade da Administração indireta, não podendo ser renovado.",
+        "a interposição de recurso administrativo contra decisão que imponha multa exige depósito prévio de 30% do valor cominado como requisito de admissibilidade.",
+        "o recurso interposto perante órgão incompetente será arquivado de plano, sem possibilidade de remessa de ofício ou devolução do prazo ao recorrente.",
+        "o não conhecimento do recurso por intempestividade impede a Administração de rever de ofício eventual ato ilegal, ainda que não ocorrida preclusão administrativa.",
+        "havendo vários postulantes no mesmo processo com interesses comuns, a interposição de recurso por um deles beneficia exclusivamente o recorrente, nunca aproveitando aos demais."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Reprodução literal da Lei 12.209/2011: art. 56 (irrecorribilidade de atos de mero expediente e preparatórios); art. 57 (dispensa de caução ou depósito prévio); art. 63 (desistência por escrito a qualquer tempo, sem anuência da Administração); art. 68 e p.ú. (pedido de reconsideração em 10 dias de decisão originária do Chefe do Executivo ou dirigente máximo de entidade da indireta, irrepetível). Ademais: interposto perante órgão incompetente, remete-se de ofício ou indica-se o competente com devolução do prazo (art. 60, § 1º); o não conhecimento não impede revisão de ofício de ato ilegal sem preclusão (art. 60, § 2º); recurso aproveita a todos com interesses comuns (art. 64).",
+        "pegadinha": "Não confundir a desistência do processo (art. 36, § 2º — não impede prosseguimento por interesse público) com a desistência do recurso (art. 63 — independe de anuência) nem restringir o art. 68 ao Governador (abrange também dirigente máximo da indireta).",
+        "resumo": "Sem caução (art. 57); reconsideração em 10d de decisão originária do Executivo/indireta."
+      }
+    },
+    {
+      "id": "ls-ba-016",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Acerca da instrução processual regulada nos arts. 21 a 32 da Lei estadual nº 12.209/2011, é correto afirmar que",
+      "alternativas": [
+        "é vedada a utilização de prova emprestada no processo administrativo estadual, ainda que produzida validamente em processo judicial e submetida ao contraditório.",
+        "a participação de terceiro na consulta pública confere-lhe automaticamente a condição de interessado no processo, legitimando-o a interpor todos os recursos administrativos.",
+        "é admitida a prova emprestada produzida validamente em outro processo administrativo ou judicial, garantido o contraditório; quando os elementos colhidos puderem conduzir ao agravamento da situação jurídica do postulante, ele será intimado para manifestação em 10 dias; e, em matéria de diferentes interesses setoriais, o Chefe do Executivo poderá convocar conferência de serviço.",
+        "a prova ilícita juntada aos autos deverá ser mantida no processo para fins históricos, apenas deixando de ser valorada na fundamentação da decisão final.",
+        "na conferência de serviço convocada em caso de urgência, ultrapassado o prazo fixado, o Chefe do Executivo poderá avocar a competência inclusive de autarquias e fundações da Administração indireta."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Conforme a Lei 12.209/2011: art. 22, § 1º, admite prova emprestada de outro processo administrativo ou judicial, garantido o contraditório (§ 2º determina o desentranhamento da prova ilícita); art. 25 determina intimação em 10 dias quando elementos puderem agravar a situação jurídica do postulante; art. 28 autoriza o Chefe do Executivo a convocar conferência de serviço em matéria com diferentes interesses setoriais (e, no § 3º, a avocação alcança apenas órgão da Administração DIRETA hierarquicamente vinculado). Já o art. 26, § 2º, prevê que participar de consulta pública não confere condição de interessado, mas garante resposta fundamentada.",
+        "pegadinha": "Na conferência de serviço (art. 28, § 3º), a avocação só incide sobre órgão da Administração DIRETA (pois não há hierarquia sobre entidades da indireta). E a consulta pública não transforma terceiro em interessado (art. 26, § 2º).",
+        "resumo": "Prova emprestada com contraditório; agravamento = 10d; conferência de serviço (art. 28)."
+      }
+    },
+    {
+      "id": "ls-ba-017",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Sobre os prazos para a prática de atos processuais, decisão e manifestação de órgãos consultivos previstos na Lei estadual nº 12.209/2011, é correto afirmar que",
+      "alternativas": [
+        "inexistindo disposição específica, os atos da autoridade competente e dos administrados devem ser praticados no prazo de 5 dias, improrrogável.",
+        "encerrada a instrução processual, o agente público responsável remeterá os autos conclusos à autoridade competente no prazo de 5 dias, que terá 60 dias para decidir.",
+        "os pronunciamentos de órgãos consultivos serão emitidos no prazo máximo de 15 dias em qualquer processo administrativo, vedada prorrogação.",
+        "se o postulante falecer no decorrer do processo, os prazos continuam correndo normalmente sem interrupção ou reinício para seus sucessores.",
+        "inexistindo disposição específica, os atos devem ser praticados em 10 dias; encerrada a instrução, os autos são remetidos conclusos em 10 dias; a decisão motivada deve ser emitida em 30 dias (prorrogável por igual período); e os órgãos consultivos têm até 30 dias (prorrogáveis por mais 15), reduzidos a 15 dias (prorrogáveis uma vez por igual período) em processos de licitações e contratos."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Prazos exatos da Lei 12.209/2011: art. 12 (prazo residual de 10 dias, prorrogável mediante justificação); art. 44 (10 dias para remessa conclusa após instrução); art. 45 (30 dias para decisão motivada, prorrogável por igual período mediante motivação expressa); art. 46 (30 dias + 15 dias para órgãos consultivos; parágrafo único: 15 dias + 15 dias em licitações e contratos). Pelo art. 43, falecendo o postulante, os prazos começam a correr da intimação da decisão que reconhecer a legitimidade do sucessor.",
+        "pegadinha": "Pegadinha clássica federal x estadual: na Lei federal 9.784/1999 o prazo residual é de 5 dias (art. 24) e o parecer consultivo é de 15 dias (art. 42); na Lei baiana 12.209/2011, o residual é de 10 dias e o consultivo é de 30 + 15 dias (15 + 15 em licitações/contratos).",
+        "resumo": "Lei 12.209: residual 10d; conclusão 10d; decisão 30+30d; consultivo 30+15d (15+15d licitações)."
+      }
+    },
+    {
+      "id": "ls-ba-018",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "À luz dos arts. 69 a 73 da Lei estadual nº 12.209/2011, que tratam da competência, delegação e avocação no processo administrativo estadual, é correto afirmar:",
+      "alternativas": [
+        "É absolutamente vedada a subdelegação de atribuições recebidas por delegação, ainda que exista autorização expressa no ato delegatório.",
+        "São indelegáveis a edição de atos normativos que regulem direitos e deveres dos administrados, a decisão de recursos administrativos, as atribuições de competência exclusiva e a totalidade da competência do órgão, sendo certo que o órgão colegiado não pode delegar suas atribuições, mas apenas a execução material de suas deliberações.",
+        "O órgão colegiado pode delegar livremente a integralidade de suas atribuições decisórias ao seu presidente, dispensada publicação oficial do ato de delegação.",
+        "A avocação de competência atribuída a órgão hierarquicamente inferior é admitida em caráter permanente e ordinário, independentemente de motivação.",
+        "Salvo disposição em contrário, o processo administrativo deve ser iniciado perante a autoridade de maior grau hierárquico do órgão vinculado à matéria."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O art. 72 da Lei 12.209/2011 elenca como indelegáveis: I - edição de atos normativos que regulem direitos e deveres dos administrados; II - decisão de recursos administrativos; III - competência exclusiva; IV - atribuições recebidas por delegação, SALVO autorização expressa e na forma prevista no ato delegatório; V - totalidade da competência do órgão ou aquela essencial que justifique sua existência. O parágrafo único veda ao órgão colegiado delegar suas atribuições, permitindo apenas delegar a execução material de suas deliberações. Ademais, o processo inicia perante a autoridade de menor grau hierárquico (art. 69), a delegação e revogação são publicadas oficialmente (art. 71, § 3º) e a avocação é temporária, excepcional e justificada (art. 73).",
+        "pegadinha": "Atenção a duas peculiaridades do art. 72 da Lei baiana: (1) admite subdelegação se houver autorização expressa no ato delegatório (inc. IV); (2) órgão colegiado só pode delegar a execução material de suas deliberações (parágrafo único).",
+        "resumo": "Indelegáveis (art. 72): normativos, recursos, exclusivas, totalidade; colegiado só delega execução."
+      }
+    },
+    {
+      "id": "ls-ba-019",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Sobre o processo administrativo sancionatório regulado nos arts. 101 a 124 da Lei estadual nº 12.209/2011, é correto afirmar que",
+      "alternativas": [
+        "a sindicância investigativa, instaurada quando não houver elementos suficientes para abertura imediata do processo sancionatório, é concluída em 30 dias úteis e nela se instala obrigatoriamente o contraditório pleno.",
+        "o prazo para conclusão do processo sancionatório com decisão final é de 60 dias, prorrogável por igual período, e a autoridade julgadora fica vinculada às conclusões da comissão processante.",
+        "a prescrição para instauração do processo sancionatório é de 3 anos, contados da data da prática do fato ilícito, independentemente de seu conhecimento pela autoridade.",
+        "o prazo para conclusão do processo sancionatório com decisão final é de 180 dias, prorrogável uma única vez por igual prazo em circunstâncias excepcionais; a defesa prévia e as alegações finais observam o prazo de 10 dias; e o prazo prescricional é de 5 anos contados do conhecimento do fato ilícito pela autoridade.",
+        "quando do processo sancionatório resultar multa, o acusado terá 15 dias para pagamento ou impugnação, e da revisão do processo sancionatório poderá resultar agravamento da sanção."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Na Lei 12.209/2011: art. 108, § 3º, fixa 180 dias (+180 dias uma única vez) para conclusão do processo sancionatório com decisão final; art. 109 prevê prescrição de 5 anos a partir do conhecimento do fato ilícito pela autoridade (art. 2º, III); art. 113 estabelece defesa prévia em 10 dias (até 5 testemunhas) e art. 117 fixa alegações finais em 10 dias. A sindicância investigativa (art. 102, §§ 1º e 2º) não instala contraditório em regra e dura 20 dias (+20 dias); a decisão em 30 dias não vincula a autoridade às conclusões da comissão (art. 120); multa tem 30 dias para pagamento ou 10 dias para impugnação (art. 123); revisão veda agravamento (art. 122, p.ú.).",
+        "pegadinha": "Não misturar o PAD da Lei 6.677/1994 (60 + 60 dias; sindicância 30 + 30 dias úteis) com o processo sancionatório geral da Lei 12.209/2011 (180 + 180 dias; sindicância investigativa 20 + 20 dias).",
+        "resumo": "Sancionatório (12.209): 180+180d; defesa/alegações 10d; prescrição 5a do conhecimento."
+      }
+    },
+    {
+      "id": "ls-ba-020",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Nos termos do Capítulo IV do Título II (arts. 136 a 150) da Lei estadual nº 12.209/2011, que dispõe sobre o processo administrativo de reparação de danos,",
+      "alternativas": [
+        "a tutela ressarcitória será adimplida obrigatoriamente mediante prestação pecuniária, vedada a obrigação de fazer ou não fazer, incidindo honorários advocatícios de 10% sobre as indenizações pagas.",
+        "o servidor identificado como causador de prejuízo ao erário sofrerá desconto compulsório de até metade de sua remuneração mensal, independentemente de sua concordância.",
+        "a tutela ressarcitória será adimplida preferencialmente mediante obrigação de fazer ou não fazer; não incidirão honorários advocatícios nas indenizações pagas nos termos do Capítulo; o acordo extrajudicial homologado judicialmente submete-se ao regime dos precatórios; e o desconto mensal de até a terça parte da remuneração do causador do dano ao erário depende de sua concordância, sob pena de inscrição do débito em Dívida Ativa.",
+        "concluído o processo de reparação de danos ao erário, o causador do dano será notificado para efetuar o pagamento no prazo improrrogável de 10 dias, vedado o parcelamento.",
+        "o processo administrativo de reparação de danos causados ao administrado somente pode ser instaurado mediante requerimento do interessado, sendo vedada a instauração de ofício."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Dispositivos literais da Lei 12.209/2011: art. 138 (tutela ressarcitória adimplida preferencialmente por obrigação de fazer ou não fazer, com prévia manifestação do órgão jurídico); art. 140 (não incidem honorários advocatícios); art. 143 (acordo extrajudicial homologado judicialmente como título executivo judicial submete-se aos precatórios); art. 148 e p.ú. (desconto mensal de até a terça parte de remuneração/pensão/proventos depende de concordância do causador; sem concordância, inscrição em Dívida Ativa). Ademais, o processo de reparação ao administrado pode iniciar a pedido ou de ofício (art. 141) e o pagamento do dano ao erário tem prazo de 30 dias, admitido parcelamento (art. 150 e § 1º).",
+        "pegadinha": "Quatro detalhes que a FCC explora: preferência por obrigação de fazer/não fazer, ausência de honorários, submissão do acordo homologado aos precatórios e necessidade de concordância para desconto em folha (limite 1/3).",
+        "resumo": "Reparação (12.209): prefere fazer/não fazer; sem honorários; desconto 1/3 só com concordância."
+      }
+    },
+    {
+      "id": "ls-ba-021",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Licitações e Contratos da BA (Lei 14.634/2023)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "De acordo com os arts. 2º, 3º e 24 da Lei estadual nº 14.634/2023 (Licitações e Contratos Administrativos do Estado da Bahia), é correto afirmar que",
+      "alternativas": [
+        "é vedado ao Chefe do Poder Executivo Estadual adotar regulamentos editados pela União para a execução da Lei federal nº 14.133/2021, devendo sempre editar decretos próprios.",
+        "o titular de Poder ou de órgão dotado de autonomia constitucional poderá fixar limites de valor, alçada e vulto superiores aos estabelecidos pela União, desde que mediante decreto fundamentado.",
+        "as parcerias entre a Administração Pública estadual e organizações da sociedade civil mediante termos de colaboração ou de fomento passaram a ser regidas integralmente pela Lei estadual nº 14.634/2023.",
+        "o titular de Poder ou de órgão dotado de autonomia constitucional poderá, por ato normativo, fixar limites de valor, alçada, vulto e congêneres aplicáveis às suas licitações e contratações, desde que não ultrapassem os estabelecidos para situação idêntica pela União, prevalecendo os limites da Lei federal nº 14.133/2021 na ausência desse ato.",
+        "nas licitações e contratações com recursos de transferências voluntárias da União, é proibida a aplicação das normas e procedimentos definidos na legislação federal."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O art. 24 da Lei estadual nº 14.634/2023 dispõe que o titular de Poder ou órgão autônomo poderá fixar, por ato normativo, limites de valor, alçada, vulto e congêneres, desde que não ultrapassem os estabelecidos para situação idêntica pela União (em consonância com o art. 3º, III); na ausência do ato, prevalecem os limites da Lei federal nº 14.133/2021 (parágrafo único). Ademais: o Chefe do Executivo pode adotar regulamentos federais (art. 2º, § 5º e art. 73); parcerias com OSCs seguem a Lei 13.019/2014 (art. 3º, § 3º); e transferências voluntárias federais admitem regras federais (art. 2º, § 4º).",
+        "pegadinha": "O Estado pode fixar limites MENORES ou IGUAIS aos da União (nunca superiores); na omissão, valem os da Lei 14.133/2021. E o Estado pode adotar os regulamentos federais.",
+        "resumo": "Limites estaduais <= limites da União (art. 24); na omissão, vale a Lei 14.133/21."
+      }
+    },
+    {
+      "id": "ls-ba-022",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Licitações e Contratos da BA (Lei 14.634/2023)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "À luz dos arts. 6º, 13, 14, 15 e 19 da Lei estadual nº 14.634/2023, quanto aos agentes públicos e ao controle jurídico nas licitações e contratos do Estado da Bahia, é correto afirmar:",
+      "alternativas": [
+        "O terceiro contratado para assistir o fiscal do contrato assume responsabilidade civil subjetiva pelas informações prestadas e pode substituir integralmente o fiscal no exercício de suas atribuições exclusivas.",
+        "O agente de contratação será designado preferencialmente entre servidores efetivos ou empregados públicos dos quadros permanentes; o recebimento provisório do objeto cabe ao fiscal do contrato e o definitivo a servidor ou comissão designada; e a empresa ou profissional contratado para assistir o fiscal assume responsabilidade civil objetiva pela veracidade e precisão das informações prestadas.",
+        "Tanto o recebimento provisório quanto o recebimento definitivo do objeto contratual competem exclusivamente ao gestor do contrato.",
+        "A análise jurídica individualizada pelo órgão de assessoramento jurídico é obrigatória em todas as contratações estaduais, não podendo ser dispensada nem mesmo nos casos de baixo valor ou uso de minutas padronizadas.",
+        "O agente de contratação responde solidariamente com a equipe de apoio em qualquer hipótese, inclusive quando induzido a erro pela atuação da equipe."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Na Lei 14.634/2023: art. 6º prevê que o agente de contratação é designado preferencialmente entre servidores efetivos ou empregados públicos dos quadros permanentes (§ 1º: responde individualmente, salvo quando induzido a erro pela equipe de apoio); art. 13, I, atribui ao terceiro contratado para assistir o fiscal responsabilidade civil objetiva pela veracidade e precisão das informações, vedando exercer atribuição exclusiva do fiscal (II: não exime o fiscal nos limites das informações recebidas); art. 14 atribui ao fiscal o recebimento provisório e o art. 15 atribui o definitivo a servidor ou comissão designada. O art. 19, § 1º, permite dispensa de análise jurídica individualizada (baixo valor, baixa complexidade, entrega imediata, minutas padronizadas ou orientações referenciais).",
+        "pegadinha": "Destaque estadual: o art. 6º da Lei 14.634/2023 usa a expressão \"preferencialmente\" entre efetivos/empregados públicos permanentes (diferente do art. 8º da Lei 14.133/2021), e o art. 13, I, fixa responsabilidade civil OBJETIVA do terceiro assistente.",
+        "resumo": "Agente: preferencialmente efetivo; fiscal = provisório; terceiro assistente = resp. objetiva."
+      }
+    },
+    {
+      "id": "ls-ba-023",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Licitações e Contratos da BA (Lei 14.634/2023)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Sobre a alienação de bens públicos estaduais disciplinada nos arts. 25 a 33 da Lei estadual nº 14.634/2023, é correto afirmar que",
+      "alternativas": [
+        "a alienação de bem imóvel adquirido em decorrência de procedimento judicial ou dação em pagamento exige autorização legislativa específica, além de avaliação prévia e licitação na modalidade concorrência.",
+        "o produto da alienação de bens móveis e imóveis estaduais constitui receita corrente, podendo ser aplicado livremente em despesas de custeio de qualquer secretaria estadual.",
+        "a venda de navios e aeronaves estaduais, por se tratarem de bens móveis, dispensa autorização legislativa específica, exigindo apenas leilão eletrônico.",
+        "no leilão para venda de bem imóvel, em caso de nova deserção ou fracasso, poderá ser concedido desconto sucessivo e ilimitado de 25% em cada novo certame até a efetiva venda.",
+        "o arrematante de bem imóvel pagará, no ato da sessão pública, sinal mínimo de 5% do valor da arrematação; em caso de nova deserção ou fracasso, admite-se nova licitação com desconto de até 25% sobre a última avaliação (uma única vez) e, se ainda infrutífera, venda direta até 12 meses da conclusão do último certame; e a receita de capital obtida não pode ser aplicada em despesas correntes, exceto quando destinada ao Fundo Financeiro da Previdência Social dos Servidores Públicos do Estado da Bahia."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Regras literais da Lei 14.634/2023: art. 27, § 2º (sinal mínimo de 5% na sessão pública); § 5º (desconto de até 25% sobre a última avaliação após nova deserção/fracasso, concedido uma única vez); § 6º (venda direta até 12 meses após exauridas essas providências); art. 33, p.ú. (receita de capital, vedada aplicação em despesas correntes, exceto se destinada ao Fundo Financeiro da Previdência Social dos Servidores Públicos do Estado da Bahia). Ademais: imóvel de procedimento judicial/dação em pagamento dispensa autorização legislativa e vai a leilão (art. 26, § 2º); venda de navios e aeronaves exige autorização legislativa específica (art. 30, § 2º).",
+        "pegadinha": "Três peculiaridades da lei baiana: (1) venda de navios e aeronaves exige lei específica (art. 30, § 2º); (2) desconto de até 25% só pode ser concedido UMA vez; (3) exceção previdenciária específica do art. 33, p.ú. (FUNPREV).",
+        "resumo": "Leilão imóvel: sinal 5%, desconto 25% (1x), venda direta 12m; receita só previdência."
+      }
+    },
+    {
+      "id": "ls-ba-024",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Licitações e Contratos da BA (Lei 14.634/2023)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Nos termos dos arts. 34 a 39 da Lei estadual nº 14.634/2023, acerca das espécies de outorga de uso de bens públicos estaduais a terceiros, é correto afirmar:",
+      "alternativas": [
+        "A concessão de direito real de uso de imóvel é outorgada por escritura pública (registrada no Cartório de Registro de Imóveis), mediante prévia autorização legislativa e licitação; a cessão de uso é outorgada por termo administrativo a órgão ou entidade da Administração Pública, dispensada a licitação; e a permissão de uso, a título precário, observa chamamento público (salvo exceções legais) e pode ser extinta unilateralmente a qualquer tempo.",
+        "A permissão de uso de bem público é outorgada por prazo indeterminado e somente pode ser extinta mediante decisão judicial, sendo vedado o chamamento público.",
+        "A autorização de uso é outorgada por contrato administrativo definitivo para atividades permanentes, não podendo ser revogada unilateralmente pela Administração.",
+        "A concessão de uso de bem público às organizações sociais, em decorrência de contrato de gestão, exige obrigatoriamente licitação prévia na modalidade leilão.",
+        "Na concessão de direito real de uso, em caso de desvio de finalidade, o concessionário terá direito à indenização prévia pelas acessões e benfeitorias realizadas antes da devolução do bem."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A Lei 14.634/2023 disciplina cinco espécies (art. 34): concessão de direito real de uso (art. 35 — escritura pública registrada no CRI, prévia autorização legislativa, licitação com dispensas no § 1º, extinção automática sem indenização por acessões/benfeitorias em desvio de finalidade no § 2º); concessão de uso (art. 36 — contrato administrativo, licitação dispensada para OS em contrato de gestão no p.ú.); permissão de uso (art. 37 — título precário, ato ou contrato, chamamento público dispensável para filantrópicas/cooperativas, tempo certo, extinção unilateral a qualquer tempo no § 2º); cessão de uso (art. 38 — termo administrativo a órgão/entidade pública, dispensada licitação); autorização de uso (art. 39 — ato administrativo, precário, transitório, extinção unilateral).",
+        "pegadinha": "A lei baiana exige TEMPO CERTO E DETERMINADO inclusive na permissão de uso (art. 37, II) e na cessão de uso (art. 38, I), e prevê chamamento público (não licitação) na permissão de uso.",
+        "resumo": "CDRU: escritura + lei + licitação; cessão: termo sem licitação; permissão: chamamento e precária."
+      }
+    },
+    {
+      "id": "ls-ba-025",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Licitações e Contratos da BA (Lei 14.634/2023)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Sobre a celebração, alteração e prestação de contas de convênios e instrumentos congêneres na Lei estadual nº 14.634/2023 (arts. 41 a 46), é correto afirmar que",
+      "alternativas": [
+        "é admitida a realização de despesas de taxa de administração ou de gerência até o limite de 5% do valor total repassado ao partícipe privado.",
+        "em caso de atraso ou suspensão no repasse dos recursos financeiros, a prorrogação do cronograma de execução depende obrigatoriamente de termo aditivo e nova aprovação jurídica.",
+        "a pactuação sem transferência de recursos financeiros será instrumentalizada preferencialmente por termo de cooperação técnica, dispensando certidões de regularidade fiscal quando firmada entre órgãos ou entidades públicas; é vedada a modificação do objeto original; e, em caso de atraso ou suspensão no repasse dos recursos, o cronograma de execução será prorrogado automaticamente mediante simples apostila.",
+        "uma vez transferidos ao convenente privado, os recursos financeiros perdem a natureza de dinheiro público, bastando a prestação de contas ao ente repassador, dispensada a remessa ao Tribunal de Contas.",
+        "os convênios pressupõem a busca de lucratividade moderada pelos partícipes e a vedação à denúncia unilateral antes do decurso de metade da vigência."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Conforme a Lei 14.634/2023: art. 41, § 2º (pactuação sem transferência financeira -> termo de cooperação técnica); art. 44, § 3º (entre órgãos/entidades públicos sem transferência financeira dispensa certidões de regularidade fiscal, previdenciária, tributária, de contribuições e de dívida ativa); art. 45 (vedada modificação do objeto original; alteração/prorrogação de vigência por termo aditivo no § 1º; impedimento/suspensão/atraso no repasse prorroga automaticamente o cronograma por simples apostila no § 2º). Ademais: vedada taxa de administração/gerência (art. 43, X); pressupõem não lucratividade e denúncia unilateral (art. 42, II e III); recursos mantêm natureza pública e exigem contas ao repassador e ao Tribunal de Contas (art. 46).",
+        "pegadinha": "Distinção precisa no art. 45: prorrogação de vigência = termo aditivo (§ 1º); prorrogação automática do cronograma por atraso no repasse = simples apostila (§ 2º).",
+        "resumo": "Convênios: sem repasse = cooperação/sem certidões; atraso no repasse = apostila."
+      }
+    },
+    {
+      "id": "ls-ba-026",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Licitações e Contratos da BA (Lei 14.634/2023)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Acerca das espécies de processo administrativo sancionatório de licitantes e contratados e da competência para aplicação de sanções nos arts. 17, 18 e 50 a 53 da Lei estadual nº 14.634/2023, é correto afirmar:",
+      "alternativas": [
+        "O processo sancionatório simplificado apura conduta sujeita exclusivamente a advertência ou multa, conduzido por um ou mais agentes processantes, com prazo de defesa de 15 dias úteis (ou 5 dias úteis se sujeita exclusivamente a advertência); já o processo de responsabilização, conduzido por comissão de 2 ou mais servidores estáveis, apura impedimento ou inidoneidade, competindo a declaração de inidoneidade aos titulares de Poder ou de órgão autônomo, admitida a delegação.",
+        "A aplicação da sanção de declaração de inidoneidade é competência exclusiva e indelegável do Governador do Estado, exigindo comissão processante composta de no mínimo 3 servidores estáveis.",
+        "No processo sancionatório simplificado, a manifestação do órgão de assessoramento jurídico é sempre obrigatória antes da decisão, mesmo sem recurso ou relevante indagação jurídica.",
+        "A retenção provisória cautelar de valor correspondente à estimativa da sanção de multa não é admitida na Lei estadual nº 14.634/2023.",
+        "Na apuração de conduta sujeita exclusivamente à sanção de advertência, o acusado dispõe de prazo de 15 dias úteis para defesa, vedado o julgamento antecipado no processo de responsabilização."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Nos termos da Lei 14.634/2023: arts. 17 e 51 regulam o processo sancionatório simplificado (exclusivamente advertência ou multa, 1 ou mais agentes processantes, defesa em 15 dias úteis — § 4º — ou 5 dias úteis se exclusivamente advertência — § 5º; dispensado parecer jurídico salvo relevante indagação ou recurso — § 6º); arts. 18 e 52 regulam o processo de responsabilização (impedimento ou inidoneidade, comissão de 2 ou mais servidores estáveis, admitido julgamento antecipado no § 2º); art. 53, II, atribui a declaração de inidoneidade aos titulares de Poder ou de órgão autônomo, ADMITIDA A DELEGAÇÃO. O art. 50, § 2º, admite medida cautelar, inclusive retenção provisória da multa estimada.",
+        "pegadinha": "Dois pontos exclusivos da Bahia que derrubam quem só decora a 14.133/21: (1) advertência exclusiva tem defesa em 5 dias úteis (art. 51, § 5º); (2) a declaração de inidoneidade admite delegação na Lei 14.634/2023 (art. 53, II)!",
+        "resumo": "Simplificado (adv/multa): 15du (5du adv); responsabilização: 2+ estáveis; inidoneidade delegável."
+      }
+    },
+    {
+      "id": "ls-ba-027",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Licitações e Contratos da BA (Lei 14.634/2023)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Sobre a prescrição, os recursos, o registro de sanções e a transação administrativa previstos nos arts. 54 a 59 da Lei estadual nº 14.634/2023, é correto afirmar que",
+      "alternativas": [
+        "o registro da sanção aplicada deve ser informado ao CEIS e ao CNEP no prazo de 30 dias úteis, sendo vedada a execução provisória de decisão recorrida com efeito suspensivo.",
+        "a prescrição sancionatória ocorre em 5 anos da prática do fato e, uma vez interrompida pela instauração do processo, permanece paralisada indefinidamente até o julgamento final.",
+        "as sanções de impedimento de licitar e contratar e de declaração de inidoneidade jamais podem ser atenuadas ou comutadas por meio de transação administrativa.",
+        "a prescrição ocorre em 5 anos da ciência da infração pela Administração, interrompida pela instauração do processo sancionatório (voltando a correr integralmente após 1 ano) e suspensa, entre outros casos, pela celebração de Termo de Transação Administrativa, instrumento pelo qual podem ser atenuadas ou comutadas as sanções de impedimento e de inidoneidade, após pronunciamento do órgão de assessoramento jurídico.",
+        "a desconsideração da personalidade jurídica do licitante sancionado dispensa análise jurídica prévia e não alcança empresas do mesmo ramo com relação de controle de fato."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Na Lei 14.634/2023: art. 56 fixa prescrição de 5 anos da ciência da infração pela Administração, interrompida pela instauração do PAS (voltando a correr integralmente após 1 ano da instauração — § 1º) e suspensa por acordo de leniência, decisão judicial ou Termo de Transação Administrativa (incisos II a IV); art. 59 permite atenuar ou comutar impedimento e inidoneidade mediante Termo de Transação Administrativa, após pronunciamento do órgão de assessoramento jurídico (§ 1º). Ademais: art. 54, p.ú. admite execução provisória diante de justo receio de prejuízo de difícil/incerta reparação; art. 55, § 1º fixa 15 dias úteis para comunicação ao CEIS/CNEP; art. 57, §§ 1º e 2º exigem contraditório, ampla defesa e análise jurídica prévia, alcançando controle de fato.",
+        "pegadinha": "Atenção ao § 1º do art. 56 (a prescrição volta a correr integralmente após 1 ano da instauração) e à existência expressa do Termo de Transação Administrativa no art. 59 para atenuar/comutar impedimento e inidoneidade!",
+        "resumo": "Prescrição: 5a da ciência (retoma após 1a); TTA atenua/comuta impedimento e inidoneidade."
+      }
+    },
+    {
+      "id": "ls-ba-028",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Licitações e Contratos da BA (Lei 14.634/2023)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Nos termos das disposições legais complementares constantes dos arts. 63 a 70 da Lei estadual nº 14.634/2023, é correto afirmar que",
+      "alternativas": [
+        "o requerimento de restabelecimento do equilíbrio econômico-financeiro inicial do contrato pode ser formulado a qualquer tempo até 5 anos após o encerramento do contrato, não se sujeitando a decadência.",
+        "não havendo disposição convencional diversa, o requerimento de restabelecimento do equilíbrio econômico-financeiro inicial do contrato deverá ser formulado no prazo máximo de 1 ano do fato que o ensejou, sob pena de decadência; os preços da Tabela de Preços Referenciais do Estado da Bahia constituem parâmetro máximo de valor para a Administração direta, autárquica e fundacional; e não se inclui na vedação de participação de agente público a prestação eventual de consultoria técnica, treinamento, aperfeiçoamento e participação em bancas de concursos.",
+        "a autoridade competente não pode excluir licitante após o julgamento da licitação e antes da assinatura do contrato, ainda que surja fato superveniente que revele inidoneidade.",
+        "na instrução de contratações diretas e seus termos aditivos, fica dispensada a prova de regularidade do interessado perante a Fazenda do Estado da Bahia.",
+        "os preços constantes da Tabela de Preços Referenciais do Estado da Bahia têm caráter meramente indicativo, podendo ser superados livremente pela Administração direta sem justificativa."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Disposições complementares específicas da Lei 14.634/2023: art. 63 fixa prazo decadencial máximo de 1 ano do fato gerador para requerer restabelecimento do equilíbrio econômico-financeiro (salvo convenção diversa); art. 68, parágrafo único, define os preços da Tabela de Preços Referenciais do Estado da Bahia como parâmetro MÁXIMO de valor para a Administração direta, autárquica e fundacional; art. 70, § 2º, excepciona da vedação de participação de agente público a prestação eventual de consultoria técnica, treinamento, aperfeiçoamento e comissões examinadoras de concursos. Além disso, o art. 65 exige regularidade com a Fazenda da Bahia nas contratações diretas/aditivos e o art. 66 permite excluir licitante até a assinatura do contrato em despacho motivado, assegurada manifestação.",
+        "pegadinha": "O prazo decadencial de 1 ano para reequilíbrio econômico-financeiro (art. 63) e o caráter de teto máximo da Tabela de Preços Referenciais da Bahia (art. 68, p.ú.) são regras próprias da lei baiana!",
+        "resumo": "Reequilíbrio: decadência 1 ano (art. 63); Tabela BA = valor máximo (art. 68, p.ú.)."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q19",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Lei Estadual nº 12.209/2011 – Processo Administrativo (Motivação)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Acerca da motivação dos atos administrativos, com base na Lei Estadual nº 12.209, de 20 de abril de 2011, é correto afirmar:",
+      "alternativas": [
+        "A motivação é um princípio implícito, pois não consta do rol dos princípios explicitados na lei.",
+        "A perfeição dos atos de natureza colegiada depende de motivação individualizada pelos integrantes do colegiado.",
+        "A lei admite a chamada motivação aliunde ou per relationem.",
+        "A autoridade julgadora deve emitir decisão motivada nos processos administrativos, bem como sobre solicitações ou reclamações, em matéria de sua competência, no prazo improrrogável de trinta dias.",
+        "A avocação temporária de competência atribuída a órgão hierarquicamente inferior independe de motivação, pois se trata de poder implícito, decorrente do princípio hierárquico."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A Lei Estadual BA nº 12.209/2011 (art. 5º, § 1º) admite expressamente a motivação aliunde (ou per relationem), dispondo que a motivação pode consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que serão parte integrante do ato. Erros: A — a motivação é princípio expresso no art. 3º da Lei; B — nos órgãos colegiados, a motivação pode constar da respectiva ata ou termo; D — o prazo para decisão (art. 45) é de 30 dias, prorrogável por igual período mediante motivação expressa (não é improrrogável); E — a avocação temporária depende de motivos relevantes devidamente justificados (art. 16).",
+        "pegadinha": "Desconhecer a expressão latina \"aliunde\" ou \"per relationem\" (motivação por remissão a pareceres/decisões anteriores) ou cair no \"improrrogável\" da D.",
+        "resumo": "Lei BA 12.209/2011 admite motivação aliunde/per relationem (art. 5º, § 1º); motivação é princípio expresso (art. 3º) e exigida na avocação (art. 16)."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q21",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Lei Estadual nº 6.677/1994 – Estatuto dos Servidores da Bahia (Relotação)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Dentre as disposições constitucionais e legais vigentes que constituem o regime jurídico dos servidores públicos do Estado da Bahia, inclui-se:",
+      "alternativas": [
+        "A Administração fazendária e seus servidores fiscais terão precedência sobre os demais setores administrativos, o que implica atendimento prioritário nos serviços da rede pública de saúde.",
+        "O tempo de contribuição relativo ao exercício de atividade privada pode ser contado para fins de aposentadoria e disponibilidade do servidor abrangido pelo regime próprio de previdência, até o limite máximo de dez anos.",
+        "O provimento dos cargos públicos da Administração autárquica e fundacional é de exclusiva competência do Governador do Estado.",
+        "A relotação é a movimentação do servidor, com o respectivo cargo, com ou sem mudança de sede, para outro órgão ou entidade do mesmo Poder e natureza jurídica, cujos planos de cargos e vencimentos sejam idênticos, de acordo com o interesse da Administração.",
+        "A remoção a pedido por união de cônjuges ocorrerá, ainda que não haja claro de lotação no local de destino."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Reprodução literal do art. 42 da Lei Estadual BA nº 6.677/1994 (Estatuto dos Servidores Públicos Civis do Estado da Bahia): \"Relotação é a movimentação do servidor, com o respectivo cargo, com ou sem mudança de sede, para outro órgão ou entidade do mesmo Poder e natureza jurídica, cujos planos de cargos e vencimentos sejam idênticos, de acordo com o interesse da Administração.\" Erros: A — a precedência do art. 37, XVIII, CF refere-se às áreas de competência e jurisdição fazendária, não a atendimento prioritário em saúde; B — o tempo de atividade privada conta-se apenas para aposentadoria (não disponibilidade) e sem limite de 10 anos (art. 201, § 9º, CF); C — nas autarquias e fundações, o provimento cabe ao respectivo dirigente superior (art. 10, Lei 6.677/94); E — na Lei 6.677/94 (art. 41, parágrafo único), a remoção a pedido depende de interesse/conveniência ou existência de claro de lotação.",
+        "pegadinha": "Confundir relotação (no estatuto baiano = redistribuição federal, movimentando o servidor COM o cargo) com remoção (sem o cargo).",
+        "resumo": "Lei BA 6.677/1994, art. 42: relotação movimenta o servidor COM o respectivo cargo para outro órgão/entidade do mesmo Poder e natureza jurídica."
+      }
+    },
+    {
+      "id": "real-tjba23-q17",
+      "disciplina": "Legislação Estadual (BA)",
+      "topico": "Lei nº 6.677/1994 — Provimento e Nomeação",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "A Lei nº 6.677/1994, que dispõe sobre o Estatuto dos Servidores Públicos Civis do Estado da Bahia, das Autarquias e das Fundações Públicas Estaduais, prevê que a nomeação para provimento de cargo de classe inicial da carreira será em caráter",
+      "alternativas": [
+        "de promoção.",
+        "de aproveitamento.",
+        "vitalício.",
+        "permanente.",
+        "temporário."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Nos termos do art. 11, I, da Lei Estadual BA nº 6.677/1994, a nomeação far-se-á em caráter permanente quando se tratar de provimento em cargo de classe inicial da carreira ou em cargo isolado.",
+        "pegadinha": "A lei baiana usa a expressão literal 'caráter permanente' (e não 'efetivo' como a Lei 8.112/1990), confundindo quem não leu o texto estadual.",
+        "resumo": "Na Lei 6.677/94 (BA), nomeação em cargo inicial de carreira é em caráter permanente."
+      }
+    },
+    {
+      "id": "real-tjba23-q18",
+      "disciplina": "Legislação Estadual (BA)",
+      "topico": "Lei nº 6.677/1994 — Benefícios e Acidente em Serviço",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Quanto aos benefícios, o Estatuto dos Servidores Públicos Civis do Estado da Bahia, das Autarquias e das Fundações Públicas Estaduais (Lei nº 6.677/1994) estabelece que",
+      "alternativas": [
+        "o dano sofrido em viagem a serviço da administração, independentemente do meio de locomoção utilizado, inclusive veículo de propriedade do servidor, desde que autorizado pela sua chefia imediata, equipara-se a acidente em serviço.",
+        "o salário-família não será percebido no caso de suspensão do servidor.",
+        "o auxílio-natalidade é devido ao servidor por motivo de nascimento de filho, salvo no caso de natimorto.",
+        "o salário-família é devido apenas aos servidores ativos.",
+        "a concessão da licença para tratamento de saúde depende de atestado emitido por médico vinculado à entidade de saúde oficial."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Conforme o art. 158, parágrafo único, II, da Lei nº 6.677/1994, equipara-se a acidente em serviço o dano decorrente de viagem a serviço da administração, qualquer que seja o meio de locomoção, inclusive veículo próprio autorizado pela chefia imediata.",
+        "pegadinha": "O auxílio-natalidade também é devido em caso de natimorto, e o salário-família alcança servidores ativos e inativos.",
+        "resumo": "Viagem a serviço autorizada, mesmo em veículo próprio, equipara-se a acidente em serviço."
+      }
+    },
+    {
+      "id": "real-tjba23-q40",
+      "disciplina": "Legislação Estadual (BA)",
+      "topico": "Lei Estadual BA nº 12.209/2011 — Delegação e Subdelegação",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Suponha que determinado Secretário de Estado pretenda delegar a seu Chefe de Gabinete algumas das competências que recebeu, por delegação, do Governador do Estado, objetivando com isso facilitar a rotina administrativa da Pasta. De acordo com a disciplina estabelecida na Lei estadual nº 12.209/2011, que trata do processo administrativo no âmbito da Administração pública do Estado da Bahia, tal pretensão afigura-se juridicamente",
+      "alternativas": [
+        "inviável, pois as competências de agentes políticos são indelegáveis, salvo para outros agentes dessa mesma categoria.",
+        "inviável, pois a delegação pressupõe o mesmo nível hierárquico, sendo vedado delegar competências ou atribuições a subordinados.",
+        "inviável, salvo no que concerne a atos normativos que estabeleçam obrigações de caráter geral aos administrados.",
+        "viável, desde que se restrinja às competências para decidir recursos administrativos em procedimento disciplinar.",
+        "viável, apenas se autorizada expressamente a subdelegação e manejada na forma e nos limites previstos no ato delegatório."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Pelo art. 35, § 2º, da Lei Estadual BA nº 12.209/2011, a subdelegação de competência depende de autorização expressa no ato de delegação, devendo ser exercida na forma e nos limites nele estabelecidos.",
+        "pegadinha": "Atos normativos e decisão de recursos administrativos são justamente matérias indelegáveis (letras C e D invertem a vedação legal).",
+        "resumo": "Lei 12.209/2011 (BA): subdelegação só é válida se expressamente autorizada no ato delegatório."
+      }
+    }
+  ]
+}

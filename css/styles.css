@@ -1062,6 +1062,91 @@ body.in-session .toast { bottom: calc(var(--qfoot-h) + 16px + var(--safe-b)); }
 
 .ai-card { border-color: color-mix(in srgb, var(--primary) 35%, var(--border)); }
 
+/* Origem das questões (Real FCC / Lei Seca), Texto de apoio, Simulado 10-100q e Discursiva */
+.badge.real { background: var(--info-bg); color: var(--info); }
+.badge.leiseca { background: var(--warn-bg); color: var(--warn); }
+.topic-real { color: var(--info); font-weight: 700; }
+
+.origin-bar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 0 0 14px;
+}
+.origin-pill {
+  flex: 1 1 auto;
+  min-height: 38px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 700;
+  touch-action: manipulation;
+}
+.origin-pill[aria-pressed="true"] {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.resume-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: var(--radius-sm);
+  background: var(--warn-bg);
+  border: 1px solid color-mix(in srgb, #f59e0b 50%, var(--border));
+}
+.resume-banner strong { display: block; font-size: 14.5px; color: var(--text); }
+.resume-banner small { color: var(--muted); font-size: 12.5px; }
+.resume-actions { display: flex; gap: 6px; }
+
+.sim-card { display: grid; gap: 12px; }
+.sim-card strong { display: block; font-size: 16px; margin-bottom: 2px; }
+.sim-sizes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  padding: 4px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.sim-sizes button {
+  min-height: 40px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--muted);
+}
+.sim-sizes button[aria-pressed="true"] {
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: var(--shadow);
+}
+
+.qtimer.warn { background: var(--err-bg); color: var(--err); }
+
+.texto-apoio { margin: 0 0 14px; }
+.texto-apoio summary { font-size: 13.5px; color: var(--primary); min-height: 42px; }
+.texto-apoio-body {
+  font-size: 15px;
+  line-height: 1.55;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  color: var(--text);
+}
+
+.disc-area { min-height: 210px; line-height: 1.55; }
+
 /* ---------- Telas maiores ---------- */
 @media (min-width: 600px) {
   .view { padding-left: 24px; padding-right: 24px; }

@@ -1,0 +1,1256 @@
+{
+  "modulo": "afo-casp",
+  "disciplina": "Direito Financeiro e Contabilidade Pública (CASP)",
+  "origem": "reais-e-lei-seca",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "real-sefazba19-p1-q17",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Orçamento Público na CF/88 – Vedações e Exceções (Art. 167)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Ao dispor sobre finanças públicas e orçamentos, a Constituição Federal autoriza a",
+      "alternativas": [
+        "abertura de crédito suplementar sem indicação dos recursos correspondentes, desde que mediante prévia autorização legislativa.",
+        "vinculação de receitas próprias geradas pelo imposto sobre propriedade predial e territorial urbana para pagamento de débitos do Município para com União e Estado.",
+        "realização de operações de créditos que excedam o montante das despesas de capital, quando autorizadas mediante créditos suplementares ou especiais com finalidade precisa, desde que aprovados pelo Poder Legislativo, pelo voto de dois terços de seus membros.",
+        "transferência de recursos de uma categoria de programação para outra, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem prévia autorização legislativa.",
+        "abertura de crédito extraordinário por ato do Presidente da República, desde que mediante prévia delegação legislativa, para atender a despesas imprevisíveis e urgentes, decorrentes de calamidade pública."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Reprodução literal do art. 167, § 5º, da CF/88 (incluído pela EC nº 85/2015): \"A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso VI deste artigo.\" Erros: A — veda-se crédito suplementar sem indicação dos recursos (art. 167, V); B — art. 167, § 4º permite vinculação de receitas próprias para pagamento de débitos para com a União (não para com o Estado); C — a regra de ouro (art. 167, III) exige maioria absoluta (não 2/3); E — crédito extraordinário abre-se por Medida Provisória (art. 167, § 3º), sem prévia delegação legislativa.",
+        "pegadinha": "Confundir maioria absoluta com dois terços na regra de ouro (C) ou incluir \"e Estado\" na exceção do art. 167, § 4º (B).",
+        "resumo": "Art. 167, § 5º, CF: ciência, tecnologia e inovação admitem transposição/remanejamento/transferência por ato do Executivo, sem prévia autorização legislativa."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q29",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Ativo Imobilizado e Depreciação (NBC TSP 07)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Uma entidade pública adquiriu no exercício financeiro de 2024 um veículo pelo custo total de R$ 126.000 e com valor residual estimado de R$ 6.000. O veículo foi reconhecido inicialmente ao custo e o seu uso foi iniciado no exercício financeiro de 2024. A vida útil estimada é de 4 anos. De acordo com a NBC TSP 07, o valor da depreciação mensal do veículo deve ser, em R$, de",
+      "alternativas": [
+        "2.625, caso a mensuração após o reconhecimento ocorra pelo modelo do custo e adote-se o método de depreciação linear.",
+        "0 (zero), caso a mensuração após o reconhecimento ocorra pelo modelo do custo, no qual não se registra a depreciação para o ativo imobilizado.",
+        "0 (zero), caso a mensuração após o reconhecimento ocorra pelo modelo da reavaliação, no qual não se registra a depreciação para o ativo imobilizado.",
+        "2.625, caso a mensuração após o reconhecimento ocorra pelo modelo da reavaliação e adote-se o método de depreciação linear.",
+        "2.500, caso a mensuração após o reconhecimento ocorra pelo modelo do custo e adote-se o método de depreciação linear."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Pela NBC TSP 07, o valor depreciável corresponde ao custo do ativo menos seu valor residual: R$ 126.000 − R$ 6.000 = R$ 120.000. Dividindo pela vida útil de 4 anos (48 meses) pelo método linear, obtém-se R$ 120.000 ÷ 48 = R$ 2.500 por mês.",
+        "pegadinha": "O distrator R$ 2.625 (letras A e D) resulta de esquecer de subtrair o valor residual (R$ 126.000 ÷ 48 = 2.625). As letras B e C erram ao afirmar que não há depreciação no modelo do custo ou da reavaliação.",
+        "resumo": "Depreciação linear mensal = (Custo − Valor residual) ÷ meses = (126.000 − 6.000) ÷ 48 = R$ 2.500 (NBC TSP 07)."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q30",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Ativo Imobilizado vs. Ativo Intangível (NBC TSP 07 e 08)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Uma entidade pública adquiriu um notebook pelo valor total de R$ 5.000. A nota fiscal indica que R$ 4.000 corresponde ao preço da parte física do notebook e R$ 1.000 corresponde ao sistema operacional, considerado parte integrante do referido notebook. De acordo com a NBC TSP 07 e 08, a entidade deve realizar o reconhecimento inicial do valor do notebook, em R$, por",
+      "alternativas": [
+        "1.000 como ativo intangível e por 4.000 como ativo imobilizado.",
+        "1.000 como despesa e por 4.000 como ativo imobilizado.",
+        "5.000 como ativo imobilizado.",
+        "5.000 como ativo intangível.",
+        "5.000 como despesa."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "De acordo com a NBC TSP 08 (Ativo Intangível, item 12), quando um software (como o sistema operacional de um computador) é parte integrante do equipamento relacionado, sem o qual este não pode funcionar, ele deve ser tratado como ativo imobilizado (NBC TSP 07). Assim, reconhece-se o total de R$ 5.000 como ativo imobilizado.",
+        "pegadinha": "A letra A induz o candidato a segregar o sistema operacional como ativo intangível apenas porque a nota fiscal discriminou os valores separadamente.",
+        "resumo": "Software parte integrante do hardware (sistema operacional) integra o Ativo Imobilizado (NBC TSP 07 e 08): R$ 5.000."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q31",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Características Qualitativas dos RCPG (NBC TSP Estrutura Conceitual)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Acerca das características qualitativas da informação incluídas nos Relatórios Contábeis de Propósito Geral das Entidades do Setor Público (RCPG), a NBC TSP Estrutura Conceitual determina que",
+      "alternativas": [
+        "a característica qualitativa da Verificabilidade é caracterizada por avaliar se a omissão ou distorção de informações pode influenciar os objetivos de elaboração dos RCPG ou as decisões tomadas pelos usuários desses relatórios.",
+        "a materialidade, a comparabilidade, a tempestividade e o custo-benefício são restrições acerca da informação incluída nos RCPG, servindo para avaliar em que medida os produtores das informações devem privilegiar uma ou outra característica qualitativa.",
+        "elas possuem uma relação hierárquica, sendo divididas em características qualitativas fundamentais (Relevância e Representação Fidedigna) e de melhoria (Comparabilidade, Verificabilidade, Tempestividade e Compreensibilidade).",
+        "pode haver variação no grau que as características qualitativas podem ser alcançadas, dependendo do nível de incerteza e de avaliação subjetiva envolvido na compilação das informações financeiras e não financeiras.",
+        "a característica qualitativa da Relevância requer que a informação incluída seja completa, neutra e livre de erro material do fenômeno que pretende representar."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A NBC TSP Estrutura Conceitual (Capítulo 3) prevê que pode haver variação no grau em que cada característica qualitativa é alcançada, dependendo do nível de incerteza e de avaliação subjetiva envolvidos na compilação das informações financeiras e não financeiras.",
+        "pegadinha": "Clássica armadilha da FCC comparando o setor privado (CPC 00) com o setor público (NBC TSP EC): no setor público NÃO há hierarquia entre características fundamentais e de melhoria (letra C falsa). Além disso, A define materialidade (não verificabilidade); B mistura características (comparabilidade, tempestividade) com restrições; E define representação fidedigna (não relevância).",
+        "resumo": "Na NBC TSP EC não há hierarquia entre as 6 características qualitativas, e seu grau de alcance varia conforme incerteza e subjetividade."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q32",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Provisões e Variações Patrimoniais no PCASP (MCASP)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "De acordo com o Manual de Contabilidade Aplicada ao Setor Público e com base no Plano de Contas Aplicado ao Setor Público, o registro contábil da reversão integral de provisão envolve um",
+      "alternativas": [
+        "crédito em conta contábil de Variação Patrimonial Aumentativa.",
+        "crédito em conta contábil do Patrimônio Líquido.",
+        "débito em conta contábil do Ativo.",
+        "débito em conta contábil de Variação Patrimonial Diminutiva.",
+        "crédito em conta contábil do Passivo."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Na constituição da provisão, debita-se VPD (classe 3) e credita-se Provisão no Passivo (classe 2). Na reversão integral da provisão, baixa-se o passivo mediante débito em Provisão (classe 2) e registra-se um crédito em conta de Variação Patrimonial Aumentativa – VPA (classe 4, Reversão de Provisões).",
+        "pegadinha": "Confundir a natureza dos lançamentos: reverter um passivo exige debitar o Passivo (e não creditar, letra E) e creditar VPA (e não debitar VPD, letra D).",
+        "resumo": "Reversão de provisão no PCASP: D – Provisão (Passivo) / C – Variação Patrimonial Aumentativa (VPA)."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q33",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Parcerias Público-Privadas e PCASP (MCASP)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "De acordo com o Manual de Contabilidade Aplicada ao Setor Público, a contabilização da assinatura de um contrato para a realização de uma parceria público-privada deve ser realizada através de contas contábeis do Plano de Contas Aplicado ao Setor Público pertencentes às classes",
+      "alternativas": [
+        "1 e 3.",
+        "7 e 8.",
+        "2 e 3.",
+        "5 e 6.",
+        "1 e 4."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Conforme o MCASP (Procedimentos Contábeis Específicos – Parcerias Público-Privadas), no momento da assinatura do contrato de PPP, ainda não há impacto patrimonial ou orçamentário imediato; realiza-se o registro dos atos potenciais em contas de natureza de informação de controle: classes 7 (Controles Devedores) e 8 (Controles Credores) do PCASP.",
+        "pegadinha": "As classes 5 e 6 (letra D) destinam-se ao controle da aprovação e execução do planejamento e orçamento, enquanto a simples assinatura de contrato (ato potencial) utiliza as classes 7 e 8.",
+        "resumo": "Assinatura de contrato de PPP (ato potencial) = natureza de informação de controle = classes 7 e 8 do PCASP."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q34",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Redução ao Valor Recuperável / Impairment (MCASP)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Em 31/12/2024, uma entidade pública realizou o teste de redução ao valor recuperável de um imóvel com valor líquido contábil de R$ 400.000. Para isso, foi determinado que o valor justo líquido de despesas de venda do imóvel era de R$ 410.000 e que o seu valor em uso era de R$ 375.000. De acordo com o Manual de Contabilidade Aplicada ao Setor Público, o teste realizado indica que o valor recuperável do imóvel é, em R$, de",
+      "alternativas": [
+        "375.000, necessitando realizar a redução ao valor recuperável no valor de R$ 25.000.",
+        "375.000, necessitando realizar a redução ao valor recuperável no valor de R$ 35.000.",
+        "400.000, não necessitando realizar a redução ao valor recuperável.",
+        "410.000, necessitando realizar a redução ao valor recuperável no valor de R$ 10.000.",
+        "410.000, não necessitando realizar a redução ao valor recuperável."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Segundo o MCASP e as NBC TSP 09/10, o valor recuperável de um ativo corresponde ao MAIOR valor entre o valor justo líquido de despesas de venda (R$ 410.000) e o valor em uso (R$ 375.000), isto é, R$ 410.000. Como o valor recuperável (R$ 410.000) supera o valor líquido contábil (R$ 400.000), não há perda por redução ao valor recuperável (impairment).",
+        "pegadinha": "Escolher o menor valor (R$ 375.000, letras A e B) ou confundir ganho potencial de R$ 10.000 com necessidade de redução ao valor recuperável (letra D).",
+        "resumo": "Valor recuperável = maior entre valor justo líquido (410k) e valor em uso (375k) = R$ 410.000 > contábil (400k) → sem impairment."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q35",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Mensuração de Estoques em Doação (NBC TSP 04)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Uma entidade pública recebeu materiais de escritório em doação que foram registrados no estoque da entidade para uso em suas atividades. De acordo com a NBC TSP 04, para o reconhecimento inicial dos materiais como estoques a entidade deve ter utilizado como base de mensuração o",
+      "alternativas": [
+        "valor justo na data do recebimento dos materiais.",
+        "valor em uso.",
+        "valor do custo.",
+        "valor justo líquido de despesas de vendas em 31/12/2024.",
+        "menor valor entre o custo e o custo corrente de reposição."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Nos termos da NBC TSP 04 (Estoques, item 16), quando um estoque é adquirido por meio de transação sem contraprestação (como uma doação), seu custo no reconhecimento inicial deve ser mensurado pelo valor justo na data da aquisição/recebimento.",
+        "pegadinha": "A letra E descreve a mensuração SUBSEQUENTE de estoques mantidos para distribuição gratuita/simbólica (menor entre custo e custo corrente de reposição), e não o reconhecimento inicial de estoque recebido em doação.",
+        "resumo": "Estoques recebidos em doação (transação sem contraprestação) são reconhecidos inicialmente pelo valor justo na data do recebimento (NBC TSP 04)."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q36",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Estágios da Despesa e Regimes Orçamentário e Patrimonial (MCASP)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Em 16/10/2024, foi assinado um contrato para a prestação de serviços de limpeza no valor de R$ 7.000. A realização do empenho, da liquidação e do pagamento relativos aos serviços contratados ocorrem pelo valor do contrato, respectivamente, nas datas de 21/10/2024, 30/10/2024 e 04/11/2024. A prestação dos serviços ocorreu entre os dias 27/10/2024 e 29/10/2024. De acordo com o Manual de Contabilidade Aplicada ao Setor Público, o",
+      "alternativas": [
+        "resultado patrimonial da entidade pública é negativamente modificado em 16/10/2024.",
+        "resultado da execução orçamentária da entidade pública é negativamente modificado em 04/11/2024.",
+        "resultado patrimonial da entidade pública é negativamente modificado em 30/10/2024.",
+        "resultado da execução orçamentária da entidade pública é negativamente modificado em 21/10/2024.",
+        "empenho representa o momento do fato gerador dessa despesa pelo regime de competência."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "De acordo com o art. 35, II, da Lei nº 4.320/1964 e o MCASP, sob o enfoque orçamentário, pertencem ao exercício as despesas nele legalmente empenhadas. Logo, o resultado da execução orçamentária é negativamente modificado na data do empenho: 21/10/2024.",
+        "pegadinha": "Sob o enfoque patrimonial (regime de competência), a VPD ocorre com o fato gerador — a prestação dos serviços (27/10 a 29/10/2024) —, e não na assinatura do contrato (16/10, letra A), nem no empenho (letra E), nem apenas na liquidação (30/10, letra C). O pagamento (04/11, letra B) não altera o resultado orçamentário.",
+        "resumo": "Resultado orçamentário da despesa = afetado no empenho (21/10); resultado patrimonial (VPD) = afetado no fato gerador (prestação do serviço)."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q47",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "AFO / LRF – RREO e Demonstrativo dos Resultados Primário e Nominal (MDF)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "De acordo com o Manual de Demonstrativos Fiscais, o Demonstrativo dos Resultados Primário e Nominal de um ente público referente ao último bimestre do exercício financeiro de 2024 integra o Relatório",
+      "alternativas": [
+        "de Gestão Fiscal, que deve ser elaborado pelo representante do Poder Executivo, abrangendo dados de todos os poderes e órgãos das Administrações Direta e Indireta do referido ente.",
+        "de Gestão Fiscal e contribui para verificar o cumprimento das metas fiscais estabelecidas no Anexo de Metas Fiscais que acompanha o Orçamento Fiscal referente ao exercício financeiro de 2024.",
+        "Resumido da Execução Orçamentária, que deve ser elaborado pelos representantes de todos os poderes e órgãos das Administrações Direta e Indireta do referido ente e publicado até 28/02/2025.",
+        "Resumido da Execução Orçamentária e contribui para verificar o cumprimento das metas fiscais estabelecidas na Lei de Diretrizes Orçamentárias referente ao exercício financeiro de 2024.",
+        "de Gestão Fiscal, que deve ser elaborado pelos representantes de todos os poderes e órgãos das Administrações Direta e Indireta do referido ente e publicado até trinta dias após o encerramento desse bimestre."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Segundo o Manual de Demonstrativos Fiscais (MDF) e o art. 53, III, da LRF, o Demonstrativo dos Resultados Primário e Nominal (Anexo 6) integra o Relatório Resumido da Execução Orçamentária (RREO) e serve para verificar o cumprimento das metas fiscais estabelecidas no Anexo de Metas Fiscais da LDO.",
+        "pegadinha": "As letras A, B e E atribuem o demonstrativo ao RGF (que é quadrimestral, emitido por cada Poder/órgão). A letra C erra tanto o responsável pela elaboração do RREO (é apenas o Poder Executivo, consolidando todo o ente) quanto o prazo (30 dias após o bimestre = 30/01/2025, não 28/02/2025).",
+        "resumo": "Resultados Primário e Nominal = Anexo 6 do RREO (bimestral, Executivo, prazo de 30 dias), aferindo metas fiscais da LDO."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q48",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "AFO – LOA, Créditos Adicionais e Fontes de Recursos (Lei nº 4.320/1964 e LRF)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "A Lei Orçamentária Anual referente ao exercício financeiro de 2025 de um ente público, de acordo com",
+      "alternativas": [
+        "a Lei Complementar nº 101/2000, deve estabelecer o montante destinado à reserva de contingência, definido com base na receita orçamentária total arrecadada no exercício financeiro de 2024 evidenciada em demonstrativo bimestral que abrange todos os órgãos do referido ente e integra o Relatório Resumido da Execução Orçamentária.",
+        "a Lei Complementar nº 101/2000, deve estabelecer o montante destinado à reserva de contingência, definido com base na receita orçamentária total arrecadada no exercício financeiro de 2024 evidenciada em demonstrativo quadrimestral que abrange todos os órgãos do referido ente e integra o Relatório de Gestão Fiscal.",
+        "o Ementário da Classificação por Natureza de Receita, deve apresentar receitas previstas com multas e juros de mora decorrentes do recebimento em atraso de alienações de automóveis anteriormente utilizados em serviços administrativos por entidade do referido ente classificadas, quanto à categoria econômica, como Receitas de Capital.",
+        "a Lei nº 4.320/1964, pode conter autorização ao Poder Executivo do referido ente para abrir créditos suplementares até determinado valor, sendo que a abertura desses créditos pode utilizar como fonte de recursos, desde que não comprometidos, o superávit financeiro apurado em balanço patrimonial de 31/12/2024.",
+        "a Constituição Federal de 1988, respeita o princípio orçamentário da exclusividade ao apresentar a previsão de receitas e a fixação de despesas orçamentárias, bem como ao conter dispositivo que autoriza a abertura de créditos adicionais destinados a despesas para as quais não haja dotação orçamentária específica nessa lei."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Nos termos do art. 7º, I, da Lei nº 4.320/1964 (e art. 165, § 8º, CF/88), a LOA pode autorizar o Executivo a abrir créditos suplementares até determinada importância. Conforme o art. 43, § 1º, I, da mesma lei, constitui fonte de recursos para créditos suplementares o superávit financeiro apurado em balanço patrimonial do exercício anterior (31/12/2024), desde que não comprometido.",
+        "pegadinha": "Erros das demais: (A/B) a reserva de contingência tem base na Receita Corrente Líquida – RCL (art. 5º, III, LRF), não na receita orçamentária total; (C) multas e juros de mora são Receitas Correntes (mesmo vinculadas à alienação de bens); (E) a exceção do princípio da exclusividade abrange apenas créditos SUPLEMENTARES, não créditos especiais ('sem dotação específica').",
+        "resumo": "LOA pode autorizar créditos suplementares (art. 7º, I, Lei 4.320/1964) lastreados em superávit financeiro do BP do exercício anterior (art. 43, § 1º, I)."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q49",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "AFO – Classificação Orçamentária da Despesa (MCASP)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Quanto à classificação orçamentária, o Manual de Contabilidade Aplicada ao Setor Público determina que a despesa destinada à",
+      "alternativas": [
+        "amortização do principal da dívida pública e dos respectivos juros e encargos classifica-se, quanto à categoria econômica, como 4 – Despesa de Capital.",
+        "manutenção mensal preventiva e corretiva de veículos oficiais de uma entidade pública classifica-se, quanto à estrutura programática, como Atividade.",
+        "contratação de serviços de telefonia com pacote de dados de internet classifica-se, quanto ao elemento de despesa, como 39 – Outros Serviços de Terceiros – Pessoa Jurídica.",
+        "aquisição de veículos novos para utilização no transporte de servidores classifica-se, quanto ao grupo de natureza da despesa, como 5 – Inversões Financeiras.",
+        "aquisição de veículos novos para utilização no transporte de servidores classifica-se, quanto à estrutura programática, como Operação Especial."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Conforme o MCASP, Atividade é o instrumento de programação para alcançar o objetivo de um programa envolvendo operações que se realizam de modo contínuo e permanente, das quais resulta um produto ou serviço necessário à manutenção da ação de Governo — caso típico da manutenção mensal de veículos oficiais.",
+        "pegadinha": "Erros das demais: (A) juros e encargos da dívida são Despesa Corrente (categoria 3), apenas a amortização do principal é Despesa de Capital (categoria 4); (C) serviços de telefonia/dados de internet são elemento 40 – Serviços de TIC – PJ; (D) veículos novos são GND 4 – Investimentos (não 5 – Inversões Financeiras); (E) aquisição de bens para o órgão não é Operação Especial.",
+        "resumo": "Operações contínuas de manutenção da ação governamental (ex.: manutenção mensal de veículos) = Atividade na estrutura programática (MCASP)."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q50",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "AFO / CASP – Quadro Principal do Balanço Orçamentário (MCASP)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "O Quadro Principal do Balanço Orçamentário referente ao exercício financeiro de 2024 de uma entidade pública, de acordo com o Manual de Contabilidade Aplicada ao Setor Público, expõe",
+      "alternativas": [
+        "superávit de execução orçamentária total de R$ 236.000,00, quando as receitas lançada e arrecadada totalizam R$ 317.000,00 e R$ 754.000,00, respectivamente, e as despesas empenhada e paga totalizam R$ 542.000,00 e R$ 518.000,00, respectivamente.",
+        "saldo total da dotação de R$ 79.000,00, quando as dotações inicial e atualizada totalizam R$ 560.000,00 e R$ 621.000,00, respectivamente, e as despesas empenhada e paga totalizam R$ 542.000,00 e R$ 518.000,00, respectivamente.",
+        "insuficiência de arrecadação total de R$ 169.000,00, quando as previsões inicial e atualizada totalizam R$ 560.000,00 e R$ 585.000,00, respectivamente, e as receitas lançada e arrecadada totalizam R$ 317.000,00 e R$ 754.000,00, respectivamente.",
+        "saldo total da dotação de R$ 103.000,00, quando as dotações inicial e atualizada totalizam R$ 560.000,00 e R$ 621.000,00, respectivamente, e as despesas empenhada e paga totalizam R$ 542.000,00 e R$ 518.000,00, respectivamente.",
+        "excesso de arrecadação total de R$ 194.000,00, quando as previsões inicial e atualizada totalizam R$ 560.000,00 e R$ 585.000,00, respectivamente, e as receitas lançada e arrecadada totalizam R$ 317.000,00 e R$ 754.000,00, respectivamente."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "No Quadro Principal do Balanço Orçamentário (MCASP), o Saldo da Dotação corresponde à diferença entre a Dotação Atualizada e as Despesas Empenhadas: R$ 621.000,00 − R$ 542.000,00 = R$ 79.000,00.",
+        "pegadinha": "Erros clássicos de fórmula nas demais: (A) superávit orçamentário = Receita Arrecadada (754k) − Despesa EMPENHADA (542k) = R$ 212.000 (não paga 518k); (C) 754k − 585k = EXCESSO de arrecadação de R$ 169.000 (não insuficiência); (D) usou despesa paga (621k − 518k = 103k) em vez de empenhada; (E) usou previsão inicial (754k − 560k = 194k) em vez de atualizada.",
+        "resumo": "Balanço Orçamentário (MCASP): Saldo da Dotação = Dotação Atualizada − Despesa Empenhada (621.000 − 542.000 = R$ 79.000)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q22",
+      "disciplina": "AFO / LRF",
+      "topico": "Lei de Responsabilidade Fiscal – Transparência da Gestão Fiscal",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "A Lei de Responsabilidade Fiscal também aborda a transparência da gestão pública,",
+      "alternativas": [
+        "incentivando a participação de observadores internacionais durante elaboração da Lei de Diretrizes Orçamentárias.",
+        "incentivando o estrito sigilo na elaboração da Lei de Diretrizes Orçamentárias.",
+        "incentivando tanto a participação popular quanto a realização de audiências públicas durante a elaboração da Lei de Diretrizes Orçamentárias.",
+        "incentivando a realização de audiências públicas, mas não expressamente a participação popular, durante elaboração da Lei de Diretrizes Orçamentárias.",
+        "incentivando a elaboração da Lei de Diretrizes Orçamentárias após executado o Plano Plurianual a que deve se referir."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos termos do art. 48, §1º, inciso I, da LC nº 101/2000 (LRF), a transparência será assegurada também mediante incentivo à participação popular e realização de audiências públicas, durante os processos de elaboração e discussão dos planos (PPA), lei de diretrizes orçamentárias (LDO) e orçamentos (LOA).",
+        "pegadinha": "Na alternativa D, negar a menção expressa à participação popular no texto da LRF.",
+        "resumo": "LRF art. 48, §1º, I: transparência inclui incentivo à participação popular E audiências públicas na elaboração de PPA, LDO e LOA."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q53",
+      "disciplina": "Contabilidade Pública (CASP)",
+      "topico": "Regime Orçamentário vs. Regime Patrimonial (Competência / VPD)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "As informações a seguir são referentes à aquisição e à utilização de um lote de produtos de higienização para limpeza de estofados e tapetes por um ente público estadual:\n- 12/01/2022: empenho da despesa pelo valor de R$ 1.460,00 para a aquisição do lote de produtos.\n- 26/01/2022: entrega do lote de produtos pelo fornecedor.\n- 27/01/2022: liquidação da despesa pelo valor total da nota de empenho emitida em 12/01/2022.\n- 15/02/2022: pagamento da despesa pelo valor total da nota de empenho emitida em 12/01/2022.\n- 30/03/2022: utilização do lote de produtos de higienização para a limpeza de estofados e tapetes pertencentes ao ente público estadual.\n\nCom base nessas informações, uma despesa orçamentária de acordo com a Lei nº 4.320/1964 e uma variação patrimonial diminutiva de acordo com o regime de competência ocorreram, respectivamente, em",
+      "alternativas": [
+        "12/01/2022 e 26/01/2022.",
+        "15/02/2022 e 26/01/2022.",
+        "12/01/2022 e 27/01/2022.",
+        "12/01/2022 e 30/03/2022.",
+        "15/02/2022 e 30/03/2022."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "1) Sob o enfoque orçamentário (art. 35, II, Lei nº 4.320/1964), pertencem ao exercício as despesas nele legalmente EMPENHADAS → 12/01/2022. 2) Sob o enfoque patrimonial (MCASP / regime de competência), a aquisição de material de consumo para estoque em 26/01 gera apenas fato permutativo (D: Estoques / C: Fornecedores); a Variação Patrimonial Diminutiva (VPD) só ocorre no efetivo CONSUMO/utilização dos materiais → 30/03/2022.",
+        "pegadinha": "Achar que a VPD ocorre na entrega do material (26/01) ou na liquidação (27/01), esquecendo que o material entra primeiro no Ativo (Estoques) e só vira VPD quando consumido.",
+        "resumo": "Despesa orçamentária = Empenho (12/01); VPD de material de consumo = efetiva Utilização/baixa do estoque (30/03)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q54",
+      "disciplina": "Contabilidade Pública (CASP)",
+      "topico": "Demonstrações Contábeis Aplicadas ao Setor Público (DCASP)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Um ente público deve apresentar",
+      "alternativas": [
+        "o pagamento de restos a pagar não processados como Despesa Orçamentária no seu Balanço Financeiro.",
+        "o valor recebido com depósito caução como Despesa Corrente no seu Balanço Orçamentário.",
+        "a despesa empenhada com Investimentos como Variação Patrimonial Diminutiva na sua Demonstração das Variações Patrimoniais.",
+        "as variações patrimoniais diminutivas pagas antecipadamente como Passivo Circulante no seu Balanço Patrimonial.",
+        "o recebimento de caixa decorrente de impostos como Fluxos de Caixa das Atividades Operacionais na sua Demonstração dos Fluxos de Caixa."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Na Demonstração dos Fluxos de Caixa (DFC – MCASP), ingressos de caixa provenientes de tributos/impostos compõem os Fluxos de Caixa das Atividades Operacionais. Erros: A — pagamento de RP é dispêndio EXTRAORÇAMENTÁRIO no BF; B — depósito caução é ingresso extraorçamentário (não entra no BO); C — Investimentos geram incorporação de ativo (fato permutativo), não VPD; D — VPD pagas antecipadamente são ATIVO Circulante (direito), não Passivo.",
+        "pegadinha": "Confundir VPD paga antecipadamente com passivo (D) ou classificar pagamento de restos a pagar como despesa orçamentária do exercício do pagamento (A).",
+        "resumo": "Impostos recebidos = Fluxo Operacional na DFC; pagamento de RP = dispêndio extraorçamentário; VPD paga antecipadamente = Ativo."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q55",
+      "disciplina": "Contabilidade Pública (CASP)",
+      "topico": "Variações Patrimoniais – Depreciação e Pagamento de Restos a Pagar",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "O registro contábil da depreciação de bens imóveis e do pagamento de restos a pagar processados por uma entidade pública dão origem, respectivamente, a",
+      "alternativas": [
+        "uma variação patrimonial quantitativa e a um fato permutativo.",
+        "um fato permutativo e a um fato permutativo.",
+        "uma variação patrimonial quantitativa e a uma despesa orçamentária efetiva.",
+        "um fato permutativo e a uma despesa orçamentária efetiva.",
+        "uma variação patrimonial diminutiva e a uma variação patrimonial quantitativa."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "1) A depreciação reduz o valor contábil do ativo imobilizado sem contrapartida redutora de passivo, reduzindo o Patrimônio Líquido → Variação Patrimonial Quantitativa (Diminutiva). 2) O pagamento de restos a pagar processados baixa um Passivo (Fornecedores/Obrigações a Pagar) e baixa um Ativo (Caixa/Bancos) pelo mesmo valor, não alterando o PL → Fato Permutativo (variação qualitativa).",
+        "pegadinha": "Classificar o pagamento de restos a pagar como despesa orçamentária (a despesa orçamentária já ocorreu no exercício anterior, no empenho).",
+        "resumo": "Depreciação = VPD (variação patrimonial quantitativa); pagamento de RP processados = fato permutativo (qualitativo)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q56",
+      "disciplina": "Contabilidade Pública (CASP)",
+      "topico": "Estágios da Receita Pública e Reconhecimento da VPA",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "O instrumento de planejamento de um ente público referente ao exercício financeiro de 2021 previa R$ 5.459.000,00 com receitas tributárias. Em janeiro desse mesmo exercício financeiro, o responsável efetuou o lançamento de R$ 4.500.000,00 com a referida receita e, entre fevereiro e dezembro de 2021, o ente público arrecadou R$ 3.150.000,00 com receitas tributárias. Assim, para o ente público,",
+      "alternativas": [
+        "a arrecadação da referida receita deu origem a um ativo permanente.",
+        "a arrecadação da referida receita deu origem a uma variação patrimonial aumentativa.",
+        "o lançamento da referida receita deu origem a uma variação patrimonial aumentativa.",
+        "o lançamento da referida receita deu origem a uma receita corrente realizada.",
+        "a previsão da referida receita deu origem a um ativo financeiro."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Pelo MCASP (regime de competência patrimonial), nas receitas tributárias sujeitas a lançamento (ex.: IPTU, IPVA), o reconhecimento da Variação Patrimonial Aumentativa (VPA) ocorre no momento do fato gerador/lançamento (D: Créditos Tributários a Receber [Ativo] / C: VPA Tributária). Na posterior arrecadação, ocorre apenas fato permutativo patrimonial (D: Caixa / C: Créditos a Receber) e realização da receita orçamentária.",
+        "pegadinha": "Confundir o momento da realização da receita ORÇAMENTÁRIA (arrecadação, art. 35, I, Lei 4.320/64) com o reconhecimento da VPA PATRIMONIAL (lançamento/fato gerador).",
+        "resumo": "Receita tributária lançada: VPA nasce no lançamento; arrecadação gera receita orçamentária realizada e permuta patrimonial (Caixa ↔ Crédito)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q57",
+      "disciplina": "Orçamento Público (AFO)",
+      "topico": "LOA e Classificação das Receitas e Despesas (Lei 4.320/1964)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "A Lei Orçamentária Anual de um ente público estadual referente ao exercício financeiro de 2022, de acordo com a Lei nº 4.320/1964, deve",
+      "alternativas": [
+        "dispor sobre as alterações nas alíquotas tributárias previstas para o exercício financeiro de 2022, bem como indicar as medidas de compensação a renúncias de receitas.",
+        "estabelecer as metas relativas aos resultados nominal e primário para os exercícios financeiros de 2022, 2023 e 2024.",
+        "compreender o Anexo de Riscos Fiscais, cujo objetivo é dar transparência sobre os possíveis eventos com potencial para afetar o equilíbrio fiscal do referido ente.",
+        "conter reserva de contingência, cujo valor deve ser definido com base na receita orçamentária total arrecadada pelo referido ente no exercício financeiro de 2021.",
+        "apresentar a receita prevista com aluguéis como Receita Corrente e as dotações destinadas ao pagamento de juros da dívida pública como Despesa Corrente."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Nos termos dos arts. 11 e 12 da Lei nº 4.320/1964, aluguéis classificam-se como Receita Patrimonial (Receita Corrente) e juros da dívida pública classificam-se como Transferências Correntes / Juros e Encargos da Dívida (Despesa Corrente; já a amortização é Despesa de Capital). Erros: A, B e C descrevem conteúdos da LDO (alterações tributárias, Anexo de Metas Fiscais e Anexo de Riscos Fiscais); D — a reserva de contingência é definida com base na Receita Corrente Líquida (RCL), conforme a LDO (art. 5º, III, LRF).",
+        "pegadinha": "Confundir conteúdos da LDO (metas fiscais, riscos fiscais, alterações tributárias) com a LOA, ou achar que juros da dívida são Despesa de Capital (só a amortização é de capital).",
+        "resumo": "Aluguéis = Receita Corrente (patrimonial); Juros da dívida = Despesa Corrente (amortização = Despesa de Capital)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q58",
+      "disciplina": "Orçamento Público (AFO)",
+      "topico": "Créditos Adicionais (Lei 4.320/1964)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "De acordo com a Lei nº 4.320/1964, para a abertura de um crédito",
+      "alternativas": [
+        "suplementar, em 13/07/2022, um gestor pode ter utilizado como recurso, desde que não comprometido, o resultado financeiro positivo apurado em balanço financeiro do ano de 2021.",
+        "especial, em 13/07/2022, um gestor pode ter utilizado como recurso, desde que não comprometido, o superávit financeiro apurado em balanço patrimonial de 31/12/2021.",
+        "especial, um gestor deve utilizar decreto do Poder Executivo e dar imediato conhecimento da referida abertura ao Poder Legislativo.",
+        "extraordinário, um gestor deve indicar os recursos para ocorrer a despesa, bem como apresentar justificativa para a referida abertura.",
+        "extraordinário, um gestor deve obter prévia autorização do Poder Legislativo e efetuar a referida abertura por decreto do Poder Executivo."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Nos termos do art. 43, §1º, I e §2º, da Lei nº 4.320/1964, a abertura de créditos suplementares e especiais depende de recursos disponíveis, dentre os quais o superávit financeiro apurado em BALANÇO PATRIMONIAL do exercício anterior (diferença positiva entre ativo financeiro e passivo financeiro). Erros: A — não é \"balanço financeiro\", mas \"balanço patrimonial\"; C e E invertem as regras de especial (exige autorização legislativa prévia) e extraordinário (decreto/MP com imediato conhecimento ao Legislativo); D — crédito extraordinário dispensa indicação prévia de recursos (art. 43 caput só exige para suplementares e especiais).",
+        "pegadinha": "Trocar \"Balanço Patrimonial\" por \"Balanço Financeiro\" na alternativa A — pegadinha clássica da FCC!",
+        "resumo": "Superávit financeiro para créditos suplementares/especiais é apurado no BALANÇO PATRIMONIAL do exercício anterior (art. 43, §1º, I, Lei 4.320/64)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q59",
+      "disciplina": "AFO / LRF",
+      "topico": "LRF – RREO vs. RGF",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "De acordo com a Lei Complementar nº 101/2000, o Relatório",
+      "alternativas": [
+        "Resumido da Execução Orçamentária referente ao último quadrimestre de 2021 contém demonstrativo da disponibilidade de caixa e dos restos a pagar em 31/12/2021.",
+        "Resumido da Execução Orçamentária contém demonstrativo da dívida consolidada e da despesa total com pessoal por poder e órgão.",
+        "Resumido da Execução Orçamentária contém demonstrativo dos resultados primário e nominal, cujas metas de resultados foram estabelecidas na Lei de Diretrizes Orçamentárias.",
+        "de Gestão Fiscal contém demonstrativo da execução das despesas correntes e de capital, discriminando a dotação inicial e as despesas empenhadas e liquidadas no bimestre e no exercício.",
+        "de Gestão Fiscal referente ao último quadrimestre de 2021 contém demonstrativo da receita de alienação de ativos e aplicação dos recursos."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos termos do art. 53, III, da LRF (LC 101/2000), o Relatório Resumido da Execução Orçamentária (RREO — bimestral) é acompanhado do demonstrativo dos resultados nominal e primário (comparados às metas da LDO). Erros: A — disponibilidade de caixa e inscrição em RP no último quadrimestre pertencem ao RGF (art. 55, III); B — dívida consolidada e despesa total com pessoal pertencem ao RGF (art. 55, I); D — execução orçamentária bimestral é do RREO (art. 52, II); E — receita de alienação de ativos no último bimestre é do RREO (art. 53, §1º, III).",
+        "pegadinha": "Misturar os demonstrativos do RREO (bimestral, arts. 52–53) com os do RGF (quadrimestral, art. 55).",
+        "resumo": "RREO (bimestral): execução orçamentária, resultados primário/nominal, alienação de ativos. RGF (quadrimestral): DTP, dívida consolidada, garantias, operações de crédito, caixa/RP."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q60",
+      "disciplina": "AFO / LRF",
+      "topico": "LRF – Limite de Despesa Total com Pessoal (Estados)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Um ente público estadual apresentou, no exercício financeiro de 2021, receita corrente líquida e receita corrente total arrecadada de R$ 5.780.000,00 e R$ 6.310.000,00, respectivamente. De acordo com a Lei Complementar nº 101/2000, o limite máximo da Despesa Total com Pessoal do Poder Executivo do referido ente, no exercício financeiro de 2021, foi, em R$,",
+      "alternativas": [
+        "3.786.000,00.",
+        "3.468.000,00.",
+        "3.407.400,00.",
+        "3.121.200,00.",
+        "2.832.200,00."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Nos termos dos arts. 19, II e 20, II, \"c\", da LRF (LC 101/2000), nos Estados o limite global da Despesa Total com Pessoal (DTP) é de 60% da Receita Corrente Líquida (RCL), repartido em: Legislativo/TCE = 3%, Judiciário = 6%, Ministério Público = 2% e Poder Executivo = 49%. Aplicando 49% sobre a RCL de R$ 5.780.000,00: 0,49 × 5.780.000 = R$ 2.832.200,00.",
+        "pegadinha": "Usar a Receita Corrente Total (6.310.000) em vez da RCL, aplicar 60% (limite global = 3.468.000, alternativa B) ou aplicar 54% (limite do Executivo Municipal = 3.121.200, alternativa D).",
+        "resumo": "LRF art. 20, II, c: limite de DTP do Poder Executivo Estadual = 49% da RCL (0,49 × 5.780.000 = 2.832.200)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q21",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "NBC TSP 04 – Mensuração de Estoques",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "De acordo com a NBC TSP 04, estoques de",
+      "alternativas": [
+        "produtos a serem distribuídos gratuitamente por meio de cesta básica devem ser mensurados pelo valor realizável líquido, se este valor for menor que o seu custo de aquisição.",
+        "materiais educacionais adquiridos em 24/08/2021 por meio de transação sem contraprestação devem ser mensurados pelo seu custo de liberação nessa data.",
+        "materiais educacionais adquiridos em 24/08/2021 por meio de transação sem contraprestação devem ser mensurados pelo seu custo histórico, se este custo for menor que o seu valor realizável líquido em 24/08/2021.",
+        "alimentos mantidos para a preparação de comida que será distribuída por meio da cobrança de valor irrisório devem ser mensurados pelo custo histórico, se este custo for maior que o seu custo de substituição.",
+        "alimentos mantidos para a preparação de comida que será distribuída por meio da cobrança de valor irrisório devem ser mensurados pelo custo corrente de reposição, se este custo for menor que o seu custo histórico."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Nos termos do item 17 da NBC TSP 04 (Estoques), os estoques mantidos para distribuição gratuita ou por valor irrisório (ou para consumo na produção de bens a serem distribuídos gratuitamente ou por valor irrisório) devem ser mensurados pelo MENOR valor entre o CUSTO (histórico) e o CUSTO CORRENTE DE REPOSIÇÃO. Portanto, se o custo corrente de reposição for menor que o custo histórico, mensura-se pelo custo corrente de reposição. Já estoques adquiridos em transação sem contraprestação são mensurados inicialmente pelo valor justo na data da aquisição (item 16).",
+        "pegadinha": "Usar \"valor realizável líquido\" (regra geral de estoques comerciais, item 15) no lugar de \"custo corrente de reposição\" (regra específica para distribuição gratuita ou por valor irrisório, item 17).",
+        "resumo": "NBC TSP 04: estoque para distribuição gratuita ou por valor irrisório = menor entre custo histórico e custo corrente de reposição."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q22",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "Variações Patrimoniais Qualitativas vs. Quantitativas",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Em um ente público, uma variação patrimonial",
+      "alternativas": [
+        "qualitativa decorre do recebimento antecipado de tributos.",
+        "qualitativa decorre do recebimento de dinheiro em doação, sem condições atreladas à doação.",
+        "quantitativa decorre do registro contábil de passivos contingentes.",
+        "qualitativa decorre da reversão de provisão reconhecida em exercício financeiro anterior.",
+        "quantitativa decorre da emissão da nota de empenho referente a serviços de jardinagem."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "No recebimento antecipado de tributos (antes do fato gerador), há ingresso de dinheiro no Ativo (D: Caixa) com contrapartida no Passivo (C: Obrigações/Tributos Recebidos Antecipadamente), sem alterar o Patrimônio Líquido → Variação Patrimonial QUALITATIVA (fato permutativo). Erros: B — doação em dinheiro sem condições aumenta o PL (VPA = quantitativa); C — passivo contingente não é reconhecido no patrimônio, apenas em contas de controle/notas explicativas; D — reversão de provisão reduz passivo e gera VPA (quantitativa); E — empenho movimenta apenas contas de controle orçamentário (classes 5 e 6), sem impacto patrimonial imediato.",
+        "pegadinha": "Achar que todo recebimento de tributo gera VPA imediata — quando antecipado (antes do fato gerador), nasce um Passivo (fato permutativo/qualitativo).",
+        "resumo": "Recebimento antecipado de tributos: D Ativo (Caixa) / C Passivo = variação patrimonial qualitativa (não altera o PL)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q23",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "Depreciação no Setor Público e Lançamento no PCASP",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Uma entidade pública recebeu do fornecedor, em 01/09/2021, um veículo novo adquirido por R$ 72.000,00. Nesta mesma data, o veículo foi colocado em uso pela entidade e a sua vida útil e o seu valor residual foram estimados, respectivamente, em 6 anos e R$ 7.200,00. Para o registro contábil da depreciação do veículo referente ao mês de setembro de 2021, calculada pelo método das cotas constantes, a entidade efetuou, no Plano de Contas Aplicado ao Setor Público, um lançamento à",
+      "alternativas": [
+        "débito em conta contábil pertencente à classe 3 pelo valor de R$ 1.000,00.",
+        "crédito em conta contábil pertencente à classe 3 pelo valor de R$ 900,00.",
+        "débito em conta contábil pertencente à classe 4 pelo valor de R$ 1.000,00.",
+        "crédito em conta contábil pertencente à classe 1 pelo valor de R$ 900,00.",
+        "débito em conta contábil pertencente à classe 1 pelo valor de R$ 1.000,00."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "1) Cálculo da depreciação mensal (cotas constantes): Valor depreciável = Custo − Valor residual = 72.000 − 7.200 = R$ 64.800,00. Vida útil = 6 anos = 72 meses. Depreciação mensal = 64.800 / 72 = R$ 900,00. 2) Lançamento no PCASP: Débito em Classe 3 (3.3.3.1 – VPD de Depreciação) = R$ 900,00; Crédito em Classe 1 (1.2.3.8 – Depreciação Acumulada, conta retificadora do Ativo) = R$ 900,00. Logo, correta a alternativa D.",
+        "pegadinha": "Esquecer de deduzir o valor residual (72.000 / 72 = 1.000, armadilha em A, C e E) ou inverter débito/crédito na classe 3 (B).",
+        "resumo": "Depreciação = (72.000 − 7.200) / 72 = R$ 900/mês. PCASP: D Classe 3 (VPD) / C Classe 1 (Depreciação Acumulada)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q24",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "Balanço Orçamentário – Resultado da Execução Orçamentária",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Considere as informações a seguir, extraídas das demonstrações contábeis de um ente público referentes ao exercício financeiro de 2021 (em R$):\n- Previsão Inicial da Receita Corrente: 187.000.000,00\n- Previsão Atualizada da Receita Corrente: 140.500.000,00\n- Receita Corrente Lançada: 96.000.000,00\n- Receita Corrente Arrecadada: 148.100.000,00\n- Previsão Inicial da Receita de Capital: 62.300.000,00\n- Previsão Atualizada da Receita de Capital: 65.300.000,00\n- Receita de Capital Arrecadada: 58.400.000,00\n- Dotação Inicial da Despesa Corrente: 187.000.000,00\n- Dotação Atualizada da Despesa Corrente: 169.750.000,00\n- Despesa Corrente Empenhada: 168.000.000,00\n- Despesa Corrente Liquidada: 167.590.000,00\n- Despesa Corrente Paga: 159.000.000,00\n- Dotação Inicial da Despesa de Capital: 62.300.000,00\n- Dotação Atualizada da Despesa de Capital: 49.000.000,00\n- Despesa de Capital Empenhada: 42.900.000,00\n- Despesa de Capital Liquidada: 36.100.000,00\n- Despesa de Capital Paga: 21.000.000,00\n- Pagamento de Restos a Pagar inscritos em 31/12/2020: 811.000,00\n- Reconhecimento de Depreciação: 78.000,00\n- Reconhecimento de Ajuste de Perdas de Estoques: 9.000,00\n- Recebimento de Depósito Caução: 130.000,00\n\nCom base nessas informações tomadas em conjunto e de acordo com o Manual de Contabilidade Aplicada ao Setor Público, o referido ente público apresentou, no Quadro Principal do Balanço Orçamentário referente ao exercício financeiro de 2021,",
+      "alternativas": [
+        "resultado de execução orçamentária superavitário de R$ 26.500.000,00.",
+        "resultado de execução orçamentária deficitário de R$ 4.400.000,00.",
+        "economia orçamentária total ou saldo total da dotação de R$ 38.400.000,00.",
+        "excesso de arrecadação de R$ 42.800.000,00.",
+        "insuficiência de arrecadação de R$ 42.800.000,00."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "No Quadro Principal do Balanço Orçamentário (MCASP):\n• Receitas Realizadas (arrecadadas) = 148.100.000 (Corrente) + 58.400.000 (Capital) = R$ 206.500.000,00.\n• Despesas Executadas (empenhadas) = 168.000.000 (Corrente) + 42.900.000 (Capital) = R$ 210.900.000,00.\n• Resultado da Execução Orçamentária = 206.500.000 − 210.900.000 = −R$ 4.400.000,00 (DEFICITÁRIO).\nVerificação das demais: Economia orçamentária = Dotação Atualizada (218.750.000) − Empenhada (210.900.000) = 7.850.000; Excesso de arrecadação = Realizada (206.500.000) − Previsão Atualizada (205.800.000) = +700.000.",
+        "pegadinha": "Usar Despesa Paga (180.000.000) em vez de Empenhada (210.900.000), o que gera o falso superávit de R$ 26.500.000,00 da alternativa A!",
+        "resumo": "Balanço Orçamentário: Resultado = Receita Arrecadada (206,5M) − Despesa Empenhada (210,9M) = Déficit de R$ 4,4 milhões."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q25",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "Balanço Financeiro – Resultado Financeiro do Exercício",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Considere as informações a seguir, extraídas das demonstrações contábeis de um ente público referentes ao exercício financeiro de 2021 (em R$):\n- Receita Corrente Arrecadada: 148.100.000,00 | Receita de Capital Arrecadada: 58.400.000,00\n- Despesa Corrente Empenhada: 168.000.000,00 | Despesa Corrente Paga: 159.000.000,00\n- Despesa de Capital Empenhada: 42.900.000,00 | Despesa de Capital Paga: 21.000.000,00\n- Pagamento de Restos a Pagar inscritos em 31/12/2020: 811.000,00\n- Reconhecimento de Depreciação: 78.000,00\n- Reconhecimento de Ajuste de Perdas de Estoques: 9.000,00\n- Recebimento de Depósito Caução: 130.000,00\n\nCom base nessas informações tomadas em conjunto e de acordo com o Manual de Contabilidade Aplicada ao Setor Público, o resultado financeiro apurado por meio do Balanço Financeiro do ano de 2021 foi",
+      "alternativas": [
+        "positivo em R$ 25.819.000,00.",
+        "positivo em R$ 26.500.000,00.",
+        "positivo em R$ 25.689.000,00.",
+        "negativo em R$ 5.081.000,00.",
+        "positivo em R$ 25.732.000,00."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "No Balanço Financeiro (MCASP), o Resultado Financeiro do Exercício (variação do saldo de caixa/equivalentes) é obtido por: (Receita Orçamentária Arrecadada + Recebimentos Extraorçamentários) − (Despesa Orçamentária Empenhada + Pagamentos Extraorçamentários).\n• Receita Orçamentária = 148.100.000 + 58.400.000 = 206.500.000.\n• Recebimentos Extraorçamentários = Inscrição de RP do exercício (Desp. Empenhada 210.900.000 − Desp. Paga 180.000.000 = 30.900.000) + Depósito Caução (130.000) = 31.030.000.\n• Despesa Orçamentária Empenhada = 210.900.000.\n• Pagamentos Extraorçamentários = Pagamento de RP de 2020 = 811.000.\n• Resultado Financeiro = (206.500.000 + 31.030.000) − (210.900.000 + 811.000) = 237.530.000 − 211.711.000 = +R$ 25.819.000,00.\n(Atalho equivalente: Receitas Arrecadadas 206.500.000 + Caução 130.000 − Despesas Pagas 180.000.000 − Pagamento RP 811.000 = +25.819.000,00. Depreciação e ajuste de perdas de estoques não afetam o caixa!)",
+        "pegadinha": "Esquecer a inscrição de RP como recebimento extraorçamentário (resulta em −5.081.000, alternativa D), omitir o depósito caução (25.689.000, alternativa C) ou descontar depreciação/ajuste de estoques (25.732.000, alternativa E).",
+        "resumo": "Balanço Financeiro: Resultado = (Rec. Arrecadada + Caução + Inscrição RP) − (Desp. Empenhada + Pagto RP) = +R$ 25.819.000,00."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q26",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "Lançamento de Crédito Tributário e Demonstrações Contábeis",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "O reconhecimento de crédito tributário no lançamento da receita é evidenciado, de acordo com o Manual de Contabilidade Aplicada ao Setor Público,",
+      "alternativas": [
+        "na Demonstração dos Fluxos de Caixa como Atividades Operacionais.",
+        "no Balanço Patrimonial como Ativo Financeiro.",
+        "no Quadro Principal do Balanço Orçamentário como Receitas Correntes Realizadas.",
+        "no Balanço Financeiro como Recebimentos Extraorçamentários.",
+        "na Demonstração das Variações Patrimoniais como Variações Patrimoniais Aumentativas."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "No lançamento da receita tributária (fato gerador), reconhece-se sob o enfoque patrimonial: D: Créditos Tributários a Receber (Ativo Permanente – atributo P) / C: Variação Patrimonial Aumentativa – Impostos, Taxas e Contribuições de Melhoria (evidenciada na DVP). Não houve ainda entrada de caixa (logo não vai à DFC, BF ou Receita Realizada do BO).",
+        "pegadinha": "Marcar B achando que o crédito tributário a receber é Ativo Financeiro (no MCASP, créditos tributários a receber têm atributo P — Ativo Permanente — para fins da Lei 4.320/64).",
+        "resumo": "Lançamento tributário = D Ativo (Permanente) / C VPA (evidenciada na DVP)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q27",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "PCASP – Estrutura de Classes e Naturezas de Informação",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "No Plano de Contas Aplicado ao Setor Público, a conta contábil",
+      "alternativas": [
+        "“Variações Patrimoniais Diminutivas Financeiras” pertence à natureza da informação de resultado.",
+        "“Execução da Administração Financeira” pertence ao subgrupo Caixa e Equivalentes de Caixa.",
+        "“Previsão Inicial da Receita Bruta” pertence à classe Variações Patrimoniais Aumentativas.",
+        "“Passivos Contingentes” pertence à classe Controles Devedores.",
+        "“Inscrição de Restos a Pagar” pertence à classe Passivo e Patrimônio Líquido."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "No PCASP existem apenas 3 naturezas de informação: Patrimonial (classes 1, 2, 3, 4), Orçamentária (classes 5 e 6) e de Controle (classes 7 – Controles Devedores e 8 – Controles Credores). \"Passivos Contingentes\" é registrado em contas de controle (classe 7 – Controles Devedores / classe 8 – Controles Credores). Erros: A — não existe \"natureza da informação de resultado\" (classes 3 e 4 pertencem à natureza PATRIMONIAL); B — Execução da Administração Financeira é conta de controle (classe 8); C — Previsão Inicial da Receita pertence à classe 5 (orçamentária); E — Inscrição de Restos a Pagar pertence às classes 5/6 (orçamentárias).",
+        "pegadinha": "Na alternativa A, cair na expressão \"natureza da informação de resultado\" (o PCASP adota Patrimonial, Orçamentária e de Controle).",
+        "resumo": "PCASP: 1-4 Patrimonial, 5-6 Orçamentária, 7-8 Controle. Passivos contingentes ficam na classe 7 (Controles Devedores)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q28",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "NBC TSP 08 – Ativo Intangível",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Considere as afirmativas a seguir:\n\nI. Nenhum ativo intangível gerado internamente que se encontre em fase de pesquisa deve ser reconhecido como ativo intangível no Ativo Não Circulante de uma entidade. Os gastos relacionados à geração desses ativos devem ser reconhecidos como despesa quando incorridos.\nII. O valor amortizável do ativo intangível com vida útil indefinida deve ser alocado de forma sistemática ao longo da sua vida útil.\nIII. Amortização é o período durante o qual se espera que o ativo esteja disponível para a utilização pela entidade.\nIV. Se um ativo intangível for reconhecido pelo modelo da reavaliação após o reconhecimento inicial, ele deve ser apresentado pelo custo, menos qualquer amortização e perda por redução ao valor recuperável acumuladas.\nV. Marcas, títulos de publicações, listas de usuários de um serviço e outros itens de natureza similar gerados internamente não devem ser reconhecidos como ativo intangível.\n\nDe acordo com a NBC TSP 08, está correto o que se afirma APENAS em",
+      "alternativas": [
+        "I, IV e V.",
+        "I e V.",
+        "I, III e IV.",
+        "II, III e IV.",
+        "II e V."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "I (item 52) e V (item 61) reproduzem fielmente a NBC TSP 08 (Ativo Intangível). Erros: II — ativo intangível com vida útil INDEFINIDA NÃO deve ser amortizado (testa-se para impairment anualmente, item 106); III — a definição apresentada refere-se a \"vida útil\", não a \"amortização\" (amortização é a alocação sistemática do valor amortizável ao longo da vida útil); IV — descreve o modelo de CUSTO, não o modelo da reavaliação (que usa valor justo na data da reavaliação menos amortização e perdas subsequentes).",
+        "pegadinha": "Ler rapidamente II (troca \"definida\" por \"indefinida\") ou IV (troca \"modelo de custo\" por \"modelo da reavaliação\").",
+        "resumo": "NBC TSP 08: fase de pesquisa = VPD/despesa (não ativo); marcas/listas geradas internamente não são reconhecidas; intangível de vida útil indefinida não amortiza."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q29",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "MCASP e PCASP – Contabilização da Receita Orçamentária",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "De acordo com o Manual de Contabilidade Aplicada ao Setor Público,",
+      "alternativas": [
+        "a previsão da receita no momento da aprovação da Lei Orçamentária Anual deve ser registrada por meio de um crédito em conta contábil pertencente à classe 5 do Plano de Contas Aplicado ao Setor Público.",
+        "os recursos financeiros oriundos de superávit financeiro devem ser reconhecidos como receita orçamentária por meio do registro em contas contábeis pertencentes à classe 6 do Plano de Contas Aplicado ao Setor Público.",
+        "o cancelamento de despesas inscritas em restos a pagar deve ser reconhecido como receita orçamentária por meio do registro em contas contábeis pertencentes às classes 5 e 6 do Plano de Contas Aplicado ao Setor Público.",
+        "a arrecadação da receita durante a execução da Lei Orçamentária Anual deve ser reconhecida como receita orçamentária por meio do registro em contas contábeis pertencentes às classes 5 e 6 do Plano de Contas Aplicado ao Setor Público.",
+        "o lançamento da receita tributária dá origem a um ativo permanente registrado por meio do registro em contas contábeis pertencentes à natureza da informação patrimonial do Plano de Contas Aplicado ao Setor Público."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "No lançamento da receita tributária, debita-se Créditos Tributários a Receber (conta da classe 1 – natureza patrimonial – com atributo P de Ativo Permanente para fins de apuração do superávit financeiro da Lei 4.320/64) e credita-se VPA (classe 4 – natureza patrimonial). Erros: A — previsão da receita é DÉBITO em classe 5 (5.2.1.1) e crédito em classe 6 (6.2.1.1); B e C — superávit financeiro e cancelamento de RP NÃO constituem receita orçamentária; D — a arrecadação da receita movimenta apenas contas da CLASSE 6 (D: 6.2.1.1 Receita a Realizar / C: 6.2.1.2 Receita Realizada).",
+        "pegadinha": "Na alternativa D, achar que a arrecadação envolve classes 5 e 6 (só envolve classe 6!); na E, estranhar \"ativo permanente\" — trata-se do atributo P (não financeiro) da Lei 4.320/64.",
+        "resumo": "Lançamento tributário gera Ativo com atributo P (Permanente) na natureza patrimonial; arrecadação movimenta só a classe 6."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q30",
+      "disciplina": "Orçamento Público (AFO)",
+      "topico": "Despesa Orçamentária – Efetiva vs. Não Efetiva",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "As despesas para a aquisição de materiais de limpeza registrados no estoque de uma entidade pública quando recebidos, para a concessão do adiantamento de valores a um servidor para futura prestação de contas e para a aquisição de um veículo novo que será utilizado por 7 anos por uma entidade pública dão origem, respectivamente, a despesas orçamentárias classificadas quanto ao impacto na situação patrimonial líquida em",
+      "alternativas": [
+        "efetiva, efetiva e não efetiva.",
+        "efetiva, não efetiva e não efetiva.",
+        "não efetiva, efetiva e não efetiva.",
+        "não efetiva, não efetiva e não efetiva.",
+        "não efetiva, efetiva e efetiva."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Despesa orçamentária NÃO EFETIVA é aquela que, no momento de sua realização, não reduz a situação patrimonial líquida (gera fato permutativo). Nos três casos há entrada de um Ativo em contrapartida à saída de Caixa ou criação de Passivo:\n1) Aquisição de material de consumo para estoque: D Estoques (Ativo) / C Caixa ou Fornecedores → NÃO EFETIVA (a VPD só ocorre no consumo);\n2) Concessão de adiantamento (suprimento de fundos): D Adiantamentos Concedidos (Ativo) / C Caixa → NÃO EFETIVA;\n3) Aquisição de veículo (imobilizado): D Veículos (Ativo) / C Caixa ou Fornecedores → NÃO EFETIVA.",
+        "pegadinha": "Achar que toda despesa corrente (como aquisição de material de limpeza ou suprimento de fundos) é automaticamente despesa efetiva — o MCASP destaca expressamente que compra para estoque e concessão de adiantamento são despesas correntes NÃO efetivas!",
+        "resumo": "Compra para estoque, adiantamento (suprimento de fundos) e aquisição de veículo = todas despesas NÃO EFETIVAS (fatos permutativos)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q31",
+      "disciplina": "Orçamento Público (AFO)",
+      "topico": "Classificação por Natureza da Receita – Origens (Ementário)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "De acordo com o Ementário da Classificação por Natureza de Receita, a receita com",
+      "alternativas": [
+        "“Delegação para a Prestação dos Serviços de Transporte” é classificada na origem Receita Patrimonial.",
+        "“Indenizações por Danos Causados ao Patrimônio Público” é classificada na origem Receita Patrimonial.",
+        "“Inscrição em Concursos e Processos Seletivos” é classificada na origem Impostos, Taxas e Contribuições de Melhoria.",
+        "“Restituição de Parcelas do Seguro Desemprego Recebidas Indevidamente” é classificada na origem Receita de Serviços.",
+        "“Taxas pelo Exercício do Poder de Polícia” é classificada na origem Receita de Serviços."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "No Ementário da Receita (MCASP), receitas oriundas de outorga/delegação/concessão/permissão de serviços públicos (como Delegação para Prestação de Serviços de Transporte) classificam-se na origem 3 – RECEITA PATRIMONIAL (1.3.3.x – Delegação de Serviços Públicos Mediante Concessão, Permissão, Autorização ou Licença). Erros: B e D pertencem à origem Outras Receitas Correntes (1.9 – Indenizações, Restituições e Ressarcimentos); C pertence à origem Receita de Serviços (1.6); E pertence à origem Impostos, Taxas e Contribuições de Melhoria (1.1).",
+        "pegadinha": "Na alternativa A, associar \"Serviços de Transporte\" a Receita de Serviços (mas delegação/outorga é Receita Patrimonial!); na C, confundir taxa de inscrição em concurso com tributo (é Receita de Serviços).",
+        "resumo": "Delegação/concessão de serviços = Receita Patrimonial (1.3); inscrição em concurso = Receita de Serviços (1.6); indenizações/restituições = Outras Receitas Correntes (1.9)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q32",
+      "disciplina": "AFO / LRF",
+      "topico": "Manual de Demonstrativos Fiscais (MDF) – AMF, RREO e RGF",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "De acordo com o Manual de Demonstrativos Fiscais, o Demonstrativo",
+      "alternativas": [
+        "da Receita Corrente Líquida integra o Relatório de Gestão Fiscal e apresenta a apuração da receita orçamentária realizada durante um exercício financeiro.",
+        "da Evolução do Patrimônio Líquido integra o Relatório Resumido da Execução Orçamentária e deve ser publicado até trinta dias após o encerramento de cada bimestre.",
+        "da Receita de Alienação de Ativos e Aplicação dos Recursos apresenta as receitas arrecadadas com Exploração de Patrimônio Imobiliário do Estado, Valores Mobiliários e Alienação de Bens.",
+        "dos Resultados Primário e Nominal possui o objetivo de verificar o cumprimento das metas fiscais estabelecidas na Lei Orçamentária Anual.",
+        "da Avaliação do Cumprimento das Metas Fiscais do Exercício Anterior, que integra o Projeto de Lei de Diretrizes Orçamentárias referente ao exercício de 2023, avalia as metas relativas ao exercício de 2021."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O Projeto de LDO para o exercício t (2023) é encaminhado no 1º semestre de t−1 (abril de 2022). Como o exercício de 2022 ainda está em curso, o último exercício encerrado para fins do Demonstrativo II do Anexo de Metas Fiscais (Avaliação do Cumprimento das Metas Fiscais do Exercício Anterior) é t−2, ou seja, 2021! Erros: A — Demonstrativo da RCL integra o RREO (não o RGF) e apura os últimos 12 meses; B — Evolução do PL integra o AMF da LDO (não o RREO); C — inclui apenas receitas de capital de alienação de bens (não receitas patrimoniais correntes); D — metas fiscais são estabelecidas na LDO, não na LOA.",
+        "pegadinha": "Ler \"Exercício Anterior\" no PLDO de 2023 e pensar em 2022 — mas em abril de 2022 o exercício anterior já encerrado é 2021 (t−2)!",
+        "resumo": "MDF: No PLDO do ano t, a Avaliação do Cumprimento das Metas Fiscais do Exercício Anterior avalia o ano t−2 (em 2023 → avalia 2021)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q33",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "Suprimento de Fundos / Devolução em Exercício Seguinte (MCASP)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "As informações a seguir se referem ao adiantamento de valor concedido a um servidor de um ente público:\n- 20/12/2021: empenho da despesa pelo valor de R$ 185,00.\n- 21/12/2021: liquidação da despesa pelo valor total empenhado.\n- 23/12/2021: pagamento da despesa ao servidor pelo valor total empenhado.\n- 10/01/2022: devolução de R$ 185,00 pelo servidor em decorrência da não utilização do adiantamento recebido em 23/12/2021.\n\nSegundo o Manual de Contabilidade Aplicada ao Setor Público, o referido ente público reconheceu",
+      "alternativas": [
+        "um Ingresso Extraorçamentário em 10/01/2022.",
+        "uma receita orçamentária em 10/01/2022.",
+        "uma Variação Patrimonial Aumentativa em 10/01/2022.",
+        "uma Variação Patrimonial Diminutiva em 20/12/2021.",
+        "uma Variação Patrimonial Diminutiva em 23/12/2021."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Conforme o MCASP e o art. 38 da Lei nº 4.320/1964: se a devolução de adiantamento (suprimento de fundos) ocorrer dentro do MESMO exercício financeiro, estorna-se a despesa orçamentária (recomposicão de dotação). Porém, se a devolução ocorrer no exercício SEGUINTE (como em 10/01/2022 para adiantamento pago em 23/12/2021), deve ser reconhecida como RECEITA ORÇAMENTÁRIA (Outras Receitas Correntes – Restituições). No enfoque patrimonial, a devolução apenas permuta Caixa por baixa do Ativo Adiantamentos Concedidos (sem VPA nem VPD).",
+        "pegadinha": "Tratar a devolução no exercício seguinte como ingresso extraorçamentário (A) ou como VPA (C) — orçamentariamente é Receita Orçamentária (Restituições), mas patrimonialmente é fato permutativo!",
+        "resumo": "Devolução de despesa/suprimento no mesmo exercício = estorno da despesa; no exercício seguinte = Receita Orçamentária (sem VPA)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q34",
+      "disciplina": "Orçamento Público (AFO)",
+      "topico": "Descentralização de Créditos Orçamentários e Recursos Financeiros",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "As informações apresentadas no quadro a seguir correspondem a parte da classificação institucional de um ente público:\n• Órgão Orçamentário 18.000 – Secretaria de Segurança:\n  – Unidade Orçamentária 18.121 – Departamento de Segurança Urbana\n  – Unidade Orçamentária 18.159 – Departamento de Segurança Rural\n• Órgão Orçamentário 21.000 – Secretaria de Transporte:\n  – Unidade Orçamentária 21.254 – Departamento de Transporte Escolar\n  – Unidade Orçamentária 21.267 – Departamento de Transporte Rural\n\nConsidere ainda que as unidades orçamentárias discriminadas no quadro são também unidades gestoras.\n\nDe acordo com o Manual de Contabilidade Aplicada ao Setor Público, a",
+      "alternativas": [
+        "descentralização de créditos orçamentários da unidade gestora 18.121 para a 18.159 corresponde a um repasse.",
+        "descentralização de créditos orçamentários da unidade gestora 18.121 para a 21.254 corresponde a um sub-repasse.",
+        "descentralização de créditos orçamentários da unidade gestora 18.121 para a 21.254 corresponde a um destaque.",
+        "liberação de recursos financeiros da unidade gestora 21.254 para a 21.267 corresponde a um destaque.",
+        "liberação de recursos financeiros da unidade gestora 21.254 para a 18.159 corresponde a uma provisão."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "No MCASP, distinguem-se movimentação de CRÉDITOS ORÇAMENTÁRIOS (provisão = interna/mesmo órgão; destaque = externa/órgãos distintos) e movimentação de RECURSOS FINANCEIROS (cota = Tesouro → órgão setorial; repasse = entre órgãos distintos ou setorial → entidades indireta; sub-repasse = interna/mesmo órgão). Como 18.121 (Secretaria de Segurança) e 21.254 (Secretaria de Transporte) pertencem a ÓRGÃOS DISTINTOS, a descentralização de créditos orçamentários entre elas chama-se DESTAQUE.",
+        "pegadinha": "Misturar termos orçamentários (provisão/destaque) com termos financeiros (cota/repasse/sub-repasse).",
+        "resumo": "Crédito orçamentário: mesmo órgão = Provisão; órgãos distintos = Destaque. Recurso financeiro: Cota, Repasse (externo), Sub-repasse (interno)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q35",
+      "disciplina": "Orçamento Público (AFO)",
+      "topico": "LOA – Autorizações na Lei 4.320/1964 (ARO)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "A Lei Orçamentária Anual de um ente público municipal referente ao exercício financeiro de 2022, de acordo com a Lei nº 4.320/1964,",
+      "alternativas": [
+        "pode conter autorização ao Poder Executivo do referido ente para realizar operações de crédito por antecipação da receita em qualquer mês do exercício financeiro de 2022 para atender a insuficiências de caixa.",
+        "pode indicar a receita prevista com operações de crédito por antecipação da receita como Receita de Capital e a despesa fixada para o pagamento de juros e encargos da dívida como Despesa Corrente.",
+        "deve incluir demonstrativo em que são estabelecidas metas fiscais e o montante da dívida pública para os exercícios financeiros de 2022, 2023 e 2024.",
+        "deve incluir emendas parlamentares aprovadas no limite de 1,2% da receita orçamentária realizada pelo referido ente no exercício financeiro de 2021.",
+        "deve estabelecer a forma de utilização da reserva de contingência, cujo montante é definido com base na receita orçamentária realizada pelo referido ente no exercício financeiro de 2021."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Literalidade do art. 7º, inciso II, da Lei nº 4.320/1964 (em harmonia com o art. 165, §8º, da CF/88): a Lei de Orçamento poderá conter autorização ao Executivo para realizar em qualquer mês do exercício financeiro operações de crédito por antecipação da receita (ARO), para atender a insuficiências de caixa. Erros: B — ARO é receita EXTRAORÇAMENTÁRIA (art. 3º, parágrafo único, Lei 4.320/64), não Receita de Capital; C — AMF é anexo da LDO; D — emendas individuais (CF) têm por base a Receita Corrente Líquida (não receita orçamentária total); E — forma de utilização e montante da reserva de contingência são definidos na LDO com base na RCL.",
+        "pegadinha": "Na alternativa A, confundir a regra geral da Lei 4.320/64 (art. 7º, II) com a restrição específica da LRF para ARO no último ano de mandato (que a questão não cita, pois pergunta expressamente segundo a Lei 4.320/64 para 2022, que não era último ano de mandato municipal).",
+        "resumo": "Lei 4.320/64, art. 7º, II: LOA pode autorizar ARO em qualquer mês para insuficiências de caixa (e ARO é ingresso extraorçamentário)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q36",
+      "disciplina": "Contabilidade Aplicada ao Setor Público (CASP)",
+      "topico": "Passivo Financeiro vs. Passivo Permanente (Atributos F/P)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "De acordo com o Manual de Contabilidade Aplicada ao Setor Público, o empenho de despesa para a amortização do principal da dívida pública e o recebimento de depósito caução dão origem, respectivamente, a",
+      "alternativas": [
+        "uma despesa de capital e a uma receita corrente.",
+        "uma despesa de capital e a um ativo permanente.",
+        "um passivo financeiro e a uma receita corrente.",
+        "um passivo financeiro e a um passivo financeiro.",
+        "um passivo permanente e a um ativo financeiro."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Segundo o art. 105, §3º, da Lei nº 4.320/1964 e o MCASP, Passivo Financeiro (atributo F) compreende as dívidas fundadas e outros pagamentos que INDEPENDAM de autorização orçamentária. 1) Quando a dívida fundada (inicialmente Passivo Permanente – atributo P) tem sua amortização EMPENHADA, a parcela correspondente já passou pela autorização orçamentária e passa a integrar o PASSIVO FINANCEIRO (atributo F, transferindo-se de Passivo P para Passivo F). 2) O recebimento de depósito caução gera obrigação de restituição que independe de autorização orçamentária → PASSIVO FINANCEIRO (atributo F).",
+        "pegadinha": "Lembrar que amortização da dívida é despesa de capital, mas não notar que depósito caução NÃO é receita corrente nem ativo permanente — a alternativa correta foca no atributo F (Passivo Financeiro) gerado em ambos os fatos!",
+        "resumo": "Empenho da amortização da dívida (baixa P → nasce F) e recebimento de caução (obrigação extraorçamentária = F) originam PASSIVO FINANCEIRO."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q37",
+      "disciplina": "Administração Financeira e Orçamentária (AFO)",
+      "topico": "Princípios Orçamentários – Orçamento Bruto",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "O princípio do orçamento bruto determina a inclusão de receitas e despesas",
+      "alternativas": [
+        "sem deduções ou compensações.",
+        "a cada exercício fiscal novamente na Lei Orçamentária.",
+        "todos em uma única Lei Orçamentária Anual.",
+        "por seus valores líquidos.",
+        "conforme originalmente rascunhadas por cada unidade orçamentária."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Conforme o art. 6º da Lei nº 4.320/1964, todas as receitas e despesas constarão da Lei de Orçamento pelos seus totais, vedadas quaisquer deduções (princípio do orçamento bruto). Já B refere-se à anualidade e C refere-se à unidade.",
+        "pegadinha": "Confundir com valores líquidos (D, o exato oposto) ou com outros princípios (anualidade em B, unidade em C).",
+        "resumo": "Orçamento Bruto (art. 6º, Lei 4.320/64): receitas e despesas pelos seus totais, sem deduções ou compensações."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q38",
+      "disciplina": "Administração Financeira e Orçamentária (AFO)",
+      "topico": "Orçamento Público e Direitos Fundamentais – Reserva do Possível",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "\"Cumpre advertir, desse modo, que a cláusula da 'reserva do possível' – ressalvada a ocorrência de justo motivo objetivamente aferível – não pode ser invocada, pelo Estado, com a finalidade de exonerar-se do cumprimento de suas obrigações constitucionais, notadamente quando, dessa conduta governamental negativa, puder resultar nulificação ou, até mesmo, aniquilação de direitos constitucionais impregnados de um sentido de essencial fundamentalidade.\" (STF ADPF nº 45/DF Min. Rel. Celso de Mello)\n\nAcerca da expressão ‘reserva do possível’, é correto afirmar que é uma tese que encontra origem na doutrina alemã e preconiza que o Estado-Administração",
+      "alternativas": [
+        "apenas pode realizar os direitos fundamentais na medida em que dispuser de meios, o que limita o controle judicial do Orçamento Público.",
+        "deve realizar os direitos fundamentais como atribuídos na Constituição, o que fundamenta o controle judicial do Orçamento Público.",
+        "deve dispor de crédito orçamentário com reserva de recursos em favor do Poder Judiciário, o que fundamenta o controle judicial do Orçamento Público.",
+        "deve realizar apenas os direitos fundamentais que lhe sejam possíveis, o que fundamenta o controle judicial do Orçamento Público.",
+        "não deve realizar os direitos fundamentais como atribuídos na Constituição, legando-os ao arbítrio do Poder Judiciário."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A tese da reserva do possível (Vorbehalt des Möglichen), oriunda da jurisprudência do Tribunal Constitucional Federal Alemão (caso Numerus Clausus), sustenta que a efetivação de direitos fundamentais prestacionais depende da disponibilidade fática/financeira de recursos públicos e da razoabilidade da pretensão, funcionando como um LIMITE ao controle judicial sobre políticas públicas e sobre o orçamento (contraposta, no Brasil, ao núcleo do mínimo existencial, como pontuado na ADPF 45).",
+        "pegadinha": "Na alternativa D, trocar \"limita o controle judicial\" por \"fundamenta o controle judicial\".",
+        "resumo": "Reserva do possível (origem alemã): direitos prestacionais dependem da disponibilidade de meios/recursos, limitando o controle judicial do orçamento (salvo mínimo existencial)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q39",
+      "disciplina": "Administração Financeira e Orçamentária (AFO)",
+      "topico": "Ciclo Orçamentário – Prazos e Vigência do PPA (ADCT)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "\"O caput deste artigo estabelece que o projeto de lei do plano plurianual deverá ser devolvido para sanção até o encerramento do primeiro período da sessão legislativa, enquanto o § 2º obriga o seu envio, ao Poder Legislativo, até o dia 30 de abril do primeiro ano do mandato do Chefe do Poder Executivo. Isso representará não só um reduzido período para a elaboração dessa peça, por parte do Poder Executivo, como também para a sua apreciação pelo Poder Legislativo, inviabilizando o aperfeiçoamento metodológico e a seleção criteriosa de programas e ações prioritárias de governo.\" (Razões de Veto ao art. 3º da LRF. Mensagem 627/2000)\n\nÉ certo que o art. 3º da Lei de Responsabilidade Fiscal como originalmente decretado pelo Congresso Nacional era o principal da Lei a cuidar diretamente do Plano Plurianual, mas foi vetado nos termos da mensagem acima. À míngua de tal regulamento,",
+      "alternativas": [
+        "nem o Plano Plurianual nem seu Projeto são regulados, em prazos ou vigências por qualquer outra norma, mas pelos costumes da prática orçamentária que vieram sendo adotados reiteradamente desde 1988.",
+        "o Projeto do Plano Plurianual, para vigência até o final do primeiro exercício financeiro do mandato presidencial subsequente, será encaminhado até quatro meses antes do encerramento do primeiro exercício financeiro e devolvido para sanção até o encerramento da sessão legislativa, nos termos do Ato das Disposições Constitucionais Transitórias.",
+        "o Projeto do Plano Plurianual, para vigência até o final do primeiro exercício financeiro do mandato presidencial subsequente, será encaminhado até quatro meses antes do encerramento do primeiro exercício financeiro e devolvido para sanção até o encerramento da sessão legislativa, nos termos da Lei nº 4.320/1964.",
+        "o Projeto do Plano Plurianual, com vigência fixa de quatro exercícios financeiros consecutivos, será encaminhado até o encerramento do primeiro exercício financeiro do mandato a que se referir e devolvido para sanção até o encerramento do primeiro período da sessão legislativa subsequente, nos termos do Ato das Disposições Constitucionais Transitórias.",
+        "o Projeto do Plano Plurianual, com vigência fixa de quatro exercícios financeiros consecutivos, será encaminhado até o encerramento do primeiro exercício financeiro do mandato a que se referir e devolvido para sanção até o encerramento do primeiro período da sessão legislativa subsequente, nos termos da Lei nº 4.320/1964."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Como ainda não foi editada a lei complementar de que trata o art. 165, §9º, I, da CF/88 (e o art. 3º da LRF foi vetado), continuam vigentes os prazos previstos no art. 35, §2º, inciso I, do ADCT: o projeto do PPA, para vigência até o final do primeiro exercício financeiro do mandato presidencial subsequente, será encaminhado até 4 meses antes do encerramento do primeiro exercício financeiro (31 de agosto) e devolvido para sanção até o encerramento da sessão legislativa (22 de dezembro).",
+        "pegadinha": "Atribuir os prazos do PPA à Lei 4.320/1964 (alternativa C) — a Lei 4.320/64 é anterior à CF/88 e não prevê PPA nem LDO!",
+        "resumo": "Prazos do PPA (art. 35, §2º, I, ADCT): envio até 31/08 (4 meses antes do fim do 1º ano) e devolução até o fim da sessão legislativa (22/12)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q40",
+      "disciplina": "Administração Financeira e Orçamentária (AFO)",
+      "topico": "Lei de Diretrizes Orçamentárias (LDO) – Conteúdo Constitucional",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "É conteúdo obrigatório da Lei de Diretrizes Orçamentárias, nos termos da legislação em vigor,",
+      "alternativas": [
+        "o demonstrativo regionalizado de efeitos das renúncias de receitas.",
+        "o anexo com previsão de agregados fiscais.",
+        "a estimativa de impacto da criação ou aperfeiçoamento das ações governamentais nos dois exercícios subsequentes.",
+        "o demonstrativo regionalizado de diretrizes, objetivos e metas.",
+        "o anexo de projetos prioritários."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Nos termos do art. 165, §2º, da CF/88 (com redação da EC 102/2019 e EC 109/2021), a LDO estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com trajetória sustentável da dívida pública, e compreenderá o ANEXO COM PREVISÃO DE AGREGADOS FISCAIS e a proporção dos recursos para investimentos que serão alocados na LOA para a continuidade daqueles em andamento (art. 4º, §1º/art. 165, §12/EC 102/19). Erros: A — demonstrativo regionalizado de renúncias acompanha o projeto de LOA (art. 165, §6º); C — estimativa trienal de impacto acompanha a criação/expansão de ação governamental (art. 16, LRF); D — diretrizes, objetivos e metas regionalizados são do PPA (art. 165, §1º).",
+        "pegadinha": "Confundir os anexos e demonstrativos de PPA (DOM regionalizado), LDO (AMF, ARF, agregados fiscais) e LOA (demonstrativo regionalizado de renúncias).",
+        "resumo": "LDO: metas/prioridades, alterações tributárias, AMF, ARF e anexo de previsão de agregados fiscais (EC 102/2019)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q41",
+      "disciplina": "Administração Financeira e Orçamentária (AFO)",
+      "topico": "Classificação Funcional vs. Programática e Institucional da Despesa",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Considere o seguinte trecho extraído do volume I da Lei nº 14.303/2022 (LOA 2022), no qual a Justiça do Trabalho tem código de órgão “15” e os gastos analisados encontram-se no âmbito do orçamento fiscal (código “10”):\n\nLinha 5: 106 | Tribunal Regional do Trabalho da 5ª Região – Bahia | 6.454.492\nLinha 6: 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 6.454.492\nLinha 7: 0033 219I | Publicidade Institucional e de Utilidade Pública | 129.312\nLinha 8: 0033 219I 0029 | Publicidade Institucional e de Utilidade Pública – No Estado da Bahia | 129.312\n\nAcerca da correta classificação funcional da despesa, que consta da linha 8, é correto afirmar ser",
+      "alternativas": [
+        "15.106.0033.003.219I.10.",
+        "0033.219I.0029.15.",
+        "impossível concluir apenas dos dados fornecidos.",
+        "0033.219I.0029.",
+        "15.106."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A classificação FUNCIONAL da despesa é composta por FUNÇÃO (2 dígitos) e SUBFUNÇÃO (3 dígitos) — por exemplo, 02.122 (Judiciária / Administração Geral). Os códigos apresentados no enunciado e na tabela correspondem apenas às classificações institucional (15.106 = Órgão + UO), por esfera (10 = Orçamento Fiscal) e programática (0033.219I.0029 = Programa + Ação + Subtítulo/Localizador). Como não foram informados Função nem Subfunção, é impossível concluir a classificação funcional apenas com os dados fornecidos.",
+        "pegadinha": "Confundir classificação programática (0033.219I.0029, alternativa D) ou institucional (15.106, alternativa E) com classificação funcional (Função + Subfunção).",
+        "resumo": "Classificação funcional = Função (2 dígitos) + Subfunção (3 dígitos); não confundir com institucional (órgão/UO) nem programática (programa/ação/subtítulo)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q42",
+      "disciplina": "Administração Financeira e Orçamentária (AFO)",
+      "topico": "Créditos Adicionais – Fontes de Recursos (Lei 4.320/64, CF/88 e LRF)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Lei nº 4.320/1964, Art. 43: \"A abertura dos créditos suplementares e especiais depende da existência de recursos disponíveis para ocorrer a despesa e será precedida de exposição justificativa. § 1º Consideram-se recursos para o fim deste artigo, desde que não comprometidos: I. o superávit financeiro apurado em balanço patrimonial do exercício anterior; II. os provenientes de excesso de arrecadação; III. os resultantes de anulação parcial ou total de dotações orçamentárias ou de créditos adicionais, autorizados em Lei; IV. o produto de operações de crédito autorizadas, em forma que juridicamente possibilite ao poder executivo realizá-las.\"\n\nCF/88, Art. 167: \"São vedados: [...] V. a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes;\"\n\nConsiderando os excertos normativos acima, bem como a disciplina dos créditos adicionais, é correto afirmar:",
+      "alternativas": [
+        "A relação de fontes de que trata o §1º do art. 43 da Lei nº 4.320/1964 é exaustiva, não havendo que se falar em outras.",
+        "Embora a relação de fontes de que trata o §1º do art. 43 da Lei nº 4.320/1964 pretenda ser exaustiva, e a despeito de não estar regulada em lei, tornou-se praxe o uso da chamada “reserva de contingência” apta a figurar como fonte para créditos adicionais.",
+        "Embora a relação de fontes de que trata o §1º do art. 43 da Lei nº 4.320/1964 pretenda ser exaustiva, e a despeito de não estar regulada em lei, tornou-se praxe a utilização de “vetos ou rejeições” apta a figurar enquanto fonte para créditos adicionais.",
+        "A relação de fontes de que trata o §1º do art. 43 da Lei nº 4.320/1964 é exaustiva, mas atualmente somente é empregada na abertura de créditos adicionais extraordinários.",
+        "À relação de fontes de que trata o §1º do art. 43 da Lei nº 4.320/1964 se somam os “vetos e rejeições”, regulada pela Constituição Federal, e a “reserva de contingência”, regulada pela Lei de Responsabilidade Fiscal."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Além das 4 fontes clássicas do art. 43, §1º, da Lei nº 4.320/1964 (superávit financeiro, excesso de arrecadação, anulação de dotações e operações de crédito), o ordenamento brasileiro prevê mais duas fontes normatizadas para créditos suplementares e especiais:\n5) Recursos sem despesas correspondentes decorrentes de veto, emenda ou rejeição do PLOA (art. 166, §8º, CF/88);\n6) Reserva de Contingência (Decreto-Lei nº 200/1967, art. 91, e LRF, art. 5º, III, \"b\").",
+        "pegadinha": "Considerar taxativo o rol da Lei 4.320/64 (A) ou dizer que reserva de contingência e vetos/rejeições são mera praxe sem previsão legal/constitucional (B e C).",
+        "resumo": "6 fontes de créditos suplementares/especiais: 4 da Lei 4.320/64 + vetos/emendas/rejeições (CF art. 166, §8º) + reserva de contingência (LRF/DL 200)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q43",
+      "disciplina": "Administração Financeira e Orçamentária (AFO)",
+      "topico": "Economia Orçamentária, Restos a Pagar e Resultado Orçamentário",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Embora a definição de “economia orçamentária” seja doutrinária, variando entre as fontes, é mais comum que seja definida como a diferença entre a despesa fixada em lei e a despesa empenhada até o fim do exercício. Considere um cenário em que a contabilidade do exercício indique economia orçamentária positiva, segundo a definição apresentada, bem como montante de despesas pagas inferior ao de despesas liquidadas, e este, por sua vez, inferior ao de despesas empenhadas. Nesse caso",
+      "alternativas": [
+        "há erro, pois a economia orçamentária do cenário deveria apresentar número negativo.",
+        "há erro, pois as despesas empenhadas não podem exceder as despesas liquidadas.",
+        "não há erro, devendo haver inscrição em restos a pagar que corresponderão ao superávit da execução orçamentária.",
+        "não há erro, devendo haver regular inscrição em restos a pagar, mas nada se pode afirmar a respeito do resultado da execução orçamentária.",
+        "embora não exista erro contábil, a diferença entre despesas pagas e empenhadas deve ser lançada em restos a pagar processados, gerando o correspondente superávit na execução orçamentária, que será fictício."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A desigualdade Fixada > Empenhada > Liquidada > Paga é perfeitamente regular! A diferença (Empenhada − Liquidada) gera inscrição em Restos a Pagar Não Processados, e (Liquidada − Paga) gera Restos a Pagar Processados. Contudo, como o resultado da execução orçamentária é (Receita Arrecadada − Despesa Empenhada) e o enunciado NÃO informou a receita arrecadada, nada se pode afirmar sobre haver superávit ou déficit na execução orçamentária.",
+        "pegadinha": "Confundir economia orçamentária (Fixada − Empenhada) com superávit da execução orçamentária (Receita Realizada − Despesa Empenhada), ou achar que toda diferença Empenhada − Paga vai para RP processados (E).",
+        "resumo": "Fixada > Empenhada > Liquidada > Paga é normal (gera RP processados e não processados); sem a receita arrecadada, não se determina o resultado orçamentário."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q44",
+      "disciplina": "AFO / LRF",
+      "topico": "LRF – Limitação de Empenho e Movimentação Financeira",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "De acordo com a Lei de Responsabilidade Fiscal, se o relatório resumido de execução orçamentária indicar que a execução da receita poderá não propiciar o cumprimento da meta fiscal, torna-se possível nos termos",
+      "alternativas": [
+        "do Plano Plurianual, a limitação de movimentação financeira.",
+        "da Lei Orçamentária Anual, a limitação da liquidação de contratos executados.",
+        "da Lei de Diretrizes Orçamentárias, a limitação do pagamento de despesas liquidadas.",
+        "da Lei de Diretrizes Orçamentárias, a limitação do empenho.",
+        "da Lei Orçamentária Anual, a limitação do empenho."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Nos termos do art. 9º da LRF (LC 101/2000), se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, os Poderes e o Ministério Público promoverão, por ato próprio e nos montantes necessários, nos 30 dias subsequentes, LIMITAÇÃO DE EMPENHO e movimentação financeira, segundo os critérios fixados pela LEI DE DIRETRIZES ORÇAMENTÁRIAS (LDO).",
+        "pegadinha": "Atribuir os critérios da limitação de empenho à LOA (E) ou falar em limitar liquidação/pagamento de contratos já executados (B e C).",
+        "resumo": "LRF art. 9º: frustração bimestral de receita → limitação de empenho e movimentação financeira nos critérios da LDO."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q49",
+      "disciplina": "Orçamento Público (AFO / CASP)",
+      "topico": "Balanço Orçamentário e Classificação da Receita (MCASP)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "O Quadro Principal do Balanço Orçamentário referente ao exercício financeiro de 2023 de uma entidade pública, de acordo com o Manual de Contabilidade Aplicada ao Setor Público, apresenta",
+      "alternativas": [
+        "o pagamento de restos a pagar inscritos em 31/12/2022, decorrentes da aquisição de materiais de escritório, classificado como Despesas Correntes Pagas.",
+        "o recebimento, em novembro de 2023, de livros técnicos doados para uso interno dos servidores da referida entidade classificado como Receita de Capital Realizada.",
+        "a diferença positiva entre os totais das Despesas Empenhadas e das Despesas Pagas no exercício financeiro de 2023 indicada como Saldo da Dotação.",
+        "as arrecadações, em outubro de 2023, de receitas provenientes de aluguéis e de juros incidentes sobre depósitos bancários classificadas como Receita Patrimonial.",
+        "os recursos financeiros provenientes do cancelamento, em janeiro de 2023, de despesas inscritas em 31/12/2022 em restos a pagar classificados como Receitas Correntes."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Segundo o MCASP, a Receita Patrimonial (origem das Receitas Correntes) compreende o ingresso proveniente de fruição de patrimônio pertencente ao ente público, tais como exploração imobiliária (aluguéis, arrendamentos) e valores mobiliários (juros sobre depósitos bancários, dividendos).",
+        "pegadinha": "(A) pagamento de RP aparece nos quadros anexos de execução de RP, não como despesa corrente do exercício; (B) doação de bens in natura não é receita orçamentária (não há ingresso financeiro); (C) Saldo da Dotação = Dotação Atualizada − Despesas Empenhadas; (E) cancelamento de RP não gera receita orçamentária (apenas variação patrimonial aumentativa / restabelecimento financeiro).",
+        "resumo": "Aluguéis e juros de aplicações/depósitos bancários = Receita Corrente -> Origem Receita Patrimonial."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q50",
+      "disciplina": "Orçamento Público (AFO / CASP)",
+      "topico": "Regime Orçamentário e Resultado da Execução (Lei 4.320/1964)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "O resultado da execução orçamentária referente ao exercício financeiro de 2023 de uma entidade pública, de acordo com a Lei nº 4.320/1964, é impactado",
+      "alternativas": [
+        "pelo empenho de despesa, em novembro de 2023, para a amortização de operação de crédito contratada em outubro de 2021.",
+        "pelo pagamento de despesa, em janeiro de 2023, referente à aquisição de mercadorias adquiridas e recebidas em novembro de 2022.",
+        "pela distribuição gratuita, em fevereiro de 2023, de livros infantis registrados no estoque da referida entidade desde dezembro de 2022.",
+        "pela alienação a prazo, em dezembro de 2023, de um veículo cuja receita foi integralmente arrecadada em janeiro de 2024.",
+        "pela obtenção, em agosto de 2023, do valor principal de operação de crédito por antecipação de receitas orçamentárias."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Pelo art. 35 da Lei nº 4.320/1964 (regime misto), pertencem ao exercício financeiro as receitas nele arrecadadas (caixa) e as despesas nele legalmente empenhadas (competência). A amortização de operação de crédito empenhada em novembro de 2023 é despesa orçamentária de capital de 2023 e impacta o resultado orçamentário desse exercício.",
+        "pegadinha": "(B) pagamento de RP de 2022 é dispêndio extraorçamentário em 2023; (C) baixa de estoque é fato patrimonial (VPD), não orçamentário; (D) receita só impacta o exercício da arrecadação (2024); (E) ARO é ingresso extraorçamentário (art. 3º, parágrafo único, Lei 4.320/64).",
+        "resumo": "Art. 35 da Lei 4.320/64: Receita na arrecadação; Despesa no empenho. ARO e RP são extraorçamentários."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q51",
+      "disciplina": "Orçamento Público (AFO / CASP)",
+      "topico": "Créditos Adicionais e Superávit Financeiro (Lei 4.320/1964)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "A Lei Orçamentária Anual referente ao exercício financeiro de 2024 de um ente público fixa R$ 937.500,00 ao elemento de despesa 37 − Locação de Mão de Obra. Esse montante foi totalmente utilizado até julho de 2024. No entanto, em setembro do mesmo ano, surgiu a necessidade de realizar novas despesas que deveriam ser executadas por meio desse elemento de despesa, demandando a abertura de créditos adicionais. Para avaliar a viabilidade dessa abertura, foram levantadas as seguintes informações em setembro de 2024:\n\n• Ativo financeiro em 31/12/2023: R$ 3.512.000,00.\n• Ativo financeiro em 31/08/2024: R$ 1.293.000,00.\n• Passivo financeiro em 31/12/2023: R$ 2.984.000,00.\n• Passivo financeiro em 31/08/2024: R$ 964.000,00.\n• Até setembro de 2024, não houve abertura ou reabertura de créditos adicionais nem operações de crédito vinculadas ao superávit financeiro.\n\nCom base nessas informações e na Lei nº 4.320/1964, o crédito adicional poderá ser aberto até o limite de",
+      "alternativas": [
+        "R$ 528.000,00, com vigência adstrita até agosto de 2025.",
+        "R$ 528.000,00, com vigência adstrita ao exercício financeiro de 2024.",
+        "R$ 329.000,00, com vigência adstrita ao exercício financeiro de 2024.",
+        "R$ 329.000,00, com vigência adstrita até agosto de 2025.",
+        "R$ 329.000,00, com vigência adstrita até setembro de 2025."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Pelo art. 43, §2º, da Lei nº 4.320/1964, superávit financeiro é a diferença positiva entre o Ativo Financeiro e o Passivo Financeiro apurados no Balanço Patrimonial do EXERCÍCIO ANTERIOR (31/12/2023): R$ 3.512.000,00 − R$ 2.984.000,00 = R$ 528.000,00. Como já existia dotação orçamentária insuficiente, trata-se de crédito SUPLEMENTAR, cuja vigência é sempre adstrita ao exercício financeiro em que foi aberto (2024), não podendo ser reaberto no exercício seguinte (art. 45 da Lei 4.320/64 e art. 167, §2º, CF/88).",
+        "pegadinha": "Os saldos de 31/08/2024 (que dariam R$ 329.000,00) são distratores; e a abertura em setembro (últimos 4 meses do ano) tenta confundir crédito suplementar com especial/extraordinário (somente estes dois podem ser reabertos no exercício seguinte).",
+        "resumo": "Superávit financeiro usa o BP de 31/12 do exercício anterior; crédito suplementar nunca é reaberto no exercício seguinte."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q52",
+      "disciplina": "Orçamento Público (AFO / CASP)",
+      "topico": "Execução da Despesa e Regime de Adiantamento (Lei 4.320/1964)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "No que se refere à execução orçamentária de despesas, a Lei nº 4.320/1964 determina que",
+      "alternativas": [
+        "as despesas empenhadas, mas não liquidadas até 31 de dezembro de um exercício financeiro, devem ser inscritas em restos a pagar processados.",
+        "a despesa empenhada em março de 2024 e anulada em maio desse mesmo exercício financeiro deve ser classificada como Outras Receitas Correntes.",
+        "o empenho representa a verificação do direito adquirido pelo credor e gera a obrigação de pagamento para uma entidade pública.",
+        "as dotações orçamentárias destinadas a obras de conservação e adaptação de bens imóveis classificam-se na categoria econômica de Investimentos.",
+        "o empenho de despesa é obrigatório no regime de adiantamento, sendo vedada sua concessão a servidores que já estejam responsáveis por outro adiantamento."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Arts. 68 e 69 da Lei nº 4.320/1964: o regime de adiantamento (suprimento de fundos) consiste na entrega de numerário a servidor, SEMPRE precedida de empenho na dotação própria, sendo vedada sua concessão a servidor em alcance ou já responsável por dois adiantamentos (a FCC considerou correta a alternativa E por eliminar os erros flagrantes das demais).",
+        "pegadinha": "(A) não liquidadas são Restos a Pagar NÃO processados (art. 36); (B) anulação no mesmo exercício reverte à dotação (art. 38); (C) verificação do direito adquirido é a LIQUIDAÇÃO (art. 63); (D) obras de conservação e adaptação de bens imóveis classificam-se como Despesas de Custeio — Despesas Correntes (art. 12, §1º), não Investimentos.",
+        "resumo": "Lei 4.320/64: art. 36 (RP não processados = não liquidadas); art. 38 (anulação no exercício reverte à dotação); art. 63 (liquidação); art. 68 (empenho prévio obrigatório no adiantamento)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q53",
+      "disciplina": "Orçamento Público (AFO / CASP)",
+      "topico": "Lei de Responsabilidade Fiscal — Receita Corrente Líquida (LC 101/2000)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Para a apuração da receita corrente líquida, de acordo com a Lei Complementar nº 101/2000, deve-se considerar a soma das receitas de",
+      "alternativas": [
+        "Serviços e Atividades Financeiras; Contribuições Sociais; Alienação de Bens Móveis; e Contribuições de Melhoria.",
+        "Impostos; Taxas; Contribuições de Melhoria; Cauções; Multas Administrativas, Contratuais e Judiciais; e Cessão de Direitos.",
+        "Serviços; Contribuições Econômicas; Cessão de Direitos; e Indenizações por Danos Causados ao Patrimônio Público.",
+        "Serviços e Atividades Financeiras; Alienação de Estoques; Indenizações, Restituições e Ressarcimentos; e Contribuições Econômicas.",
+        "Impostos; Transferências Correntes; Transferências de Capital; Indenizações, Restituições e Ressarcimentos; e Contribuições Sociais."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Art. 2º, IV, da LRF (LC 101/2000): a Receita Corrente Líquida (RCL) parte do somatório exclusivamente das RECEITAS CORRENTES arrecadadas (tributárias, de contribuições, patrimoniais, industriais, agropecuárias, de serviços, transferências correntes e outras receitas correntes — como indenizações), deduzidas as parcelas legais. Todos os itens de (C) são Receitas Correntes (Cessão de Direitos = Patrimonial; Serviços; Contribuições Econômicas; Indenizações = Outras Receitas Correntes).",
+        "pegadinha": "Cada distrator mistura um item que NÃO é Receita Corrente: (A) Alienação de Bens Móveis (Receita de Capital); (B) Cauções (ingresso extraorçamentário); (D) Alienação de Estoques (Receita de Capital — Alienação de Bens); (E) Transferências de Capital (Receita de Capital).",
+        "resumo": "RCL só soma Receitas Correntes; exclua sempre Receitas de Capital (Alienação de Bens, Transferências de Capital) e ingressos extraorçamentários (Cauções)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q54",
+      "disciplina": "Orçamento Público (AFO / CASP)",
+      "topico": "Lei de Responsabilidade Fiscal — PLOA e LDO (Art. 5º, LC 101/2000)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "De acordo com a Lei Complementar nº 101/2000, o projeto de lei orçamentária anual referente ao exercício financeiro de 2024",
+      "alternativas": [
+        "estabelecerá o montante da reserva de contingência com base na receita corrente líquida referente ao exercício financeiro de 2023, definindo também sua forma de utilização.",
+        "conterá reserva de contingência determinada com base na receita corrente líquida referente ao exercício financeiro de 2022, definindo também sua forma de utilização.",
+        "disporá sobre o equilíbrio entre receitas e despesas e sobre a exclusão de despesas primárias da apuração do resultado primário dos orçamentos fiscal e da seguridade social.",
+        "conterá demonstrativo da compatibilidade da programação dos orçamentos com os objetivos e metas constantes no Anexo de Metas Fiscais referente ao exercício financeiro de 2024.",
+        "estabelecerá as metas fiscais para o exercício financeiro de 2024 e para os três seguintes, visando garantir a sustentabilidade da trajetória da dívida pública."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Art. 5º, I, da LRF (LC 101/2000): o projeto de lei orçamentária anual (PLOA) será elaborado de forma compatível com o PPA, com a LDO e com as normas da LRF, e conterá, em anexo, demonstrativo da compatibilidade da programação dos orçamentos com os objetivos e metas constantes do Anexo de Metas Fiscais da LDO.",
+        "pegadinha": "(A) e (B) misturam competências da LDO (forma de utilização e montante da reserva de contingência — art. 5º, III, da LRF diz que a forma de utilização e o montante definidos com base na RCL são estabelecidos na LDO, constando a reserva na LOA); (C) equilíbrio entre receitas e despesas é matéria da LDO (art. 4º, I, 'a'); (E) metas fiscais para o exercício e os DOIS seguintes constam no Anexo de Metas Fiscais da LDO (art. 4º, §1º).",
+        "resumo": "LRF art. 5º, I: o PLOA contém o demonstrativo de compatibilidade com os objetivos e metas do Anexo de Metas Fiscais da LDO."
+      }
+    }
+  ]
+}

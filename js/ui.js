@@ -1,6 +1,6 @@
 /**
- * ui.js — renderização das abas, telas de questão, simulado, flashcards e review IA.
- * A interação é tratada por delegação de eventos em app.js via data-action / data-change / data-input.
+ * ui.js — renderização das abas, questões (reais FCC + texto de apoio + lei seca),
+ * simulados longos (10–100q com retomada e regressivo), flashcards e discursiva FCC.
  */
 
 import {
@@ -14,6 +14,8 @@ import {
   getProgresso,
   getNota,
   getSimulados,
+  lerSimuladoAtivo,
+  getRascunhoDiscursiva,
 } from './storage.js';
 import {
   statsModulo,
@@ -22,6 +24,7 @@ import {
   previaExpressa,
   contarViagem,
   contarFlashcardsRevisao,
+  contarOrigens,
 } from './engine.js';
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
@@ -45,8 +48,10 @@ function dataBR(iso) {
 
 export function formatarTempo(ms) {
   const seg = Math.max(0, Math.floor((ms || 0) / 1000));
-  const m = Math.floor(seg / 60);
+  const h = Math.floor(seg / 3600);
+  const m = Math.floor((seg % 3600) / 60);
   const s = seg % 60;
+  if (h > 0) return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
   return `${m}:${String(s).padStart(2, '0')}`;
 }
 
@@ -57,12 +62,24 @@ function classeTaxa(taxa, meta) {
   return 'low';
 }
 
+function badgeOrigem(q) {
+  if (q.origem === 'real') {
+    const info = [q.orgao, q.ano].filter(Boolean).join(' ');
+    return `<span class="badge real">🏛️ Real${info ? ' · ' + esc(info) : ''}</span>`;
+  }
+  if (q.origem === 'lei-seca') {
+    return `<span class="badge leiseca">📜 Lei Seca</span>`;
+  }
+  return q.banca ? `<span class="badge">${esc(q.banca)} · Inédita</span>` : '';
+}
+
 const ICON = {
   bolt: '<svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>',
   redo: '<svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
   bus: '<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M8 21v-3M16 21v-3"/><circle cx="8" cy="14.5" r=".6"/><circle cx="16" cy="14.5" r=".6"/></svg>',
   cards: '<svg viewBox="0 0 24 24"><rect x="4" y="5" width="14" height="14" rx="2.5"/><path d="M8 3h10a2 2 0 0 1 2 2v10"/></svg>',
   timer: '<svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>',
+  pen: '<svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>',
   chevron: '<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>',
   close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3z"/></svg>',
@@ -97,19 +114,44 @@ function avisosCarga(edital) {
 
 /* ---------------- Aba Treinar ---------------- */
 
-export function renderTreinar({ edital, indice, quantidade }) {
+export function renderTreinar({ edital, indice, quantidade, simuladoQtd = 25, filtroOrigem = 'todas' }) {
   const st = statsEdital(edital);
-  const prev = previaExpressa(edital, quantidade);
+  const orig = contarOrigens(edital);
+  const filtroEfetivo = orig.reais > 0 ? filtroOrigem : 'todas';
+  const prev = previaExpressa(edital, quantidade, filtroEfetivo);
   const streak = calcularStreak();
   const hoje = getDia();
-  const viagem = contarViagem(edital);
+  const viagem = contarViagem(edital, filtroEfetivo);
   const cardsRev = contarFlashcardsRevisao(edital);
+  const simSalvo = lerSimuladoAtivo(edital.id);
+
   const editais = (indice && indice.editais) || [];
   const seletorEdital = editais.length > 1
     ? `<div class="edital-pills" role="group" aria-label="Alternar concurso">
         ${editais
           .map((e) => `<button class="edital-pill" data-action="trocar-edital" data-id="${esc(e.id)}" aria-pressed="${e.id === edital.id}">${esc(e.nomeCurto || e.nome)}</button>`)
           .join('')}
+      </div>`
+    : '';
+
+  const barraOrigem = orig.reais > 0
+    ? `<div class="origin-bar" role="group" aria-label="Filtrar origem das questões">
+        <button class="origin-pill" data-action="filtro-origem" data-v="todas" aria-pressed="${filtroEfetivo === 'todas'}">Todas (${orig.total})</button>
+        <button class="origin-pill" data-action="filtro-origem" data-v="real" aria-pressed="${filtroEfetivo === 'real'}">🏛️ Reais FCC (${orig.reais})</button>
+        <button class="origin-pill" data-action="filtro-origem" data-v="inedita" aria-pressed="${filtroEfetivo === 'inedita'}">📜 Lei Seca / Inéd. (${orig.ineditas})</button>
+      </div>`
+    : '';
+
+  const bannerRetomar = simSalvo
+    ? `<div class="resume-banner">
+        <div>
+          <strong>Simulado pausado (${simSalvo.marcacoes.filter((x) => x !== undefined).length}/${simSalvo.ids.length} marcadas)</strong>
+          <small>${esc(simSalvo.titulo)} · salvo automaticamente</small>
+        </div>
+        <div class="resume-actions">
+          <button class="btn btn-primary btn-sm" data-action="retomar-simulado">▶ Retomar</button>
+          <button class="btn btn-sm" data-action="descartar-simulado" aria-label="Descartar simulado">✕</button>
+        </div>
       </div>`
     : '';
 
@@ -125,6 +167,11 @@ export function renderTreinar({ edital, indice, quantidade }) {
       ? 'Monta a fila sozinha: revisões → erros → novas das matérias prioritárias.'
       : 'Sem revisões vencidas hoje. Bora avançar nas novas!';
 
+  const dispSim = filtroEfetivo === 'real' ? orig.reais : filtroEfetivo === 'inedita' ? orig.ineditas : orig.total;
+  const qtdSimEfetiva = Math.min(simuladoQtd, dispSim);
+  const minSim = Math.round(qtdSimEfetiva * 2.4);
+  const tempoSimTxt = minSim >= 60 ? `${Math.floor(minSim / 60)}h${minSim % 60 ? String(minSim % 60).padStart(2, '0') : ''}` : `${minSim} min`;
+
   return `
   <header class="page-head">
     <div>
@@ -136,6 +183,7 @@ export function renderTreinar({ edital, indice, quantidade }) {
 
   ${avisosCarga(edital)}
   ${seletorEdital}
+  ${bannerRetomar}
 
   <div class="today" aria-label="Resumo de hoje">
     <span class="chip">Hoje: <b>${hoje.respondidas}</b> ${hoje.respondidas === 1 ? 'questão' : 'questões'}</span>
@@ -143,8 +191,10 @@ export function renderTreinar({ edital, indice, quantidade }) {
     ${st.vencidas ? `<span class="chip">⏰ <b>${st.vencidas}</b> p/ revisar</span>` : ''}
   </div>
 
+  ${barraOrigem}
+
   <section class="card hero" aria-labelledby="hero-title">
-    <p class="eyebrow">1 toque e pronto</p>
+    <p class="eyebrow">1 toque e pronto${filtroEfetivo === 'real' ? ' · Só provas reais' : filtroEfetivo === 'inedita' ? ' · Lei Seca / Inéditas' : ''}</p>
     <h2 id="hero-title">Sessão Expressa (${quantidade} questões)</h2>
     <p class="hint">${hint}</p>
     ${pills.length ? `<div class="queue-pills">${pills.join('')}</div>` : ''}
@@ -160,7 +210,25 @@ export function renderTreinar({ edital, indice, quantidade }) {
     </div>
   </div>
 
-  <h2 class="section-title">Modos de estudo</h2>
+  <h2 class="section-title">Simulado no ritmo da prova</h2>
+  <section class="card sim-card">
+    <div class="sim-card-top">
+      <div>
+        <strong>Modo Simulado (${qtdSimEfetiva}q · ${tempoSimTxt})</strong>
+        <p class="note">30% Gerais + 70% Específicas, cronômetro regressivo, gabarito só no final e auto-save.</p>
+      </div>
+    </div>
+    <div class="sim-sizes" role="group" aria-label="Tamanho do simulado">
+      ${[10, 25, 50, 100]
+        .map((n) => `<button data-action="sim-qty" data-n="${n}" aria-pressed="${n === simuladoQtd}">${n}q</button>`)
+        .join('')}
+    </div>
+    <button class="btn btn-primary btn-block" data-action="simulado" ${dispSim ? '' : 'disabled'}>
+      ${ICON.timer} Iniciar Simulado (${qtdSimEfetiva} questões)
+    </button>
+  </section>
+
+  <h2 class="section-title">Outros modos de estudo</h2>
   <div class="shortcuts">
     <button class="shortcut" data-action="erros" ${st.erradas + st.favoritas ? '' : 'disabled'}>
       <span class="ico err">${ICON.redo}</span>
@@ -177,18 +245,19 @@ export function renderTreinar({ edital, indice, quantidade }) {
       <span class="txt"><strong>Caderno Relâmpago</strong><small>${cardsRev ? 'Flashcards das regras de bolso que você errou ou marcou' : 'Flashcards rápidos com as regras de bolso do edital'}</small></span>
       <span class="count">${cardsRev || Math.min(15, st.total)}</span>
     </button>
-    <button class="shortcut" data-action="simulado" ${st.total ? '' : 'disabled'}>
-      <span class="ico">${ICON.timer}</span>
-      <span class="txt"><strong>Modo Simulado (${quantidade}q)</strong><small>Correção só no final, cronômetro e relatório por matéria</small></span>
-      <span class="count">${Math.min(quantidade, st.total)}</span>
-    </button>
+    ${edital.discursivas && edital.discursivas.length ? `
+    <button class="shortcut" data-action="discursiva">
+      <span class="ico">${ICON.pen}</span>
+      <span class="txt"><strong>Treino de Discursiva (Redação FCC)</strong><small>Temas reais FCC + correção por IA na régua de corte 70/100</small></span>
+      <span class="count">${edital.discursivas.length}</span>
+    </button>` : ''}
   </div>
 
-  <p class="footer-note">${st.total} questões no banco · ${st.respondidas} já resolvidas${st.ritmoSeg ? ` · ritmo ~${st.ritmoSeg}s/q` : ''}</p>
+  <p class="footer-note">${st.total} questões no banco${orig.reais ? ` (${orig.reais} reais FCC)` : ''} · ${st.respondidas} resolvidas${st.ritmoSeg ? ` · ~${st.ritmoSeg}s/q` : ''}</p>
   `;
 }
 
-/* ---------------- Aba Trilha (com Raio-X por tópico e Fábrica de Lotes) ---------------- */
+/* ---------------- Aba Trilha ---------------- */
 
 function drawerTopicos(m, meta) {
   const tops = statsTopicos(m);
@@ -198,7 +267,7 @@ function drawerTopicos(m, meta) {
       return `
       <div class="topic-item">
         <div class="topic-info">
-          <span class="topic-name">${esc(t.topico)}</span>
+          <span class="topic-name">${esc(t.topico)}${t.reais ? ` <small class="topic-real">(${t.reais} real${t.reais > 1 ? 'is' : ''})</small>` : ''}</span>
           <span class="topic-stat">${t.respondidas}/${t.total} · <b class="rate ${cls}">${t.taxa == null ? 'sem dados' : t.taxa + '%'}</b></span>
         </div>
         <div class="topic-actions">
@@ -231,8 +300,9 @@ function cardModulo(m, meta, aberto) {
         <div>
           <div class="module-name">${esc(m.nome)}</div>
           <div class="module-meta">
-            ${m.modo === 'celular' ? '<span class="badge cel">📱 Ideal no celular</span>' : '<span class="badge mesa">📓 Mesa/Caderno</span>'}
-            <span class="badge ${m.prioridade === 1 ? 'p1' : ''}">Prioridade ${m.prioridade}</span>
+            ${m.modo === 'celular' ? '<span class="badge cel">📱 Celular</span>' : '<span class="badge mesa">📓 Mesa</span>'}
+            <span class="badge ${m.prioridade === 1 ? 'p1' : ''}">P${m.prioridade}</span>
+            ${s.reais ? `<span class="badge real">🏛️ ${s.reais} reais</span>` : ''}
             ${s.vencidas ? `<span class="badge err">${s.vencidas} p/ revisar</span>` : ''}
             ${m.erro ? '<span class="badge err">não carregado</span>' : ''}
           </div>
@@ -283,7 +353,7 @@ export function renderTrilha({ edital, modulosAbertos = new Set() }) {
     </div>
   </header>
   ${avisosCarga(edital)}
-  <p class="legend"><span><i></i>meta de ${meta}% de acerto</span><span>barra fina = cobertura do módulo</span></p>
+  <p class="legend"><span><i></i>meta de ${meta}% de acerto</span><span>barra fina = cobertura</span></p>
   ${blocos || '<div class="empty"><strong>Nenhum módulo neste edital</strong>Verifique o arquivo do edital.</div>'}
   `;
 }
@@ -360,7 +430,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
       <span class="rest">${aprendendo} em aprendizado</span>
       <span>${novas} novas</span>
     </div>
-    <p class="note" style="margin-top:8px">Dominada = acertou 3+ vezes seguidas (próxima revisão em 7 dias ou mais).</p>
+    <p class="note" style="margin-top:8px">${st.reais ? `${st.reais} questões reais de provas anteriores + ${st.total - st.reais} inéditas/lei seca. ` : ''}Dominada = acertou 3+ vezes seguidas.</p>
   </section>
 
   ${blocoSimulados}
@@ -394,7 +464,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
         ${indice.editais.map((e) => `<option value="${esc(e.id)}" ${e.id === edital.id ? 'selected' : ''}>${esc(e.nome)}</option>`).join('')}
       </select>
     </div>
-    <p class="note">Banca ${esc(edital.banca)} · ${edital.dataProva ? `prova em ${dataBR(edital.dataProva)}` : 'data da prova a definir'} · meta ${edital.notaCorte}%. Novos editais aparecem aqui ao serem adicionados em <code>editais/index.json</code>.</p>
+    <p class="note">Banca ${esc(edital.banca)} · ${edital.dataProva ? `prova em ${dataBR(edital.dataProva)}` : 'data da prova a definir'} · meta ${edital.notaCorte}%.</p>
   </section>
 
   <h2 class="section-title">Aparência</h2>
@@ -415,7 +485,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
       <button class="btn" data-action="exportar">${ICON.download} Exportar</button>
       <button class="btn" data-action="importar">${ICON.upload} Importar</button>
     </div>
-    <p class="note">Inclui progresso, revisões espaçadas, simulados e anotações pessoais. Exporte (.json) para levar para outro aparelho.</p>
+    <p class="note">Inclui progresso, revisões espaçadas, simulados, notas pessoais e rascunhos de discursiva.</p>
     <button class="btn btn-danger btn-block" data-action="resetar">${ICON.trash} Resetar progresso</button>
   </section>
 
@@ -481,7 +551,24 @@ export function renderQuestao(sessao) {
     ? (sessao.marcacoes.filter((x) => x !== undefined).length / total) * 100
     : ((sessao.idx + (respondida ? 1 : 0)) / total) * 100;
   const ultima = sessao.idx === total - 1;
-  const decorrido = sim ? Date.now() - sessao.inicio : Date.now() - sessao.questaoInicio;
+
+  let timerTxt;
+  let timerWarn = false;
+  if (sim && sessao.limiteMs > 0) {
+    const decorrido = (sessao.tempoDecorridoBaseMs || 0) + (Date.now() - sessao.inicio);
+    const restante = Math.max(0, sessao.limiteMs - decorrido);
+    timerTxt = formatarTempo(restante);
+    timerWarn = restante <= 10 * 60 * 1000;
+  } else {
+    timerTxt = formatarTempo(Date.now() - sessao.questaoInicio);
+  }
+
+  const blocoTextoApoio = q.textoApoio
+    ? `<details class="collapse texto-apoio" open>
+        <summary>📄 Texto de apoio (toque para recolher)</summary>
+        <div class="collapse-body"><p class="texto-apoio-body">${esc(q.textoApoio)}</p></div>
+      </details>`
+    : '';
 
   const alts = q.alternativas
     .map((texto, i) => {
@@ -569,17 +656,18 @@ export function renderQuestao(sessao) {
     <div class="qhead-row">
       <span class="qcount" aria-label="Questão ${sessao.idx + 1} de ${total}">${sessao.idx + 1}/${total}</span>
       <span class="qdisc">${sim ? 'Simulado · ' : ''}${esc(m.nomeCurto)}</span>
-      <span class="qtimer" id="qtimer" aria-label="Tempo">${formatarTempo(decorrido)}</span>
-      <button class="icon-btn" data-action="sair" aria-label="Sair da sessão">${ICON.close}</button>
+      <span class="qtimer ${timerWarn ? 'warn' : ''}" id="qtimer" aria-label="Tempo">${timerTxt}</span>
+      <button class="icon-btn" data-action="sair" aria-label="${sim ? 'Pausar e sair' : 'Sair da sessão'}" title="${sim ? 'Pausar (salvo automaticamente)' : 'Sair'}">${ICON.close}</button>
     </div>
     <div class="qprogress" aria-hidden="true"><i style="width:${pctBar}%"></i></div>
   </header>
 
   <article class="qbody">
     <div class="qtopic">
-      ${q.banca ? `<span class="badge">${esc(q.banca)}</span>` : ''}
+      ${badgeOrigem(q)}
       <span>${esc(q.topico)}</span>
     </div>
+    ${blocoTextoApoio}
     <p class="qtext">${esc(q.enunciado)}</p>
     ${!respondida ? '<p class="strike-hint">Dica: toque em <b>—</b> (ou pressione a alternativa) para riscar eliminadas.</p>' : ''}
     <ol class="alts" aria-label="Alternativas">${alts}</ol>
@@ -599,7 +687,8 @@ function renderDetalheQuestaoSimulado(sessao, idx) {
 
   return `
   <div class="card sim-detail">
-    <div class="qtopic"><span class="badge">Q${idx + 1}</span><span>${esc(m.nomeCurto)} · ${esc(q.topico)}</span></div>
+    <div class="qtopic"><span class="badge">Q${idx + 1}</span>${badgeOrigem(q)}<span>${esc(m.nomeCurto)} · ${esc(q.topico)}</span></div>
+    ${q.textoApoio ? `<details class="collapse texto-apoio"><summary>📄 Ver texto de apoio</summary><div class="collapse-body"><p class="texto-apoio-body">${esc(q.textoApoio)}</p></div></details>` : ''}
     <p class="sim-enunciado">${esc(q.enunciado)}</p>
     <p class="sim-gabarito ${acertou ? 'ok' : 'err'}">
       ${r.pulada ? 'Em branco' : acertou ? `✓ Você acertou (${LETRAS[q.correta]})` : `✗ Você marcou ${LETRAS[escolhida]} · Gabarito: ${LETRAS[q.correta]}`}
@@ -627,12 +716,11 @@ export function renderResumo(sessao, edital) {
     ? 'Sessão encerrada'
     : pct >= 90 ? 'Excelente! 🎯' : pct >= meta ? 'Acima da meta! 👏' : pct >= meta - 20 ? 'Quase lá! 💪' : 'Bora revisar! 📚';
 
-  const tempoSessao = sessao.tempoTotalMs || (Date.now() - sessao.inicio);
+  const tempoSessao = sessao.tempoTotalMs || ((sessao.tempoDecorridoBaseMs || 0) + (Date.now() - sessao.inicio));
   const segPorQ = respondidas.length ? Math.max(1, Math.round(tempoSessao / respondidas.length / 1000)) : null;
 
   let blocoSimulado = '';
   if (sessao.modoSimulado) {
-    // Quebra por disciplina
     const porMod = new Map();
     sessao.itens.forEach(({ m }, i) => {
       if (!porMod.has(m.id)) porMod.set(m.id, { nome: m.nomeCurto, acertos: 0, total: 0 });
@@ -702,7 +790,7 @@ export function renderResumo(sessao, edital) {
   </section>`;
 }
 
-/* ---------------- Caderno Relâmpago (Flashcards de Regras de Bolso) ---------------- */
+/* ---------------- Caderno Relâmpago (Flashcards) ---------------- */
 
 export function renderFlashcards(fc) {
   if (fc.finalizada) {
@@ -737,7 +825,7 @@ export function renderFlashcards(fc) {
 
   <article class="qbody">
     <div class="qtopic">
-      <span class="badge">${fc.origem === 'revisao' ? 'Seus erros / favoritos' : 'Regras do edital'}</span>
+      ${badgeOrigem(q)}
       <span>${esc(q.topico)}</span>
     </div>
 
@@ -766,6 +854,67 @@ export function renderFlashcards(fc) {
         ? `<button class="btn btn-lg next" data-action="fc-rever">↻ Rever depois</button>
            <button class="btn btn-primary btn-lg next" data-action="fc-lembrei">${ICON.check} Lembrei</button>`
         : `<button class="btn btn-primary btn-lg next" data-action="fc-revelar">Mostrar regra de bolso</button>`}
+    </div>
+  </footer>`;
+}
+
+/* ---------------- Treino de Discursiva (Redação FCC) ---------------- */
+
+export function renderDiscursiva({ edital, idx = 0 }) {
+  const temas = edital.discursivas || [];
+  if (!temas.length) {
+    return `<div class="empty"><strong>Nenhum tema discursivo carregado</strong><button class="btn" data-action="sair" style="margin-top:16px">Voltar</button></div>`;
+  }
+  const t = temas[Math.min(idx, temas.length - 1)];
+  const rascunho = getRascunhoDiscursiva(t.id);
+  const palavras = rascunho.trim() ? rascunho.trim().split(/\s+/).length : 0;
+  const linhasEst = Math.round(palavras / 10);
+
+  return `
+  <header class="qhead">
+    <div class="qhead-row">
+      <span class="qcount">✍️ ${idx + 1}/${temas.length}</span>
+      <span class="qdisc">Discursiva FCC · corte ${edital.notaCorte}/100</span>
+      <button class="icon-btn" data-action="sair" aria-label="Sair">${ICON.close}</button>
+    </div>
+  </header>
+
+  <article class="qbody">
+    <div class="field" style="margin-bottom:14px">
+      <label for="disc-select">Tema</label>
+      <select id="disc-select" class="select" data-change="disc-tema">
+        ${temas.map((x, i) => `<option value="${i}" ${i === idx ? 'selected' : ''}>${x.origem === 'real' ? '🏛️ ' : '✨ '}${esc(x.titulo)} (${esc(x.orgao || 'FCC')}${x.ano ? ' ' + x.ano : ''})</option>`).join('')}
+      </select>
+    </div>
+
+    <section class="card stack">
+      <div class="qtopic">
+        ${t.origem === 'real' ? `<span class="badge real">🏛️ Real · ${esc(t.orgao)} ${t.ano || ''}</span>` : '<span class="badge">✨ Treino PGE-BA</span>'}
+        <span class="badge">${t.linhasMin || 20}–${t.linhasMax || 30} linhas</span>
+      </div>
+      <h2 style="font-size:18px;line-height:1.3">${esc(t.titulo)}</h2>
+      ${t.textoMotivador ? `<p class="texto-apoio-body" style="padding:10px 12px;background:var(--surface-2);border-radius:10px">${esc(t.textoMotivador)}</p>` : ''}
+      <p style="font-weight:700;font-size:15px">${esc(t.comando)}</p>
+      <p class="note">Régua FCC: Conteúdo (40 pts) + Estrutura/Coesão (30 pts) + Expressão/Norma Culta (30 pts). Mínimo eliminatório: <b>${edital.notaCorte}/100</b>.</p>
+    </section>
+
+    <section class="card stack" style="margin-top:12px">
+      <div class="meter-row">
+        <label for="disc-texto" style="font-weight:700;color:var(--text)">Seu rascunho (salvo automaticamente)</label>
+        <span id="disc-count" class="note">${palavras} palavras (~${linhasEst} linhas)</span>
+      </div>
+      <textarea id="disc-texto" class="note-input disc-area" data-input="disc-texto" data-id="${esc(t.id)}" rows="10"
+        placeholder="Escreva aqui sua redação (ou deixe em branco para pedir um esqueleto/projeto de texto à IA)...">${esc(rascunho)}</textarea>
+      <div class="ai-actions">
+        <button class="btn btn-primary btn-sm" data-action="corrigir-disc">${ICON.copy} Corrigir com IA</button>
+        <button class="btn btn-sm" data-action="corrigir-disc-gpt">${ICON.spark} Abrir ChatGPT</button>
+      </div>
+    </section>
+  </article>
+
+  <footer class="qfoot">
+    <div class="qfoot-inner">
+      <button class="btn btn-block" data-action="sair">Voltar ao início</button>
     </div>
   </footer>`;
 }

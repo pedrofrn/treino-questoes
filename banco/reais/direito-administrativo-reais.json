@@ -1,0 +1,1568 @@
+{
+  "modulo": "direito-administrativo",
+  "disciplina": "Direito Administrativo",
+  "origem": "reais-e-lei-seca",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "real-sefazba19-p1-q22",
+      "disciplina": "Direito Administrativo",
+      "topico": "Contratos Administrativos – Teoria da Imprevisão e Equilíbrio Econômico-Financeiro",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Considere as seguintes situações, relacionadas à fase de execução de um contrato administrativo de realização de obra pública:\n\nPrimeira situação: a Administração atrasa a liberação dos terrenos necessários à realização da obra contratada, sendo que a empreiteira contratada já havia mobilizado recursos humanos e materiais para o início da execução na data fixada no contrato;\nSegunda situação: há aumento da alíquota do ICMS sobre a comercialização do cimento, principal insumo da obra contratada.\n\nAnalisando tais situações,",
+      "alternativas": [
+        "a primeira constitui fato da Administração e a segunda constitui fato do príncipe, sendo que ambas justificam a recomposição do equilíbrio econômico-financeiro do contrato.",
+        "a primeira constitui fato do príncipe e a segunda constitui fato da Administração, sendo que somente a primeira justifica a recomposição do equilíbrio econômico-financeiro do contrato.",
+        "ambas constituem hipóteses de fato do príncipe e justificam a recomposição do equilíbrio econômico-financeiro do contrato.",
+        "ambas constituem hipóteses de álea ordinária e não justificam a recomposição do equilíbrio econômico-financeiro do contrato.",
+        "a primeira constitui caso fortuito e a segunda constitui força maior, sendo que ambas justificam a recomposição do equilíbrio econômico-financeiro do contrato."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Fato da Administração é toda ação ou omissão do Poder Público que incide DIRETA e especificamente sobre o contrato administrativo, retardando ou impedindo sua execução (como não liberar o terreno da obra). Fato do Príncipe é determinação estatal geral, imprevista e extracontratual que repercute INDIRETAMENTE sobre o contrato, tornando-o excessivamente oneroso (como aumento de tributo incidente sobre o principal insumo). Ambas integram a álea administrativa extraordinária e ensejam a revisão/reequilíbrio econômico-financeiro do contrato.",
+        "pegadinha": "Inverter os conceitos de fato da Administração (incidência direta no contrato) e fato do príncipe (ato estatal geral com reflexo indireto).",
+        "resumo": "Não liberar terreno = fato da Administração (direto); aumentar alíquota de tributo = fato do príncipe (geral/indireto). Ambos geram reequilíbrio."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q24",
+      "disciplina": "Direito Administrativo",
+      "topico": "Organização Administrativa – Lei das Estatais (Lei nº 13.303/2016)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "A Lei nº 13.303/2016 estatui normas específicas de licitação aplicáveis às empresas públicas, às sociedades de economia mista e às suas subsidiárias que explorem atividade econômica de produção ou comercialização de bens ou de prestação de serviços. Nesse tocante, a citada lei",
+      "alternativas": [
+        "veda o uso do critério de melhor técnica no julgamento, admitindo apenas a combinação de técnica e preço, de modo a prestigiar o princípio da economicidade.",
+        "admite o uso do critério técnica e preço, porém, na avaliação das propostas técnicas e de preço, considerar-se-á o percentual de ponderação mais relevante, limitado a 80%.",
+        "admite o uso do melhor conteúdo artístico como critério de julgamento das licitações, condicionando-o ao emprego de parâmetros específicos, destinados a limitar a subjetividade do julgamento.",
+        "permite a utilização do maior desconto como critério de julgamento, tendo por referência o preço unitário fixado no instrumento convocatório, estendendo-se o desconto oferecido nas propostas ou lances vencedores a eventuais termos aditivos.",
+        "prevê o critério de maior retorno econômico, adotado exclusivamente para arrendamento de bens de capital das empresas estatais."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos termos do art. 54, III e § 5º, da Lei nº 13.303/2016 (Lei das Estatais), admite-se o critério de julgamento de melhor conteúdo artístico, considerando exclusivamente as propostas técnicas ou artísticas, mediante parâmetros específicos definidos no instrumento convocatório para limitar a subjetividade. Erros: A — art. 54, III admite melhor técnica; B — a ponderação máxima em técnica e preço é de 70%, não 80% (art. 54, § 4º); D — o maior desconto tem por referência o preço GLOBAL (não unitário) fixado no edital (art. 54, § 2º); E — maior retorno econômico aplica-se exclusivamente para contratos de eficiência (art. 54, § 6º).",
+        "pegadinha": "Trocar \"preço global\" por \"preço unitário\" na D e \"70%\" por \"80%\" na B — pegadinhas clássicas de letra da lei na FCC.",
+        "resumo": "Lei 13.303/2016 (art. 54): admite melhor conteúdo artístico (com parâmetros objetivos); ponderação técnica/preço ≤ 70%; maior desconto sobre preço global."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q25",
+      "disciplina": "Direito Administrativo",
+      "topico": "Controle da Administração – Contas de Governo e Contas de Gestão",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "A doutrina sobre controle da Administração tem diferenciado as contas de governo e as contas de gestão, como demonstra o texto a seguir:\n\n\"Existem dois regimes jurídicos de contas públicas: a) o que abrange as denominadas contas de governo, exclusivo para a gestão política do chefe do Poder Executivo, que prevê o julgamento político levado a efeito pelo Parlamento, mediante auxílio do Tribunal de Contas, que emitirá parecer prévio (CF, art. 71, I, c/c art. 49, IX); b) o que alcança as intituladas contas de gestão, prestadas ou tomadas, dos administradores de recursos públicos, que impõe o julgamento técnico realizado em caráter definitivo pela Corte de Contas (CF, art. 71, II), consubstanciado em acórdão que terá eficácia de título executivo (CF, art. 71, § 3º), quando imputar débito (reparação de dano patrimonial) ou aplicar multa (punição).\"\n(FURTADO, José de Ribamar Caldas. Revista do TCU 109, 2007: 61-89)\n\nSabe-se, porém, que, por vezes, o Chefe do Poder Executivo presta contas de governo e também atua como Administrador de recursos públicos, propiciando a tomada de contas de gestão. Conforme entendimento do Supremo Tribunal Federal, exarado em regime de Repercussão Geral (RE nº 848.826/CE), envolvendo o exame de contas de prefeito municipal,",
+      "alternativas": [
+        "tanto as contas de governo quanto as contas de gestão prestadas pelo Chefe do Poder Executivo devem ser julgadas pelo Tribunal de Contas competente.",
+        "tanto as contas de governo quanto as contas de gestão do Chefe do Poder Executivo devem ser julgadas pelo respectivo Poder Legislativo, com base em parecer prévio do Tribunal de Contas competente.",
+        "as contas de governo do Chefe do Poder Executivo devem ser julgadas pelo respectivo Poder Legislativo; suas contas de gestão devem ser julgadas pelo Tribunal de Contas competente.",
+        "as contas de gestão do Chefe do Poder Executivo devem ser julgadas pelo respectivo Poder Legislativo; suas contas de governo devem ser julgadas pelo Tribunal de Contas competente.",
+        "as contas de governo do Chefe do Poder Executivo devem ser julgadas pelo respectivo Poder Legislativo; suas contas de gestão devem ser julgadas pelo Poder Judiciário."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "No julgamento do RE nº 848.826/CE (Tema 835 da Repercussão Geral), o STF firmou a tese de que, para os fins do art. 1º, I, \"g\", da LC 64/1990 (inelegibilidade), a apreciação das contas de prefeitos, tanto as de governo quanto as de gestão, será exercida pelas Câmaras Municipais, com o auxílio dos Tribunais de Contas competentes, cujo parecer prévio somente deixará de prevalecer por decisão de 2/3 dos vereadores.",
+        "pegadinha": "Marcar a alternativa C seguindo apenas a doutrina citada no enunciado, sem atentar para a tese vinculante do STF no RE 848.826/CE (que unificou no Legislativo o julgamento das contas do Prefeito).",
+        "resumo": "STF (RE 848.826/CE): tanto as contas de governo quanto as de gestão do Chefe do Executivo (prefeito) são julgadas pelo Legislativo, com parecer prévio do Tribunal de Contas."
+      }
+    },
+    {
+      "id": "real-tjba23-q31",
+      "disciplina": "Direito Administrativo",
+      "topico": "Licitações — Lei nº 14.133/2021 (Recusa em Assinar o Contrato)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Considere que, em uma licitação na modalidade concorrência, regida pela Lei nº 14.133/2021, o licitante vencedor tenha manifestado arrependimento de sua proposta, furtando-se a assinar o contrato após a adjudicação do objeto e solicitando a convocação do segundo colocado. Diante de tal situação, o vencedor",
+      "alternativas": [
+        "apenas não será penalizado se comprovar a ocorrência de variação de custos, independentemente do prazo de validade da proposta.",
+        "estará sujeito às sanções legais e, caso nenhum dos licitantes aceite contratar pelo valor da proposta vencedora, a Administração poderá convocá-los para negociação com vistas à obtenção de melhor preço, observados o valor estimado e sua eventual atualização.",
+        "não está sujeito a sanção, eis que é prerrogativa do licitante declinar de seu direito subjetivo à contratação.",
+        "arcará com as sanções legais, podendo a Administração contratar com o segundo colocado, desde que este aceite o valor da proposta vencedora.",
+        "somente será liberado do pagamento de multa se algum dos demais licitantes, consultados por ordem de classificação, concordar em firmar o contrato nas mesmas condições."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Pelo art. 90, §§ 2º, 4º e 5º, da Lei nº 14.133/2021, a recusa injustificada do adjudicatário sujeita-o às penalidades legais; se nenhum remanescente aceitar o preço do vencedor, a Administração pode convocá-los para negociação de melhor preço, respeitado o valor estimado.",
+        "pegadinha": "A letra D reflete a regra rígida da revogada Lei 8.666/93; na Lei 14.133/2021, é possível negociar e até contratar pelas próprias propostas dos remanescentes.",
+        "resumo": "Lei 14.133/21: recusa gera sanção e permite negociar com remanescentes até o valor estimado."
+      }
+    },
+    {
+      "id": "real-tjba23-q32",
+      "disciplina": "Direito Administrativo",
+      "topico": "Organização Administrativa — Consórcios Públicos (Lei nº 11.107/2005)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Suponha que determinado município tenha celebrado protocolo de intenções com outro ente da federação tendo por objetivo a constituição de consórcio público. De acordo com a disciplina estabelecida na Lei nº 11.107/2005, que rege a matéria, a constituição do consórcio",
+      "alternativas": [
+        "demandará a celebração de contrato de programa entre os consorciados, para divisão das receitas e despesas envolvidas em sua execução.",
+        "com personalidade de direito público redunda na integração do consórcio à Administração indireta dos entes federados consorciados.",
+        "condiciona-se à prévia celebração de contrato de gestão entre os consorciados, que devem necessariamente pertencer a diferentes esferas da federação.",
+        "somente será viável se os demais consorciados situarem-se na mesma região metropolitana ou se tratar de municípios limítrofes.",
+        "pressupõe a existência de prévia autorização legislativa em âmbito estadual, podendo ostentar natureza pública ou privada."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Conforme o art. 6º, § 1º, da Lei nº 11.107/2005, o consórcio público com personalidade jurídica de direito público (associação pública) integra a Administração indireta de todos os entes da Federação consorciados.",
+        "pegadinha": "Confundir contrato de rateio (divisão de recursos financeiros) com contrato de programa (prestação de serviços públicos), como faz a alternativa A.",
+        "resumo": "Consórcio público de direito público integra a Administração indireta de todos os entes consorciados."
+      }
+    },
+    {
+      "id": "real-tjba23-q33",
+      "disciplina": "Direito Administrativo",
+      "topico": "Organização Administrativa — Desconcentração e Órgãos Públicos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "A desconcentração administrativa, com a criação de órgãos públicos, mais especificamente para ampliação do número de secretarias de estado,",
+      "alternativas": [
+        "demanda prévia autorização legislativa, tal como ocorre para a criação de autarquias e empresas públicas.",
+        "ocorre em caráter normativo suplementar, mediante delegação legislativa para o Chefe do Executivo.",
+        "insere-se na competência exclusiva do Chefe do Executivo, para disciplinar a matéria mediante decreto.",
+        "embora não envolva a criação de uma nova pessoa jurídica, constitui matéria de reserva de lei em sentido formal.",
+        "constitui matéria de organização administrativa, podendo ser manejada por ato infralegal, assim como a descentralização."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A desconcentração distribui competências internamente sem criar nova pessoa jurídica, mas a criação e extinção de ministérios, secretarias e órgãos públicos depende de lei formal (art. 48, XI, e art. 84, VI, 'a', da CF/88).",
+        "pegadinha": "O decreto autônomo do art. 84, VI, 'a', veda expressamente a criação ou extinção de órgãos públicos, ao contrário do que sugerem as letras C e E.",
+        "resumo": "Criar órgão público é desconcentração e exige lei formal (vedado decreto autônomo)."
+      }
+    },
+    {
+      "id": "real-tjba23-q34",
+      "disciplina": "Direito Administrativo",
+      "topico": "Atos Administrativos — Teoria dos Motivos Determinantes e Controle Judicial",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Um ato administrativo discricionário que tenha sido contestado judicialmente em razão de não serem verídicos os motivos declinados pela Administração para fundamentar a sua edição",
+      "alternativas": [
+        "é passível de anulação judicial, por vício de motivo, sem que tal medida importe invasão do mérito do ato.",
+        "ostenta desvio de finalidade, podendo, estritamente sob tal aspecto, ser objeto de revogação em sede judicial.",
+        "escapa ao controle de mérito próprio do judiciário, somente podendo ser anulado administrativamente por razões de conveniência e oportunidade.",
+        "poderá ser revogado judicialmente, se o juízo concluir que não apresenta comprovação de atendimento ao interesse público à luz do exame dos motivos reais para sua edição.",
+        "não é passível de controle de legalidade no âmbito judicial, este que somente se opera em relação a atos vinculados."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Pela teoria dos motivos determinantes, se os motivos declarados pela Administração forem falsos ou inexistentes, o ato é ilegal por vício de motivo e pode ser anulado pelo Judiciário sem invadir o mérito administrativo.",
+        "pegadinha": "O Judiciário não revoga atos administrativos de outros Poderes (apenas anula por ilegalidade), o que elimina as alternativas B e D.",
+        "resumo": "Motivo falso invalida até ato discricionário; Judiciário anula por legalidade, nunca revoga."
+      }
+    },
+    {
+      "id": "real-tjba23-q35",
+      "disciplina": "Direito Administrativo",
+      "topico": "Improbidade Administrativa — Lei nº 8.429/1992 (Alterações da Lei nº 14.230/2021)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Suponha que determinado particular esteja sendo processado por ter sido beneficiado por ato de improbidade administrativa praticado por agente público já sob a égide das alterações à legislação de regência (Lei nº 8.429/1992), introduzidas pela Lei nº 14.230/2021. De acordo com a referida disciplina legal, constitui matéria válida para descaracterização da conduta do particular como ato de improbidade:",
+      "alternativas": [
+        "Falta de lesividade, caso o benefício auferido seja considerado de pouca representatividade econômica, ainda que haja dolo.",
+        "Ausência de condenação administrativa do agente público que praticou o ato, tendo em vista a comunicabilidade de instâncias e prevalência da esfera administrativa.",
+        "O fato de não ostentar vínculo funcional com a Administração, pois apenas agentes públicos são atualmente passíveis de sancionamento por ato de improbidade.",
+        "Ausência de dolo, já que não mais passíveis de capitulação como improbidade condutas meramente culposas.",
+        "Inimputabilidade, eis que a referida legislação afastou a punibilidade dos atos praticados durante o período de vacatio legis (prazo de carência para entrar em vigor)."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Com a Lei nº 14.230/2021 (art. 1º, §§ 1º e 2º, e art. 3º da LIA), todos os atos de improbidade administrativa passaram a exigir conduta dolosa específica, não existindo mais modalidade culposa, inclusive para o particular beneficiado.",
+        "pegadinha": "Particulares continuam sujeitos à LIA quando induzem ou concorrem dolosamente para a prática do ato, descartando a alternativa C.",
+        "resumo": "Após a Lei 14.230/2021, improbidade exige sempre dolo — não existe improbidade culposa."
+      }
+    },
+    {
+      "id": "real-tjba23-q36",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei de Abuso de Autoridade — Lei nº 13.869/2019",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Um agente público que tenha sido condenado por conduta configurada como abuso de autoridade, nos termos da Lei nº 13.869/2019, ficará",
+      "alternativas": [
+        "inelegível, pelo dobro do prazo correspondente à pena fixada em condenação transitada em julgado, se prazo maior não estiver previsto na legislação própria.",
+        "obrigado a participar de programa de reciclagem ou capacitação, adicionalmente ao pagamento de multa, não se sujeitando a pena restritiva de liberdade.",
+        "automaticamente inabilitado para o exercício de função pública pelo prazo de 10 anos, admitida a reabilitação, mediante procedimento administrativo, após 5 anos.",
+        "obrigado a reparar os danos causados pelo crime, em valores a serem liquidados em ação própria, vedado o estabelecimento de montante mínimo na sentença penal.",
+        "sujeito à perda do cargo, na hipótese de ser reincidente em crime de abuso de autoridade e desde que tal efeito seja atribuído de forma motivada na sentença condenatória."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Conforme o art. 4º, III e parágrafo único, da Lei nº 13.869/2019, a perda do cargo, mandato ou função pública não é automática, exigindo reincidência em crime de abuso de autoridade e declaração motivada na sentença.",
+        "pegadinha": "A inabilitação para função pública é de 1 a 5 anos (não 10) e também não é automática; além disso, o juiz pode fixar valor mínimo de reparação na própria sentença.",
+        "resumo": "Abuso de autoridade: perda do cargo exige reincidência específica e declaração motivada."
+      }
+    },
+    {
+      "id": "real-tjba23-q37",
+      "disciplina": "Direito Administrativo",
+      "topico": "Poderes Administrativos — Poder de Polícia",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "A respeito dos atributos ou características inerentes ao exercício do poder de polícia, tem-se que a discricionariedade",
+      "alternativas": [
+        "depende da situação fática, somente sendo discricionárias medidas preventivas, que ficam a critério da Administração como titular do interesse a ser preservado.",
+        "representa a faculdade do particular de não cumprimento espontâneo, eis que não dotado de imperatividade, mas apenas de executoriedade.",
+        "está presente quando a lei permitir ao agente alguma margem de decisão em sua execução, ou para decidir qual o melhor momento para agir e quais os meios a serem utilizados.",
+        "é expressamente afastada, em face do princípio da legalidade, eis que todos os atos praticados no exercício do poder de polícia são vinculados.",
+        "é representada pela possibilidade de definição de medidas de coerção direta ou indireta, cuja escolha fica a critério do agente público ou privado que tenha a prerrogativa do seu exercício."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A discricionariedade no poder de polícia consiste na margem de liberdade conferida por lei à Administração para valorar conveniência e oportunidade quanto ao momento de agir e aos meios adequados, sem afastar hipóteses em que o ato de polícia é vinculado (como a licença).",
+        "pegadinha": "Afirmar que todos os atos de polícia são vinculados (D) ou que só medidas preventivas são discricionárias (A).",
+        "resumo": "Discricionariedade no poder de polícia = margem legal para escolher momento e meios de atuação."
+      }
+    },
+    {
+      "id": "real-tjba23-q38",
+      "disciplina": "Direito Administrativo",
+      "topico": "Administração Indireta — Autarquias e Empresas Públicas",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Como entidades integrantes da Administração indireta, as autarquias e empresas públicas",
+      "alternativas": [
+        "possuem regime jurídico diverso, sendo a autarquia pessoa jurídica de direito público criada por lei, enquanto a empresa pública é pessoa de direito privado sujeita aos princípios da Administração Pública.",
+        "são, ambas, pessoas jurídicas de direito público criadas ou instituídas por lei específica que defina seu objeto e atribuições, para atender relevante interesse coletivo ou imperativo de segurança nacional.",
+        "submetem-se a regime jurídico híbrido, público ou privado, conforme, respectivamente, seu objeto seja a prestação de serviços públicos ou a exploração de atividade econômica.",
+        "possuem personalidade jurídica de direito privado, demandando autorização legislativa para sua criação e registro dos atos constitutivos de acordo com as regras do Direito Civil.",
+        "dependem de lei para autorizar sua criação, submetendo-se a empresa pública ao regime de direito privado e sendo a autarquia dotada das mesmas prerrogativas do ente instituidor."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Conforme o art. 37, XIX, da CF/88, a autarquia é pessoa jurídica de direito público criada diretamente por lei específica, enquanto a empresa pública tem personalidade de direito privado (criação autorizada por lei) e sujeita-se aos princípios da Administração Pública.",
+        "pegadinha": "Na alternativa E, o erro está em dizer que a autarquia depende de lei 'para autorizar' sua criação (ela é criada diretamente por lei).",
+        "resumo": "Autarquia = direito público, criada por lei; empresa pública = direito privado, autorizada por lei."
+      }
+    },
+    {
+      "id": "real-tjba23-q39",
+      "disciplina": "Direito Administrativo",
+      "topico": "Licitações — Lei nº 14.133/2021 (Revogação da Licitação)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Considere que, após instaurado procedimento licitatório tendo por objeto a aquisição de equipamentos com o objetivo de gerar economia no consumo de água para prevenir possível crise hídrica, tenha sobrevindo um período de fortes chuvas, tornando não prioritárias as referidas intervenções e passando a ser prioritária a execução de obras de outra natureza, de contenção de enchentes (piscinões). De acordo com a disciplina estabelecida na Lei nº 14.133/2021, já tendo sido concluída a fase de julgamento e habilitação e exauridos os recursos administrativos,",
+      "alternativas": [
+        "o objeto da licitação poderá ser modificado para contemplar as necessidades supervenientes da Administração, com aproveitamento do procedimento finalizado.",
+        "a assinatura do contrato dependerá da concordância do licitante vencedor em incorporar, mediante aditivo de alteração de objeto, as obras adicionais de interesse público.",
+        "é possível a revogação da licitação por motivo de conveniência e oportunidade, assegurada a prévia manifestação dos interessados.",
+        "tendo em vista a preclusão da matéria, o objeto deverá ser adjudicado ao licitante vencedor, que terá direito a indenização caso revogada a licitação.",
+        "a licitação deverá ser anulada, por fato impeditivo superveniente, descabendo indenização ao licitante vencedor."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos termos do art. 71, II e §§ 2º e 3º, da Lei nº 14.133/2021, encerradas as fases de julgamento e habilitação e exauridos os recursos, a autoridade superior pode revogar a licitação por motivo de conveniência e oportunidade resultante de fato superveniente devidamente comprovado, assegurada prévia manifestação dos interessados.",
+        "pegadinha": "Confundir revogação (fato superveniente de conveniência/oportunidade) com anulação (ilegalidade), como na letra E.",
+        "resumo": "Fato superveniente que altera prioridade permite revogar a licitação com prévia manifestação dos interessados."
+      }
+    },
+    {
+      "id": "real-tjba23-q41",
+      "disciplina": "Direito Administrativo",
+      "topico": "Controle Administrativo — Poder de Tutela",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Constitui expressão do poder de tutela, próprio do regime jurídico administrativo,",
+      "alternativas": [
+        "as cláusulas exorbitantes presentes nos contratos administrativos, derrogatórias do regime contratual de direito privado.",
+        "a aplicação de sanções disciplinares a servidores e empregados públicos e àqueles que possuam vínculo com a Administração.",
+        "o poder de rever atos discricionários por critério de conveniência e oportunidade, observado o interesse público.",
+        "o dever de anular os atos quando eivados de vícios, independentemente de provocação do interessado.",
+        "o controle finalístico exercido pelo ente instituidor sobre entidades integrantes da Administração indireta."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Tutela administrativa (ou supervisão ministerial) é o controle finalístico exercido pela Administração direta sobre as entidades da Administração indireta para verificar o cumprimento de seus fins institucionais, sem subordinação hierárquica.",
+        "pegadinha": "As letras C e D descrevem a autotutela (revisão dos próprios atos), e não a tutela administrativa.",
+        "resumo": "Tutela = controle finalístico sobre a Indireta; autotutela = rever os próprios atos."
+      }
+    },
+    {
+      "id": "real-tjba23-q42",
+      "disciplina": "Direito Administrativo",
+      "topico": "Licitações — Lei nº 14.133/2021 (Procedimento de Manifestação de Interesse)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "O procedimento de manifestação de interesse, na forma disciplinada pela Lei nº 14.133/2021,",
+      "alternativas": [
+        "pode ser utilizado em substituição à modalidade licitatória aplicável, quando seja mais vantajoso realizar mais de uma contratação simultânea para o mesmo objeto.",
+        "é iniciado com a publicação de edital de chamamento público e a aceitação dos produtos ou serviços realizados não implica, por si só, direito a ressarcimento.",
+        "constitui etapa preparatória obrigatória na licitação sob a modalidade diálogo competitivo, antecedente à apresentação das soluções técnicas demandadas.",
+        "é procedimento auxiliar para adoção da sistemática de credenciamento, no qual são apresentados os documentos comprobatórios da qualificação técnica.",
+        "integra o procedimento de chamamento público, conferindo ao interessado pré-qualificado o direito subjetivo à contratação ou ao ressarcimento dos custos incorridos."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Nos termos do art. 81 e seu § 2º, III, da Lei nº 14.133/2021, o PMI é instaurado mediante chamamento público para estudos/projetos pela iniciativa privada e sua aceitação não obriga a licitar nem implica, por si só, direito a ressarcimento dos valores envolvidos.",
+        "pegadinha": "Confundir PMI com credenciamento (A/D) ou afirmar que gera direito subjetivo à contratação ou ressarcimento automático (E).",
+        "resumo": "PMI (art. 81 Lei 14.133/21): chamamento público sem direito automático à contratação ou ressarcimento."
+      }
+    },
+    {
+      "id": "real-tjba23-q43",
+      "disciplina": "Direito Administrativo",
+      "topico": "LINDB — Segurança Jurídica e Mudança de Orientação Geral (Art. 24)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Considere que tenha sido alterada orientação administrativa de caráter geral, aplicada aos administrados para fins de concessão de benefícios. Tal alteração resultou da edição de parecer jurídico que modificou interpretação anterior acerca do cumprimento, in concreto, de requisitos fundados em conceitos indeterminados previstos na legislação instituidora dos benefícios em questão. De acordo com a disciplina estabelecida pela Lei de Introdução às Normas do Direito Brasileiro,",
+      "alternativas": [
+        "fica a critério da autoridade administrativa, com base na autotutela, anular as concessões anteriores, vedada a repetição de valores recebidos pelos beneficiários.",
+        "a Administração deverá rever os atos concessórios, para desconstituí-los com efeitos ex nunc, salvo comprovada má-fé dos beneficiários a demandar efeitos ex tunc.",
+        "todos os atos praticados com base na orientação alterada deverão ser objeto de processo de invalidação, assegurado contraditório e ampla defesa dos beneficiários.",
+        "é vedado declarar a invalidade de atos concessórios anteriores, plenamente constituídos sob a égide da orientação anterior, não obstante a revisão da orientação jurídica correspondente.",
+        "apenas na hipótese de constatado erro grosseiro da interpretação anterior é que as concessões deverão ser invalidadas, salvo se transcorrido o prazo decadencial de 10 anos."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O art. 24 da LINDB (Decreto-Lei nº 4.657/1942) veda que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas conforme as orientações gerais vigentes à época da prática do ato.",
+        "pegadinha": "Misturar a autotutela clássica ou o conceito de 'erro grosseiro' (art. 28 da LINDB) com a regra de segurança jurídica do art. 24.",
+        "resumo": "Art. 24 da LINDB: nova orientação geral não invalida situações plenamente constituídas anteriormente."
+      }
+    },
+    {
+      "id": "real-tjba23-q44",
+      "disciplina": "Direito Administrativo",
+      "topico": "Controle da Administração — Controle Interno e Tribunal de Contas (Art. 74 CF)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Suponha que, no âmbito do controle interno do Poder Executivo, ao realizar auditoria ordinária de determinado órgão, a controladoria tenha identificado fraudes em diversos aditivos contratuais. O auditor responsável levou os fatos ao conhecimento de seu superior, com proposta de comunicação ao Tribunal de Contas, o que restou negado. De acordo com o que dispõe a Constituição Federal de 1988,",
+      "alternativas": [
+        "apenas quando houver indícios de improbidade administrativa, afigura-se pertinente a comunicação, que deve se dar, simultaneamente, ao Tribunal de Contas e ao Ministério Público.",
+        "o simples fato de tomar conhecimento de ilegalidade não conduz à obrigatoriedade de comunicação, que somente será efetuada se houver interesse na atuação conjunta em regime de colaboração para facilitar o exame técnico.",
+        "a não comunicação ao Tribunal de Contas redunda em responsabilidade solidária daqueles que tomarem conhecimento da ilegalidade e não a comunicarem à Corte.",
+        "a posição da chefia está correta, eis que os sistemas de controle interno e externo são autônomos e devem atuar de forma independente.",
+        "fica a critério do responsável pelo controle interno efetuar ou não a comunicação à Corte de Contas a depender da gravidade da irregularidade."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Conforme o art. 74, § 1º, da CF/88, os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas, sob pena de responsabilidade solidária.",
+        "pegadinha": "Sugerir discricionariedade da chefia ou autonomia absoluta entre controle interno e externo para dispensar a ciência ao Tribunal de Contas.",
+        "resumo": "Art. 74, § 1º CF: controle interno deve comunicar irregularidade ao TC, sob pena de responsabilidade solidária."
+      }
+    },
+    {
+      "id": "real-tjba23-q45",
+      "disciplina": "Direito Administrativo",
+      "topico": "Licitações e Bens Públicos — Alienação de Imóveis (Lei nº 14.133/2021)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Considere que o Estado pretenda alienar imóveis que não estejam afetados ao serviço público, objetivando auferir receitas para novos investimentos. De acordo com a disciplina estabelecida na Lei nº 14.133/2021, como regra geral, a alienação de tais imóveis a particulares",
+      "alternativas": [
+        "exige prévia avaliação, autorização legislativa e licitação na modalidade leilão, sem prejuízo das hipóteses de dispensa e inexigibilidade legalmente previstas.",
+        "exige avaliação, autorização legislativa e licitação na modalidade convite, independentemente do valor e forma de aquisição do imóvel.",
+        "deverá adotar a modalidade concorrência, precedida de avaliação e exigindo-se autorização legislativa para imóveis de valor superior a R$ 1.430.000,00.",
+        "não demanda licitação, desde que o preço seja compatível com avaliação de mercado e haja autorização legislativa para venda.",
+        "demanda licitação na modalidade concorrência, salvo se for remanescente de desapropriação, quando se admite venda direta por investidura."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Segundo o art. 76, I, da Lei nº 14.133/2021, a alienação de bens imóveis da Administração direta, autárquica e fundacional depende de interesse público justificado, avaliação prévia, autorização legislativa e licitação na modalidade leilão (ressalvadas as dispensas legais).",
+        "pegadinha": "Na revogada Lei 8.666/93 a regra era concorrência (letras C e E); na Lei 14.133/2021, alienação de móveis e imóveis ocorre por leilão.",
+        "resumo": "Lei 14.133/21: alienação de imóvel exige avaliação, autorização legislativa e leilão."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q17",
+      "disciplina": "Direito Administrativo",
+      "topico": "Processo Administrativo Federal – Recurso (Lei nº 9.784/1999)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Uma das hipóteses de não conhecimento do recurso administrativo, prevista na Lei nº 9.784/1999, se dá quando o recurso foi interposto perante órgão incompetente. Nesse caso, consoante dispõe a mencionada lei,",
+      "alternativas": [
+        "será indicada ao recorrente a autoridade competente, de modo a instruí-lo do correto trâmite procedimental, todavia, não haverá devolução de prazo para recurso.",
+        "poderá a Administração rever de ofício o ato ilegal, independentemente de ocorrida preclusão administrativa.",
+        "estará a Administração impedida de rever de ofício o ato ilegal, ainda que não ocorrida preclusão administrativa.",
+        "será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.",
+        "o não conhecimento do recurso inviabiliza nova interposição recursal, haja vista o equívoco cometido pelo recorrente, não cabendo à Administração indicar ao recorrente a autoridade competente na hipótese."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Nos termos do art. 63, II e § 1º, da Lei nº 9.784/1999, o recurso não será conhecido quando interposto perante órgão incompetente, mas, nessa hipótese, será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.",
+        "pegadinha": "As alternativas B e C confundem o § 1º com o § 2º do art. 63 (o não conhecimento do recurso não impede a Administração de rever de ofício o ato ilegal, DESDE QUE não ocorrida preclusão administrativa). A alternativa A nega a devolução do prazo.",
+        "resumo": "Recurso perante órgão incompetente (art. 63, § 1º, Lei 9.784/1999): indica-se a autoridade competente e devolve-se o prazo recursal."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q18",
+      "disciplina": "Direito Administrativo",
+      "topico": "Improbidade Administrativa – Sanções (Lei nº 8.429/1992)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Considere a seguinte situação hipotética: Xisto é Prefeito de determinado Município do Estado do Rio Grande do Sul e está sendo processado pela prática de ato de improbidade administrativa causador de prejuízo ao erário. Na petição inicial, o Ministério Público, autor da ação, enquadrou a conduta de Xisto em um dos incisos do artigo 10, da Lei nº 8.429/1992. Nos termos da Lei de Improbidade Administrativa (Lei nº 8.429/1992), caso Xisto seja condenado, uma das sanções passíveis de lhe ser aplicada, dentre outras, é o pagamento de multa civil",
+      "alternativas": [
+        "equivalente a 2 vezes o valor do dano, podendo ser aumentada até o triplo, em virtude da gravidade do ato praticado, independentemente da situação econômica do réu.",
+        "equivalente ao valor do dano, podendo ser aumentada até o dobro, se o juiz considerar que, em virtude da situação econômica do réu, o valor for ineficaz para reprovação e prevenção do ato de improbidade.",
+        "de até 12 vezes o valor da remuneração percebida pelo agente, podendo ser aumentada até o triplo, se o juiz considerar que, em virtude da situação econômica do réu, o valor for ineficaz para reprovação e prevenção do ato de improbidade.",
+        "de até 24 vezes o valor da remuneração percebida pelo agente, podendo ser aumentada até o dobro, em virtude da gravidade do ato praticado, independentemente da situação econômica do réu.",
+        "equivalente ao valor do dano, não podendo ser aumentada em nenhuma circunstância, haja vista expressa disposição legal nesse sentido."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Após a reforma da Lei nº 14.230/2021, o art. 12, II, da Lei nº 8.429/1992 prevê, para atos que causam prejuízo ao erário (art. 10), multa civil equivalente ao valor do dano. O art. 12, § 2º, autoriza aumentá-la até o dobro se, em razão da situação econômica do réu, o valor for ineficaz para reprovação e prevenção.",
+        "pegadinha": "Na redação anterior à Lei nº 14.230/2021, a multa do art. 10 era de até 2x o valor do dano (pegadinha da letra A). Já o limite de até 24x a remuneração aplica-se ao art. 11 (princípios), e não ao art. 10.",
+        "resumo": "Art. 10 da LIA (dano ao erário): multa civil = valor do dano, aumentável até o dobro conforme a situação econômica do réu (art. 12, II e § 2º)."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q20",
+      "disciplina": "Direito Administrativo",
+      "topico": "Regime Disciplinar – Penalidade de Demissão (Lei nº 8.112/1990)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Ares e Zeus são servidores públicos federais há dez anos. Em fevereiro de 2025, ambos praticaram condutas vedadas, conforme preceitua a Lei nº 8.112/1990. Ares revelou segredo do qual se apropriou em razão do cargo, e Zeus acumulou ilegalmente dois cargos públicos. Nos termos da mencionada Lei nº 8.112/1990,",
+      "alternativas": [
+        "a conduta de Ares está sujeita à penalidade de demissão e a de Zeus à penalidade de advertência.",
+        "a conduta de Ares está sujeita à penalidade de advertência e a de Zeus à penalidade de suspensão.",
+        "ambas as condutas estão sujeitas à penalidade de advertência.",
+        "a conduta de Ares está sujeita à penalidade de advertência e a de Zeus à penalidade de demissão.",
+        "ambas as condutas estão sujeitas à penalidade de demissão."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Conforme o art. 132 da Lei nº 8.112/1990, a penalidade de demissão será aplicada tanto no caso de revelação de segredo do qual se apropriou em razão do cargo (inciso IX) quanto no de acumulação ilegal de cargos, empregos ou funções públicas (inciso XII).",
+        "pegadinha": "Candidatos costumam achar que acumulação ilegal gera apenas advertência ou suspensão; na verdade, constatada a má-fé ou não feita a opção, a pena prevista no art. 132, XII, é a demissão.",
+        "resumo": "Lei 8.112/1990, art. 132, IX e XII: revelação de segredo em razão do cargo e acumulação ilegal de cargos sujeitam-se à demissão."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q16",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 8.112/1990 – Provimento e Investidura",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Ao disciplinar o provimento de cargos públicos, a Lei nº 8.112/1990 estabelece que",
+      "alternativas": [
+        "devem ser reservadas às pessoas portadoras de deficiência até 15% (quinze por cento) das vagas oferecidas no concurso público.",
+        "a investidura em cargo público se perfaz com o ato de nomeação.",
+        "o provimento de cargo público de brasileiro naturalizado far-se-á exclusivamente mediante ato administrativo de competência privativa do chefe do Poder Executivo.",
+        "a investidura em cargo público exige a idade mínima de 18 (dezoito) anos.",
+        "a transferência é uma das formas de provimento do cargo público."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Conforme o art. 5º, V, da Lei nº 8.112/1990, a idade mínima de 18 anos é requisito básico para investidura em cargo público. Erros: A — reserva de até 20% das vagas (art. 5º, §2º); B — investidura ocorre com a POSSE (art. 7º); C — provimento faz-se por ato da autoridade competente de cada Poder (art. 6º); E — transferência foi revogada pela Lei 9.527/97 (inconstitucional pelo STF).",
+        "pegadinha": "Confundir o momento da investidura (posse, não nomeação) ou o teto legal de reserva PcD na Lei 8.112/90 (até 20%).",
+        "resumo": "Lei 8.112/90: investidura ocorre na posse, exige 18 anos mínimos, reserva PcD é até 20%, transferência foi revogada."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q18",
+      "disciplina": "Direito Administrativo",
+      "topico": "Improbidade Administrativa (Lei 8.429/1992 – Reforma 14.230/2021)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Quanto ao processo administrativo e judicial para apuração de ato de improbidade administrativa, estabelece a Lei nº 8.429/1992, com redação dada pela Lei nº 14.230/2021:",
+      "alternativas": [
+        "Na ação por improbidade administrativa, poderá ser formulado, em caráter antecedente ou incidente, pedido de indisponibilidade de bens do réu, sendo vedada, em qualquer hipótese, a decretação de indisponibilidade do bem de família e de valores depositados em caderneta de poupança.",
+        "Somente a pessoa física ou jurídica, vítima de ato de improbidade, poderá representar à autoridade administrativa competente para que seja instaurada investigação destinada a apurar sua prática.",
+        "Atendidos os requisitos da representação, a autoridade determinará a imediata apuração dos fatos, observadas as normas do Código de Processo Penal.",
+        "O juiz poderá autorizar o parcelamento, em até 48 (quarenta e oito) parcelas mensais corrigidas monetariamente, do débito resultante de condenação pela prática de improbidade administrativa se o réu demonstrar incapacidade financeira de saldá-lo de imediato.",
+        "Na ação de improbidade administrativa, quando da instrução processual, deverá ser observada a imposição do ônus da prova ao réu, como estabelecido no Código de Processo Civil."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Literalidade do art. 18, §4º, da Lei nº 8.429/1992 (incluído pela Lei 14.230/2021). Erros: A — bem de família pode ser indisponibilizado se for fruto de vantagem patrimonial indevida (art. 16, §14) e poupança só é protegida até 40 salários mínimos (art. 16, §13); B — QUALQUER pessoa poderá representar (art. 14); C — normas da legislação que regula o processo administrativo disciplinar (art. 14, §3º); E — vedada imposição de ônus da prova ao réu (art. 17, §19, II).",
+        "pegadinha": "Na alternativa A, dizer \"em qualquer hipótese\" sobre bem de família e poupança, ignorando as ressalvas dos §§13 e 14 do art. 16.",
+        "resumo": "Art. 18, §4º, LIA: débito de condenação por improbidade pode ser parcelado em até 48 parcelas mensais se comprovada incapacidade financeira."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q47",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 14.133/2021 – Vedações aos Agentes Públicos e Equipe de Apoio",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Uelder é agente público designado para atuar na área de licitações e contratos, e Dorival é terceiro que auxilia a condução da contratação na qualidade de integrante de equipe de apoio. Considerando apenas as informações fornecidas e em conformidade com a Lei nº 14.133/2021 (Lei de Licitações e Contratos Administrativos), ressalvados os casos previstos em lei, é vedado",
+      "alternativas": [
+        "apenas a Uelder admitir, prever, incluir ou tolerar, nos atos que praticar, situações que, dentre outras, comprometam, restrinjam ou frustrem o caráter competitivo do processo licitatório, inclusive nos casos de participação de sociedades cooperativas.",
+        "a Uelder e a Dorival admitirem, preverem, incluírem ou tolerarem, nos atos que praticarem, situações que, dentre outras, comprometam, restrinjam ou frustrem o caráter competitivo do processo licitatório, exceto nos casos de participação de sociedades cooperativas.",
+        "a Uelder e a Dorival admitirem, preverem, incluírem ou tolerarem, nos atos que praticarem, situações que, dentre outras, comprometam, restrinjam ou frustrem o caráter competitivo do processo licitatório, inclusive nos casos de participação de sociedades cooperativas.",
+        "apenas a Uelder estabelecer tratamento diferenciado de natureza comercial, legal, trabalhista, previdenciária ou qualquer outra entre empresas brasileiras e estrangeiras, inclusive no que se refere a moeda, modalidade e local de pagamento, exceto quando envolvido financiamento de agência internacional.",
+        "a Uelder e a Dorival estabelecerem tratamento diferenciado de natureza comercial, legal, trabalhista, previdenciária ou qualquer outra entre empresas brasileiras e estrangeiras, inclusive no que se refere a moeda, modalidade e local de pagamento, exceto quando envolvido financiamento de agência internacional."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos termos do art. 9º, I, \"a\" e §2º, da Lei nº 14.133/2021, é vedado ao agente público designado para atuar na área de licitações e contratos — E TAMBÉM ao terceiro que auxilie a condução da contratação na qualidade de integrante de equipe de apoio (§2º) — admitir, prever, incluir ou tolerar situações que comprometam, restrinjam ou frustrem o caráter competitivo, INCLUSIVE nos casos de participação de sociedades cooperativas. Em D/E, o erro é \"exceto quando envolvido financiamento de agência internacional\" (a lei diz \"ainda quando envolvido financiamento de agência internacional\", art. 9º, II).",
+        "pegadinha": "Achar que o art. 9º só alcança agentes públicos (esquecendo o §2º) ou inverter \"inclusive/ainda quando\" por \"exceto\" em B e E.",
+        "resumo": "Lei 14.133/21, art. 9º, §2º: vedações de restrição à competitividade (inclusive cooperativas) aplicam-se também a terceiros da equipe de apoio."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q49",
+      "disciplina": "Direito Administrativo",
+      "topico": "Organização Administrativa – Administração Indireta",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Considere:\n\nI. Empresa Pública é pessoa jurídica de direito público e sociedade de economia mista é pessoa jurídica de direito privado na qual há participação do Poder Público na sua gestão e organização.\nII. As fundações instituídas e mantidas pelo Poder Público integram a Administração Pública Indireta, seja federal, estadual ou municipal.\nIII. A autarquia é pessoa jurídica de direito privado; a fundação pode ser de direito público ou privado.\n\nCom relação às entidades da Administração Indireta, é correto o que se afirma APENAS em",
+      "alternativas": [
+        "III.",
+        "I e II.",
+        "I.",
+        "II.",
+        "II e III."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Apenas II está correto: fundações instituídas e mantidas pelo Poder Público integram a Administração Indireta em todas as esferas federativas. Erros: I — empresa pública é pessoa jurídica de direito PRIVADO (assim como a SEM); III — autarquia é pessoa jurídica de direito PÚBLICO.",
+        "pegadinha": "Ler rapidamente o item I e confundir \"Empresa Pública\" com \"pessoa jurídica de direito público\".",
+        "resumo": "Empresa Pública e SEM = direito privado; Autarquia = direito público; Fundações estatais integram a Administração Indireta."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q51",
+      "disciplina": "Direito Administrativo",
+      "topico": "Atos Administrativos – Anulação e Revogação",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Com relação ao ato administrativo é correto afirmar que",
+      "alternativas": [
+        "a revogação, quando se tratar de ato discricionário válido, poderá ser realizada tanto pela Administração Pública que o produziu quanto pelo Poder Judiciário, no desempenho da sua função jurisdicional.",
+        "sua anulação somente poderá ocorrer pelo Poder Judiciário, tendo em vista que os atos administrativos possuem a presunção de legitimidade, produzindo todos os efeitos para os quais foi editado.",
+        "tanto a própria Administração pública quanto o Poder Judiciário têm o poder de anulá-lo quando estiver eivado de vício que o torna ilegal.",
+        "a revogação, quando se tratar de ato discricionário válido, poderá ser realizada apenas pela Administração Pública que o produziu, por razões de oportunidade e conveniência, sendo seus efeitos sempre retroativos (eficácia ex tunc).",
+        "é possível a anulação e a revogação dos atos que geram direitos adquiridos e dos meros atos administrativos, desde que sejam realizadas pelo Poder Judiciário, no desempenho da sua função jurisdicional."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Conforme a Súmula 473 do STF e o art. 53 da Lei nº 9.784/1999, atos administrativos ilegais podem ser anulados tanto pela própria Administração (autotutela) quanto pelo Poder Judiciário (quando provocado). Erros: A — Judiciário não revoga ato administrativo de outro Poder na função jurisdicional; B — nega a autotutela; D — revogação produz efeitos prospectivos (ex nunc), não retroativos (ex tunc); E — atos que geram direitos adquiridos não podem ser revogados.",
+        "pegadinha": "Na alternativa D, toda a frase está certa até o final, quando troca \"ex nunc\" por \"ex tunc\".",
+        "resumo": "Anulação (ilegalidade): Administração ou Judiciário, efeitos ex tunc. Revogação (mérito): só Administração, efeitos ex nunc."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q52",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 14.133/2021 – Diálogo Competitivo",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "De acordo com a Lei nº 14.133/2021 (Lei de Licitações e Contratos Administrativos), o diálogo competitivo é uma modalidade de licitação",
+      "alternativas": [
+        "na qual a Administração apresentará, por ocasião da divulgação do edital em sítio eletrônico oficial, suas necessidades e as exigências já definidas e estabelecerá prazo mínimo de 25 (vinte e cinco) dias úteis para manifestação de interesse na participação da licitação.",
+        "na qual a Administração poderá revelar a outros licitantes as soluções propostas por um deles, independentemente de consentimento, sem poder, entretanto, divulgar as informações sigilosas comunicadas por um licitante sem sua autorização.",
+        "que será conduzida por comissão de contratação composta de no máximo três servidores efetivos, admitida a contratação de profissionais para assessoramento técnico da comissão.",
+        "restrita a contratações pela Administração de objeto que envolva apenas a impossibilidade de as especificações técnicas serem definidas com precisão suficiente pela Administração.",
+        "na qual os critérios empregados para pré-seleção dos licitantes deverão ser previstos em edital, e serão admitidos somente os dez primeiros interessados que preencherem os requisitos objetivos estabelecidos."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Reprodução fiel do art. 32, §1º, inciso I, da Lei nº 14.133/2021. Erros: B — vedado revelar soluções propostas por um licitante sem seu consentimento (art. 32, §1º, IV); C — comissão composta de PELO MENOS 3 servidores efetivos ou empregados públicos permanentes (art. 32, §1º, XI); D — existem outras hipóteses no art. 32, I (inovação tecnológica/técnica, impossibilidade de solução pronta no mercado etc.); E — serão admitidos TODOS os interessados que preencherem os requisitos objetivos (art. 32, §1º, II).",
+        "pegadinha": "Em C, trocar \"pelo menos três\" por \"no máximo três\"; em E, limitar a pré-seleção aos \"dez primeiros\".",
+        "resumo": "Diálogo competitivo (art. 32, Lei 14.133/21): prazo mínimo de 25 dias úteis para manifestação de interesse; comissão com pelo menos 3 servidores efetivos."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q16",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 8.112/1990 – Vencimentos e Débito com o Erário",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Acerca dos vencimentos do servidor público, nos termos da Lei nº 8.112/1990,",
+      "alternativas": [
+        "o servidor em débito com o erário, que for demitido, exonerado ou que tiver sua aposentadoria ou disponibilidade cassada, terá o prazo de 60 (sessenta) dias para quitar o débito.",
+        "exclui-se do teto de remuneração do servidor a gratificação recebida por encargo de curso ou concurso.",
+        "o vencimento do cargo efetivo, acrescido das vantagens de caráter permanente, é irredutível, salvo na hipótese de pandemia.",
+        "o servidor perderá a parcela de remuneração diária, proporcional aos atrasos, ausências e saídas antecipadas, ressalvadas, entre outros, ausências, por até 5 dias, para alistamento ou recadastramento eleitoral.",
+        "o vencimento e a remuneração do servidor não serão objeto de arresto, sequestro ou penhora, exceto nos casos de proventos previdenciários e prestação de alimentos resultante de decisão judicial."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Literalidade do art. 47 da Lei nº 8.112/1990 (prazo de 60 dias para quitar o débito com o erário, sob pena de inscrição em dívida ativa). Erros: B — a gratificação por encargo de curso ou concurso não está no rol de exclusões do art. 42/49 (apenas indenizações e parcelas de caráter indenizatório/adicionais previstos); C — não existe ressalva de \"pandemia\" no art. 41, §3º; D — alistamento ou recadastramento eleitoral é por até 2 dias (art. 97, II); E — a única exceção expressa no art. 48 é prestação de alimentos resultante de decisão judicial.",
+        "pegadinha": "Na alternativa D, trocar 2 dias (art. 97, II) por 5 dias; na E, acrescentar \"proventos previdenciários\" à exceção do art. 48.",
+        "resumo": "Art. 47, Lei 8.112/90: servidor demitido/exonerado/com aposentadoria cassada tem 60 dias para quitar débito com o erário."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q17",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 9.784/1999 – Processo Administrativo Federal",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Nos termos da Lei nº 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública Federal,",
+      "alternativas": [
+        "a intimação do interessado deverá conter sua identificação, a finalidade da intimação e a indicação dos fatos, sendo desnecessária a indicação dos fundamentos legais pertinentes à infração cometida, uma vez que a ninguém é dado alegar ignorância da lei.",
+        "por razões de ordem técnica ou jurídica, a competência para edição de atos de caráter normativo é passível de delegação, para outros órgãos, ainda que não sejam hierarquicamente subordinados ao órgão administrativo a quem ela foi atribuída como própria.",
+        "na hipótese de o interessado postular a suspeição da autoridade processante, sendo indeferida essa alegação, caberá recurso, com efeito suspensivo, pois o curso do processo administrativo depende da solução definitiva desse incidente.",
+        "após a conclusão da instrução do processo administrativo, a Administração tem o prazo de até trinta dias para decidir, porém, conforme a complexidade do caso em julgamento, serão permitidas até mais 2 (duas) prorrogações por iguais períodos, expressamente motivadas.",
+        "o desatendimento a intimação para ciência de decisão ou efetivação de diligências, no curso do processo, não importará no reconhecimento da verdade dos fatos nela contidos, tampouco em renúncia a direito pelo administrado."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Reprodução do art. 27 da Lei nº 9.784/1999 (não existe revelia com presunção de veracidade contra o administrado). Erros: A — art. 26, §1º, VI exige indicação dos fatos E fundamentos legais; B — edição de atos normativos é indelegável (art. 13, I); C — recurso contra indeferimento de suspeição NÃO tem efeito suspensivo (art. 21); D — prazo de 30 dias prorrogável por UMA única vez por igual período (art. 49).",
+        "pegadinha": "Na alternativa D, trocar \"salvo prorrogação por igual período\" (uma prorrogação) por \"até mais 2 prorrogações\".",
+        "resumo": "Art. 27, Lei 9.784/99: desatendimento da intimação não implica confissão/verdade dos fatos nem renúncia a direito."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q18",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 14.133/2021 – Modalidades de Licitação",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Ao definir as modalidades de licitação, a Lei nº 14.133/2021 (Lei de Licitações e Contratos Administrativos) estabelece que se utiliza",
+      "alternativas": [
+        "a concorrência, para contratação de bens e serviços especiais e de obras e serviços comuns e especiais de engenharia.",
+        "o concurso, para escolha de trabalho técnico, científico e artístico, sendo restrita aos candidatos que estejam vinculados a universidades ou escolas técnicas federais.",
+        "o leilão, para aquisição de bens e serviços comuns a quem oferecer o maior lance.",
+        "o pregão, para aquisição de bens imóveis ou de bens móveis, cujo critério de julgamento poderá ser o de menor preço ou o de maior desconto.",
+        "a licitação internacional, para as hipóteses em que haja cotação de preços em moeda estrangeira, devendo ser processada no exterior, na sede da representação brasileira, para ser executada em território nacional."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Literalidade do art. 6º, XXXVIII, da Lei nº 14.133/2021: concorrência é a modalidade de licitação para contratação de bens e serviços especiais e de obras e serviços comuns e especiais de engenharia. Erros: B — concurso não se restringe a vinculados a universidades (art. 6º, XXXIX); C — leilão é para ALIENAÇÃO de bens imóveis ou móveis inservíveis/apreendidos (art. 6º, XL); D — pregão é obrigatório para bens e serviços COMUNS, não para bens imóveis (art. 6º, XLI); E — licitação internacional é processada em território nacional (art. 6º, XXXV).",
+        "pegadinha": "Achar que serviços comuns de engenharia só admitem pregão — o art. 6º, XXXVIII inclui expressamente serviços comuns e especiais de engenharia na concorrência.",
+        "resumo": "Concorrência (art. 6º, XXXVIII, Lei 14.133/21): bens/serviços especiais + obras e serviços comuns e especiais de engenharia."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q45",
+      "disciplina": "Direito Administrativo",
+      "topico": "Organização Administrativa – Administração Direta e Indireta",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "São exemplos de integrantes da Administração direta e da Administração indireta, respectivamente:",
+      "alternativas": [
+        "o Gabinete da Casa Civil e a Defensoria Pública da União.",
+        "os Correios e o Banco do Brasil.",
+        "o Ministério da Economia e a Fundação Nacional do Índio (FUNAI).",
+        "o Tribunal Superior do Trabalho e os Juízes do Trabalho.",
+        "a Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (Funpresp-Exe) e o Ministério do Trabalho e Previdência."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O Ministério da Economia é órgão da Administração Direta da União; a FUNAI (Fundação Nacional dos Povos Indígenas / do Índio) é fundação pública integrante da Administração Indireta. Erros: A — ambos são órgãos da Administração Direta; B — ambos são da Administração Indireta (EP e SEM); D — ambos são órgãos do Poder Judiciário (Direta); E — inverte a ordem (fundação na indireta e ministério na direta).",
+        "pegadinha": "Na alternativa E, inverter a ordem pedida (\"respectivamente\"); na A, achar que a DPU integra a Administração Indireta.",
+        "resumo": "Ministérios = Administração Direta; Autarquias, Fundações Públicas (ex.: FUNAI), EPs e SEMs = Administração Indireta."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q46",
+      "disciplina": "Direito Administrativo",
+      "topico": "Princípios da Administração Pública – Nepotismo (SV 13)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "\"A nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na Administração pública direta e indireta em qualquer dos poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas, viola a Constituição Federal.\" (Enunciado da Súmula Vinculante nº 13)\n\nAs decisões do Supremo Tribunal Federal amiúde recorrem à ponderação, em que algumas normas são sopesadas em relação às demais do sistema. Na edição da SV nº 13 pesaram mais e menos, respectivamente, os princípios da",
+      "alternativas": [
+        "Eficiência e da Moralidade.",
+        "Moralidade e da Impessoalidade.",
+        "Publicidade e da Moralidade.",
+        "Impessoalidade e da Legalidade.",
+        "Legalidade e da Publicidade."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Ao editar a Súmula Vinculante nº 13, o STF entendeu que a vedação ao nepotismo decorre diretamente dos princípios constitucionais da IMPESSOALIDADE e da moralidade (art. 37, caput), dispensando lei formal prévia específica para proibi-lo — logo, na ponderação, pesou mais a Impessoalidade e menos a Legalidade estrita.",
+        "pegadinha": "Marcar B (Moralidade e Impessoalidade), quando ambos caminharam juntos a favor da vedação ao nepotismo, em superação à exigência de legalidade formal prévia.",
+        "resumo": "SV 13 (nepotismo): prevaleceu a Impessoalidade (junto à moralidade) sobre a exigência de Legalidade formal específica."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q47",
+      "disciplina": "Direito Administrativo",
+      "topico": "Poderes Administrativos – Poder Vinculado",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Quanto aos poderes administrativos é",
+      "alternativas": [
+        "vinculado aquele em que não há margem de liberdade para o exercício.",
+        "de polícia aquele em que não há margem de liberdade para o exercício.",
+        "discricionário aquele em que não há margem de liberdade para o exercício.",
+        "vinculado aquele em que sempre há margem de liberdade para o exercício, nos limites da lei.",
+        "de polícia aquele em que sempre há margem de liberdade para o exercício, nos limites da lei."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "No poder vinculado, a lei estabelece previamente todos os requisitos e o único comportamento possível do agente público, sem margem de liberdade (mérito). No poder discricionário há margem de escolha (conveniência e oportunidade) nos limites da lei. Já o poder de polícia é em regra discricionário, mas pode ser vinculado (ex.: licença para construir).",
+        "pegadinha": "Na alternativa E, dizer que no poder de polícia SEMPRE há margem de liberdade (há atos vinculados no poder de polícia, como licenças).",
+        "resumo": "Poder vinculado = sem margem de liberdade; poder discricionário = margem de conveniência e oportunidade nos limites legais."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q48",
+      "disciplina": "Direito Administrativo",
+      "topico": "Controle Externo – Competência do TCU",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "As contas do Presidente do Tribunal Regional do Trabalho são",
+      "alternativas": [
+        "apreciadas pelo Tribunal de Contas da União, que emite parecer prévio para julgamento pelo Conselho Nacional de Justiça.",
+        "tomadas pelo Tribunal de Contas da União, que as julga.",
+        "apreciadas pelo Tribunal de Contas do Estado em que instalado, que emite parecer prévio para julgamento pelo Conselho Nacional de Justiça.",
+        "tomadas pelo Tribunal de Contas do Estado em que instalado, que as julga.",
+        "apreciadas pelo Tribunal de Contas da União que emite parecer prévio para julgamento pelo Congresso Nacional."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Os TRTs são órgãos federais (Justiça do Trabalho da União), logo sujeitos à fiscalização do TCU (não do TCE). Ademais, o TCU emite parecer prévio apenas sobre as contas prestadas anualmente pelo Presidente da República (art. 71, I, CF); quanto aos administradores e demais responsáveis por dinheiros, bens e valores públicos federais — incluindo o Presidente de TRT —, compete ao próprio TCU JULGAR as contas (art. 71, II, CF).",
+        "pegadinha": "Confundir a competência de emitir parecer prévio (só para contas de governo do Chefe do Executivo) com o julgamento de contas de gestão (feito diretamente pelo TCU).",
+        "resumo": "CF art. 71, II: contas de gestão do Presidente de TRT (órgão federal) são tomadas e JULGADAS pelo TCU."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q49",
+      "disciplina": "Direito Administrativo",
+      "topico": "Organização Administrativa – Autarquias",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "É exemplo de Autarquia Federal",
+      "alternativas": [
+        "o Tribunal Regional do Trabalho da 5ª Região (TRT-5).",
+        "o Instituto Nacional do Seguro Social (INSS).",
+        "o Serviço Federal de Processamento de Dados (SERPRO).",
+        "a Controladoria-Geral da União (CGU).",
+        "o Departamento de Polícia Federal."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O INSS é autarquia federal (pessoa jurídica de direito público integrante da Administração Indireta). Os demais: TRT-5, CGU e Departamento de Polícia Federal são órgãos da Administração Direta; SERPRO é empresa pública federal.",
+        "pegadinha": "Confundir SERPRO (empresa pública) ou Polícia Federal / CGU (órgãos da Administração Direta) com autarquias.",
+        "resumo": "INSS = autarquia federal; SERPRO = empresa pública; TRT, CGU e PF = órgãos da Administração Direta."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q50",
+      "disciplina": "Direito Administrativo",
+      "topico": "Atos Administrativos – Elementos / Requisitos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Entre os elementos (ou requisitos) do ato administrativo estão a",
+      "alternativas": [
+        "competência e a autoexecutoriedade.",
+        "vinculação e a imperatividade.",
+        "discricionariedade e a presunção de legitimidade.",
+        "data e o local.",
+        "competência e a finalidade."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Os 5 elementos (ou requisitos de validade) do ato administrativo (Lei 4.717/65, art. 2º) são: Competência, Finalidade, Forma, Motivo e Objeto (mnemônico CoFiFoMOb). Já autoexecutoriedade, imperatividade e presunção de legitimidade são ATRIBUTOS (características) do ato administrativo.",
+        "pegadinha": "Misturar elementos/requisitos (CoFiFoMOb) com atributos (PATI: Presunção de legitimidade, Autoexecutoriedade, Tipicidade, Imperatividade).",
+        "resumo": "Elementos (requisitos) = Competência, Finalidade, Forma, Motivo e Objeto."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q51",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 9.784/1999 – Decadência Administrativa (Anulação)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "O direito da Administração de anular os atos administrativos que praticar e dos quais decorram efeitos favoráveis para os destinatários",
+      "alternativas": [
+        "ainda que decaia, é compatível com outras medidas de impugnação de sua validade, mesmo inocorrente má-fé.",
+        "não decai nem prescreve, de acordo com a Constituição Federal.",
+        "decai em cento e vinte dias, contados da data em que foram praticados.",
+        "decai em dez anos, contados da data em que foram praticados.",
+        "decai em cinco anos, contados da data em que foram praticados."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Nos termos do art. 54 da Lei nº 9.784/1999, o direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em CINCO ANOS, contados da data em que foram praticados, salvo comprovada má-fé.",
+        "pegadinha": "Trocar o prazo decadencial de 5 anos por 120 dias (prazo do Mandado de Segurança, alternativa C) ou 10 anos (prazo prescricional geral do Código Civil, alternativa D).",
+        "resumo": "Art. 54, Lei 9.784/99: decadência de 5 anos para anular atos favoráveis (salvo má-fé)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q52",
+      "disciplina": "Direito Administrativo",
+      "topico": "Improbidade Administrativa – Art. 11 após a Lei 14.230/2021",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Percebida como excessivamente abrangente, a descrição da conduta ímproba delineada ao art. 11 da Lei nº 8.429/1992 foi mais bem pormenorizada com a edição da Lei nº 14.230/2021. Com o advento de tal reforma da Lei de Improbidade, para caracterização do ato de que trata o art. 11, passou-se a exigir",
+      "alternativas": [
+        "o enriquecimento ilícito do agente e a afastar a simples violação do dever de lealdade às instituições.",
+        "o concurso de pessoas e a exigir a existência de parecer jurídico prévio desfavorável.",
+        "dolo na conduta e a afastar a simples violação do dever de lealdade às instituições.",
+        "o concurso de pessoas e a afastar a simples violação do dever de lealdade às instituições.",
+        "dolo na conduta e a exigir o enriquecimento ilícito do agente."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A Lei nº 14.230/2021 reformulou o art. 11 da LIA (atos que atentam contra os princípios da Administração Pública): passou a exigir conduta DOLOSA (dolo específico) tipificada em rol taxativo (suprimindo o antigo \"notadamente\"), retirou do caput a menção genérica à violação do \"dever de lealdade às instituições\" (mantendo honestidade, imparcialidade e legalidade) e exigiu lesividade relevante ao bem jurídico tutelado (§4º).",
+        "pegadinha": "Misturar o art. 11 (violação a princípios) com o art. 9º (enriquecimento ilícito) nas alternativas A e E.",
+        "resumo": "Art. 11 da LIA pós-14.230/21: rol taxativo, exige dolo específico e afastou a simples violação ao dever de lealdade às instituições."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q16",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 8.112/1990 – Vantagens do Servidor",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Nos termos da Lei nº 8.112/1990, relativamente à disciplina das vantagens do servidor público,",
+      "alternativas": [
+        "não será concedida ajuda de custo ao servidor que se afastar do cargo, ou reassumi-lo, em virtude de mandato eletivo.",
+        "as indenizações, as gratificações e os adicionais não se incorporam ao vencimento ou provento do servidor para qualquer efeito.",
+        "a diária é concedida ao servidor por dia de afastamento, sendo devida integralmente, ainda que o deslocamento não exija pernoite fora da sede.",
+        "o auxílio-moradia será concedido no prazo de 3 (três) meses, após o servidor comprovar a despesa efetuada com aluguel de moradia ou com meio de hospedagem administrado por empresa hoteleira.",
+        "não será concedida indenização de transporte ao servidor que realizar despesas com a utilização de meio próprio de locomoção para a execução de serviços externos."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Conforme o art. 55 da Lei nº 8.112/1990, não será concedida ajuda de custo ao servidor que se afastar do cargo, ou reassumi-lo, em virtude de mandato eletivo. Erros das demais: B — gratificações e adicionais incorporam-se nos casos e condições indicados em lei (art. 49, §2º); C — sem pernoite, diária é devida pela metade (art. 58, §1º); D — prazo de 1 mês (art. 60-C); E — é devida indenização de transporte (art. 60).",
+        "pegadinha": "Na alternativa B, generalizar para gratificações e adicionais a regra de não incorporação que só vale de forma absoluta para as indenizações.",
+        "resumo": "Lei 8.112/90, art. 55: sem ajuda de custo no afastamento ou reassunção por mandato eletivo."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q18",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 14.133/2021 – Âmbito de Aplicação",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Conforme expressa previsão legal, NÃO se subordinam ao regime da Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021) os contratos",
+      "alternativas": [
+        "de locação.",
+        "que tenham por objeto operação de crédito, interno ou externo, e gestão de dívida pública.",
+        "de alienação e concessão de direito real de uso de bens.",
+        "de tecnologia da informação e de comunicação.",
+        "que visem à prestação de serviços por microempresas e empresas de pequeno porte, sujeitas a normas previstas em legislação própria."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Nos termos do art. 3º, inciso I, da Lei nº 14.133/2021, não se subordinam ao regime desta Lei os contratos que tenham por objeto operação de crédito, interno ou externo, e gestão de dívida pública, incluídas as contratações de agente financeiro e a concessão de garantia relacionadas a esses contratos. Os demais itens (A, C, D) estão expressamente incluídos no art. 2º, e ME/EPP aplicam a lei com benefícios da LC 123/2006 (art. 4º).",
+        "pegadinha": "Achar que contratos de locação (regidos predominantemente pelo direito privado) estão fora da Lei 14.133/2021 — o art. 2º, III os inclui expressamente.",
+        "resumo": "Art. 3º, I da Lei 14.133/21 exclui operação de crédito e gestão de dívida pública."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q31",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 14.133/2021 – Alienação de Bens",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Considere que a Administração, em um programa de ajuste fiscal, pretenda alienar bens móveis inservíveis, bem como alguns imóveis desocupados e não afetados a nenhum serviço público. De acordo com as disposições previstas na Lei nº 14.133/2021, no que concerne à modalidade licitatória, aplica-se",
+      "alternativas": [
+        "leilão para os móveis inservíveis e concorrência, obrigatoriamente, para os imóveis independentemente da origem.",
+        "leilão, tanto para os móveis inservíveis como para os imóveis, independentemente da forma de aquisição, com necessidade de prévia avaliação.",
+        "pregão para os móveis inservíveis e leilão ou concorrência para os imóveis, a depender do valor e da forma de aquisição.",
+        "leilão para os móveis e para os imóveis adquiridos por adjudicação ou dação em pagamento, e concorrência para os imóveis oriundos de desapropriação.",
+        "leilão para alienação dos imóveis e, no caso dos móveis inservíveis, cuida-se de hipótese de licitação dispensada."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Na Lei nº 14.133/2021 (arts. 6º, XL e 76), o leilão é a modalidade de licitação para alienação de bens imóveis OU de bens móveis inservíveis ou legalmente apreendidos, independentemente da origem de aquisição, exigida avaliação prévia (e, para imóveis, autorização legislativa na Administração direta/autárquica/fundacional).",
+        "pegadinha": "Aplicar a regra revogada da Lei 8.666/93 (que exigia concorrência para imóveis em geral e admitia leilão apenas para imóveis oriundos de procedimento judicial ou dação em pagamento).",
+        "resumo": "Na Lei 14.133/21, alienação de móveis inservíveis e de imóveis faz-se por LEILÃO."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q32",
+      "disciplina": "Direito Administrativo",
+      "topico": "Atos Administrativos – Controle Judicial e Discricionariedade",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Considere que agente público tenha outorgado permissão de uso de bem público a particular e o ato de permissão tenha sido questionado perante o Poder Judiciário. Considerando o caráter discricionário do ato, tem-se que o Poder Judiciário",
+      "alternativas": [
+        "não poderá imiscuir-se nas razões de conveniência e oportunidade, porém poderá anular o ato se verificado desvio de finalidade.",
+        "não poderá anular o ato ainda que se mostrem inverídicos os motivos declinados pela autoridade para sua edição, eis que o motivo integra o cerne da discricionariedade.",
+        "poderá analisar os aspectos de legalidade e de mérito do ato, anulando-o caso verificada inadequação do ponto de vista da conveniência ou oportunidade.",
+        "não poderá analisar a legalidade ou a conveniência do ato, eis que fundado na discricionariedade da Administração.",
+        "apenas poderá pronunciar-se sobre requisitos formais do ato e acerca da competência da autoridade que o praticou."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O Poder Judiciário não substitui a Administração no mérito administrativo (conveniência e oportunidade), mas controla plenamente a legalidade do ato discricionário, podendo anulá-lo por vício em qualquer elemento — inclusive desvio de finalidade ou inexistência/falsidade dos motivos declarados (teoria dos motivos determinantes).",
+        "pegadinha": "Na alternativa B, negar a teoria dos motivos determinantes; na E, restringir o controle judicial apenas a forma e competência.",
+        "resumo": "Judiciário não invade mérito, mas anula ato discricionário com vício de legalidade (ex.: desvio de finalidade)."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q33",
+      "disciplina": "Direito Administrativo",
+      "topico": "Organização Administrativa – Autarquias",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "O regime jurídico aplicável às autarquias contempla",
+      "alternativas": [
+        "igual regime das empresas públicas e sociedades de economia mista prestadoras de serviço público em relação a licitações e proteção do patrimônio.",
+        "algumas derrogações do direito público em relação à sua natureza privada, notadamente quando são prestadoras de serviço público.",
+        "prerrogativas de pessoa jurídica de direito público, incluindo a impenhorabilidade de seus bens e submissão ao regime de precatórios.",
+        "as mesmas limitações aplicáveis às fundações quanto a afetação de seus bens, os quais, contudo, não são imprescritíveis.",
+        "o mesmo regime de execução judicial aplicável à Fazenda Pública, porém regime diverso em relação a seus bens que não são protegidos pela impenhorabilidade."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "As autarquias são pessoas jurídicas de direito público integrantes da Administração indireta. Seus bens são públicos (inalienáveis enquanto afetados, impenhoráveis, imprescritíveis e não oneráveis) e suas dívidas judiciais submetem-se ao regime de precatórios (art. 100 da CF/88).",
+        "pegadinha": "Misturar regime de empresas estatais (pessoas jurídicas de direito privado, Lei 13.303/16) com o regime das autarquias.",
+        "resumo": "Autarquias têm personalidade de direito público, bens públicos (impenhoráveis/imprescritíveis) e precatórios."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q34",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "As disposições introduzidas pela Lei nº 13.869, de 2019, relativas a sanções e penas pela prática de atos de abuso de autoridade,",
+      "alternativas": [
+        "embora alcancem os membros de todos os Poderes, somente podem ensejar a perda de cargo ou função pública em relação a membros do Poder Executivo.",
+        "não alcançam membros do Poder Judiciário, em face das prerrogativas inerentes à função, incidindo tão somente sobre condutas de membros do Poder Executivo.",
+        "aplicam-se a membros do Poder Judiciário e do Poder Executivo, porém não alcançam os detentores de mandato eletivo do Poder Legislativo.",
+        "aplicam-se também a membros do Poder Judiciário, podendo inclusive ensejar, de forma não automática, no caso de reincidência, a perda do cargo.",
+        "aplicam-se apenas a agentes políticos, podendo ensejar perda do mandato ou função pública e restrição temporária dos direitos políticos."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A Lei nº 13.869/2019 aplica-se a qualquer agente público de todos os Poderes, incluindo membros do Poder Judiciário (art. 2º, III). A perda do cargo, mandato ou função pública é efeito NÃO automático da condenação, condicionado à reincidência em crime de abuso de autoridade e à declaração motivada na sentença (art. 4º, III e parágrafo único).",
+        "pegadinha": "Esquecer os dois requisitos cumulativos para perda do cargo no art. 4º, parágrafo único: reincidência específica + declaração motivada (não automática).",
+        "resumo": "Lei 13.869/19 abrange todos os Poderes (inclusive Judiciário); perda do cargo não é automática e exige reincidência."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q35",
+      "disciplina": "Direito Administrativo",
+      "topico": "Licitações e Contratos – Sanções Administrativas",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Considere que determinado particular que celebrou contrato com a Administração após sagrar-se vencedor de procedimento licitatório, em face de reiterados descumprimentos das suas obrigações contratuais, foi declarado inidôneo, ficando temporariamente impedido de participar de outros certames e firmar novos contratos com a Administração. Referida declaração",
+      "alternativas": [
+        "extrapola o poder disciplinar da Administração, por configurar restrição de direitos, dependendo de declaração judicial, transitada em julgado, proferida em processo específico no âmbito civil ou criminal.",
+        "caracteriza medida cautelar fundada no poder de polícia, podendo ser aplicada pelo gestor do contrato nas hipóteses previstas em lei, mediante processo administrativo próprio.",
+        "depende da prévia condenação do contratado ou de seus administradores pela prática de algum dos crimes capitulados na legislação de licitação, constituindo pena acessória a tais delitos.",
+        "constitui sanção administrativa que somente pode ser aplicada após processo que assegure contraditório e ampla defesa, e independe de conduta que configure crime contra a Administração.",
+        "somente pode ser proferida pelo Tribunal de Contas, em processo de Tomada de Contas Especial no qual seja apurado prejuízo à Administração e individualizadas as condutas e responsabilidades da contratada e de seus administradores."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A declaração de inidoneidade para licitar ou contratar é sanção administrativa prevista na Lei nº 14.133/2021 (art. 156, IV), aplicável pela Administração (mediante processo de responsabilização com contraditório e ampla defesa, art. 158) por infrações administrativas, independentemente de tipificação penal (independência das instâncias).",
+        "pegadinha": "Confundir o poder disciplinar (vínculo contratual específico) com poder de polícia (B) ou exigir prévia condenação penal (C).",
+        "resumo": "Declaração de inidoneidade = sanção administrativa (poder disciplinar), exige contraditório/ampla defesa e independe de crime."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q36",
+      "disciplina": "Direito Administrativo",
+      "topico": "Improbidade Administrativa (Lei 8.429/1992 – Reforma 14.230/2021)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "De acordo com a atual disciplina legal aplicável a atos de improbidade administrativa, na forma prevista na Lei nº 8.429/1992 a partir das alterações introduzidas pela Lei nº 14.230, de 2021, constituem condutas passíveis de enquadramento como ato de improbidade",
+      "alternativas": [
+        "condutas dolosas ou culposas praticadas no exercício da função ou desempenho de competências públicas que ensejem comprovado prejuízo à Administração.",
+        "aquelas em que esteja presente a voluntariedade do agente, independentemente da intenção de alcançar ou produzir o resultado previsto nas condutas tipificadas pela Lei.",
+        "apenas condutas tipificadas no referido diploma que contem com o elemento subjetivo dolo, consistente na vontade consciente de alcançar o resultado ilícito correspondente.",
+        "apenas as que ensejem enriquecimento ilícito do agente público ou privado, afastadas condutas, culposas ou dolosas, que ensejem apenas prejuízo à Administração.",
+        "atos dolosos praticados exclusivamente por agentes públicos, sendo que as disposições da Lei não alcançam particulares que concorram ou se beneficiem do ato ímprobo."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Após a Lei nº 14.230/2021, o art. 1º, §§1º e 2º, da LIA exige o elemento subjetivo DOLO (específico) para todas as modalidades de improbidade, definido como a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11, não bastando a voluntariedade do agente (§2º).",
+        "pegadinha": "Marcar A (antiga admissão de culpa no art. 10) ou B (a mera voluntariedade foi expressamente excluída pelo art. 1º, §2º).",
+        "resumo": "Lei 14.230/21: improbidade exige dolo específico (vontade livre e consciente do resultado ilícito); não há modalidade culposa."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q37",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 8.112/1990 – Provimento (Readaptação)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "O instituto da readaptação, na forma prevista na Lei nº 8.112/1990, que dispõe sobre o regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais, consiste em",
+      "alternativas": [
+        "procedimento de natureza disciplinar aplicado ao servidor que tenha cometido faltas funcionais puníveis com pena de suspensão, como sucedâneo à aplicação da referida sanção.",
+        "modalidade de investidura em cargo de atribuições e responsabilidades compatíveis com limitação sofrida pelo servidor em sua capacidade física ou mental, verificada em inspeção médica.",
+        "modalidade de movimentação funcional passível de utilização apenas enquanto não concluído o estágio probatório, quando se verificar, mediante relatório circunstanciado, que o servidor poderá ter melhor aproveitamento em local de lotação diverso do original.",
+        "modalidade de retorno ao cargo de origem do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+        "reinvestidura do servidor estável no cargo anteriormente ocupado, ou no cargo resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Nos termos do art. 24 da Lei nº 8.112/1990, readaptação é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental verificada em inspeção médica. A alternativa D descreve reversão (art. 25) e a E descreve reintegração (art. 28).",
+        "pegadinha": "Confundir as formas de provimento derivado: readaptação (limitação física/mental), reversão (retorno do aposentado) e reintegração (invalidação da demissão).",
+        "resumo": "Readaptação (art. 24, Lei 8.112/90): investidura em cargo compatível com limitação física ou mental."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q38",
+      "disciplina": "Direito Administrativo",
+      "topico": "Controle Externo – Tribunal de Contas",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Suponha que o Tribunal de Contas tenha considerado irregular determinado contrato administrativo, por entender que a modalidade licitatória adotada, pregão, não foi a adequada, eis que não se trataria de serviço de natureza comum. A decisão do Tribunal imputou multa à autoridade responsável pela instauração do procedimento licitatório, identificando, ainda, dano ao erário e determinando à Administração a apuração dos prejuízos in concreto. De acordo com as disposições constitucionais aplicáveis, tem-se que",
+      "alternativas": [
+        "a aplicação de multa não possui embasamento jurídico, eis que somente cabível na hipótese de descumprimento ou resistência injustificada no cumprimento de determinação da Corte de Contas.",
+        "o Tribunal extrapolou suas competências, eis que não pode aplicar sanções pecuniárias, mas apenas julgar a regularidade ou irregularidade dos atos.",
+        "o Tribunal proferiu decisão ilíquida, eis que não delimitou o montante dos prejuízos decorrentes do ato, o que impede a cobrança da multa.",
+        "a multa aplicada pela Corte de Contas possui eficácia de título executivo e sua cobrança independe da subsequente apuração de outros eventuais prejuízos à Administração.",
+        "a exequibilidade da multa aplicada pressupõe a prévia instauração de procedimento de Tomada de Contas Especial, onde são individualizadas as responsabilidades e os danos."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Conforme o art. 71, VIII e §3º, da CF/88, compete ao Tribunal de Contas aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas em lei (incluindo multa), e as decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de título executivo, podendo a multa ser executada independentemente da apuração ulterior de outros danos.",
+        "pegadinha": "Vincular a exequibilidade da multa à prévia liquidação do dano ao erário ou à instauração de Tomada de Contas Especial.",
+        "resumo": "CF art. 71, §3º: decisões do Tribunal de Contas que imputam débito ou multa têm eficácia de título executivo."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q39",
+      "disciplina": "Direito Administrativo",
+      "topico": "Organização da Administração Direta e Indireta",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "No que concerne à organização da Administração direta e indireta da União, tem-se que\n\nI. a criação de órgãos públicos é matéria de reserva da Administração, sendo, portanto, privativa do Chefe do Executivo, a quem cabe dispor mediante decreto.\nII. as autarquias são instituídas por lei, enquanto as empresas públicas e sociedades de economia mista devem contar com autorização legislativa para sua criação.\nIII. a extinção de cargos públicos depende de lei, salvo em relação aos vagos, cuja extinção pode ser feita por decreto presidencial.\nIV. o consórcio, quando constituído com personalidade de direito público, integra a Administração indireta dos entes da Federação consorciados.\n\nEstá correto o afirmado, APENAS, em",
+      "alternativas": [
+        "II, III e IV.",
+        "II e III.",
+        "II e IV.",
+        "I e IV.",
+        "I e III."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "I é incorreto: a criação e extinção de Ministérios e órgãos da administração pública dependem de LEI (art. 48, XI e art. 84, VI, \"a\" da CF/88 proíbe decreto autônomo para criar ou extinguir órgãos). II está correto (art. 37, XIX). III está correto (art. 84, VI, \"b\"). IV está correto (art. 6º, §1º, Lei 11.107/2005).",
+        "pegadinha": "Confundir organização e funcionamento da administração (que cabe em decreto autônomo quando não aumenta despesa nem cria/extingue órgãos) com criação de órgãos (exige lei).",
+        "resumo": "Criação/extinção de órgãos = lei; extinção de cargo vago = decreto; autarquia = lei cria; estatal = lei autoriza; consórcio público de direito público = adm. indireta."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q40",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 14.133/2021 – Seleção de Leiloeiro Oficial",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Suponha que a Administração intente selecionar leiloeiro oficial para proceder à alienação de ativos de sua titularidade. De acordo com as disposições da Lei nº 14.133/2021, que dispõe sobre licitações e contratos administrativos, a seleção",
+      "alternativas": [
+        "deve ser feita mediante diálogo competitivo, envolvendo ao menos 3 (três) interessados devidamente habilitados, sagrando-se vencedor o que apresentar a melhor combinação entre experiência prévia e valor da comissão requerida.",
+        "poderá ser feita mediante chamamento público, recaindo a escolha sobre aquele que demonstrar maior experiência a partir da comprovação da condução de leilões bem sucedidos.",
+        "deverá ser feita mediante credenciamento ou licitação na modalidade pregão, utilizando como critério de julgamento o maior desconto para as comissões a serem cobradas.",
+        "deverá ser feita como etapa preliminar da própria modalidade leilão, quando da instauração do certame voltado à alienação dos ativos.",
+        "sujeita-se a procedimento de pré-qualificação, em que são ranqueados, por ordem crescente de experiência e decrescente de comissão requerida, os leiloeiros credenciados para atuar por demanda da Administração."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos exatos termos do art. 31, §1º, da Lei nº 14.133/2021, se a Administração optar pela realização de leilão por intermédio de leiloeiro oficial, deverá selecioná-lo mediante credenciamento ou licitação na modalidade pregão e adotar o critério de julgamento de maior desconto para as comissões a serem cobradas.",
+        "pegadinha": "Misturar procedimentos auxiliares (pré-qualificação, chamamento público) ou diálogo competitivo com a regra expressa do art. 31, §1º.",
+        "resumo": "Art. 31, §1º, Lei 14.133/21: leiloeiro oficial é selecionado por credenciamento ou pregão (critério: maior desconto nas comissões)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q16",
+      "disciplina": "Direito Administrativo",
+      "topico": "Agentes Públicos — Investidura (Lei 8.112/1990)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Antônio é brasileiro, tem 25 anos de idade, não está em gozo dos direitos políticos, possui deficiência visual bilateral e deseja prestar concurso público cujas atribuições são compatíveis com a deficiência que possui. Nessa situação, com base apenas nas informações fornecidas, de acordo com a Lei nº 8.112/1990, Antônio",
+      "alternativas": [
+        "poderá ser investido em cargo público, sendo que, de acordo com a referida lei, devem ser reservadas até 20% das vagas oferecidas no concurso para as pessoas com deficiência.",
+        "poderá ser investido em cargo público, pois tem assegurado o direito de se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a deficiência que possui.",
+        "não poderá ser investido em cargo público.",
+        "poderá ser investido em cargo público, desde que possua o nível de escolaridade exigido para o exercício do cargo.",
+        "poderá ser investido em cargo público, sendo que, de acordo com a referida lei, devem ser reservadas até 30% das vagas oferecidas no concurso para as pessoas com deficiência."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos termos do art. 5º, II, da Lei nº 8.112/1990, o gozo dos direitos políticos é requisito básico obrigatório para investidura em cargo público. Como Antônio não está em gozo dos direitos políticos, não poderá ser investido.",
+        "pegadinha": "O enunciado traz informações verdadeiras sobre reserva de até 20% das vagas para PcD (art. 5º, §2º) para distrair o candidato do impedimento central: ausência de gozo dos direitos políticos.",
+        "resumo": "Sem gozo dos direitos políticos, não há investidura em cargo público (art. 5º, II, Lei 8.112/90)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q17",
+      "disciplina": "Direito Administrativo",
+      "topico": "Agentes Públicos — Licenças (Lei 8.112/1990)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "De acordo com a Lei nº 8.112/1990, a licença por trinta dias, por motivo de doença de dependente de servidor público, que viva a suas expensas e conste do seu assentamento funcional,",
+      "alternativas": [
+        "é possível, independentemente de comprovação por perícia médica oficial, se a assistência direta do servidor for indispensável e não puder ser prestada simultaneamente com o exercício do cargo ou mediante compensação de horário, na forma da lei.",
+        "é possível, mediante comprovação por perícia médica oficial, se a assistência direta do servidor for indispensável, ainda que possa ser prestada simultaneamente com o exercício do cargo, se assim for o desejo do servidor.",
+        "somente será possível se esse dependente for filho menor de 18 anos do servidor, pois é vedada a concessão de licença por motivo de doença em outras pessoas, ainda que familiares.",
+        "não é possível, pois ao servidor somente pode ser concedida licença por motivo de afastamento do cônjuge ou companheiro, para o serviço militar ou para atividade política.",
+        "é possível, mediante comprovação por perícia médica oficial, se a assistência direta do servidor for indispensável e não puder ser prestada simultaneamente com o exercício do cargo ou mediante compensação de horário, na forma da lei."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Art. 83, caput e §1º, da Lei nº 8.112/1990: a licença por motivo de doença em pessoa da família (inclusive dependente que viva às expensas do servidor e conste do assentamento funcional) exige comprovação por perícia médica oficial e só será deferida se a assistência direta for indispensável e não puder ser prestada simultaneamente com o exercício do cargo ou mediante compensação de horário.",
+        "pegadinha": "As letras (A) e (B) alteram apenas uma condição legal cada ('independentemente de perícia' e 'ainda que possa ser prestada simultaneamente').",
+        "resumo": "Licença por doença em pessoa da família = perícia oficial + assistência direta indispensável + impossibilidade de conciliação ou compensação."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q37",
+      "disciplina": "Direito Administrativo",
+      "topico": "Parcerias Público-Privadas (Lei 11.079/2004)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Os contratos de parceria público-privada, regidos pela Lei nº 11.079/2004, nas modalidades concessão administrativa e patrocinada, apresentam, entre as características estabelecidas no correspondente regime legal,",
+      "alternativas": [
+        "possibilidade de aporte de recursos do parceiro público, adicionalmente ao pagamento de contraprestação pecuniária, os quais, contudo, destinam-se apenas à aplicação em obras e bens reversíveis.",
+        "vedação à remuneração do parceiro privado mediante tarifa paga pelos usuários, devendo a integralidade da remuneração do concessionário advir da contraprestação pecuniária.",
+        "exigência de garantia do parceiro público e do parceiro privado, em proporções equivalentes, para assegurar o equilíbrio econômico-financeiro do contrato.",
+        "vedação de combinação de serviços e obras em seu objeto, sendo a concessão patrocinada destinada à concessão de serviços, e a administrativa à concessão de equipamentos públicos.",
+        "prazo máximo de 5 anos para a duração do contrato, prorrogáveis por mais 2 períodos iguais e sucessivos, desde que necessário para a integral amortização dos investimentos privados."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Art. 6º, §2º, da Lei nº 11.079/2004: o contrato poderá prever o aporte de recursos em favor do parceiro privado para a realização de obras e aquisição de bens reversíveis.",
+        "pegadinha": "(B) na concessão patrocinada há tarifa dos usuários + contraprestação pública; (D) é justamente vedado contrato que tenha como objeto ÚNICO fornecimento de mão de obra, equipamento ou execução de obra pública (exige combinação com serviço); (E) o prazo é de no mínimo 5 e no máximo 35 anos (incluindo prorrogação).",
+        "resumo": "PPP (Lei 11.079/04): prazo 5 a 35 anos; aporte de recursos públicos permitido exclusivamente para obras e bens reversíveis."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q38",
+      "disciplina": "Direito Administrativo",
+      "topico": "Atos Administrativos — Discricionariedade e Controle Judicial",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Os atos administrativos, quando discricionários, editados pela autoridade competente com base em juízo de conveniência e oportunidade,",
+      "alternativas": [
+        "são passíveis de convalidação pela Administração Pública, quando identificado vício de finalidade, sempre mediante ratificação da autoridade superior àquela que editou o ato viciado.",
+        "podem ser revogados a qualquer tempo pela Administração Pública, com base na autotutela, com efeitos ex tunc, ou seja, vedada a manutenção de quaisquer efeitos produzidos antes da revogação.",
+        "não são passíveis de controle de legalidade pelo Poder Judiciário, este que não pode imiscuir-se no exame de validade do ato discricionário, cabendo à Administração Pública exercer o controle da higidez do ato.",
+        "são passíveis de invalidação pelo Poder Judiciário, se comprovada a inexistência ou falsidade das razões de fato ou de direito declinadas pela Administração Pública para sua edição.",
+        "sujeitam-se ao escrutínio de legalidade e mérito pelo Poder Judiciário, o qual pode anular o ato ou determinar a sua revogação, não sendo possível, contudo, a anulação do ato por vício de competência."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Pela teoria dos motivos determinantes, ainda que o ato seja discricionário, os motivos de fato e de direito declarados vinculam sua validade. Se inexistentes ou falsos, há vício de legalidade e o Poder Judiciário pode anulá-lo (invalidá-lo).",
+        "pegadinha": "(A) vício de finalidade é insanável (não convalidável); (B) revogação produz efeitos ex nunc (prospectivos), respeitando direitos adquiridos; (C) e (E) erram os limites do controle judicial (Judiciário controla legalidade, nunca mérito/revogação).",
+        "resumo": "Ato discricionário sofre controle judicial de legalidade, inclusive pela teoria dos motivos determinantes."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q39",
+      "disciplina": "Direito Administrativo",
+      "topico": "Contratos Administrativos — Contrato por Escopo (Lei 14.133/2021)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Considere que determinado contrato administrativo que tenha por objeto a modelagem de desestatização e venda de ações detidas pelo Estado em uma sociedade de economia mista, celebrado de acordo com a disciplina estabelecida pela Lei nº 14.133/2021, com prazo de duração de 12 meses, tenha chegado a seu termo final sem a realização do objeto em função de atrasos decorrentes da judicialização do processo de privatização. Superados os questionamentos que impactaram o cronograma inicial,",
+      "alternativas": [
+        "afigura-se possível a prorrogação do contrato, por prazo não superior àquele inicialmente contratado e com custos adicionais limitados a 25% do valor original atualizado.",
+        "aplica-se a previsão legal de prorrogação automática do contrato, independentemente da celebração de aditivo, caso se conclua tratar-se de contrato por escopo.",
+        "não será admitida a prorrogação do prazo contratual, considerando a natureza do objeto, que não corresponde à prestação de serviços contínuos.",
+        "caso haja anuência da contratada, é possível a prorrogação do prazo de execução, sendo imprescindível a celebração de aditivo contratual e comprovação de álea extraordinária.",
+        "a Administração Pública pode prorrogar unilateralmente o contrato, reequilibrando a contratada pelos custos decorrentes do atraso do cronograma caso tenha extrapolado 50% ou mais do prazo original."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Art. 111 da Lei nº 14.133/2021: na contratação que previr a conclusão de escopo predefinido, o prazo de vigência será AUTOMATICAMENTE prorrogado quando seu objeto não for concluído no período firmado no contrato (dispensando termo aditivo para evitar a extinção do ajuste).",
+        "pegadinha": "Muitos candidatos acham que toda prorrogação exige termo aditivo prévio (D), esquecendo a regra expressa do art. 111 da Nova Lei de Licitações para contratos por escopo.",
+        "resumo": "Lei 14.133/2021, art. 111: contrato por escopo tem prorrogação automática da vigência quando o objeto não é concluído no prazo."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q40",
+      "disciplina": "Direito Administrativo",
+      "topico": "Improbidade Administrativa (Lei 8.429/1992 c/ Lei 14.230/2021)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Pedro, servidor público, está sendo processado por suposta prática de ato de improbidade administrativa tendo em vista que, no período em que era responsável pelo setor de compras de determinada autarquia, foram constatadas deficiências em pesquisas de preços que resultaram em aquisições de determinados produtos por valores acima dos praticados pelo mercado ou em condições menos vantajosas, segundo apurado em auditoria realizada pelo Tribunal de Contas. De acordo com a Lei de Improbidade Administrativa (Lei nº 8.429/1992, com as alterações introduzidas pela Lei nº 14.230/2021), Pedro",
+      "alternativas": [
+        "somente estará sujeito à condenação por ato de improbidade, se condenado pela prática de crime contra a Administração Pública, não mais sendo admitida a independência de instâncias vigente sob a égide da lei anterior.",
+        "poderá ser condenado, se comprovado que se omitiu no dever de zelar pelo patrimônio da autarquia, atuando negligentemente no exercício de suas funções.",
+        "será condenado por ato de improbidade apenas na hipótese de obtenção de vantagem pessoal, não bastando a conduta, dolosa ou culposa, que tenha causado prejuízo à Administração Pública.",
+        "poderá ser condenado por improbidade administrativa, caso comprovado prejuízo à Administração Pública e desde que tenha sido previamente condenado em processo administrativo disciplinar pela prática da ação ou omissão tida como ímproba.",
+        "somente poderá ser condenado por ato de improbidade, se comprovado que atuou com dolo, consistente na vontade livre e consciente de alcançar o resultado ilícito tipificado na referida lei."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Art. 1º, §§1º e 2º, da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021): consideram-se atos de improbidade administrativa as condutas DOLOSAS tipificadas nos arts. 9º, 10 e 11, sendo dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado na lei, não bastando a voluntariedade do agente nem mera culpa/negligência.",
+        "pegadinha": "A letra (B) tenta resgatar a antiga modalidade culposa de dano ao erário (art. 10), revogada em 2021; (A) e (D) criam condicionamentos inexistentes à independência relativa das instâncias.",
+        "resumo": "Pós-Lei 14.230/2021, não existe improbidade culposa: exige-se dolo específico em todas as modalidades."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q41",
+      "disciplina": "Direito Administrativo",
+      "topico": "LINDB — Segurança Jurídica na Esfera Administrativa (Art. 24)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "De acordo com o disposto na Lei de Introdução às normas do Direito Brasileiro, a revisão, na esfera administrativa, quanto à validade de ato cuja produção já se houver completado",
+      "alternativas": [
+        "é obrigatória sempre que se verificar alteração de jurisprudência administrativa ou de orientação vinculante do órgão jurídico, vedada a manutenção de situações concretas que discrepem da orientação vigente no momento da revisão.",
+        "deve levar em conta as orientações gerais da época da edição do ato, sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas.",
+        "é facultativa, devendo o administrador considerar a existência de vantajosidade para a Administração Pública como condição necessária para a revisão de orientação jurídica de caráter geral.",
+        "somente é admissível se comprovada fraude, ou evidenciada má-fé dos envolvidos, prestigiando-se os atos que já tenham produzido efeitos quando apresentem vícios de outra natureza.",
+        "deve ocorrer sempre que entendimento mais benéfico à Administração Pública possa ser alcançado a partir da jurisprudência dos Tribunais Superiores ou a partir de entendimento do órgão de consultoria e assessoria jurídica do ente."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Art. 24, caput, da LINDB (DL 4.657/1942, incluído pela Lei 13.655/2018): a revisão, nas esferas administrativa, controladora ou judicial, quanto à validade de ato, contrato, ajuste, processo ou norma administrativa cuja produção já se houver completado levará em conta as orientações gerais da época, sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas.",
+        "pegadinha": "As alternativas (A) e (E) propõem justamente o oposto do art. 24 — a aplicação retroativa de mudança de entendimento administrativo.",
+        "resumo": "LINDB, art. 24: segurança jurídica impede anular situação plenamente constituída com base em mudança posterior de orientação geral."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q42",
+      "disciplina": "Direito Administrativo",
+      "topico": "Poderes da Administração — Poder Disciplinar",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "A aplicação de sanção de inidoneidade a uma empresa que contratou com a Administração Pública constitui expressão do exercício de",
+      "alternativas": [
+        "poder hierárquico, que constitui prerrogativa da Administração Pública ao contratar com o privado e que se manifesta por meio das denominadas cláusulas exorbitantes.",
+        "poder de polícia, que incide independentemente de existência de vínculo específico com a Administração Pública e é dotado de autoexecutoriedade.",
+        "supremacia do interesse público, que fundamenta a aplicação de sanções administrativas independentemente de previsão específica em lei.",
+        "poder regulamentar, decorrente de previsões contidas em contrato administrativo que regulamentam a aplicação concreta de disposições legais de caráter geral.",
+        "poder disciplinar, aplicável também àqueles que possuem vínculo funcional com a Administração Pública."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O poder disciplinar autoriza a Administração a apurar infrações e aplicar penalidades tanto aos servidores públicos (vínculo funcional) quanto aos particulares sujeitos à disciplina administrativa por vínculo específico (como contratados, concessionários e alunos de escolas públicas).",
+        "pegadinha": "Erro clássicíssimo: confundir sanção contratual (poder disciplinar — vínculo específico) com poder de polícia (que atinge particulares em geral, sem vínculo específico) ou poder hierárquico (que só existe dentro da mesma pessoa jurídica, entre órgãos/servidores).",
+        "resumo": "Sanção a particular contratado = poder disciplinar (vínculo específico), não poder de polícia."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q17",
+      "disciplina": "Direito Administrativo",
+      "topico": "Agentes Públicos — Concurso PcD e Cargo em Comissão Interino (Lei 8.112/1990)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Carmem, pessoa com deficiência, preenchendo todos os requisitos, deseja se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a sua deficiência. Valéria, servidora ocupante de cargo em comissão, será nomeada para ter exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições do que ocupa atualmente. Nessas situações, em conformidade com a Lei nº 8.112/1990, para Carmem e outras pessoas com deficiência nas mesmas circunstâncias serão reservadas até",
+      "alternativas": [
+        "20% das vagas oferecidas no concurso e Valéria deverá optar pela remuneração de um dos dois cargos durante o período da interinidade.",
+        "5% das vagas oferecidas no concurso e Valéria receberá obrigatoriamente apenas a remuneração do cargo de confiança que ocupará durante o período da interinidade.",
+        "5% das vagas oferecidas no concurso e Valéria receberá a remuneração de ambos os cargos durante o período da interinidade.",
+        "20% das vagas oferecidas no concurso e Valéria receberá a remuneração de ambos os cargos durante o período da interinidade.",
+        "5% das vagas oferecidas no concurso e Valéria deverá optar pela remuneração de um dos dois cargos durante o período da interinidade."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Lei nº 8.112/1990: art. 5º, §2º — às pessoas com deficiência serão reservadas ATÉ 20% das vagas oferecidas no concurso; art. 9º, parágrafo único — o servidor ocupante de cargo em comissão poderá ser nomeado para ter exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições do que atualmente ocupa, hipótese em que deverá OPTAR pela remuneração de um deles durante o período da interinidade.",
+        "pegadinha": "Misturar o limite máximo de 20% da Lei 8.112/90 com o mínimo de 5% previsto no Decreto 9.508/2018, ou supor acumulação remunerada dos dois cargos em comissão.",
+        "resumo": "Lei 8.112/90: PcD = até 20% das vagas (art. 5º, §2º); interinidade em outro cargo em comissão = opção pela remuneração de um deles (art. 9º, p.u.)."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q18",
+      "disciplina": "Direito Administrativo",
+      "topico": "Agentes Públicos — Férias com Raios X (Lei 8.112/1990)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Leandro, servidor público federal, opera direta e permanentemente com Raios X. Em conformidade com a Lei nº 8.112/1990, Leandro gozará",
+      "alternativas": [
+        "trinta dias consecutivos de férias, por ano de atividade profissional, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço.",
+        "trinta dias consecutivos de férias, por ano de atividade profissional, proibida em qualquer hipótese a acumulação.",
+        "vinte dias consecutivos de férias, por semestre de atividade profissional, proibida em qualquer hipótese a acumulação.",
+        "vinte dias consecutivos de férias, por ano de atividade profissional, proibida em qualquer hipótese a acumulação.",
+        "vinte dias consecutivos de férias, por semestre de atividade profissional, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Art. 79 da Lei nº 8.112/1990: o servidor que opera direta e permanentemente com Raios X ou substâncias radioativas gozará 20 (vinte) dias consecutivos de férias, por semestre de atividade profissional, proibida em qualquer hipótese a acumulação.",
+        "pegadinha": "Trocar 'semestre' por 'ano' (D) ou aplicar a regra geral de acumulação de até 2 períodos por necessidade do serviço do art. 77 (E).",
+        "resumo": "Raios X / radioativos (art. 79, Lei 8.112/90): 20 dias consecutivos por semestre, PROIBIDA acumulação em qualquer hipótese."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q37",
+      "disciplina": "Direito Administrativo",
+      "topico": "Improbidade Administrativa — Dolo Específico (Lei 8.429/1992)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Considere que um servidor público que exerce suas atribuições em órgão licenciador forneceu a terceiro o número de sua senha pessoal de acesso ao sistema de gerenciamento de processos e licenças do órgão. De posse desse número, o terceiro emitiu a licença ambiental pendente para o estabelecimento hoteleiro do qual era proprietário. Soube-se, também, que o terceiro transferiu parte de suas quotas do empreendimento para a genitora do servidor público. Com a emissão da licença ambiental, foi liberado o início das atividades do empreendimento. Com base apenas nas informações fornecidas, o servidor público",
+      "alternativas": [
+        "será disciplinarmente responsabilizado, com a aplicação de sanção administrativa de demissão, apenas como efeito decorrente de condenação na esfera criminal ou por improbidade administrativa.",
+        "não pode ser responsabilizado no âmbito disciplinar, pois não praticou qualquer conduta comissiva que caracterize infração, ficando sujeito a responsabilização por perdas e danos, na esfera civil, em razão de eventuais prejuízos ambientais causados pela licença irregularmente emitida.",
+        "pode responder por improbidade administrativa, em razão da vantagem econômica recebida por sua genitora, caso reste demonstrado dolo específico do servidor.",
+        "deve ser condenado por ato de improbidade administrativa, ante o percebimento de vantagem econômica decorrente do fornecimento da senha a terceiro, independentemente do elemento subjetivo.",
+        "poderá ser responsabilizado apenas no âmbito disciplinar, pois não praticou nenhuma conduta que repercutisse nas esferas civil ou criminal."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos termos da Lei nº 8.429/1992 (com a redação da Lei nº 14.230/2021), o enriquecimento ilícito (art. 9º) ou lesão/violação pode configurar improbidade administrativa mesmo quando a vantagem indevida beneficia terceiro vinculado (como a genitora), desde que comprovado o dolo específico do agente público (vontade livre e consciente de alcançar o resultado ilícito — art. 1º, §§1º e 2º).",
+        "pegadinha": "(A) viola a independência das instâncias (a demissão em PAD não depende de prévia condenação criminal ou por improbidade); (D) desconsidera a exigência absoluta de dolo específico pós-2021.",
+        "resumo": "Improbidade exige dolo específico; as instâncias administrativa, civil e penal são independentes."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q38",
+      "disciplina": "Direito Administrativo",
+      "topico": "Poderes da Administração — Poder Regulamentar",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "O Chefe do Poder Executivo de um município editou um decreto estabelecendo os valores das multas pelo cometimento de infrações administrativas estabelecidas em lei própria do ente, a exemplo da ausência ou da irregularidade da licença de funcionamento para estabelecimentos comerciais. O decreto editado",
+      "alternativas": [
+        "fundamenta-se no poder normativo da Administração Pública, apresentando natureza autônoma e geral, oponível, portanto, aos administrados em geral.",
+        "é irregular, pois, havendo lei, não remanesce matéria reservada a decreto, especialmente quando se presta a disciplinar aspectos necessários à constituição da infração.",
+        "é manifestação do poder disciplinar, de natureza autônoma e abstrata, aplicável aos administrados em geral.",
+        "é manifestação do poder regulamentar da Administração Pública, considerando que as infrações foram instituídas por lei.",
+        "decorre do exercício do poder de polícia, pois ensejará fiscalização e atuação de estabelecimentos privados."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O decreto editado pelo Chefe do Executivo para fiel execução de lei previamente existente (detalhando valores/parâmetros de multas cujas infrações já foram instituídas em lei) constitui expressão típica do poder regulamentar (decreto regulamentar/executivo, de natureza derivada/secundária, e não autônoma).",
+        "pegadinha": "(A) erra ao atribuir natureza 'autônoma' ao decreto (decreto autônomo só cabe nas hipóteses restritas do art. 84, VI, CF); (C) poder disciplinar exige vínculo específico (não se aplica aos administrados em geral).",
+        "resumo": "Decreto do Chefe do Executivo detalhando lei anterior = poder regulamentar (ato secundário/derivado)."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q39",
+      "disciplina": "Direito Administrativo",
+      "topico": "Licitações — Recursos Administrativos (Lei 14.133/2021)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "As disposições da Lei nº 14.133/2021 sobre manifestações de irresignação no decorrer do processo licitatório, em especial sobre a interposição de recursos, veiculam que",
+      "alternativas": [
+        "o provimento a eventual recurso apresentado ensejará a invalidação dos atos que não sejam suscetíveis de aproveitamento.",
+        "não cabe recurso contra ato de revogação de licitação, pois se insere em matéria de conveniência e oportunidade, não se submetendo a nenhum controle, interno ou externo.",
+        "os recursos não têm efeito suspensivo, apenas os pedidos de reconsideração.",
+        "os pedidos de reconsideração são apresentados para a mesma autoridade que proferiu o ato, de modo que não poderiam ter efeito suspensivo.",
+        "a manifestação de interesse e a apresentação das respectivas razões de recurso devem se dar em apenas uma oportunidade, ao final do procedimento de licitação, e versar a respeito de todos os aspectos objeto de irresignação."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Art. 165, §3º, da Lei nº 14.133/2021: o acolhimento (provimento) do recurso implicará invalidação apenas de ato insuscetível de aproveitamento.",
+        "pegadinha": "(B) cabe recurso contra anulação OU revogação da licitação (art. 165, I, 'd'); (C) e (D) tanto o recurso quanto o pedido de reconsideração contra aplicação de sanções têm efeito suspensivo até decisão final (art. 168); (E) embora a fase recursal seja única para julgamento/habilitação, a intenção de recorrer é manifestada imediatamente após cada ato (art. 165, §1º, I).",
+        "resumo": "Lei 14.133/2021, art. 165, §3º: provimento de recurso invalida apenas atos insuscetíveis de aproveitamento."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q40",
+      "disciplina": "Direito Administrativo",
+      "topico": "Regime Jurídico Administrativo — Princípios Implícitos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "O regime jurídico administrativo é informado por regras e princípios, estes que estão previstos no ordenamento jurídico de forma expressa ou implicitamente. Tem-se como implícito o princípio da",
+      "alternativas": [
+        "moralidade administrativa, que permeia os demais princípios para deles extrair o conteúdo que melhor atenda o interesse público no caso concreto.",
+        "autotutela, segundo o qual a Administração Pública pode revogar seus atos e contratos administrativos eivados de vício de legalidade.",
+        "supremacia do interesse público, que autoriza a derrogação de norma legal para atendimento do interesse da Administração Pública em detrimento de interesses privados.",
+        "eficiência, que exige da Administração Pública o atingimento do máximo de resultados possíveis com o menor empenho de recursos disponíveis.",
+        "indisponibilidade do interesse público, com base no qual não é dado à Administração Pública transigir sobre seus interesses, salvo previsão legal."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A indisponibilidade do interesse público é um dos dois pilares implícitos (supraprincípios) do regime jurídico administrativo (ao lado da supremacia do interesse público). Como o interesse público pertence à coletividade, o administrador não pode dele dispor ou transigir livremente, salvo autorização legal.",
+        "pegadinha": "(A) e (D) moralidade e eficiência são princípios EXPRESSOS no art. 37, caput, CF (LIMPE); (B) autotutela é implícito na CF, mas erra o conceito ao dizer 'revogar' ato com vício de legalidade (ato ilegal se ANULA); (C) supremacia é implícito, mas JAMAIS autoriza derrogar norma legal.",
+        "resumo": "LIMPE = expressos na CF; Indisponibilidade e Supremacia = implícitos. Vício de legalidade = anulação (não revogação)."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q41",
+      "disciplina": "Direito Administrativo",
+      "topico": "Atos Administrativos — Vício de Motivo e Anulação",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Considere que um servidor público tenha requerido afastamento para participar de um curso fora de seu local de exercício e seu pedido tenha sido deferido. Pouco antes da data informada para a realização do curso, o superior hierárquico do servidor recebeu uma denúncia anônima, imputando como inautêntica a notícia do evento. Efetuadas diligências, constatou-se que o curso, de fato, não existia. O ato de deferimento do pedido de afastamento para participação do curso",
+      "alternativas": [
+        "deve ser revogado pela autoridade que emitiu o ato, ante o comprovado vício de legalidade.",
+        "deve ser anulado, em razão do vício de motivo, este que não admite convalidação.",
+        "depende de decisão judicial para sua anulação, tendo em vista que foi regular e legitimamente editado, não podendo ser desconstituído unilateralmente.",
+        "deve ser mantido, na qualidade de ato jurídico perfeito, sem prejuízo da responsabilização disciplinar do servidor.",
+        "apresenta vício de motivação, devendo, portanto, ser declarado nulo, caso a autoridade competente não providencie sua convalidação tempestivamente."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O motivo (pressuposto de fato que embasou o deferimento — a existência do curso) é inexistente/falso. Trata-se de vício insanável no elemento motivo (teoria dos motivos determinantes), que impõe a ANULAÇÃO do ato pela própria Administração (autotutela, Súmula 473 STF), não sendo passível de convalidação (somente vícios de competência não exclusiva e forma não essencial admitem convalidação).",
+        "pegadinha": "(A) troca anulação por revogação diante de vício de legalidade; (E) confunde motivo (o fato em si, insanável) com motivação (a exposição escrita) e sugere convalidação indevida.",
+        "resumo": "Fato inexistente = vício de MOTIVO (insanável) -> ANULAÇÃO obrigatória pela própria Administração."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q42",
+      "disciplina": "Direito Administrativo",
+      "topico": "Processo Administrativo Federal — Impedimento (Lei 9.784/1999)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Dentre as previsões da Lei nº 9.784/1999 disciplinando impedimento para servidor ou autoridade atuar em processo administrativo, evidencia-se a",
+      "alternativas": [
+        "situação em que aquele agente público tenha atuado como perito ou expert no processo em questão.",
+        "hipótese de qualquer parente do agente público, independentemente do grau, figurar como interessado no processo.",
+        "hipótese em que houver interesse direto e pessoal na matéria objeto da discussão, inexistindo vedação para outras situações de interesse, indireto ou correlato.",
+        "hipótese da existência de litigância do agente público responsável com o interessado no pleito, não se estendendo o impedimento quando se trate de terceiros que mantenham qualquer vínculo de parentesco com o requerente.",
+        "situação em que o exercício de suas atribuições se dê na mesma Comarca indicada como domicílio do interessado."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Art. 18 da Lei nº 9.784/1999: é impedido de atuar em processo administrativo o servidor ou autoridade que: I - tenha interesse direto ou indireto na matéria; II - tenha participado ou venha a participar como PERITO, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parentes e afins até o terceiro grau; III - esteja litigando judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro.",
+        "pegadinha": "(B) o parentesco para impedimento vai até o 3º grau, não 'independentemente do grau'; (C) exclui o interesse indireto (que também gera impedimento); (D) restringe indevidamente a litigância com cônjuge ou companheiro do interessado.",
+        "resumo": "Impedimento (art. 18, Lei 9.784/99): interesse direto/indireto; perito/testemunha/representante (até 3º grau); litígio com interessado ou cônjuge/companheiro."
+      }
+    }
+  ]
+}

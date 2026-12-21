@@ -1,0 +1,1496 @@
+{
+  "modulo": "administracao",
+  "disciplina": "Administração",
+  "origem": "reais-e-lei-seca",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "real-sefazba19-p2-q01",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Gestão de Projetos (PMBOK) – Estimar Custos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Um Auditor Fiscal estava trabalhando no processo Estimar Custos em um projeto, com base nas melhores práticas do PMBOK 5ª edição. Era necessário fazer a estimativa de um grande pacote de trabalho que envolvia créditos tributários. Para isso, o Auditor utilizou um método que estima os custos das atividades individuais no cronograma e, então, os adiciona em conjunto para apresentar uma estimativa total para o pacote de trabalho. O método, que inicialmente estima o custo com o maior nível de detalhes especificados e, em seguida, os resume, ou seja, recolhe os detalhes de forma que restem os níveis mais altos para serem utilizados em subsequentes relatórios e rastreamento, denomina-se",
+      "alternativas": [
+        "estimativa análoga.",
+        "estimativas de três pontos por distribuição triangular.",
+        "estimativa paramétrica.",
+        "estimativa bottom-up.",
+        "estimativas de três pontos por distribuição beta."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "No Guia PMBOK, a estimativa bottom-up (de baixo para cima) estima um componente de trabalho com o maior nível de detalhes especificados (atividades individuais ou pacotes de trabalho) e, em seguida, consolida/agrega (\"roll up\") esses custos para níveis superiores da EAP, permitindo relatórios e rastreamento precisos. Erros: análoga (A) usa dados históricos de projetos anteriores similares (top-down); paramétrica (C) usa relação estatística entre dados históricos e variáveis (ex.: custo por m²); três pontos triangular ou beta/PERT (B e E) combinam estimativas otimista, mais provável e pessimista.",
+        "pegadinha": "Confundir estimativa paramétrica (que usa modelos matemáticos/estatísticos) com bottom-up (soma analítica das atividades individuais de baixo para cima).",
+        "resumo": "Estimar custos de cada atividade individual no maior nível de detalhe e somá-los para níveis superiores = estimativa bottom-up."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q03",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Planejamento Estratégico – Matriz SWOT Cruzada",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "A análise SWOT torna-se uma ferramenta estratégica quando realiza-se o cruzamento que verifica a influência que as forças e fraquezas possuem sobre as oportunidades e as ameaças, e, a partir disso, são definidos os planos de ação. Podem ser realizadas quatro estratégias, dentre as quais se encontram:\n\nI. Pontos Fracos x Oportunidades (WO): analisa como o ponto fraco da organização pode impedir, ou diminuir, a chance da oportunidade acontecer. O principal objetivo dessa estratégia é diminuir as fraquezas a fim de que não atrapalhem o ambiente externo da organização.\nII. Pontos Fortes x Oportunidades (SO): é utilizada no cenário mais otimista da organização e ocorre quando utiliza-se uma força para aumentar as chances de uma oportunidade acontecer, potencializando-a. Essa estratégia visa ao crescimento e desenvolvimento dos pontos positivos da organização.\n\nI e II referem-se, correta e respectivamente, à estratégia",
+      "alternativas": [
+        "de reforço e ofensiva.",
+        "de defesa e de reforço.",
+        "ofensiva e de confronto.",
+        "de confronto e de defesa.",
+        "de defesa e ofensiva."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "No cruzamento da Matriz SWOT (TOWS): (1) Forças x Oportunidades (SO) = estratégia OFENSIVA (ou de desenvolvimento/crescimento), aproveitando forças internas para potencializar oportunidades externas; (2) Fraquezas x Oportunidades (WO) = estratégia DE REFORÇO (ou de manutenção/crescimento corretivo), visando reduzir fraquezas para não perder oportunidades; (3) Forças x Ameaças (ST) = estratégia de confronto (ou manutenção); (4) Fraquezas x Ameaças (WT) = estratégia de defesa (ou sobrevivência). Logo, I (WO) = de reforço e II (SO) = ofensiva.",
+        "pegadinha": "Confundir estratégia de reforço (WO — superar fraquezas frente a oportunidades) com estratégia de defesa (WT — proteger-se de ameaças quando há fraquezas).",
+        "resumo": "Matriz SWOT cruzada: SO = ofensiva; WO = de reforço; ST = de confronto; WT = de defesa."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q04",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Planejamento Estratégico – Balanced Scorecard (BSC)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Suponha que um Auditor Fiscal tenha participado da elaboração do mapa estratégico da SEFAZ-BA, de acordo com o BSC. Como resultado do trabalho, foram listados os objetivos a seguir:\n\nI. Garantir a melhor realização da receita pública; incrementar a realização de créditos tributários; estimular o cumprimento voluntário da obrigação tributária, e promover a sustentabilidade econômico-financeira do gasto público.\nII. Elevar a eficácia na gestão de riscos; fornecer soluções de alta qualidade que atendam às necessidades dos cidadãos/usuários, e desenvolver serviços e produtos inovadores com alto valor agregado.\n\nOs objetivos agrupados em",
+      "alternativas": [
+        "I e em II se referem à perspectiva dos Processos Internos e podem utilizar indicadores como Percentual de ocorrência de riscos não mitigados, Percentual de evolução na pontuação no Relatório de Avaliação da Gestão Pública e Índice de prontidão de habilidades estratégicas e de liderança.",
+        "I e em II envolvem três das quatro perspectivas do BSC, não contemplando a perspectiva Financeira, uma vez que se trata de uma organização pública e sem fins lucrativos.",
+        "II correspondem à perspectiva dos Processos Internos e podem utilizar indicadores como Percentual de ocorrência de riscos não mitigados e Índice de cumprimento dos requisitos de qualidade.",
+        "I correspondem à perspectiva do Aprendizado e Crescimento e podem utilizar indicadores como Índice de investimentos, Índice de liquidez do tesouro, Índice de evolução da base tributária e Índice de endividamento.",
+        "I correspondem à perspectiva dos Clientes e em II correspondem à perspectiva do Aprendizado e Crescimento. Os indicadores Índice de cumprimento dos requisitos de qualidade e Índice de liquidez do tesouro podem ser utilizados em ambas as dimensões."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "No Balanced Scorecard (BSC) aplicado ao setor público: o bloco I trata de receita pública, créditos tributários e sustentabilidade econômico-financeira do gasto — corresponde à perspectiva Financeira/Orçamentária (ou de Resultados para a Sociedade/Estado), NÃO sendo excluída por ser órgão público (erro de B) nem sendo Aprendizado e Crescimento (erro de D). Já o bloco II trata de gestão de riscos, qualidade no fornecimento de soluções e desenvolvimento/inovação de serviços e processos — típica perspectiva dos Processos Internos, coerente com indicadores como \"Percentual de ocorrência de riscos não mitigados\" e \"Índice de cumprimento dos requisitos de qualidade\" (C).",
+        "pegadinha": "Cair na afirmação falsa da alternativa B de que o BSC no setor público não possui perspectiva financeira — ela existe, apenas deixa de ficar no topo como finalidade última (cedendo lugar à missão/sociedade).",
+        "resumo": "BSC: gestão de riscos, qualidade operacional e inovação em serviços = perspectiva de Processos Internos."
+      }
+    },
+    {
+      "id": "real-tjba23-q46",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Processo Decisório — Decisão Consensual",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Considerando as classificações correntes acerca dos modelos de processo decisório, tem-se que as decisões de natureza consensual",
+      "alternativas": [
+        "resultam de um processo de referendo ou plebiscito em que se expressa a opinião de um determinado grupo, interno ou externo à organização.",
+        "são aquelas em que uma equipe ou comissão é legitimada para tomar a decisão em nome do grupo, substituindo o tradicional processo de coleta e ponderação de posições potencialmente divergentes.",
+        "são aquelas que somente podem ser legitimadas a partir da concordância de todos, ou seja, tomadas por unanimidade em processo de votação ou de coleta de opiniões.",
+        "demandam a oitiva prévia do grupo para estabelecer pontos de convergência e divergência, os quais, porém, não orientam a decisão, que será aquela mais aderente às boas práticas vigentes na organização.",
+        "buscam uma posição central que diminua dissidências, a fim de que ao final do processo o grupo esteja confortável com a decisão adotada, diversamente da decisão democrática onde impera o princípio majoritário."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "No modelo consensual, busca-se convergir para uma alternativa aceitável que reduza dissidências e gere comprometimento do grupo — diferentemente da votação majoritária (democrática) e sem exigir concordância absoluta (unanimidade).",
+        "pegadinha": "Confundir consenso com unanimidade absoluta (alternativa C) é o erro mais frequente em provas de Administração.",
+        "resumo": "Consenso busca solução aceitável que reduza dissidências; não exige unanimidade nem é votação majoritária."
+      }
+    },
+    {
+      "id": "real-tjba23-q47",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Gestão da Qualidade e Processos — Ciclo PDCA",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "O Ciclo PDCA, como ferramenta utilizada pelas organizações, presta-se a",
+      "alternativas": [
+        "gerir o quadro próprio e terceirizado de pessoal, com programas de desenvolvimento, capacitação e alinhamento aos objetivos institucionais.",
+        "estabelecer processo de comunicação eficaz, com ações efetivas de oitiva e oferecimento de feedback aos envolvidos no processo.",
+        "apoiar a gestão por processos, evitando erros a partir de ações de planejamento, execução, controle e correção.",
+        "instrumentalizar gestão por projetos, mapeando os pontos críticos nos respectivos cronogramas de execução.",
+        "estabelecer as ações de planejamento, diagnóstico, compliance e accountability na implementação da gestão de contratos."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O Ciclo PDCA (Plan, Do, Check, Act) é uma ferramenta de melhoria contínua voltada à gestão de processos que integra quatro etapas cíclicas: planejar, executar, verificar/controlar e agir corretivamente.",
+        "pegadinha": "Associar PDCA a gestão de pessoas (A), cronograma de projetos/caminho crítico (D) ou apenas contratos (E).",
+        "resumo": "PDCA = Plan (planejar), Do (executar), Check (controlar), Act (corrigir/padronizar)."
+      }
+    },
+    {
+      "id": "real-tjba23-q48",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Liderança — Grade (Grid) Gerencial de Blake e Mouton",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "O modelo de análise comportamental de liderança conhecido como grid (ou grade) gerencial preconiza que o gestor orienta sua ação com ênfase",
+      "alternativas": [
+        "na produção, preocupando-se com o resultado dos esforços empreendidos pelos subordinados, e nas pessoas, considerando o atendimento às suas expectativas e necessidades.",
+        "no nível de maturidade dos liderados, que, caso seja excessivamente baixo, demandará a adoção de um estilo de liderança benevolente ou carismática para consecução dos resultados pretendidos.",
+        "no grau de maturidade da alta liderança, que não pode ser excessivamente coercitiva, pois tal modelo não se adequa a nenhum nível de maturidade dos liderados e gera resistência do grupo para realização das tarefas.",
+        "na aquisição de conhecimento e habilidades pelos liderados (estrutura de iniciação) e na internalização do conhecimento adquirido (estrutura de consideração).",
+        "no grau de dificuldade da tarefa e no perfil dos liderados, adotando estilo diretivo quando haja habilidade suficiente dos subordinados para realização dos desafios e tomada de decisões."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A Grade Gerencial de Blake e Mouton (matriz 9×9) analisa o estilo de liderança a partir de duas dimensões comportamentais: preocupação com a produção (resultados/tarefas) e preocupação com as pessoas.",
+        "pegadinha": "Misturar o Grid Gerencial com a Liderança Situacional de Hersey e Blanchard (maturidade dos liderados, letras B e C) ou com os estudos de Ohio (iniciação/consideração, letra D).",
+        "resumo": "Grid Gerencial (Blake & Mouton) = eixo Produção/Tarefas × eixo Pessoas."
+      }
+    },
+    {
+      "id": "real-tjba23-q49",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Estrutura Organizacional — Estrutura Divisional",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Uma organização que ostente estrutura divisional apresenta, como traço diferencial em comparação ao modelo funcional,",
+      "alternativas": [
+        "processos de trabalho estruturados sob a ótica contingencial, abolindo a necessidade de departamentalização.",
+        "o conceito de gestão de riscos, propondo que a organização reserve parcela de seu lucro para períodos de maior restrição econômica.",
+        "maior grau de flexibilidade, sendo dotada de unidades com duração vinculada ao prazo de execução de projetos.",
+        "a presença de centros de resultados, dotados de autonomia para apuração de seus lucros ou prejuízos.",
+        "expressiva concentração gerencial e financeira, com apuração de resultados de forma centralizada e una para toda a organização."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Na estrutura divisional, a organização se divide em unidades semiautônomas (por produto, cliente ou área geográfica) que operam como centros de resultados próprios, facilitando a apuração isolada de lucros e prejuízos.",
+        "pegadinha": "A letra C descreve a estrutura por projetos (unidades temporárias), e a letra E descreve centralização típica da estrutura funcional.",
+        "resumo": "Estrutura divisional = unidades autônomas que funcionam como centros de resultados."
+      }
+    },
+    {
+      "id": "real-tjba23-q50",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Motivação — Teoria X e Teoria Y de McGregor",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "A Teoria X, apresentada por McGregor para explicar o fenômeno da motivação, sustenta que",
+      "alternativas": [
+        "a motivação envolve uma dinâmica de grupo sendo induzida e consolidada a partir do comportamento positivo de um ou mais integrantes.",
+        "a ausência de predisposição para o trabalho é inerente à natureza humana, razão pela qual os indivíduos precisam ser forçados ou induzidos a realizar suas tarefas.",
+        "os fatores motivacionais demandam uma ponderação que varia de acordo com o cenário externo em que se insere a organização, que pode ser mais ou menos desafiador.",
+        "a motivação para o trabalho é algo natural ou inerente aos indivíduos e pode ser potencializada por incentivos sociais.",
+        "cada indivíduo possui motivações próprias e específicas para o trabalho, alguns priorizando satisfação pessoal e outros apenas recompensas financeiras."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Na Teoria X de Douglas McGregor (visão tradicional/negativa), pressupõe-se que as pessoas têm aversão natural ao trabalho, evitam responsabilidades e precisam ser coagidas, controladas ou dirigidas para atingir metas.",
+        "pegadinha": "A letra D descreve a Teoria Y (visão positiva, segundo a qual o trabalho é tão natural quanto descansar ou brincar).",
+        "resumo": "Teoria X = aversão ao trabalho e controle rígido; Teoria Y = autocontrole e motivação natural."
+      }
+    },
+    {
+      "id": "real-tjba23-q51",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Planejamento Estratégico — Matriz SWOT (FOFA)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "No processo de planejamento estratégico, a etapa de diagnóstico pode ser facilitada pela utilização de uma matriz SWOT, ferramenta que apresenta",
+      "alternativas": [
+        "a visualização das ameaças e oportunidades existentes e das forças e fraquezas presentes da organização.",
+        "a missão e visão da organização, conectadas por guias operacionais que representam vetores de crescimento.",
+        "a visualização das dimensões estratégicas, táticas, técnicas e operacionais do planejamento a ser estabelecido.",
+        "o mapeamento das ações de curto, médio e longo prazo e o respectivo cronograma de implementação.",
+        "a fixação de metas globais e indicadores de desempenho individuais, que expressam objetivos claros e mensuráveis."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A matriz SWOT (Strengths, Weaknesses, Opportunities, Threats — ou FOFA) sintetiza o diagnóstico estratégico ao cruzar fatores internos (forças e fraquezas) com fatores externos (oportunidades e ameaças).",
+        "pegadinha": "Confundir diagnóstico situacional (SWOT) com formulação de identidade (missão/visão) ou desdobramento operacional (cronogramas e metas).",
+        "resumo": "SWOT = diagnóstico de Forças e Fraquezas (interno) + Oportunidades e Ameaças (externo)."
+      }
+    },
+    {
+      "id": "real-tjba23-q52",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Teoria Clássica — Princípios de Henri Fayol (Cadeia Escalar)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Entre os princípios apresentados por Henri Fayol na abordagem das organizações formais modernas, o da cadeia escalar corresponde",
+      "alternativas": [
+        "à linha de autoridade, que parte do topo da organização e desce, sem descontinuidade, até os níveis inferiores que executam a ordem.",
+        "ao fluxograma de atividades e respectivos responsáveis, segregados por função em departamentos ou setores especializados.",
+        "ao conjunto de inputs e outputs envolvidos nos processos produtivos da organização para a entrega final dos produtos ou serviços.",
+        "à cadeia de comando transversal, perpassando os diferentes gestores e os responsáveis pela execução das tarefas.",
+        "à antítese do princípio da unidade de direção, representando o fluxo horizontal de transmissão das ordens na organização."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Para Henri Fayol, a cadeia escalar (ou princípio da hierarquia) é a linha ininterrupta de autoridade que vai do escalão mais alto ao mais baixo da organização, definindo o comando e a comunicação vertical.",
+        "pegadinha": "Descrever a cadeia como 'transversal' ou 'fluxo horizontal' (D e E), o que contraria o caráter vertical da hierarquia fayoliana.",
+        "resumo": "Cadeia escalar (Fayol) = linha contínua de autoridade do topo até a base."
+      }
+    },
+    {
+      "id": "real-tjba23-q53",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Gestão de Pessoas — Planejamento de RH (Modelo Baseado em Segmentos de Cargos)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "No que concerne à gestão de pessoas do quadro próprio da organização, o modelo de administração de recursos humanos baseado em segmento de cargos",
+      "alternativas": [
+        "é o mais conservador dos modelos, de natureza estática e que se propõe apenas a oferecer o desenho de cargos, ou seja, o conjunto de tarefas a serem desempenhadas por seus ocupantes.",
+        "contrapõe-se ao modelo contingencial, desconsiderando fatores ou perspectivas futuras como planos de expansão ou outras demandas potenciais por pessoal, trabalhando apenas com histórico de rotatividade de pessoal em cada segmento.",
+        "leva em conta a escolha de determinado fator estratégico, como, por exemplo, nível de vendas ou volume de produção, cuja variação afeta proporcionalmente a necessidade de pessoal nas unidades da organização.",
+        "aplica-se em caráter subsidiário, quando os modelos tradicionais de descrição de postos-chave ou procura estimada de cargos não oferecem resultados satisfatórios ou são inconclusivos.",
+        "é pertinente em cenários de forte mudança organizacional ou em processos disruptivos, propiciando a internalização de funções estratégicas que não necessariamente integrarão a estrutura permanente da organização."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Segundo Chiavenato, o modelo de planejamento de RH baseado em segmentos de cargos (muito usado em grandes empresas) escolhe um fator estratégico (vendas, produção, plano de expansão) e projeta a necessidade de pessoal de cada área a partir dos níveis históricos e futuros desse fator.",
+        "pegadinha": "Reduzir o modelo a mero 'desenho de cargos' (A) ou negar que ele considere planos futuros de expansão (B).",
+        "resumo": "Modelo de segmentos de cargos projeta pessoal a partir de um fator estratégico (vendas/produção)."
+      }
+    },
+    {
+      "id": "real-tjba23-q54",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Gestão da Qualidade e Processos — Matriz GUT",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "O escopo da Matriz GUT, frequentemente utilizada na melhoria da gestão de desempenho organizacional, consiste em",
+      "alternativas": [
+        "implementar gestão por projetos, aprimorando a governança, a ultratividade em face dos objetivos organizacionais e a tendência de consecução.",
+        "orientar o planejamento estratégico, identificando as perspectivas de crescimento (growth), metas de utilidade (utility) e a existência de ameaças (threats).",
+        "mapear as competências disponíveis na organização, classificando-as como gerenciais, úteis e transversais.",
+        "propiciar o aprimoramento na gestão de processos e na resolução de problemas, orientando a priorização das ações de acordo com gravidade, urgência e tendência.",
+        "certificar os processos da organização, a partir das perspectivas da maturidade no gerenciamento, uniformidade e tempestividade."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A Matriz GUT é uma ferramenta de priorização de problemas e ações que pontua (geralmente de 1 a 5) e multiplica três critérios: Gravidade (impacto), Urgência (prazo) e Tendência (evolução do problema se nada for feito).",
+        "pegadinha": "Inventar siglas falsas para G-U-T em português ou inglês (como 'growth, utility, threats' na letra B).",
+        "resumo": "Matriz GUT prioriza problemas multiplicando Gravidade × Urgência × Tendência."
+      }
+    },
+    {
+      "id": "real-tjba23-q55",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Gestão de Projetos — Técnica PERT",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Suponha que determinada organização adote modelo de gestão por projetos utilizando a metodologia Program Evaluation and Review Technique, conhecida como PERT. Nesse contexto, tem-se que a organização",
+      "alternativas": [
+        "guia-se por benchmark de mercado, buscando a eliminação de falhas, ainda que com ampliação do prazo de execução dos projetos.",
+        "calcula o tempo estimado para execução dos projetos com base em uma média ponderada de cenários: pessimista, otimista e provável.",
+        "considera apenas as variáveis exógenas que podem impactar o sucesso dos projetos, estabelecendo medidas de mitigação e gerenciamento de riscos.",
+        "executa os projetos de forma a diminuir seu prazo de duração, com a eliminação de etapas inseridas no denominado caminho crítico.",
+        "estabelece a mediana dos tempos de execução de projetos similares executados por outras organizações e orienta-se por esse referencial."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A metodologia PERT utiliza estimativa probabilística de três pontos, calculando o tempo esperado pela média ponderada: Te = (Otimista + 4×Mais Provável + Pessimista) / 6.",
+        "pegadinha": "O caminho crítico (D) define a duração mínima do projeto e suas tarefas não podem simplesmente ser 'eliminadas' sem alterar o escopo.",
+        "resumo": "PERT estima prazo pela média ponderada dos tempos otimista, mais provável (peso 4) e pessimista."
+      }
+    },
+    {
+      "id": "real-tjba23-q56",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Modelos de Administração Pública — Burocracia Weberiana",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Em uma organização estruturada de acordo com o modelo burocrático predicado por Max Weber, a meritocracia",
+      "alternativas": [
+        "fica prejudicada pela ausência de uma estrutura organizacional bem definida, sem segregação de funções e níveis hierárquicos.",
+        "é posta de lado por práticas como nepotismo, clientelismo e favorecimento pessoal que são inerentes ao modelo.",
+        "é suplantada pela hierarquia, que confere aos superiores poderes arbitrários, em detrimento do prestígio à profissionalização.",
+        "não é valorizada, eis que não há separação entre a propriedade e a Administração.",
+        "é um conceito central, havendo valorização da competência técnica dos empregados."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "No modelo burocrático racional-legal de Max Weber, a seleção e promoção por mérito e competência técnica (meritocracia), a impessoalidade e a separação entre propriedade pública e privada são pilares centrais justamente para combater o patrimonialismo.",
+        "pegadinha": "As alternativas B, C e D descrevem traços do modelo patrimonialista (nepotismo, arbitrariedade, confusão entre público e privado), e não da burocracia weberiana.",
+        "resumo": "Burocracia weberiana = meritocracia, competência técnica, impessoalidade e profissionalização."
+      }
+    },
+    {
+      "id": "real-tjba23-q57",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Liderança — Liderança Transacional vs. Transformacional",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Uma das clássicas categorizações apresentadas pela doutrina acerca dos tipos de liderança consiste na classificação de estilo de liderança transacional e transformacional, apontando que",
+      "alternativas": [
+        "a liderança transformacional demanda um processo estruturado de mudança na organização, em que a autoridade do gestor é constantemente desafiada e depende dos resultados obtidos.",
+        "a forma de atuação do líder transacional é focada na formação e aprimoramento dos liderados, objetivando o desenvolvimento de habilidades comportamentais para formar novas lideranças, não havendo preocupação com resultados no curto prazo.",
+        "a liderança transacional é pertinente apenas para organizações com alto grau de maturidade dos liderados, já que pressupõe uma liderança compartilhada.",
+        "o método transformacional de liderança é baseado em uma atuação carismática e autocentrada do líder, em que não é levado em consideração o papel dos liderados.",
+        "o líder que atua de forma transacional interage com os liderados em uma relação de troca, em que recompensas decorrem do atingimento de metas ou resultados."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A liderança transacional baseia-se em relações de troca (recompensa contingente): o líder esclarece papéis e metas e concede recompensas ou correções conforme o desempenho alcançado pelos liderados.",
+        "pegadinha": "Inverter os conceitos (a letra B atribui ao transacional o desenvolvimento inspirador típico do transformacional) ou caracterizar o líder transformacional como autocentrado (D).",
+        "resumo": "Liderança transacional = relação de troca (recompensas condicionadas ao cumprimento de metas)."
+      }
+    },
+    {
+      "id": "real-tjba23-q58",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Gestão de Pessoas — Avaliação de Desempenho (Efeito Halo)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Uma avaliação de desempenho na qual se identifique o denominado \"efeito halo\", nos moldes comumente referidos pela literatura,",
+      "alternativas": [
+        "apresenta desequilíbrio, com um grande número de empregados avaliados de forma satisfatória ou acima das expectativas, indicando possível leniência do avaliador.",
+        "denota vício decorrente de generalização feita pelo avaliador a partir de algum aspecto específico do desempenho do avaliado.",
+        "demonstra tendência central do avaliador, que atua com pouco rigor técnico e pontua todos os avaliados de forma similar.",
+        "é considerada bem sucedida, com a distribuição equilibrada dos avaliados nas faixas de desempenho preestabelecidas.",
+        "apresenta viés decorrente do apego do avaliador apenas aos comportamentos mais recentes dos avaliados."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O efeito halo (ou horn, quando negativo) é o erro de avaliação em que uma característica marcante do avaliado contamina e generaliza o julgamento sobre todos os demais fatores avaliados.",
+        "pegadinha": "As outras opções descrevem erros distintos: leniência/complacência (A), tendência central (C) e efeito de recenticidade (E).",
+        "resumo": "Efeito halo = generalização da avaliação inteira a partir de um único aspecto."
+      }
+    },
+    {
+      "id": "real-tjba23-q59",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Planejamento Estratégico — Balanced Scorecard (BSC)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "A utilização do Balanced Scorecard (BSC) como ferramenta de apoio no planejamento estratégico, gestão e avaliação de desempenho nas organizações",
+      "alternativas": [
+        "persegue a lógica do downsizing, propondo redução de pessoal, reorganização e simplificação de processos.",
+        "pode ser adaptada para as peculiaridades de uma organização pública, com a redistribuição dos pesos dos seus indicadores: ambiental, social e de governança.",
+        "é focada no binômio de perspectivas econômica-financeira e do cliente, o que torna complexa sua aplicação no setor público.",
+        "inclui a confecção de mapa estratégico, para visualização das relações de causa e efeito entre os objetivos estratégicos, distribuídos entre as perspectivas consideradas pelo BSC.",
+        "demanda a identificação da missão da organização, ou seja, das suas metas e objetivos perante à sociedade."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O Balanced Scorecard (Kaplan e Norton) traduz a estratégia em quatro perspectivas (Financeira, Clientes, Processos Internos e Aprendizado e Crescimento) conectadas por relações de causa e efeito visualizadas no mapa estratégico.",
+        "pegadinha": "Misturar BSC com pilares ESG (ambiental, social e governança, letra B) ou reduzir o BSC a apenas duas perspectivas (C).",
+        "resumo": "BSC utiliza mapa estratégico para conectar objetivos em relações de causa e efeito."
+      }
+    },
+    {
+      "id": "real-tjba23-q60",
+      "disciplina": "Administração Pública e Geral",
+      "topico": "Gestão de Pessoas — Gestão por Competências",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "A gestão de pessoal com base na metodologia de gestão por competências demanda",
+      "alternativas": [
+        "seleção de profissionais para ocuparem postos-chave na organização, utilizando o sistema Enterprise Resource Planing (ERP).",
+        "processo de alocação interna dos colaboradores de acordo com as competências e habilidades identificadas a partir da aplicação do método Kaizen.",
+        "a identificação das habilidades técnicas e comportamentais requeridas para os cargos da organização, o que compõe a etapa inicial de mapeamento de competências.",
+        "o uso do Diagrama de Ishikawa, utilizado para prospecção de profissionais de excelência que atuam no mesmo setor da organização.",
+        "identificação dos melhores talentos disponíveis dentro da organização, com a utilização do Diagrama de Pareto."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A gestão por competências inicia-se pelo mapeamento das competências necessárias (conhecimentos, habilidades técnicas e atitudes/comportamentos) para cada cargo ou processo, comparando-as às existentes para identificar lacunas (gaps).",
+        "pegadinha": "Misturar mapeamento de competências com ferramentas de qualidade/TI estranhas ao conceito (ERP, Kaizen, Ishikawa e Pareto).",
+        "resumo": "Gestão por competências começa pelo mapeamento de competências técnicas e comportamentais requeridas."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q25",
+      "disciplina": "Administração Pública",
+      "topico": "Gestão de projetos e análise de riscos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Durante o procedimento de gestão de um projeto há necessidade de analisar-se as preocupações que o rodeiam, desenvolvendo-se uma análise de risco. É certo que o risco",
+      "alternativas": [
+        "é analisado por meio da ajuda de consultores ou grupos de especialistas que criam cenários para poderem inferir melhor as ocorrências e impactos sobre o projeto.",
+        "pode ser mensurado pela identificação do grau de exposição do projeto a risco, consubstanciado nos fatores de probabilidade da ocorrência e seu impacto sobre o projeto.",
+        "é analisado dentro da formulação de um consenso de opiniões de especialistas que listam situações que lhes parecem relevantes no cenário de preocupações possíveis.",
+        "se relaciona com resultados que podem ocorrer, mas são desconhecidos e, por isso, demandam análise apurada para sua identificação.",
+        "merece análise detalhada e alternativas para sua superação, caso se consolide em risco negativo, por não permitir cálculo ou previsões mais precisas."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Na gestão de projetos (PMBOK / ISO 31000), a exposição ao risco é avaliada fundamentalmente pela combinação de dois fatores: a probabilidade de ocorrência do evento incerto e o seu impacto sobre os objetivos do projeto.",
+        "pegadinha": "As opções A e C descrevem técnicas auxiliares (como método Delphi ou cenários), não o conceito central de mensuração do risco; já E erra ao afirmar que riscos não permitem cálculo ou previsão.",
+        "resumo": "Exposição ao risco = Probabilidade × Impacto."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q27",
+      "disciplina": "Administração Pública",
+      "topico": "Excelência na prestação de serviços públicos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "A busca por maior transparência, prestação de contas e valorização do usuário têm sido constantes dentro do contexto de qualificação da prestação de serviços públicos, exigindo um controle cada vez mais rígido pela busca da excelência dos serviços prestados à população. Dentro da cultura de excelência na prestação dos serviços públicos, estão presentes os elementos de",
+      "alternativas": [
+        "definição do processo de divisão do trabalho e otimização das atividades.",
+        "custo módico e estabilidade do modelo de gestão.",
+        "identificação e mapeamento de processos.",
+        "identificação de pontos fortes e fracos e formatação de indicadores de desempenho.",
+        "capacitação contínua e motivação dos servidores."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A cultura de excelência na prestação de serviços públicos envolve o desenvolvimento humano e o comprometimento das equipes, destacando-se a capacitação contínua e a motivação dos servidores como pilares para entregar valor ao cidadão-usuário.",
+        "pegadinha": "Divisão do trabalho (A) remete à escola clássica; mapeamento de processos (C) e análise SWOT/indicadores (D) são ferramentas técnicas pontuais, não os elementos comportamentais centrais da cultura de excelência.",
+        "resumo": "Cultura de excelência no serviço público requer valorização das pessoas: capacitação contínua e motivação dos servidores."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q28",
+      "disciplina": "Administração Pública",
+      "topico": "Comunicação pública e organizações em rede",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "No contexto da comunicação pública e governamental, as redes são organizações",
+      "alternativas": [
+        "centralizadas, porque, apesar de permitir em troca de informações e debates sobre possíveis soluções para um problema, não impactam na descentralização da tomada de decisões e do poder, que permanece intacta.",
+        "rígidas e centralizadas, onde a coordenação de funções, atividades e processos ocorre por meio de uma rede de relacionamentos, mas reunida em uma coordenação central.",
+        "temporárias, conectadas pela Tecnologia da Informação, com compartilhamento de competências, conhecimentos, ideais, soluções, infraestrutura, processos e colaboração, com o intuito de resolver problemas ou obter ganhos de toda espécie.",
+        "permanentes, que permitem contato direto do prestador do serviço público e a sociedade, em ambiente de rede aberta, com viabilidade de registro de demanda ininterrupta.",
+        "flexíveis, porque permitem a entrada e saída de seus colaboradores de forma permanente, sem limitação quanto ao grau de responsabilidade do agente colaborador em seu local de ofício."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Organizações em rede caracterizam-se pela flexibilidade, descentralização, conexão mediada por Tecnologia da Informação e caráter frequentemente temporário ou orientado a objetivos comuns, com compartilhamento de competências, conhecimentos, infraestrutura e colaboração.",
+        "pegadinha": "Redes opõem-se à rigidez e à centralização (eliminando A e B) e não exigem caráter permanente nem ausência de limites de responsabilidade (eliminando D e E).",
+        "resumo": "Redes organizacionais são descentralizadas, conectadas por TI e colaborativas para compartilhar competências e resolver problemas."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q29",
+      "disciplina": "Administração Pública",
+      "topico": "Gestão por processos — classificação de processos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Partindo da definição de que processo organizacional é aquele que tem como base uma reunião em cadeia de tarefas organizadas cronologicamente e com objetivo de fazer uma entrega recorrente de serviço em contexto de fluxo de produção, dentro de uma classificação de modelos, o processo organizacional de apoio é aquele em que",
+      "alternativas": [
+        "não se admitem ajustes de procedimentos no curso do processo.",
+        "há entrega final do serviço ao usuário/cliente.",
+        "há percepção de valor pelo usuário/cliente.",
+        "há coordenação entre os processos primários e de gerenciamento.",
+        "não se entrega valor diretamente ao usuário/cliente."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Na classificação do CBOK (BPM), os processos classificam-se em primários (finalísticos, que entregam valor diretamente ao cliente), de gerenciamento (medem, monitoram e controlam) e de apoio/suporte (sustentam os demais processos, sem entregar valor diretamente ao cliente externo).",
+        "pegadinha": "Entrega final e percepção direta de valor ao usuário/cliente (B e C) definem os processos primários (finalísticos), não os de apoio.",
+        "resumo": "Processos de apoio (suporte) dão sustentação interna e não entregam valor diretamente ao usuário/cliente final."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q21",
+      "disciplina": "Administração Pública",
+      "topico": "Convergências e Divergências entre Gestão Pública e Privada",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Há assentada doutrina que investiga os pontos de convergência e de divergência entre administração privada e administração pública que considera que",
+      "alternativas": [
+        "o poder público deve ser econômico, eficiente e eficaz, ainda que incapaz de demonstrar.",
+        "o poder público, além de econômico, eficiente e eficaz, deve ser capaz de demonstrar.",
+        "não há diferenças entre administração de entidades privadas e públicas.",
+        "não há similaridades entre administração de entidades privadas e públicas.",
+        "o poder público não deve demonstrar suas decisões, mantendo o sigilo da motivação."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Diferentemente da gestão privada, o setor público não basta ser econômico, eficiente e eficaz: em virtude dos princípios da publicidade, transparência e accountability (prestação de contas), o gestor público precisa ser capaz de DEMONSTRAR objetivamente a regularidade e os resultados de seus atos à sociedade e aos órgãos de controle.",
+        "pegadinha": "Achar que eficiência/economicidade dispensam formalidades e prestação de contas (alternativa A).",
+        "resumo": "Na Administração Pública, não basta ser eficiente: é obrigatório demonstrar (transparência e accountability)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q23",
+      "disciplina": "Administração Pública",
+      "topico": "Governança Pública – Teoria da Agência (Agente-Principal)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "A ciência da administração de empresas estuda a dinâmica conhecida como “agente-principal”, que, no âmbito da administração pública",
+      "alternativas": [
+        "também é aplicada, assumindo a sociedade o papel de “principal”.",
+        "não tem aplicação.",
+        "também é aplicada, apenas quanto ao “principal”.",
+        "também é aplicada, apenas quanto ao “agente”.",
+        "também é aplicada, assumindo a sociedade o papel de “agente”."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Na Teoria da Agência aplicada ao setor público (Referencial de Governança do TCU), a SOCIEDADE (cidadãos) é o \"principal\" (titular dos recursos e do poder soberano) e os governantes/gestores públicos são os \"agentes\" delegados para gerir o interesse público, devendo prestar contas ao principal.",
+        "pegadinha": "Inverter os papéis na alternativa E, atribuindo à sociedade o papel de \"agente\".",
+        "resumo": "Teoria da Agência no setor público: Sociedade = Principal; Gestores/Estado = Agentes."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q24",
+      "disciplina": "Administração Pública",
+      "topico": "Governança Pública – Referencial Básico do TCU",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Acerca dos princípios e diretrizes de governança como estabelecidos pelo Referencial Básico do TCU, integra o conjunto de valores interdependentes",
+      "alternativas": [
+        "a capacidade de resposta, que diz respeito à obrigação que têm as empresas e corporações públicas de assumir as responsabilidades de ordem fiscal, gerencial e programática que lhes foram conferidas, além de informar o cumprimento dessas.",
+        "a transparência, que diz respeito às ações organizacionais e ao comportamento do agente público, referindo-se à adesão e alinhamento consistente aos valores, princípios e normas éticas comuns para sustentar e priorizar o interesse público sobre os interesses privados.",
+        "a integridade, que diz respeito a permitir que a sociedade obtenha informações atualizadas sobre operações, estruturas, processos decisórios, resultados e desempenho do setor público.",
+        "a equidade e participação, que diz respeito à capacidade de responder de forma eficiente e eficaz às necessidades das partes interessadas.",
+        "a accountability, que diz respeito à obrigação que têm as empresas e corporações públicas de assumir as responsabilidades de ordem fiscal, gerencial e programática que lhes foram conferidas, além de informar o cumprimento dessas."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "No Referencial Básico de Governança Organizacional do TCU (3ª ed.), accountability (prestação de contas e responsabilidade) é a obrigação que têm as organizações e agentes públicos de assumir as responsabilidades de ordem fiscal, gerencial e programática conferidas e de informar/prestar contas de seu cumprimento. As alternativas A–D embaralham propositalmente os conceitos de capacidade de resposta, transparência e integridade.",
+        "pegadinha": "Todas as definições são autênticas do Referencial do TCU, mas A–D trocam os rótulos entre si (B define integridade; C define transparência; D define capacidade de resposta).",
+        "resumo": "Accountability = assumir responsabilidades (fiscal, gerencial, programática) + prestar contas."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q25",
+      "disciplina": "Administração Pública",
+      "topico": "Sustentabilidade na Administração Pública e Indicadores (PLS)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Indicadores são medidas de intensidade dos fenômenos sociais de interesse para o resultado da organização, aptos a revelar ou a inferir a efetividade das medidas postas em efeito pela administração. A decisão quanto ao número de indicadores a manter atende a interesses conflitantes, pois buscam observar suficientemente os diversos aspectos do fenômeno controlado, mas necessitam manter a objetividade da análise. O Conselho Nacional de Justiça, ao dispor sobre a política de sustentabilidade no âmbito do Poder Judiciário, estipulou que o plano de logística sustentável deve ser necessariamente composto por",
+      "alternativas": [
+        "apenas um indicador, qual seja, o relacionado à gestão de resíduos.",
+        "indicador relacionado à acessibilidade de equipamentos e instalações, entre indicadores de outros temas.",
+        "apenas um indicador, qual seja, o relacionado a uso eficiente de insumos, materiais e serviços.",
+        "indicador relacionado à qualidade de vida no ambiente de trabalho, entre indicadores de outros temas.",
+        "apenas um indicador, qual seja, o de desempenho relacionado a aquisições e contratações sustentáveis."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Conforme a Resolução CNJ nº 400/2021 (Política de Sustentabilidade no Poder Judiciário), o Plano de Logística Sustentável (PLS) contém um rol mínimo de indicadores de vários temas — entre os quais qualidade de vida no ambiente de trabalho, uso eficiente de insumos, energia, água, gestão de resíduos, capacitação socioambiental e aquisições sustentáveis.",
+        "pegadinha": "As alternativas A, C e E são restritivas (\"apenas um indicador\"); B confunde o PLS com normas específicas de acessibilidade (Resolução CNJ 401/2021).",
+        "resumo": "O PLS (Res. CNJ 400/2021) reúne múltiplos indicadores, incluindo qualidade de vida no ambiente de trabalho."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q26",
+      "disciplina": "Administração Pública",
+      "topico": "Planejamento Estratégico no Setor Público (Resolução CNJ 325/2020)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Consta da Resolução CNJ nº 325/2020, acerca da estratégia nacional do Poder Judiciário 2021-2026, que deve ela ser executada",
+      "alternativas": [
+        "de forma colaborativa e participativa, sob a coordenação do órgão de planejamento do Tribunal Superior a que vinculado cada um dos Tribunais.",
+        "diretamente por cada unidade de gestão estratégica, independentemente da coordenação do órgão de planejamento do Tribunal Superior a que vinculado cada um dos Tribunais.",
+        "de forma colaborativa e participativa, sob a coordenação da Rede de Governança Colaborativa do Poder Judiciário.",
+        "diretamente por cada unidade de gestão estratégica, independentemente da coordenação da Rede de Governança Colaborativa do Ministério do Meio Ambiente.",
+        "de forma colaborativa e participativa, sob a coordenação da Rede de Governança Colaborativa do Ministério do Meio Ambiente."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos termos do art. 3º da Resolução CNJ nº 325/2020, a Estratégia Nacional do Poder Judiciário 2021–2026 será executada de forma colaborativa e participativa, sob a coordenação da Rede de Governança Colaborativa do Poder Judiciário.",
+        "pegadinha": "Trocar a Rede de Governança Colaborativa do Poder Judiciário pelo órgão de planejamento de cada Tribunal Superior (alternativa A).",
+        "resumo": "Res. CNJ 325/2020: execução colaborativa e participativa coordenada pela Rede de Governança Colaborativa do Poder Judiciário."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q27",
+      "disciplina": "Administração Pública",
+      "topico": "Ética no Serviço Público (Decreto 1.171/1994)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Nos termos do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, a moralidade da Administração Pública",
+      "alternativas": [
+        "se limita à distinção entre o bem e o mal, independentemente do que é considerado bem comum.",
+        "não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum.",
+        "encontra esteio na lei, repelindo a ideia de equilíbrio entre legalidade e finalidade na conduta do servidor público.",
+        "pode ser flexibilizada, presentes imperativos de segurança nacional.",
+        "não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o interesse da administração pública."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Literalidade da Seção I, inciso III, do Decreto nº 1.171/1994: \"A moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum. O equilíbrio entre a legalidade e a finalidade, na conduta do servidor público, é que poderá consolidar a moralidade do ato administrativo.\"",
+        "pegadinha": "Na alternativa E, trocar a expressão exata \"bem comum\" por \"interesse da administração pública\".",
+        "resumo": "Decreto 1.171/94: moralidade vai além de bem vs. mal → o fim é sempre o BEM COMUM (equilíbrio legalidade + finalidade)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q28",
+      "disciplina": "Gestão de Pessoas",
+      "topico": "Motivação – Teoria de Campo (Kurt Lewin)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Os estudos sobre o fenômeno da motivação no ambiente organizacional resultaram na consolidação de diversas teorias, entre as quais a Teoria de Campo, desenvolvida por Kurt Lewin, segundo a qual, dentro do ambiente psicológico, as pessoas, os objetos ou mesmo qualquer coisa mensurável pelo indivíduo podem apresentar valências negativas, que correspondem à(ao)",
+      "alternativas": [
+        "valor que a cultura atribui a esses elementos, que não necessariamente influencia o comportamento do indivíduo, dado que se trata de fenômeno que não apresenta qualquer efeito dinâmico.",
+        "métrica que dimensiona o grau de motivação presente no indivíduo, decorrente exclusivamente de fatores inatos e que não se relacionam com a percepção do ambiente.",
+        "conceito ou valor que o indivíduo se atribui, decorrente de experiências negativas preexistentes, ocorridas principalmente na infância, e que necessitam ser ressignificadas para gerar autoconfiança e motivação.",
+        "campo dinâmico de forças psicológicas que tendem a afastar o indivíduo ou mesmo causar repulsa ou fuga, influenciando seu comportamento de forma inversa às valências positivas.",
+        "vetor de indução aplicado a esses elementos de forma deliberada pela organização, utilizando-os como forma de punir o indivíduo e desestimular comportamentos indesejáveis."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Na Teoria de Campo de Kurt Lewin, o comportamento resulta da interação dinâmica entre a pessoa e o ambiente psicológico percebido: objetos/situações com valência positiva exercem força de atração (prometem satisfazer necessidades), enquanto valências negativas geram força de repulsão, afastamento ou fuga (associadas a dano/prejuízo percebido).",
+        "pegadinha": "Confundir a abordagem interacionista/dinâmica de Lewin com determinismo inato (B) ou punição deliberada pela empresa (E).",
+        "resumo": "Kurt Lewin (Teoria de Campo): valência positiva = atração; valência negativa = repulsa/fuga."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q29",
+      "disciplina": "Gestão de Pessoas",
+      "topico": "Liderança Transacional vs. Transformacional",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Os líderes das organizações públicas ou privadas podem apresentar diferentes estilos de liderança, vários deles identificados e classificados por autores que estudam o fenômeno. Uma dessas classificações é aquela que diferencia a liderança transacional da transformacional, apontando que",
+      "alternativas": [
+        "o método transformacional de liderança é baseado em uma atuação carismática e autocentrada do líder, em que não é levado em consideração o feedback recebido dos liderados.",
+        "o líder que atua de forma transacional interage com os liderados em uma relação de troca, em que recompensas decorrem do atingimento de metas ou resultados tangíveis.",
+        "ambas as abordagens podem ser bem sucedidas a depender do tipo de organização, sendo a transacional pertinente apenas para aquelas com alto grau de maturidade dos liderados, já que pressupõe uma liderança compartilhada.",
+        "a liderança transformacional demanda um processo estruturado de mudança na organização, em que a autoridade de linha é substituída pelo conceito de cadeia escalar e funções de staff.",
+        "a forma de atuação do líder transacional é focada na formação e aprimoramento dos liderados, objetivando o desenvolvimento de habilidades comportamentais para formar novas lideranças, não havendo preocupação com resultados no curto prazo."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A liderança transacional baseia-se em uma relação de troca (transação) entre líder e liderado: o líder esclarece papéis/metas e oferece recompensas contingentes (ou correções) conforme o cumprimento de resultados tangíveis. Já a liderança transformacional inspira por visão compartilhada, consideração individualizada e estímulo intelectual, elevando o engajamento além do interesse imediato.",
+        "pegadinha": "Inverter as características em E (atribuindo o desenvolvimento de longo prazo ao líder transacional) ou caricaturar a transformacional como autocentrada sem feedback (A).",
+        "resumo": "Transacional = troca (metas ↔ recompensas); Transformacional = inspiração, propósito e desenvolvimento."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q30",
+      "disciplina": "Administração Geral",
+      "topico": "Processo Decisório – Racionalidade Limitada (Herbert Simon)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Herbert Simon ao estudar o processo decisório no âmbito da administração, introduz o conceito de racionalidade limitada, diferenciando o “homem econômico” do denominado “homem administrativo”, sob a perspectiva de que",
+      "alternativas": [
+        "a racionalidade própria do segundo busca a máxima eficiência e, ao contrário do homem econômico, não se conforma com qualquer decisão que apresente uma solução meramente adequada.",
+        "o primeiro busca a maximização dos ganhos, enquanto, para o segundo, as decisões podem ser apenas satisfatórias, assim entendidas aquelas que atendam aos requisitos mínimos desejados.",
+        "o homem econômico considera que a racionalidade própria do homem administrativo é limitada e ineficiente e sustenta que o processo decisório deve pautar-se pela busca de soluções pragmáticas.",
+        "o primeiro adota apenas decisões programadas, baseadas em critérios de custo e benefício, enquanto o homem administrativo é pautado por um processo intuitivo, tomando decisões de natureza não programada.",
+        "embora ambos objetivem maximizar o processo decisório, buscando a solução ótima para o problema posto, apenas o homem administrativo consegue atingir esse ponto ótimo em termos de eficiência."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Na Teoria das Decisões (Herbert Simon), o \"homem econômico\" (modelo clássico de racionalidade perfeita) teria informação completa e buscaria a solução ÓTIMA (maximização). Na prática, devido a limites cognitivos, de tempo e de informação (racionalidade limitada), atua o \"homem administrativo\", que busca uma decisão SATISFATÓRIA (satisficing) — aquela que atende adequadamente aos critérios mínimos desejados.",
+        "pegadinha": "Inverter os papéis em A e E, atribuindo a busca pela solução ótima ao homem administrativo.",
+        "resumo": "Simon: Homem Econômico busca maximização (solução ótima); Homem Administrativo busca decisão satisfatória (racionalidade limitada)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q31",
+      "disciplina": "Gestão de Pessoas",
+      "topico": "Indicadores de Desempenho (KPI) – Turnover",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Os denominados KPI (Key Performance Indicators) correspondem a indicadores de gestão de desempenho utilizados para medir ou verificar a efetividade do trabalho realizado sob diferentes perspectivas. Um deles é o “turnover”, indicador bastante utilizado",
+      "alternativas": [
+        "pela área de recursos humanos, a fim de mostrar a rotatividade dos colaboradores, incluindo os desligamentos voluntários e as demissões.",
+        "para medir o retorno obtido com a carteira de clientes, mensurando o nível de crescimento e de fidelização.",
+        "para identificar o denominado Market Share, ou participação relativa da organização no mercado em que atua.",
+        "pela área financeira, para mensurar o retorno obtido a partir do investimento em capacitação dos colaboradores.",
+        "por setores operacionais da organização, para identificar o giro de estoque e o tempo de reposição necessário para os insumos demandados."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Em Gestão de Pessoas, turnover (rotatividade de pessoal) mede a taxa de entrada e saída (desligamentos voluntários e involuntários/demissões) de colaboradores em determinado período, funcionando como indicador de clima, retenção e custos de reposição.",
+        "pegadinha": "Confundir turnover de RH com giro de estoque (E, \"inventory turnover\") ou ROI de treinamento (D).",
+        "resumo": "Turnover (RH) = taxa de rotatividade de pessoal (admissões e desligamentos)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q32",
+      "disciplina": "Gestão de Pessoas",
+      "topico": "Cultura Organizacional – Níveis de Edgar Schein",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "No que concerne à cultura organizacional, na forma apresentada pela doutrina especializada, baseada nos estudos de Edgar Schein, tem-se que pode ser analisada em diferentes níveis, sendo que os denominados “artefatos” correspondem",
+      "alternativas": [
+        "às crenças e percepções inconscientes presentes na organização e que perpassam todos os níveis da cultura vigente.",
+        "ao nível mais profundo, onde se situam as percepções básicas subjacentes à organização.",
+        "ao primeiro nível, de maior visibilidade e percepção, tendo como exemplos os slogans e símbolos.",
+        "ao nível intermediário, onde se situam os valores compartilhados pelos integrantes da organização.",
+        "ao nível formalmente normatizado da cultura vigente na organização, representado por documentos como código de conduta e de ética."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Edgar Schein divide a cultura organizacional em 3 níveis: 1) Artefatos (nível superficial e mais visível: arquitetura, vestimenta, rituais, slogans, símbolos, linguagem); 2) Valores esposados/compartilhados (nível intermediário: normas, estratégias, filosofias declaradas); 3) Pressupostos básicos subjacentes (nível mais profundo: crenças e percepções inconscientes).",
+        "pegadinha": "Trocar os três níveis entre si: A e B descrevem pressupostos básicos; D descreve valores compartilhados.",
+        "resumo": "Schein: 1º Artefatos (visíveis: símbolos, slogans) → 2º Valores compartilhados → 3º Pressupostos básicos (inconscientes)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q33",
+      "disciplina": "Administração Geral",
+      "topico": "Ferramentas da Qualidade – Matriz GUT",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Suponha que determinada entidade pretenda utilizar a Matriz GUT para melhoria de seus processos organizacionais e aprimoramento de gestão de desempenho. Nesse contexto, deverá considerar que referida ferramenta aplica-se para",
+      "alternativas": [
+        "realizar um diagnóstico do ambiente externo em que a organização se insere, mapeando a união de oportunidade de crescimento (growth) e a presença de ameaças (threats).",
+        "gerenciar os projetos prioritários da organização, identificando os gargalos de execução, o grau de utilidade do resultado obtido e o tempo estimado para conclusão.",
+        "obter uma certificação da qualidade dos processos de trabalho, que serão analisados sob a ótica tripartite da gestão, uniformidade e tempestividade.",
+        "treinamento de equipes de trabalho para processos de mudança organizacional, com base no tripé governança, utilidade prática e tendência.",
+        "organizar os problemas e demandas por ordem de prioridade, permitindo analisar os problemas de acordo com sua gravidade, urgência e tendência, melhorando o processo de tomada de decisão."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A Matriz GUT (Gravidade × Urgência × Tendência) é ferramenta de priorização de problemas/demandas, atribuindo notas (em geral de 1 a 5) a cada critério e multiplicando G × U × T para ordenar o que deve ser atacado primeiro.",
+        "pegadinha": "Criar falsos acrônimos em português ou inglês para G, U e T (como growth/threats da SWOT ou gestão/uniformidade/tempestividade).",
+        "resumo": "Matriz GUT = Gravidade, Urgência e Tendência — priorização de problemas na tomada de decisão."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q41",
+      "disciplina": "Administração Pública",
+      "topico": "Diferenças entre Administração Pública e Privada",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Embora a ciência da administração se funde em conhecimentos comuns, é necessário conceber diferenças entre administração pública e administração privada, por exemplo:",
+      "alternativas": [
+        "na administração pública não se exige desempenho dos funcionários, enquanto na administração privada é possível exigir cumprimento de metas e objetivos.",
+        "a administração pública tem como objetivo o bem-estar do governo, enquanto a administração privada tem como objetivo o bem-estar da coletividade.",
+        "a administração pública é financiada principalmente pela receita operacional, enquanto a administração privada é financiada principalmente pela receita tributária.",
+        "a administração pública somente pode admitir pessoal por concurso público, vedada a investidura exclusivamente em comissão, enquanto a administração privada pode admitir pessoal sem processo seletivo prévio.",
+        "a administração pública opera sob a regra geral da publicidade, enquanto a administração privada opera sob a regra geral do segredo de negócio."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Na Administração Pública vigora o princípio constitucional da publicidade (art. 37, caput, CF/88), sendo o sigilo exceção; na iniciativa privada vigora a livre iniciativa com proteção ao segredo industrial/comercial. Erros: A — exige-se eficiência/desempenho no setor público; B e C — invertem os conceitos; D — a CF admite cargos em comissão de livre nomeação e exoneração (art. 37, II).",
+        "pegadinha": "Na alternativa D, a palavra \"vedada\" torna falsa uma premissa que começa correta sobre concurso público.",
+        "resumo": "Setor público = regra da publicidade; setor privado = proteção ao segredo de negócio."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q42",
+      "disciplina": "Administração Pública",
+      "topico": "Princípios da Administração Pública – Legalidade",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Quanto ao princípio da legalidade, a",
+      "alternativas": [
+        "administração pública pode tudo que não lhe seja vedado por lei.",
+        "administração privada somente pode o que lhe é determinado pela lei.",
+        "norma é inválida até que decisão judicial a confirme.",
+        "administração pública somente pode o que lhe é ordenado pela lei.",
+        "norma só é válida se confirmada por decisão judicial ou nova norma que reitere sua legalidade."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "No Direito Público (legalidade estrita), a Administração Pública só pode fazer o que a lei determina ou autoriza. Já na esfera privada (autonomia da vontade, art. 5º, II, CF), o particular pode fazer tudo aquilo que a lei não proíbe.",
+        "pegadinha": "Inverter o conceito de legalidade administrativa (alternativa A) com o da autonomia privada (alternativa B).",
+        "resumo": "Administração Pública: só faz o que a lei ordena/autoriza; particular: pode tudo que a lei não proíbe."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q43",
+      "disciplina": "Administração Pública",
+      "topico": "Gestão de Resultados na Produção de Serviços Públicos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Considere os seguintes mecanismos de gestão de resultados na produção de serviços públicos na administração direta:\n\nI. recrutamento baseado em mérito, por concurso público;\nII. motivação – inclusive psicossocial; e\nIII. participação nos resultados.\n\nA Administração Pública pode recorrer validamente ao(s) mecanismo(s) descrito(s) em:",
+      "alternativas": [
+        "I, somente.",
+        "I e II, somente.",
+        "II, somente.",
+        "II e III, somente.",
+        "I, II e III."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Na administração direta, aplicam-se o recrutamento meritocrático via concurso público (I) e os mecanismos de motivação funcional/psicossocial (II). Já a \"participação nos resultados\" (PLR, ligada a lucros/resultados empresariais, art. 7º, XI da CF) não é instituto próprio da administração direta (que não busca lucro), sendo típico da iniciativa privada e de empresas estatais.",
+        "pegadinha": "Confundir \"gestão por resultados\" (foco em metas/entregas) com \"participação nos resultados\" (remuneração ligada a lucro empresarial, PLR).",
+        "resumo": "Administração direta utiliza concurso (mérito) e motivação; PLR (participação nos resultados) não se aplica."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q44",
+      "disciplina": "Administração Pública",
+      "topico": "Avaliação de Serviços Públicos (Lei 13.460/2017)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Acerca da avaliação dos serviços públicos, ela deve ocorrer, no mínimo,",
+      "alternativas": [
+        "anualmente, franqueada a participação dos usuários por meio de conselhos, e deve ser integralmente publicada no sítio do órgão ou entidade.",
+        "semestralmente, franqueada a participação direta dos usuários, e deve ser integralmente publicada no sítio do órgão ou entidade.",
+        "semestralmente, franqueada a participação dos usuários por meio de conselhos, e deve ser publicada em versão resumida no sítio do órgão ou entidade.",
+        "anualmente, franqueada a participação direta dos usuários, e deve ser publicada em versão resumida no sítio do órgão ou entidade.",
+        "semestralmente, franqueada a participação dos usuários por meio de conselhos, e deve ser integralmente publicada no diário oficial."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Nos termos dos arts. 18 e 23 da Lei nº 13.460/2017 (Código de Defesa dos Usuários de Serviços Públicos), a avaliação continuada dos serviços públicos tem periodicidade mínima ANUAL, conta com a participação dos usuários por meio dos conselhos de usuários e seus resultados devem ser publicados INTEGRALMENTE no sítio eletrônico do órgão ou entidade (incluindo ranking).",
+        "pegadinha": "Trocar a periodicidade anual por semestral ou restringir a publicação a uma versão resumida.",
+        "resumo": "Lei 13.460/17: avaliação no mínimo anual, via conselhos de usuários, com publicação integral no sítio eletrônico."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q45",
+      "disciplina": "Administração Geral",
+      "topico": "Gestão de Processos – Tipos de Processos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Constitui um tipo de processo nas organizações o",
+      "alternativas": [
+        "primário ou principal, de que resulta geração direta de valor para os clientes finais.",
+        "secundário ou organizacional, ligado a diretrizes, estratégias e coordenação dos demais processos.",
+        "gerencial, de que resulta geração direta de valor para os clientes finais.",
+        "gerencial, que propicia apoio e condições para o processo principal.",
+        "primário ou principal, ligado a diretrizes, estratégias e coordenação dos demais processos."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Segundo o Guia BPM CBOK, os processos classificam-se em: 1) Primários (principais/finalísticos): geram valor diretamente para o cliente final; 2) De suporte (apoio/secundários): fornecem condições e apoio aos processos primários; 3) Gerenciais (de gestão): medem, monitoram, controlam e definem estratégias/diretrizes.",
+        "pegadinha": "Misturar definições de processos de suporte (apoio) com processos gerenciais (diretrizes e coordenação).",
+        "resumo": "Primário = valor direto ao cliente; Suporte = apoio interno; Gerencial = estratégia, coordenação e controle."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q46",
+      "disciplina": "Administração Pública",
+      "topico": "Contratos Administrativos vs. Contratos Privados da Administração",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "“Contratos administrativos” e “contratos privados da administração pública” diferenciam-se, pois",
+      "alternativas": [
+        "contratos administrativos somente se formalizam por meio de licitação pública, enquanto contratos privados da administração pública, não.",
+        "contratos administrativos observam o regime de direito público, enquanto contratos privados da administração pública, o regime de direito privado.",
+        "contratos privados da administração pública somente se formalizam por meio de licitação pública, enquanto contratos administrativos, não.",
+        "contratos administrativos observam o regime de direito privado, enquanto contratos privados da administração pública, o regime de direito público.",
+        "em contratos administrativos o consumidor é a administração, enquanto nos contratos privados da administração pública, o consumidor é o particular."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Os contratos celebrados pela Administração dividem-se em: contratos administrativos propriamente ditos (regidos pelo regime jurídico de direito público, com cláusulas exorbitantes) e contratos privados da Administração (regidos predominantemente pelo direito privado, como locação em que o poder público é locatário ou seguro, em posição de igualdade relativa).",
+        "pegadinha": "Achar que contratos privados da Administração dispensam licitação automaticamente (alternativa A).",
+        "resumo": "Contratos administrativos = direito público (prerrogativas); contratos privados da Administração = direito privado."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q47",
+      "disciplina": "Administração Geral",
+      "topico": "Gestão de Pessoas – Motivação (Teoria dos Dois Fatores)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "O psicólogo americano Frederick Herzberg propôs, nos anos 1950, a chamada teoria dos dois fatores, segundo a qual se explica",
+      "alternativas": [
+        "a qualidade percebida pelos consumidores por fatores estéticos (extrínsecos), como o reconhecimento profissional, e éticos (intrínsecos), como o salário.",
+        "a qualidade percebida pelos consumidores por fatores estéticos (extrínsecos), como a função, e éticos (intrínsecos), como a forma.",
+        "a motivação para o trabalho por fatores higiênicos, como o reconhecimento profissional, e motivadores, como o salário.",
+        "a qualidade percebida pelos consumidores por fatores estéticos (extrínsecos), como a forma, e éticos (intrínsecos), como a função.",
+        "a motivação para o trabalho por fatores higiênicos, como o salário, e motivadores, como o reconhecimento profissional."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Na Teoria dos Dois Fatores de Herzberg: fatores higiênicos (extrínsecos, como salário, condições físicas, supervisão e políticas da empresa) apenas evitam a insatisfação; fatores motivacionais (intrínsecos, ligados ao conteúdo do cargo, como reconhecimento, responsabilidade e crescimento) geram satisfação e motivação real.",
+        "pegadinha": "Na alternativa C, inverter os exemplos colocando salário como fator motivador e reconhecimento como fator higiênico.",
+        "resumo": "Herzberg: Higiênicos = extrínsecos (salário, condições); Motivacionais = intrínsecos (reconhecimento, realização)."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q48",
+      "disciplina": "Administração Geral",
+      "topico": "Gestão de Pessoas – Teorias da Liderança",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "É possível concluir acerca das diversas teorias sobre a liderança:",
+      "alternativas": [
+        "As teorias dos traços da personalidade propõem que o líder já nasce com características marcantes que o habilitam para a função, e são prevalentes na atualidade.",
+        "As teorias dos traços da personalidade propõem que há diferentes estilos de liderança, tais como autocrático, democrático e liberal, mas estão atualmente desacreditadas.",
+        "As teorias situacionais da liderança propõem que diferentes padrões, tais como autocráticos, democráticos ou liberais, podem ser cada qual mais adequados, a depender da situação.",
+        "As teorias situacionais de liderança propõem que há estilos diferentes de liderança, tais como autocrático, democrático e liberal.",
+        "As teorias sobre estilos de liderança propõem que o líder já nasce com características marcantes que o habilitam para a função."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "As teorias situacionais (contingenciais) sustentam que não existe um único estilo ótimo universal de liderança: o líder eficaz adapta seu estilo (autocrático, democrático, liberal/delegativo) conforme o contexto, a tarefa e a maturidade dos liderados. Já a teoria dos traços (líder nato) não é prevalente hoje, e a tipologia autocrático/democrático/liberal pertence originalmente às teorias comportamentais/de estilos (Kurt Lewin).",
+        "pegadinha": "Na alternativa A, concordar com a definição da teoria dos traços sem notar o erro final (\"são prevalentes na atualidade\").",
+        "resumo": "Teorias situacionais: o melhor estilo de liderança depende da situação (contexto e liderados)."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q49",
+      "disciplina": "Administração Geral",
+      "topico": "Planejamento Estratégico, Tático e Operacional",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "\"De acordo com a nossa classificação, portanto, a tática ensina o emprego das forças armadas no engajamento. A estratégia, a utilização dos engajamentos para atingir o propósito da guerra.\"\n(VON CLAUSEWITZ, Carl. Da Guerra. 3.ed. São Paulo: WMF Martins Fontes; 2010, p. 138)\n\nEmbora verse sobre campanhas militares, a teoria cujo excerto acima se refere é amplamente estudada no planejamento estratégico das organizações, que, em decorrência, preconiza que decisões",
+      "alternativas": [
+        "estratégicas referem-se a assuntos que envolvem determinada unidade organizacional.",
+        "táticas referem-se a assuntos que envolvem as relações da empresa com o ambiente externo.",
+        "operacionais estão relacionadas a assuntos que envolvem a execução de tarefas ou determinada atividade específica.",
+        "não programadas estão relacionadas a assuntos que envolvem a execução de tarefas ou determinada atividade específica.",
+        "programadas referem-se a assuntos que envolvem as relações da empresa com o ambiente externo."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos três níveis do planejamento: estratégico = organização como um todo e relação com o ambiente externo (longo prazo); tático = unidades/departamentos específicos (médio prazo); operacional = execução de tarefas e atividades específicas do dia a dia (curto prazo). As alternativas A e B invertem estratégico e tático; D e E invertem decisões programadas (rotineiras/operacionais) e não programadas (inéditas/estratégicas).",
+        "pegadinha": "Inverter os escopos de estratégico (organização/ambiente externo) e tático (unidades departamentais).",
+        "resumo": "Estratégico = global/externo; Tático = unidades/departamentos; Operacional = execução de tarefas específicas."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q50",
+      "disciplina": "Administração Geral",
+      "topico": "Gestão de Projetos – Conceito (PMBOK)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Quanto à definição de projeto, pode-se dizer que é",
+      "alternativas": [
+        "uma estrutura organizacional permanente criada com o objetivo de entregar diversos produtos para os clientes da empresa.",
+        "um esforço permanente empreendido para criar um produto, serviço ou resultado exclusivo.",
+        "um esforço permanente empreendido para criar um produto, serviço ou resultado comum.",
+        "um esforço temporário empreendido para criar um produto, serviço ou resultado exclusivo.",
+        "um esforço temporário empreendido para criar um produto, serviço ou resultado comum."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Definição clássica do Guia PMBOK (PMI): projeto é um esforço TEMPORÁRIO (possui início e término definidos) empreendido para criar um produto, serviço ou resultado EXCLUSIVO (único). Atividades contínuas e repetitivas caracterizam operações/processos, não projetos.",
+        "pegadinha": "Trocar \"temporário\" por \"permanente\" ou \"exclusivo\" por \"comum\".",
+        "resumo": "PMBOK: projeto = esforço TEMPORÁRIO + produto, serviço ou resultado EXCLUSIVO."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q43",
+      "disciplina": "Administração Pública",
+      "topico": "Motivação — Hierarquia das Necessidades de Maslow",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Considere que gestor de determinada entidade pública esteja cogitando aplicar os conceitos da Teoria das Necessidades Humanas, formulada por Abraham Maslow, a fim de promover motivação no ambiente do trabalho. Nesse sentido, pretende priorizar as necessidades de autorrealização dos colaboradores. A conduta pretendida pelo gestor, de acordo com os preceitos da teoria de Maslow,",
+      "alternativas": [
+        "está correta, pois Maslow inovou ao propor que os fatores motivacionais básicos do indivíduo estão ligados ao desejo de pertencimento ao grupo, reconhecimento e autorrealização, não envolvendo necessidades ligadas à subsistência.",
+        "mostra-se equivocada, eis que a Teoria das Necessidades Humanas predica que apenas as necessidades mais básicas, de sustento próprio e da família, são indutoras da motivação do indivíduo no ambiente de trabalho.",
+        "deve considerar que os colaboradores somente se sentirão motivados a buscar a realização de tais necessidades, depois de atendidas outras necessidades situadas nos níveis inferiores da pirâmide de Maslow, como as necessidades fisiológicas, de segurança, sociais e de estima.",
+        "não faz sentido, eis que esse tipo de necessidade, de natureza subjetiva e intangível, não se insere na hierarquia dos fatores motivacionais proposta por Maslow na pirâmide que representa graficamente a referida Teoria.",
+        "deve considerar que apenas tal fator, isoladamente, não gerará motivação, por se tratar de reforço positivo, sendo necessário agregar, no mesmo nível hierárquico, fatores objetivos, tais como o receio da perda das condições materiais de subsistência."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Na pirâmide de Maslow (princípio da prepotência/progressão), as necessidades organizam-se em cinco níveis hierárquicos: fisiológicas, segurança, sociais, estima e autorrealização (topo). A busca pela autorrealização só passa a motivar predominantemente após razoável satisfação dos níveis inferiores.",
+        "pegadinha": "Confundir a rigidez hierárquica de Maslow com a Teoria ERC de Alderfer (que admite simultaneidade e frustração-regressão) ou com os dois fatores de Herzberg.",
+        "resumo": "Maslow: fisiológicas -> segurança -> sociais -> estima -> autorrealização (progressão sequencial)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q44",
+      "disciplina": "Administração Pública",
+      "topico": "Liderança Transacional",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Entre as diferentes classificações dos estilos de liderança apresentadas pela literatura, tem-se a denominada liderança transacional, a qual baseia-se",
+      "alternativas": [
+        "no carisma do líder, que detém uma personalidade capaz de angariar a confiança e engajamento dos liderados independentemente de recompensas.",
+        "em uma relação de troca (transação) entre líder e liderados, que pode se manifestar por recompensas financeiras atreladas ao atingimento de metas.",
+        "no caráter transformador que a liderança exerce sobre os subordinados em termos de crescimento pessoal e profissional.",
+        "na autoridade do líder, que impõe aos subordinados as ações a serem executadas, apropriando-se dos resultados obtidos pela equipe.",
+        "na rotatividade das posições de liderança, com alternância entre líderes e liderados de forma a proporcionar maior engajamento na missão da entidade."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A liderança transacional fundamenta-se na troca contingente: o líder esclarece papéis, metas e tarefas e oferece recompensas (financeiras, reconhecimento) ou aplica correções conforme o desempenho alcançado.",
+        "pegadinha": "As letras (A) e (C) descrevem elementos da liderança carismática e transformacional (inspiração, mudança pessoal e visão além dos interesses imediatos).",
+        "resumo": "Transacional = troca/recompensa por metas; Transformacional = inspiração, carisma e mudança."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q45",
+      "disciplina": "Administração Pública",
+      "topico": "Processo Decisório — Decisões Programadas e Não Programadas",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "A classificação dos tipos de decisões tomadas em uma organização como sendo \"programadas\" e \"não programadas\" considera, como elemento(s) de diferenciação desses dois tipos de decisão,",
+      "alternativas": [
+        "a qualidade do planejamento estratégico da organização e a clareza das metas estabelecidas, eis que somente quando esses requisitos estão presentes é que o gestor terá condições de tomar decisões programadas.",
+        "a qualidade do processo decisório, sendo que as decisões programadas decorrem de um processo estruturado de identificação do problema e das alternativas disponíveis, enquanto as não programadas buscam o menor ônus ou custo de transação para a entidade.",
+        "o grau de comprometimento do tomador da decisão, este que, no caso das decisões não programadas, mostra-se leniente no diagnóstico do problema e das alternativas disponíveis, levando à adoção de soluções inadequadas ou pouco eficazes.",
+        "a eficácia do sistema de gerenciamento de riscos da entidade, eis que as decisões programadas são aquelas mitigadoras dos riscos mapeados e as não programadas apresentam-se como soluções ad hoc quando riscos não mapeados se materializam.",
+        "o grau de ineditismo ou de recorrência da situação que demanda a decisão e a existência ou não de soluções disponíveis no acervo da organização, sendo as decisões programadas aquelas tomadas com base em tal acervo e voltadas precipuamente a problemas não inéditos."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Segundo Herbert Simon, decisões programadas atendem a problemas rotineiros, repetitivos e bem estruturados, usando regras, normas e procedimentos do acervo organizacional. Decisões não programadas lidam com situações inéditas, complexas e mal estruturadas, sem receita pronta.",
+        "pegadinha": "A (C) e a (A) associam incorretamente 'não programada' a improviso de baixa qualidade ou falta de planejamento estratégico.",
+        "resumo": "Programadas = rotineiras, recorrentes, já têm procedimento; Não programadas = inéditas, exigem solução específica."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q46",
+      "disciplina": "Administração Pública",
+      "topico": "Avaliação de Desempenho — Método 360° (Circular)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Considere que determinada organização pretenda avaliar seus colaboradores com base no método 360°, também denominado Avaliação Circular. Para uma correta aplicação de tal metodologia de avaliação,",
+      "alternativas": [
+        "é necessária a atribuição de pontuação pelo desempenho dos avaliados em período não inferior a um ano, para evitar o vício de recenticidade.",
+        "é necessária a coordenação do processo por um avaliador independente, de modo a evitar qualquer espécie de viés de grupo.",
+        "deve-se suprimir a autoavaliação, pois gera expectativas do avaliado e constrangimento para os avaliadores.",
+        "deverá haver a participação daqueles que são próximos ao avaliado, como colegas e clientes, e não apenas de seus superiores.",
+        "o resultado final da avaliação deve ser validado por um colegiado de representantes dos empregados, a fim de evitar o efeito halo."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A avaliação 360° (circular) caracteriza-se pelo feedback multifonte: o colaborador é avaliado por todos os atores com quem interage no ambiente de trabalho — superiores, pares/colegas, subordinados, clientes internos/externos e mediante autoavaliação.",
+        "pegadinha": "A letra (C) é armadilha clássica: na avaliação 360°, a autoavaliação FAZ parte do processo, não deve ser suprimida.",
+        "resumo": "Avaliação 360° = múltiplos avaliadores ao redor do avaliado (chefia, colegas, subordinados, clientes e autoavaliação)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q47",
+      "disciplina": "Administração Pública",
+      "topico": "Estruturas Organizacionais — Matricial vs. Divisional",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "No que concerne aos tipos de estrutura organizacional apontados pela doutrina, tem-se que a estrutura matricial diferencia-se da estrutura divisional",
+      "alternativas": [
+        "por ser dotada de maior flexibilidade, possuindo centros de resultados com prazo de duração atrelado à vigência do respectivo projeto.",
+        "exclusivamente em relação ao nível de departamentalização, apresentando-se como uma estrutura menos verticalizada e com um único nível hierárquico.",
+        "pela sistemática de apuração dos resultados, sendo que na divisional o lucro é aferido de forma centralizada e na matricial essa aferição se dá por unidades autônomas.",
+        "pelo critério de departamentalização, sendo a divisional departamentalizada pelo critério funcional enquanto a matricial adota o critério geográfico, com matriz e filiais.",
+        "precipuamente em face do sistema contábil adotado, sendo que a matricial apura lucro ou prejuízo por produto e a divisional por unidade de produção."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A estrutura matricial combina departamentalização funcional (permanente) com departamentalização por projetos/produtos (temporária), conferindo maior flexibilidade e alocação dinâmica de recursos a projetos com prazo determinado (com dupla subordinação).",
+        "pegadinha": "A (D) brinca com a palavra 'matriz e filiais' (critério geográfico), que nada tem a ver com estrutura matricial; na divisional, as divisões são unidades autônomas (não funcional).",
+        "resumo": "Matricial = funcional + projetos (flexibilidade, dupla subordinação, duração vinculada ao projeto)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q48",
+      "disciplina": "Administração Pública",
+      "topico": "Gestão de Projetos — PERT vs. CPM",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Considerando que uma organização que atua com base na gestão por projetos tenha decidido abandonar o Método do Caminho Crítico (CPM) para adotar a metodologia Program Evaluation and Review Technique (PERT), tem-se que o tempo de conclusão dos projetos",
+      "alternativas": [
+        "tomará por base as ações cujo atraso poderá comprometer o projeto como um todo, diversamente do CPM, que predica o monitoramento da integralidade das ações.",
+        "deixará de ser uma variável relevante, como ocorre no caminho crítico, e a prioridade passará a ser a qualidade de execução.",
+        "passará a ser estimado a partir de uma média probabilística, que considera os cenários otimista, pessimista e provável.",
+        "deverá ser estimado com base em benchmarking, ou seja, na média obtida a partir de projetos similares que tenham sido concluídos com sucesso.",
+        "deverá considerar o desvio padrão obtido a partir dos atrasos verificados em outros projetos da organização, obtendo-se, assim, uma previsão mais acurada da execução."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Diferentemente do CPM (determinístico — uma única estimativa fixa de tempo), a técnica PERT é probabilística e estima a duração esperada com base em três cenários: otimista (O), mais provável (M) e pessimista (P), pela média ponderada Te = (O + 4M + P) / 6.",
+        "pegadinha": "A letra (A) inverte o conceito: justamente o CPM (Caminho Crítico) identifica a sequência de atividades sem folga cujo atraso compromete o prazo total do projeto.",
+        "resumo": "CPM = determinístico (1 estimativa); PERT = probabilístico (3 cenários: otimista, provável e pessimista)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q55",
+      "disciplina": "Gestão de Pessoas",
+      "topico": "Gestão de Conflitos — Abordagem Interacionista",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "A visão da forma de encarar e tratar os conflitos que tendem a surgir no ambiente organizacional difere significativamente conforme a abordagem adotada. Nesse sentido, a abordagem interacionista, que ganhou força a partir dos anos 1970,",
+      "alternativas": [
+        "não apenas aceita o conflito, tal qual a abordagem das Relações Humanas, mas também encoraja a manutenção de um nível mínimo de conflito, suficiente para que o grupo não se torne estático.",
+        "considera que o conflito é inimigo da produtividade e da eficiência, e propõe mecanismos estruturais, de interação entre diferentes grupos, para evitar ou mitigar os conflitos latentes.",
+        "aceita o conflito como algo natural, porém não desejável, e busca evitar a sua manifestação aplicando técnicas de interação e alinhamento de expectativas.",
+        "busca suprimir qualquer tipo de conflito que envolva relações interpessoais no ambiente de trabalho, canalizando as emoções envolvidas para as relações pessoais.",
+        "diversamente da abordagem tradicional, vigente nas décadas anteriores, entende que o conflito nunca é benéfico e, embora seja inevitável, não deve ser tolerado e muito menos fomentado."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Segundo Robbins, há três visões sobre conflitos: (1) Tradicional (anos 1930-40): todo conflito é nocivo e deve ser evitado; (2) Relações Humanas (anos 1940-70): o conflito é natural e inevitável, devendo ser aceito; (3) Interacionista (a partir dos anos 1970): além de aceitar, encoraja um nível mínimo de conflito funcional para manter o grupo viável, autocrítico, criativo e não estático.",
+        "pegadinha": "(B) e (E) refletem a visão tradicional; (C) aproxima-se da visão das Relações Humanas.",
+        "resumo": "Conflito: Tradicional (evitar) -> Relações Humanas (aceitar) -> Interacionista (encorajar nível mínimo funcional)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q56",
+      "disciplina": "Gestão de Pessoas",
+      "topico": "Avaliação de Desempenho — Vieses (Efeito Horn)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Suponha que determinada entidade tenha realizado avaliação de desempenho de seus colaboradores e, ao final, tenha identificado a ocorrência do denominado \"Efeito Horn\" em relação a determinados avaliados. Isso significa que",
+      "alternativas": [
+        "verifica-se grande heterogeneidade dos resultados de tais avaliações e nenhum desvio padrão foi identificado, o que constitui indício de que a avaliação como um todo possui vícios metodológicos que comprometem sua credibilidade.",
+        "esses avaliados receberam uma avaliação discrepante da média, possivelmente em função de relações pessoais com o avaliador que ensejaram um viés de favorecimento em relação aos demais avaliados.",
+        "o avaliador apresentou avaliação negativa tomando por base um determinado aspecto considerado negativo do avaliado e extrapolando esse resultado para todos os demais itens da avaliação.",
+        "constatou-se vício de recenticidade, em que essa amostra indica que apenas os comportamentos mais recentes dos avaliados são objeto de ponderação pelo avaliador, o que compromete a qualidade da avaliação.",
+        "foi identificada leniência do avaliador e ausência de critérios objetivos na aplicação da avaliação, razão pela qual os resultados obtidos não são considerados confiáveis e a avaliação deve ser reaplicada."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O Efeito Horn (efeito chifre) é a generalização negativa: o avaliador contamina todos os quesitos da avaliação com base em uma única característica ou falha negativa percebida no avaliado (oposto do Efeito Halo positivo).",
+        "pegadinha": "Não confundir Efeito Horn (generalização negativa) com Efeito Halo (generalização positiva), Recenticidade (D — focar só nos fatos mais recentes) ou Leniência (E — excesso de benevolência).",
+        "resumo": "Efeito Halo = generalização positiva; Efeito Horn = generalização negativa a partir de um único aspecto."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q57",
+      "disciplina": "Gestão de Pessoas",
+      "topico": "Mudança Organizacional — Modelo de Kurt Lewin",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Considere que determinada entidade pública esteja passando por um grande processo de mudança organizacional e, como estratégia para gerenciar esse processo, busca aplicar os conceitos predicados por Kurt Lewin sobre o tema. Com base nos estudos apresentados pelo referido autor, o processo de mudança envolverá uma etapa denominada recongelamento,",
+      "alternativas": [
+        "que ocorre no início do processo de mudança, e quando os comportamentos e hábitos arraigados devem ser desmobilizados e é preciso criar um novo \"molde\" a ser adotado para o comportamento organizacional.",
+        "na qual a mudança é estabilizada, ou seja, quando ocorre de fato a incorporação do novo comportamento na organização e as novas práticas se tornam a nova norma, o novo paradigma.",
+        "apenas na hipótese em que o processo não tenha sido bem conduzido e a mudança não tenha sido completamente internalizada, constatando-se que os antigos paradigmas seguem presentes e o processo de mudança deve ser reiniciado.",
+        "que representa o ponto crítico da mudança e se dá na fase intermediária do processo, quando o novo modelo é posto à prova e deverá ser feito o máximo esforço para a aceitação pelo grupo.",
+        "que consiste em uma etapa meramente formal, na qual, já tendo sido estabilizada a mudança na etapa de \"descongelamento\", as normas e os regulamentos internos devem ser atualizados para refletir tal mudança."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O modelo de três etapas de Kurt Lewin compreende: (1) Descongelamento (quebra do status quo e redução das forças restritivas); (2) Mudança/Movimento (implementação de novos padrões); e (3) Recongelamento (estabilização e institucionalização da mudança, incorporando os novos comportamentos como nova norma).",
+        "pegadinha": "(A) descreve o descongelamento; (D) descreve a fase intermediária (mudança/movimento).",
+        "resumo": "Kurt Lewin: Descongelamento -> Mudança -> Recongelamento (estabilização do novo padrão)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q58",
+      "disciplina": "Gestão de Pessoas",
+      "topico": "Gestão Estratégica de Pessoas — Linha e Staff",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Em um modelo de gestão estratégica de pessoas, pautado pela descentralização que lhe é própria, a denominada função de staff",
+      "alternativas": [
+        "tornou-se desnecessária, eis que área de gestão de pessoas no modelo estratégico não é incumbida de atividades dessa natureza.",
+        "deixa de ser realizada internamente e passa a ser provida por terceiros, de forma a não sobrecarregar desnecessariamente a organização.",
+        "resume-se à atuação da área de Recursos Humanos na seleção e recrutamento de pessoal para as vagas disponíveis na organização.",
+        "passa a ser uma das atribuições dos gestores de projetos, os quais ficam responsáveis por gerenciar integralmente os recursos humanos alocados ao projeto.",
+        "é exercida pela área de gestão de pessoas, diversamente da autoridade de linha, esta que compete aos gestores das diversas áreas da organização."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Na gestão estratégica de pessoas (Chiavenato), gerir pessoas é responsabilidade de LINHA (cada gestor lidera diretamente sua equipe) e função de STAFF (a área de GP/RH atua como consultoria interna, assessorando, definindo políticas e dando suporte técnico aos gestores).",
+        "pegadinha": "Candidatos costumam inverter linha e staff, achando que o RH manda (linha) ou que o staff desaparece no modelo descentralizado.",
+        "resumo": "Gestão de Pessoas = responsabilidade de LINHA (gestores) + função de STAFF (assessoria/consultoria interna do RH)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q59",
+      "disciplina": "Gestão de Pessoas",
+      "topico": "Teorias Comportamentais de Liderança — Estudos de Ohio",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "No que concerne à liderança no âmbito das organizações, tem-se que a denominada \"estrutura de iniciação\" apontada nos estudos dos anos de 1940 realizados na Universidade de Ohio corresponde",
+      "alternativas": [
+        "ao fenômeno comumente verificado nas organizações, consistente no processo de legitimação dos líderes pelos seus subordinados e que precede o efetivo exercício da liderança.",
+        "à etapa de prospecção de potenciais líderes, na qual são identificados os talentos disponíveis em termos de habilidades sócio emocionais para exercício de liderança.",
+        "ao estágio do planejamento estratégico da organização na qual são definidos os objetivos e metas a serem alcançados e é feita a atribuição das respectivas ações aos líderes de projeto.",
+        "a uma das dimensões do comportamento do líder, relativa à capacidade de estruturação do próprio papel e do papel dos liderados no atingimento de objetivos.",
+        "a uma das formas de liderança, centrada no relacionamento com a equipe, em contraposição à denominada estrutura de validação, centrada nas tarefas e resultados."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Os estudos da Universidade Estadual de Ohio (final da década de 1940) identificaram duas dimensões independentes do comportamento de liderança: (1) Estrutura de Iniciação (grau em que o líder define e estrutura o próprio papel e o dos subordinados na busca das metas) e (2) Consideração (foco no relacionamento, confiança mútua, respeito às ideias e bem-estar dos liderados).",
+        "pegadinha": "A letra (E) inverte as duas dimensões de Ohio (foco no relacionamento é 'consideração', e não existe 'estrutura de validação').",
+        "resumo": "Estudos de Ohio: Estrutura de Iniciação (papéis/metas/tarefas) e Consideração (relacionamento/pessoas)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q60",
+      "disciplina": "Gestão de Pessoas",
+      "topico": "Avaliação de Desempenho — Método dos Incidentes Críticos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Suponha que determinado gestor público pretende avaliar seus subordinados utilizando o método dos incidentes críticos. Para tanto, caberá ao avaliador",
+      "alternativas": [
+        "considerar características/desempenhos extremos do avaliado, que sejam altamente positivos ou significativamente negativos.",
+        "pautar-se exclusivamente pelos registros funcionais dos avaliados e considerar as faltas e punições disciplinares.",
+        "identificar as situações em que cada avaliado não performa adequadamente, eis que o foco de tal tipo de avaliação costuma ser a redução de pessoal.",
+        "aplicar dinâmicas individuais ou em grupo para testar a atuação dos avaliados em situações desafiadoras e propor medidas de aprimoramento.",
+        "desconsiderar as falhas e insuficiência de desempenho dos avaliados quando ocorram em situações de extrema pressão."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O método dos incidentes críticos concentra-se exclusivamente nos fatos ou comportamentos extremos (excepcionalmente positivos ou excepcionalmente negativos) que determinam o sucesso ou insucesso no desempenho, desconsiderando o desempenho normal/rotineiro.",
+        "pegadinha": "A palavra 'críticos' leva candidatos a pensar apenas em falhas/erros negativos (B e C), mas o método registra ambos os extremos: altamente positivos e significativamente negativos.",
+        "resumo": "Incidentes Críticos = foco nos comportamentos extremos (muito positivos e muito negativos)."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q43",
+      "disciplina": "Administração Pública",
+      "topico": "Avaliação de Desempenho — Método Pesquisa de Campo",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Suponha que determinada entidade pública esteja avaliando seus servidores utilizando o método denominado Pesquisa de Campo. Considerando as premissas e características desse método,",
+      "alternativas": [
+        "será necessário aplicar metodologia de análise com base em amostras que representem percentual estatisticamente relevante do universo dos avaliados.",
+        "sua correta aplicação depende da condução por avaliador externo, que não tenha vinculação com os avaliados.",
+        "os avaliadores deverão utilizar benchmarks do mesmo setor para fins de comparabilidade dos resultados obtidos.",
+        "apenas condutas extremas dos servidores deverão ser objeto de avaliação, de forma a proporcionar diferenciais comparativos.",
+        "o processo como um todo abarcará etapas de avaliação inicial; análise suplementar; planejamento e acompanhamento."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O método de Pesquisa de Campo (Chiavenato) consiste em entrevistas de um especialista em avaliação (staff/RH) com o supervisor imediato (linha) para avaliar o desempenho dos subordinados, desdobrando-se classicamente em quatro etapas: (1) avaliação inicial; (2) análise suplementar; (3) planejamento; e (4) acompanhamento.",
+        "pegadinha": "(A) confunde 'pesquisa de campo' de RH com pesquisa estatística amostral; (D) descreve o método dos incidentes críticos.",
+        "resumo": "Pesquisa de Campo (RH) = especialista + chefia imediata em 4 etapas: avaliação inicial, análise suplementar, planejamento e acompanhamento."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q44",
+      "disciplina": "Administração Pública",
+      "topico": "Estruturas Organizacionais — Estrutura Divisional",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "No que concerne à tipologia das estruturas organizacionais, tem-se que a estrutura divisional, cujo exemplo mais emblemático é aquele implantado por Alfred Sloan, possui entre suas características:",
+      "alternativas": [
+        "a departamentalização pelo critério geográfico ou por produto, exclusivamente para fins operacionais, sem autonomia gerencial ou financeira para as respectivas unidades.",
+        "a existência dos denominados centros de resultados, também denominados divisões, que possuem autonomia na apuração de lucros ou prejuízos.",
+        "elevado grau de verticalização da estrutura, com a presença de ao menos três níveis hierárquicos e que respondem a um comando central.",
+        "o projeto como elemento central da estrutura, com a criação de órgãos com existência atrelada ao ciclo de duração dos projetos que lhe sejam cometidos.",
+        "a centralização do controle de custos em um órgão único, que apura os resultados para toda a estrutura, independentemente do critério de departamentalização."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A estrutura divisional (pioneiramente implantada por Alfred Sloan na General Motors) agrupa unidades semiautônomas — chamadas divisões ou centros de resultados (por produto, cliente ou área geográfica) — com autonomia operacional e gerencial para apurar receitas, custos, lucros ou prejuízos próprios.",
+        "pegadinha": "(A) e (E) negam a autonomia gerencial/financeira que é a essência da divisionalização; (D) descreve a estrutura por projetos/matricial.",
+        "resumo": "Estrutura divisional (Alfred Sloan) = divisões semiautônomas funcionando como centros de resultados."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q45",
+      "disciplina": "Administração Pública",
+      "topico": "Gestão de Projetos — Método do Caminho Crítico (CPM)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Tendo em mente que determinada organização adota um modelo de gestão por projetos, utilizando como metodologia o Critical Path Method − CPM, isso significa que o denominado caminho crítico",
+      "alternativas": [
+        "representa o fluxograma do projeto, com a identificação precisa da área responsável por cada ação e deverá incluir o mapeamento daquelas que possuem histórico de atrasos em suas entregas.",
+        "deverá ser evitado ao máximo pelos gestores de projetos, o que só é possível a partir do diagnóstico e monitoramento de todas as ações previstas e também dos fatores exógenos que podem impactar o cronograma do projeto.",
+        "consistirá na identificação dos obstáculos e ameaças presentes no ambiente interno da organização e no cenário externo e que, se não gerenciados, podem impactar a execução dos projetos estratégicos.",
+        "representará o conjunto de atividades a serem executadas em uma sequência lógico-evolutiva sendo que, caso alguma delas seja executada com atraso, isso importará no comprometimento do prazo de conclusão estabelecido para o projeto.",
+        "demandará a realização de uma análise probabilística do tempo de execução dos projetos, a partir de uma média ponderada de cenários: atual, futuro e contingencial."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "No CPM (Critical Path Method), o caminho crítico é a sequência mais longa de atividades dependentes (com folga zero) que determina a menor duração possível do projeto: qualquer atraso em uma atividade do caminho crítico atrasa diretamente a data final de conclusão do projeto.",
+        "pegadinha": "(B) interpreta 'crítico' como algo ruim a ser 'evitado' (todo projeto tem caminho crítico); (E) confunde CPM (determinístico) com PERT (probabilístico).",
+        "resumo": "Caminho Crítico (CPM) = sequência de atividades com folga zero; atraso em qualquer uma compromete o prazo final."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q46",
+      "disciplina": "Administração Pública",
+      "topico": "Motivação — Teoria X e Teoria Y de McGregor",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Entre as diversas teorias relativas à motivação no ambiente organizacional, aquelas apresentadas por McGregor, denominadas Teoria X e Teoria Y,",
+      "alternativas": [
+        "apresentam pressupostos opostos, sendo que a Teoria X apresenta os indivíduos como desmotivados e preguiçosos, enquanto a Teoria Y predica que seriam naturalmente inclinados para o trabalho e para assunção de responsabilidades.",
+        "propõem abordagens complementares no processo motivacional, considerando não apenas aspectos financeiros mas também as necessidades subjetivas de cada indivíduo e os fatores individuais ligados à motivação.",
+        "baseiam-se, respectivamente, em reforço positivo e em reforço negativo, esse último não necessariamente representado por punições ou sanções, podendo consistir apenas em desincentivos sociais e financeiros a determinadas condutas.",
+        "distinguem os fatores motivacionais em duas categorias, sendo os indutores aqueles ligados a incentivos e recompensas, enquanto os maiores inibidores seriam o excesso de controle e de rigor dos líderes ou gestores.",
+        "representam a evolução dos trabalhos acadêmicos e empíricos do autor, que inicialmente considerava que apenas aspectos de subsistência seriam capazes de gerar motivação, passando, mais à frente, a considerar também fatores como estima e reconhecimento."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Douglas McGregor formulou duas visões antagônicas sobre a natureza humana no trabalho: a Teoria X (visão negativa/tradicional: pessoas têm aversão ao trabalho, são preguiçosas, evitam responsabilidades e precisam ser coagidas/controladas) e a Teoria Y (visão positiva/moderna: o trabalho é tão natural quanto o lazer, pessoas se autodirigem, são criativas e buscam assumir responsabilidades).",
+        "pegadinha": "(C) remete à Teoria do Reforço (Skinner); (D) remete à Teoria dos Dois Fatores (Herzberg); (E) remete à Hierarquia das Necessidades (Maslow).",
+        "resumo": "McGregor: Teoria X = visão negativa (aversão ao trabalho, controle rígido); Teoria Y = visão positiva (autodireção, responsabilidade)."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q47",
+      "disciplina": "Administração Pública",
+      "topico": "Liderança Contingencial — Modelo de Fiedler",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "A respeito do fenômeno da liderança e do comportamento do líder, tem-se que o modelo apresentado por Fiedler",
+      "alternativas": [
+        "contesta as teorias situacionais e sustenta que o comportamento do líder não deve ser modulado por variáveis presentes no ambiente de trabalho.",
+        "contrapõe-se às teorias contingenciais e entende que o líder deve ser sempre orientado para a tarefa, sem se deixar afetar pelo comportamento dos liderados.",
+        "é baseado nas características pessoais do líder, classificando os estilos e a liderança em: carismática; autoritária; e conciliadora.",
+        "apresenta quatro estilos de liderança, a depender do perfil do líder: coercitivo; benevolente; consultivo; e participativo.",
+        "descreve três variáveis situacionais que condicionam a ação do líder: estrutura da tarefa; relação líder-liderados; e poder de posição."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O Modelo Contingencial de Fred Fiedler (questionário LPC) sustenta que a eficácia do grupo depende da adequação entre o estilo do líder (fixo — orientado para tarefa ou relacionamento) e o grau de favorabilidade situacional, definido por TRÊS dimensões situacionais: (1) relações líder-liderados; (2) estrutura da tarefa; e (3) poder de posição.",
+        "pegadinha": "(D) descreve os quatro sistemas administrativos de Rensis Likert (autoritário-coercitivo, autoritário-benevolente, consultivo e participativo); (C) remete à teoria dos traços/estilos clássicos.",
+        "resumo": "Modelo Contingencial de Fiedler = 3 variáveis situacionais: relação líder-liderados, estrutura da tarefa e poder de posição."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q48",
+      "disciplina": "Administração Pública",
+      "topico": "Mecanismos de Coordenação — Ajuste Espontâneo (Mintzberg)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Uma das formas de coordenação presente no âmbito das organizações consiste no denominado ajuste espontâneo, este que",
+      "alternativas": [
+        "corresponde à cadeia de comando que parte da autoridade central e deve chegar até o destinatário da ordem, corrigindo eventuais desvios.",
+        "consiste na adesão da corporação às metas propostas no planejamento estratégico, pautada pelo incentivo financeiro envolvido.",
+        "se dá quando os projetos idealizados ou as metas estabelecidas necessitam de adequações em função de fatores supervenientes.",
+        "está presente apenas nos níveis gerenciais da organização e ocorre quando a equipe não está performando adequadamente e demanda substituições.",
+        "se dá a partir da comunicação entre os responsáveis pela realização de uma tarefa, em relações que não implicam subordinação."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O ajuste espontâneo (ou ajustamento mútuo, na tipologia de Henry Mintzberg) obtém a coordenação do trabalho pelo processo simples de comunicação informal e direta entre os próprios executores das tarefas, em relações horizontais sem subordinação hierárquica.",
+        "pegadinha": "(A) descreve a supervisão direta (cadeia de comando/subordinação); (D) erra ao restringir o ajustamento mútuo aos níveis gerenciais — ele ocorre tanto em equipes simples quanto em adhocracias altamente complexas.",
+        "resumo": "Ajuste espontâneo / ajustamento mútuo = coordenação por comunicação informal direta entre pares, sem subordinação."
+      }
+    }
+  ]
+}

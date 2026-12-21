@@ -27,22 +27,24 @@ function sugerirProximoId(modulo) {
 export function promptReforco(q, modulo, escolhidaIdx, edital, notaPessoal = '') {
   const banca = q.banca || (edital && edital.banca) || 'FCC';
   const errou = escolhidaIdx != null && escolhidaIdx !== q.correta;
+  const fonteReal = q.origem === 'real' && q.orgao ? ` (questão real: ${q.orgao}${q.ano ? ' ' + q.ano : ''})` : '';
   const linhaMarcada =
     escolhidaIdx != null
       ? `Eu marquei a alternativa ${LETRAS[escolhidaIdx]} ("${q.alternativas[escolhidaIdx]}").`
       : 'Quero aprofundar esta questão.';
 
   const blocoNota = notaPessoal ? `\nMinha anotação pessoal: "${notaPessoal}"\n` : '';
+  const blocoTexto = q.textoApoio ? `\nTexto de apoio:\n${q.textoApoio}\n` : '';
 
   return [
     `Estou me preparando para o concurso ${edital ? edital.nome : 'público'} (banca ${banca}).`,
     errou
-      ? 'Errei a questão abaixo e quero consolidar esse assunto para não cair novamente na pegadinha.'
-      : 'Quero aprofundar o assunto da questão abaixo e consolidar com novos exercícios.',
+      ? `Errei a questão abaixo${fonteReal} e quero consolidar esse assunto para não cair novamente na pegadinha.`
+      : `Quero aprofundar o assunto da questão abaixo${fonteReal} e consolidar com novos exercícios.`,
     '',
     `Disciplina: ${q.disciplina}`,
     `Tópico: ${q.topico || (modulo && modulo.nome) || ''}`,
-    '',
+    blocoTexto,
     `Enunciado:\n${q.enunciado}`,
     '',
     `Alternativas:\n${formatarAlternativas(q.alternativas)}`,
@@ -228,6 +230,38 @@ export function promptReviewIA(edital) {
   linhas.push('3. Plano de foco para os próximos 7 dias (sessões de 15 min/dia) e sugestão de quais tópicos merecem receber novas questões no meu banco.');
 
   return linhas.filter((l) => l !== '').join('\n').replace(/\n(## )/g, '\n\n$1');
+}
+
+/**
+ * Prompt de correção de redação discursiva na régua oficial da FCC (nota de corte 70/100).
+ */
+export function promptCorrigirDiscursiva(tema, textoUsuario, edital) {
+  const corte = (edital && edital.notaCorte) || 70;
+  return [
+    `Atue como examinador rigoroso da banca FCC (Fundação Carlos Chagas) corrigindo uma prova discursiva-redação para o concurso ${edital ? edital.nome : 'PGE-BA — Analista de Procuradoria'}.`,
+    '',
+    `## Tema proposto (${tema.orgao || 'FCC'}${tema.ano ? ' ' + tema.ano : ''})`,
+    `**${tema.titulo}**`,
+    tema.textoMotivador ? `Texto motivador:\n${tema.textoMotivador}` : '',
+    `Comando: ${tema.comando}`,
+    `Extensão exigida: entre ${tema.linhasMin || 20} e ${tema.linhasMax || 30} linhas.`,
+    '',
+    '## Meu texto para correção',
+    textoUsuario.trim() || '(Ainda não escrevi — por favor, monte primeiro um projeto de texto com tese, 2 argumentos de desenvolvimento e proposta de fechamento no estilo FCC.)',
+    '',
+    '## Critérios oficiais FCC (total 100 pontos · nota mínima eliminatória: ' + corte + '/100)',
+    '1. **Conteúdo (até 40 pontos):** perspectiva adotada, capacidade de análise e senso crítico, consistência dos argumentos, clareza e coerência no encadeamento.',
+    '2. **Estrutura (até 30 pontos):** respeito ao gênero dissertativo-argumentativo, progressão textual, articulação de frases e parágrafos (coesão).',
+    '3. **Expressão / Norma Culta (até 30 pontos):** correção gramatical, pontuação, crase, concordância, regência, vocabulário formal e precisão.',
+    '',
+    'Por favor, entregue:',
+    '- Nota detalhada em cada um dos 3 critérios e **nota final /100** (indicando se atingiria o corte de ' + corte + '/100).',
+    '- Lista objetiva de desvios gramaticais ou de coesão com a correção exata.',
+    '- Pontos fortes e fragilidades argumentativas.',
+    '- Reescrita melhorada do parágrafo mais fraco para eu comparar e aprender.',
+  ]
+    .filter((l) => l !== '')
+    .join('\n');
 }
 
 /**

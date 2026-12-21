@@ -1,5 +1,7 @@
-# Editais em PDF e arquivos locais não versionados
+# Editais em PDF, provas baixadas e arquivos locais não versionados
 *.pdf
+provas-pdf/
+banco/reais/_raw_*.json
 .DS_Store
 Thumbs.db
 desktop.ini

@@ -1,6 +1,6 @@
 /**
- * app.js — ponto de entrada, roteamento, eventos, cronômetro, flashcards,
- * simulado, prompts de IA e registro do Service Worker.
+ * app.js — ponto de entrada, roteamento, filtro de origem (Reais FCC vs Inéditas),
+ * simulados longos (10–100q com regressivo e auto-save), discursiva FCC, flashcards e SW.
  */
 
 import {
@@ -17,13 +17,24 @@ import {
   toggleFavorita,
   salvarNota,
   registrarSimulado,
+  salvarSimuladoAtivo,
+  lerSimuladoAtivo,
+  limparSimuladoAtivo,
+  getRascunhoDiscursiva,
+  salvarRascunhoDiscursiva,
   exportarBackup,
   importarBackup,
   baixarTexto,
   hojeISO,
   resetarProgresso,
 } from './storage.js';
-import { carregarIndice, carregarEdital, montarSessao, montarFlashcards } from './engine.js';
+import {
+  carregarIndice,
+  carregarEdital,
+  montarSessao,
+  restaurarSessaoSimulado,
+  montarFlashcards,
+} from './engine.js';
 import {
   renderTreinar,
   renderTrilha,
@@ -31,10 +42,17 @@ import {
   renderQuestao,
   renderResumo,
   renderFlashcards,
+  renderDiscursiva,
   renderErroFatal,
   formatarTempo,
 } from './ui.js';
-import { promptReforco, promptJsonQuestoes, promptReviewIA, urlChatGPT } from './prompts.js';
+import {
+  promptReforco,
+  promptJsonQuestoes,
+  promptReviewIA,
+  promptCorrigirDiscursiva,
+  urlChatGPT,
+} from './prompts.js';
 
 const viewEl = document.getElementById('view');
 const tabbarEl = document.getElementById('tabbar');
@@ -49,6 +67,7 @@ const ctx = {
   aba: 'treinar',
   sessao: null,
   flashcards: null,
+  discursivaIdx: null,
   modulosAbertos: new Set(),
   swAtivo: false,
   toastTimer: null,
@@ -100,7 +119,7 @@ async function copiarTexto(texto, msgSucesso = 'Prompt copiado! Cole na sua IA')
   return false;
 }
 
-/* ---------------- Cronômetro discreto ---------------- */
+/* ---------------- Cronômetro (normal crescente / simulado regressivo) ---------------- */
 
 function pararRelogio() {
   if (ctx.clockTimer) {
@@ -122,9 +141,21 @@ function atualizarRelogio() {
       pararRelogio();
       return;
     }
-    const base = ctx.sessao.modoSimulado ? ctx.sessao.inicio : ctx.sessao.questaoInicio;
-    el.textContent = formatarTempo(Date.now() - base);
+    if (ctx.sessao.modoSimulado && ctx.sessao.limiteMs > 0) {
+      const decorrido = (ctx.sessao.tempoDecorridoBaseMs || 0) + (Date.now() - ctx.sessao.inicio);
+      const restante = Math.max(0, ctx.sessao.limiteMs - decorrido);
+      el.textContent = formatarTempo(restante);
+      el.classList.toggle('warn', restante <= 10 * 60 * 1000);
+    } else {
+      el.textContent = formatarTempo(Date.now() - ctx.sessao.questaoInicio);
+    }
   }, 1000);
+}
+
+function persistirSimuladoSeAtivo() {
+  if (ctx.sessao && ctx.sessao.modoSimulado && !ctx.sessao.finalizada && ctx.edital) {
+    salvarSimuladoAtivo(ctx.sessao, ctx.edital.id);
+  }
 }
 
 /* ---------------- Navegação & Render ---------------- */
@@ -147,11 +178,13 @@ function atualizarAbasUI() {
 function render({ rolarTopo = false } = {}) {
   if (!ctx.edital) return;
 
-  const emAtividade = !!(ctx.sessao || ctx.flashcards);
+  const emAtividade = !!(ctx.sessao || ctx.flashcards || ctx.discursivaIdx != null);
   document.body.classList.toggle('in-session', emAtividade);
   pararRelogio();
 
-  if (ctx.flashcards) {
+  if (ctx.discursivaIdx != null) {
+    viewEl.innerHTML = renderDiscursiva({ edital: ctx.edital, idx: ctx.discursivaIdx });
+  } else if (ctx.flashcards) {
     viewEl.innerHTML = renderFlashcards(ctx.flashcards);
   } else if (ctx.sessao) {
     if (ctx.sessao.finalizada) {
@@ -176,6 +209,8 @@ function render({ rolarTopo = false } = {}) {
         edital: ctx.edital,
         indice: ctx.indice,
         quantidade: Number(getPref('quantidade')) || 10,
+        simuladoQtd: Number(getPref('simuladoQtd')) || 25,
+        filtroOrigem: getPref('filtroOrigem') || 'todas',
       });
     }
   }
@@ -186,17 +221,45 @@ function render({ rolarTopo = false } = {}) {
 /* ---------------- Sessão (Normal & Simulado) ---------------- */
 
 function iniciarSessao(opts) {
-  const quantidade = Number(getPref('quantidade')) || 10;
-  const sessao = montarSessao(ctx.edital, { quantidade, ...opts });
+  const isSim = opts.tipo === 'simulado';
+  const quantidade = isSim
+    ? Number(getPref('simuladoQtd')) || 25
+    : Number(getPref('quantidade')) || 10;
+  const filtroOrigem = getPref('filtroOrigem') || 'todas';
+
+  if (isSim && lerSimuladoAtivo(ctx.edital.id)) {
+    const ok = confirm('Você tem um simulado pausado. Iniciar um novo vai substituir o anterior. Continuar?');
+    if (!ok) return;
+    limparSimuladoAtivo();
+  }
+
+  const sessao = montarSessao(ctx.edital, { quantidade, filtroOrigem, ...opts });
   if (!sessao.itens.length) {
     toast(
       opts.tipo === 'erros'
-        ? 'Nenhuma questão errada ou marcada para revisar.'
+        ? 'Nenhuma questão errada ou marcada neste filtro.'
         : 'Nenhuma questão disponível neste filtro.'
     );
     return;
   }
   ctx.flashcards = null;
+  ctx.discursivaIdx = null;
+  ctx.sessao = sessao;
+  if (sessao.modoSimulado) persistirSimuladoSeAtivo();
+  render({ rolarTopo: true });
+}
+
+function retomarSimuladoSalvo() {
+  const salvo = lerSimuladoAtivo(ctx.edital.id);
+  const sessao = restaurarSessaoSimulado(ctx.edital, salvo);
+  if (!sessao) {
+    limparSimuladoAtivo();
+    toast('Não foi possível restaurar o simulado.');
+    render();
+    return;
+  }
+  ctx.flashcards = null;
+  ctx.discursivaIdx = null;
   ctx.sessao = sessao;
   render({ rolarTopo: true });
 }
@@ -208,6 +271,7 @@ function iniciarFlashcards() {
     return;
   }
   ctx.sessao = null;
+  ctx.discursivaIdx = null;
   ctx.flashcards = fc;
   render({ rolarTopo: true });
 }
@@ -251,6 +315,7 @@ function marcarSimulado(indiceAlt) {
   s.marcacoes[s.idx] = indiceAlt;
   const set = s.riscadas.get(s.idx);
   if (set) set.delete(indiceAlt);
+  persistirSimuladoSeAtivo();
   render();
 }
 
@@ -265,6 +330,7 @@ function alternarRiscar(indiceAlt) {
   }
   if (set.has(indiceAlt)) set.delete(indiceAlt);
   else set.add(indiceAlt);
+  persistirSimuladoSeAtivo();
   render();
 }
 
@@ -298,7 +364,7 @@ function finalizarSimulado() {
     if (!ok) return;
   }
 
-  s.tempoTotalMs = Date.now() - s.inicio;
+  s.tempoTotalMs = (s.tempoDecorridoBaseMs || 0) + (Date.now() - s.inicio);
   let acertos = 0;
   let respondidas = 0;
   const porModulo = {};
@@ -336,8 +402,8 @@ function finalizarSimulado() {
     porModulo,
   });
 
+  limparSimuladoAtivo();
   s.finalizada = true;
-  // Abre automaticamente a primeira questão errada (se houver) para revisão rápida
   const primeiroErro = s.respostas.findIndex((r) => r && !r.pulada && !r.acertou);
   s.revisandoIdx = primeiroErro >= 0 ? primeiroErro : 0;
   render({ rolarTopo: true });
@@ -356,6 +422,7 @@ function avancarSessao({ pular = false } = {}) {
   if (s.idx + 1 < s.itens.length) {
     s.idx += 1;
     s.questaoInicio = Date.now();
+    persistirSimuladoSeAtivo();
   } else if (s.modoSimulado) {
     finalizarSimulado();
     return;
@@ -372,10 +439,16 @@ function voltarQuestaoSimulado() {
   registrarTempoQuestaoAtual();
   s.idx -= 1;
   s.questaoInicio = Date.now();
+  persistirSimuladoSeAtivo();
   render({ rolarTopo: true });
 }
 
 function sairDaAtividade() {
+  if (ctx.discursivaIdx != null) {
+    ctx.discursivaIdx = null;
+    render({ rolarTopo: true });
+    return;
+  }
   if (ctx.flashcards) {
     ctx.flashcards = null;
     render({ rolarTopo: true });
@@ -383,14 +456,17 @@ function sairDaAtividade() {
   }
   const s = ctx.sessao;
   if (!s) return;
-  const respondidas = s.modoSimulado
-    ? s.marcacoes.filter((x) => x !== undefined).length
-    : s.respostas.filter((r) => r && !r.pulada).length;
+  if (s.modoSimulado && !s.finalizada) {
+    registrarTempoQuestaoAtual();
+    persistirSimuladoSeAtivo();
+    ctx.sessao = null;
+    render({ rolarTopo: true });
+    toast('Simulado pausado e salvo — retome quando quiser!');
+    return;
+  }
+  const respondidas = s.respostas.filter((r) => r && !r.pulada).length;
   if (!s.finalizada && respondidas > 0) {
-    const msg = s.modoSimulado
-      ? 'Sair do simulado agora? As marcações ainda não finalizadas serão perdidas.'
-      : 'Sair da sessão agora? Suas respostas até aqui já foram salvas.';
-    if (!confirm(msg)) return;
+    if (!confirm('Sair da sessão agora? Suas respostas até aqui já foram salvas.')) return;
   }
   ctx.sessao = null;
   render({ rolarTopo: true });
@@ -432,9 +508,7 @@ function copiarPromptReforco(qIdxAttr, { abrirChat = false } = {}) {
   const escolhida = info.resp && !info.resp.pulada ? info.resp.escolhida : null;
   const texto = promptReforco(info.q, info.m, escolhida, ctx.edital, getNota(info.q.id));
   copiarTexto(texto, abrirChat ? 'Abrindo ChatGPT (prompt também copiado)' : 'Prompt copiado! Cole no ChatGPT ou Gemini');
-  if (abrirChat) {
-    window.open(urlChatGPT(texto), '_blank', 'noopener,noreferrer');
-  }
+  if (abrirChat) window.open(urlChatGPT(texto), '_blank', 'noopener,noreferrer');
 }
 
 function copiarPromptJsonQuestao(qIdxAttr) {
@@ -442,6 +516,16 @@ function copiarPromptJsonQuestao(qIdxAttr) {
   if (!info) return;
   const texto = promptJsonQuestoes({ q: info.q, modulo: info.m, edital: ctx.edital, quantidade: 3 });
   copiarTexto(texto, 'Prompt JSON (+3 questões) copiado!');
+}
+
+function corrigirDiscursiva({ abrirChat = false } = {}) {
+  const temas = (ctx.edital && ctx.edital.discursivas) || [];
+  const t = temas[ctx.discursivaIdx || 0];
+  if (!t) return;
+  const rascunho = getRascunhoDiscursiva(t.id);
+  const texto = promptCorrigirDiscursiva(t, rascunho, ctx.edital);
+  copiarTexto(texto, abrirChat ? 'Abrindo ChatGPT com régua FCC (prompt copiado)' : 'Prompt de correção FCC copiado!');
+  if (abrirChat) window.open(urlChatGPT(texto), '_blank', 'noopener,noreferrer');
 }
 
 /* ---------------- Editais ---------------- */
@@ -503,6 +587,14 @@ viewEl.addEventListener('click', (ev) => {
         .catch((e) => toast('Erro ao trocar de edital: ' + (e.message || e)));
       break;
     }
+    case 'filtro-origem': {
+      const v = el.dataset.v;
+      if (['todas', 'real', 'inedita'].includes(v)) {
+        setPref('filtroOrigem', v);
+        render();
+      }
+      break;
+    }
     case 'expressa':
       iniciarSessao({ tipo: 'expressa' });
       break;
@@ -515,8 +607,30 @@ viewEl.addEventListener('click', (ev) => {
     case 'simulado':
       iniciarSessao({ tipo: 'simulado' });
       break;
+    case 'retomar-simulado':
+      retomarSimuladoSalvo();
+      break;
+    case 'descartar-simulado':
+      if (confirm('Descartar o simulado pausado?')) {
+        limparSimuladoAtivo();
+        render();
+        toast('Simulado descartado');
+      }
+      break;
     case 'flashcards':
       iniciarFlashcards();
+      break;
+    case 'discursiva':
+      ctx.sessao = null;
+      ctx.flashcards = null;
+      ctx.discursivaIdx = 0;
+      render({ rolarTopo: true });
+      break;
+    case 'corrigir-disc':
+      corrigirDiscursiva();
+      break;
+    case 'corrigir-disc-gpt':
+      corrigirDiscursiva({ abrirChat: true });
       break;
     case 'modulo':
       iniciarSessao({ tipo: 'modulo', moduloId: el.dataset.id });
@@ -549,6 +663,14 @@ viewEl.addEventListener('click', (ev) => {
       const n = Number(el.dataset.n);
       if ([5, 10, 20].includes(n)) {
         setPref('quantidade', n);
+        render();
+      }
+      break;
+    }
+    case 'sim-qty': {
+      const n = Number(el.dataset.n);
+      if ([10, 25, 50, 100].includes(n)) {
+        setPref('simuladoQtd', n);
         render();
       }
       break;
@@ -656,6 +778,7 @@ viewEl.addEventListener('click', (ev) => {
     case 'inicio':
       ctx.sessao = null;
       ctx.flashcards = null;
+      ctx.discursivaIdx = null;
       ctx.aba = 'treinar';
       if (location.hash !== '#/treinar') location.hash = '#/treinar';
       render({ rolarTopo: true });
@@ -676,7 +799,7 @@ viewEl.addEventListener('click', (ev) => {
       importInput.click();
       break;
     case 'resetar':
-      if (confirm('Apagar todo o seu histórico de respostas, simulados e notas? Esta ação não pode ser desfeita.')) {
+      if (confirm('Apagar todo o seu histórico de respostas, simulados, notas e rascunhos? Esta ação não pode ser desfeita.')) {
         resetarProgresso();
         render();
         toast('Progresso zerado');
@@ -688,28 +811,47 @@ viewEl.addEventListener('click', (ev) => {
   }
 });
 
-/* ---------------- Auto-save da nota pessoal ---------------- */
+/* ---------------- Auto-save: nota pessoal & rascunho de discursiva ---------------- */
 
 viewEl.addEventListener('input', (ev) => {
-  const el = ev.target.closest('[data-input="nota"]');
-  if (!el) return;
-  const qid = el.dataset.qid;
-  const statusEl = el.closest('.note-collapse')?.querySelector('#note-status');
-  if (statusEl) statusEl.textContent = 'salvando…';
-  clearTimeout(ctx.noteTimer);
-  ctx.noteTimer = setTimeout(() => {
-    const salvo = salvarNota(qid, el.value);
-    if (statusEl) statusEl.textContent = salvo ? 'salva ✓' : 'opcional';
-  }, 350);
+  const elNota = ev.target.closest('[data-input="nota"]');
+  if (elNota) {
+    const qid = elNota.dataset.qid;
+    const statusEl = elNota.closest('.note-collapse')?.querySelector('#note-status');
+    if (statusEl) statusEl.textContent = 'salvando…';
+    clearTimeout(ctx.noteTimer);
+    ctx.noteTimer = setTimeout(() => {
+      const salvo = salvarNota(qid, elNota.value);
+      if (statusEl) statusEl.textContent = salvo ? 'salva ✓' : 'opcional';
+    }, 350);
+    return;
+  }
+
+  const elDisc = ev.target.closest('[data-input="disc-texto"]');
+  if (elDisc) {
+    const id = elDisc.dataset.id;
+    const palavras = elDisc.value.trim() ? elDisc.value.trim().split(/\s+/).length : 0;
+    const countEl = document.getElementById('disc-count');
+    if (countEl) countEl.textContent = `${palavras} palavras (~${Math.round(palavras / 10)} linhas)`;
+    clearTimeout(ctx.noteTimer);
+    ctx.noteTimer = setTimeout(() => salvarRascunhoDiscursiva(id, elDisc.value), 350);
+  }
 });
 
 viewEl.addEventListener('focusout', (ev) => {
-  const el = ev.target.closest('[data-input="nota"]');
-  if (!el) return;
-  clearTimeout(ctx.noteTimer);
-  const salvo = salvarNota(el.dataset.qid, el.value);
-  const statusEl = el.closest('.note-collapse')?.querySelector('#note-status');
-  if (statusEl) statusEl.textContent = salvo ? 'salva ✓' : 'opcional';
+  const elNota = ev.target.closest('[data-input="nota"]');
+  if (elNota) {
+    clearTimeout(ctx.noteTimer);
+    const salvo = salvarNota(elNota.dataset.qid, elNota.value);
+    const statusEl = elNota.closest('.note-collapse')?.querySelector('#note-status');
+    if (statusEl) statusEl.textContent = salvo ? 'salva ✓' : 'opcional';
+    return;
+  }
+  const elDisc = ev.target.closest('[data-input="disc-texto"]');
+  if (elDisc) {
+    clearTimeout(ctx.noteTimer);
+    salvarRascunhoDiscursiva(elDisc.dataset.id, elDisc.value);
+  }
 });
 
 viewEl.addEventListener('change', async (ev) => {
@@ -723,6 +865,9 @@ viewEl.addEventListener('change', async (ev) => {
     } catch (e) {
       toast('Erro ao trocar de edital: ' + (e.message || e));
     }
+  } else if (el.dataset.change === 'disc-tema') {
+    ctx.discursivaIdx = Number(el.value) || 0;
+    render({ rolarTopo: true });
   }
 });
 
@@ -746,11 +891,15 @@ importInput.addEventListener('change', async () => {
 
 window.addEventListener('hashchange', () => {
   const novaAba = lerAbaDoHash();
-  if (ctx.sessao) ctx.sessao = null;
-  if (ctx.flashcards) ctx.flashcards = null;
+  persistirSimuladoSeAtivo();
+  ctx.sessao = null;
+  ctx.flashcards = null;
+  ctx.discursivaIdx = null;
   ctx.aba = novaAba;
   render({ rolarTopo: true });
 });
+
+window.addEventListener('beforeunload', () => persistirSimuladoSeAtivo());
 
 window.addEventListener('keydown', (ev) => {
   if (ev.target && ['TEXTAREA', 'INPUT', 'SELECT'].includes(ev.target.tagName)) return;
@@ -778,7 +927,7 @@ function registrarSW() {
     .then((reg) => {
       if (reg.active) {
         ctx.swAtivo = true;
-        if (!ctx.sessao && !ctx.flashcards && ctx.aba === 'progresso') render();
+        if (!ctx.sessao && !ctx.flashcards && ctx.discursivaIdx == null && ctx.aba === 'progresso') render();
       }
       reg.addEventListener('updatefound', () => {
         const novo = reg.installing;
@@ -786,7 +935,7 @@ function registrarSW() {
         novo.addEventListener('statechange', () => {
           if (novo.state === 'activated') {
             ctx.swAtivo = true;
-            if (!ctx.sessao && !ctx.flashcards && ctx.aba === 'progresso') render();
+            if (!ctx.sessao && !ctx.flashcards && ctx.discursivaIdx == null && ctx.aba === 'progresso') render();
           }
         });
       });

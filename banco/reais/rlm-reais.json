@@ -1,0 +1,1185 @@
+{
+  "modulo": "rlm",
+  "disciplina": "Raciocínio Lógico-Matemático",
+  "origem": "reais-e-lei-seca",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "real-sefazba19-p1-q51",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Estatística Básica – Média, Mediana e Moda",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Os números de autos de infração lavrados pelos agentes de um setor de um órgão público, durante 10 meses, foram registrados mensalmente conforme os dados a seguir:\n\nMês I: 7 | Mês II: 5 | Mês III: 4 | Mês IV: 6 | Mês V: 6 | Mês VI: 5 | Mês VII: 5 | Mês VIII: 7 | Mês IX: 6 | Mês X: 5 (Total = 56).\n\nVerifica-se que, nesse período, o valor da soma da média aritmética (número de autos por mês) com a mediana é igual ao valor da moda multiplicado por",
+      "alternativas": [
+        "2,42.",
+        "2,32.",
+        "2,12.",
+        "2,52.",
+        "2,22."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "1) Média aritmética: 56 / 10 = 5,6. 2) Rol ordenado dos 10 valores: 4, 5, 5, 5, 5, 6, 6, 6, 7, 7. Como há 10 dados (par), a mediana é a média do 5º e do 6º valores: (5 + 6) / 2 = 5,5. 3) Moda (valor de maior frequência): 5 (aparece 4 vezes). 4) Soma da média com a mediana: 5,6 + 5,5 = 11,1. 5) Razão em relação à moda: 11,1 / 5 = 2,22.",
+        "pegadinha": "Esquecer de ordenar os dados antes de calcular a mediana (pegando os meses V e VI diretamente, o que daria 5,5 por coincidência, mas o método correto exige ordenação) ou errar a divisão 11,1 / 5.",
+        "resumo": "Média = 5,6; Mediana = 5,5; Moda = 5 → (5,6 + 5,5) / 5 = 11,1 / 5 = 2,22."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q53",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Teoria dos Conjuntos e Probabilidade Básica",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Um instituto de pesquisa foi contratado para realizar um censo em uma cidade com somente dois clubes (Alfa e Beta). Verificou-se que, com relação a essa cidade, o número de habitantes que são sócios de Alfa é igual a 3/4 do número de habitantes que são sócios de Beta. Sabe-se ainda que, dos habitantes desta cidade, 8% são sócios dos dois clubes e 24% não são sócios de qualquer clube. Escolhendo aleatoriamente um habitante dessa cidade, tem-se que a probabilidade de ele ser sócio somente do clube Alfa é",
+      "alternativas": [
+        "30%.",
+        "32%.",
+        "20%.",
+        "28%.",
+        "34%."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Considerando o total de habitantes como 100%, como 24% não pertencem a nenhum clube, temos n(A ∪ B) = 100% − 24% = 76%. Pela fórmula da união: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) → 76% = n(A) + n(B) − 8% → n(A) + n(B) = 84%. Como n(A) = (3/4)·n(B), substituindo: (3/4)·n(B) + n(B) = 84% → (7/4)·n(B) = 84% → n(B) = 48%. Logo, n(A) = (3/4)·48% = 36%. Como a questão pede SOMENTE Alfa, descontamos a interseção: 36% − 8% = 28%.",
+        "pegadinha": "Esquecer de subtrair os 8% da interseção no final ou montar a proporção 3/4 usando \"somente Alfa\" em vez do total de sócios de Alfa.",
+        "resumo": "A + B − 8% = 76% → A + B = 84%; com A = (3/4)B, temos B = 48% e A = 36%; somente A = 36% − 8% = 28%."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q57",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Porcentagem – Desvalorização e Taxa de Inflação",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "A taxa de desvalorização de uma moeda em um país foi de 20% em determinado período. Isso significa que, se no início desse período o preço de um bem era de 200 unidades monetárias (u.m.) e no final do período ele foi corrigido pela respectiva taxa de inflação, então seu preço passou a ser de",
+      "alternativas": [
+        "240 u.m.",
+        "225 u.m.",
+        "250 u.m.",
+        "300 u.m.",
+        "280 u.m."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A desvalorização da moeda (d) e a taxa de inflação (i) relacionam-se pela perda do poder de compra: 1 − d = 1 / (1 + i). Com d = 20% = 0,20, o poder de compra cai para 0,80 = 4/5. Logo, 1 + i = 1 / 0,80 = 1,25, o que corresponde a uma inflação de i = 25%. Aplicando 25% sobre 200 u.m.: 200 × 1,25 = 250 u.m.",
+        "pegadinha": "Achar que desvalorização de 20% equivale a inflação de 20% e calcular 200 × 1,20 = 240 u.m. (alternativa A).",
+        "resumo": "Desvalorização d = 20% → fator de inflação = 1 / (1 − 0,20) = 1,25 (25%) → 200 × 1,25 = 250 u.m."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q16",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Função do 1º Grau (Função Afim)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Após licitação, notebooks foram adquiridos por secretaria municipal, no valor unitário de 12 mil reais. Suponha que o preço do equipamento (y) seja uma função y = mx + n, sendo x o número de anos de utilização do equipamento, com m e n parâmetros reais. Considerando que na época inicial (x = 0) tem-se que y = 12 mil reais e que para x = 7 o valor de y é igual a 800 reais, o valor do equipamento para x = 4 é igual a, em reais,",
+      "alternativas": [
+        "4200.",
+        "4600.",
+        "5200.",
+        "5600.",
+        "7200."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Para x = 0, y = 12.000 → m·0 + n = 12.000 → n = 12.000. Para x = 7, y = 800 → 7m + 12.000 = 800 → 7m = −11.200 → m = −1.600 (o notebook desvaloriza R$ 1.600 por ano). Assim, a função é y = −1.600x + 12.000. Para x = 4: y = −1.600(4) + 12.000 = −6.400 + 12.000 = R$ 5.600.",
+        "pegadinha": "Errar o sinal de m ou fazer regra de três simples com 12.000 e 800 ignorando o valor residual.",
+        "resumo": "n = 12.000; m = (800 − 12.000) / 7 = −1.600/ano → y(4) = 12.000 − 4×1.600 = 5.600."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q17",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Inequações e Porcentagem",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Alguns estados da Federação definiram alíquotas diferentes para porcentagem de imposto sobre o preço de venda de determinado produto. Se x% for a porcentagem dessa alíquota, a inequação (4x − 77)(83 − 4x) ≥ 0 descreve as possíveis variações da cobrança entre os estados. Se o preço do produto em determinado estado é de 428 reais, o imposto devido tem que estar, respectivamente, entre os limites máximo e mínimo de, em reais,",
+      "alternativas": [
+        "80,39 e 84,81.",
+        "82,39 e 86,53.",
+        "82,39 e 88,81.",
+        "84,53 e 88,81.",
+        "86,39 e 92,81."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "As raízes de (4x − 77)(83 − 4x) = 0 são x₁ = 77/4 = 19,25 e x₂ = 83/4 = 20,75. Como o coeficiente de x² é negativo (−16x²), a parábola tem concavidade voltada para baixo e é ≥ 0 entre as raízes: 19,25% ≤ x% ≤ 20,75%. Aplicando as alíquotas sobre R$ 428,00: limite inferior = 19,25% × 428 = (77/400) × 428 = 77 × 1,07 = R$ 82,39; limite superior = 20,75% × 428 = (83/400) × 428 = 83 × 1,07 = R$ 88,81.",
+        "pegadinha": "Observe o truque aritmético elegante: 428 / 400 = 1,07! Multiplicar 77 × 1,07 e 83 × 1,07 evita contas longas com decimais.",
+        "resumo": "Raízes: 77/4% e 83/4%. Como 428/400 = 1,07, os limites são 77×1,07 = 82,39 e 83×1,07 = 88,81."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q18",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Razão e Proporção",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Durante a campanha para eleições presidenciais em determinado país foram compartilhadas 30 milhões de vezes fakenews a favor do candidato A. Já fakenews a favor do candidato B foram compartilhadas 6 milhões de vezes. De acordo com esses dados, pode-se estimar que a razão entre a diferença entre o número de compartilhamentos de fakenews pró-A e pró-B em relação ao número de compartilhamentos de fakenews pró-B é igual a",
+      "alternativas": [
+        "4.",
+        "3.",
+        "2.",
+        "5.",
+        "6."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Diferença entre compartilhamentos pró-A e pró-B: 30 milhões − 6 milhões = 24 milhões. Razão dessa diferença em relação ao número de compartilhamentos pró-B (6 milhões): 24 / 6 = 4.",
+        "pegadinha": "Calcular diretamente 30 / 6 = 5 (alternativa D), esquecendo que o enunciado pediu a razão da DIFERENÇA (A − B) em relação a B.",
+        "resumo": "(A − B) / B = (30 − 6) / 6 = 24 / 6 = 4."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q19",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Divisão Proporcional",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Certa empresa de auditoria foi criada a partir do aporte de capital investido por três sócios. O sócio B participou com o dobro do capital investido pelo sócio A, enquanto o sócio C participou com uma vez e meia o capital investido pelo sócio B. Se fosse partilhado um lucro de um milhão e meio de reais proporcionalmente ao que cada um investiu, o sócio A receberia um valor, em mil reais, igual a",
+      "alternativas": [
+        "100.",
+        "200.",
+        "150.",
+        "250.",
+        "125."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Colocando todos os aportes em função de A: A = 1 parte; B = 2A; C = 1,5·B = 1,5·(2A) = 3A. A soma total das partes é A + 2A + 3A = 6A. Dividindo o lucro de R$ 1.500 mil em 6 partes iguais: A = 1.500 / 6 = 250 mil reais.",
+        "pegadinha": "Achar que C = 1,5A em vez de 1,5B (o que daria 4,5 partes em vez de 6).",
+        "resumo": "A = 1k, B = 2k, C = 1,5×2k = 3k → Total = 6k = 1.500 mil → k = 250 mil."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q20",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Equação e Função do 1º Grau",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "A função receita diária, em reais, de determinada empresa de consultoria financeira é dada por r(x) = 750x, em que x é o número de consultorias realizadas por dia. Seja a função custo diário c(x), em reais, dessa mesma empresa dada por c(x) = 250x + 10000. O número de consultorias que precisariam ser realizadas, por dia, para que fosse obtido um lucro diário L(x), definido como L(x) = r(x) − c(x), de 5 mil reais é igual a",
+      "alternativas": [
+        "10.",
+        "15.",
+        "20.",
+        "25.",
+        "30."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "L(x) = r(x) − c(x) = 750x − (250x + 10.000) = 500x − 10.000. Igualando L(x) a 5.000: 500x − 10.000 = 5.000 → 500x = 15.000 → x = 30 consultorias por dia.",
+        "pegadinha": "Esquecer os parênteses ao subtrair c(x) (somando 10.000 em vez de subtrair) ou calcular apenas o ponto de equilíbrio L(x) = 0, que daria x = 20 (alternativa C).",
+        "resumo": "500x − 10.000 = 5.000 → 500x = 15.000 → x = 30."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q21",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Sistemas Lineares e Interseção de Retas",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "A oferta para determinado produto foi modelada pela função y = 90 − 1,2x, em que y representa o preço unitário para uma oferta de x unidades do produto. A demanda para o mesmo produto foi modelada pela função y = 1,4x + 12, em que x representa o número de unidades procuradas quando o preço do produto é y. Nessas condições, as coordenadas para o ponto de equilíbrio de mercado, isto é, o ponto em que a oferta é igual à demanda, são:",
+      "alternativas": [
+        "(50, 30).",
+        "(40, 42).",
+        "(30, 54).",
+        "(20, 66).",
+        "(10, 78)."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Igualando as duas equações: 90 − 1,2x = 1,4x + 12 → 90 − 12 = 1,4x + 1,2x → 78 = 2,6x → x = 78 / 2,6 = 30. Substituindo x = 30 em qualquer uma das equações: y = 90 − 1,2(30) = 90 − 36 = 54 (ou y = 1,4(30) + 12 = 42 + 12 = 54). Coordenadas (x, y) = (30, 54).",
+        "pegadinha": "Errar a soma 1,4 + 1,2 = 2,6 ou trocar a ordem das coordenadas (x, y).",
+        "resumo": "90 − 1,2x = 1,4x + 12 → 2,6x = 78 → x = 30; y = 54 → (30, 54)."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q22",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Lógica de Argumentação – Associação Lógica e Ordenação",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "O Presidente da República de determinado país chamou para conversas individuais cinco ministros das seguintes pastas: Economia, Educação, Meio-Ambiente, Justiça e Saúde. Foram, assim, chamados os Ministros Alberto, Camargo, Eliseu, Delcídio e Josenildo, em certa ordem. Depois de Camargo, que não é Ministro da Educação, foi chamado o Ministro da Saúde. Josenildo foi o primeiro a ser chamado. O Ministro da Economia, Alberto, foi chamado logo após o Ministro da Educação. O Ministro da Justiça não é Delcídio e nem Eliseu. Eliseu foi o último chamado, logo após o Ministro da Saúde.\n\nConclui-se, com base nessas afirmações, que",
+      "alternativas": [
+        "Eliseu é o Ministro do Meio-Ambiente.",
+        "Camargo foi o segundo a ser chamado.",
+        "Alberto é o Ministro da Educação.",
+        "Delcídio é o Ministro da Educação.",
+        "O segundo a ser chamado foi o Ministro da Saúde."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Montando a ordem de 1º a 5º: (1) Josenildo foi o 1º e Eliseu foi o 5º (último), logo após o Ministro da Saúde → o 4º é o Ministro da Saúde. (2) Alberto (Economia) foi chamado logo após o Ministro da Educação → o par consecutivo (Educação, Economia/Alberto) só pode ocupar as posições (1º, 2º) ou (2º, 3º). (3) Como o Ministro da Saúde (4º) foi chamado depois de Camargo, e Camargo não é Educação nem Josenildo (1º) nem Alberto, Camargo deve ficar em uma posição anterior ao 4º sem ser Educação: se (Educação, Alberto) fosse (2º, 3º), não sobraria posição para Camargo! Logo, (Educação, Alberto) = (1º, 2º) → 1º = Josenildo (Educação), 2º = Alberto (Economia), 3º = Camargo, 4º = Delcídio (Saúde), 5º = Eliseu. (4) Restam as pastas Justiça e Meio-Ambiente para Camargo e Eliseu; como Justiça não é Eliseu, Camargo = Justiça e Eliseu = Meio-Ambiente!",
+        "pegadinha": "Interpretar \"Depois de Camargo\" como \"imediatamente depois\" ajuda aqui por coincidência, mas mesmo no sentido amplo (em algum momento depois), a posição única possível de Camargo continua sendo a 3ª.",
+        "resumo": "Ordem única: 1º Josenildo (Educação), 2º Alberto (Economia), 3º Camargo (Justiça), 4º Delcídio (Saúde), 5º Eliseu (Meio-Ambiente)."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q23",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Teoria dos Conjuntos (Diagrama de Venn – 3 Conjuntos)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Os ministérios A, B e C do Governo Federal de determinado país foram fundidos em um só. Para o novo ministério, foram alocados 300 assessores especiais, alguns deles com passagens em mais de um desses três ministérios. Os que haviam trabalhado em exatamente dois dentre os três ministérios antigos eram 171. Os que haviam trabalhado nos três ministérios antigos eram 17. Os que haviam trabalhado apenas no Ministério A eram 52. Os que haviam trabalhado no ministério B e no C eram 84, enquanto os que haviam trabalhado no ministério A e no C eram 64. O número total dos assessores que haviam trabalhado apenas no ministério B ou apenas no C é igual a",
+      "alternativas": [
+        "23.",
+        "60.",
+        "100.",
+        "112.",
+        "141."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Os 300 assessores distribuem-se em regiões disjuntas: (apenas A) + (apenas B) + (apenas C) + (exatamente dois) + (todos os três) = 300. Substituindo os dados fornecidos: 52 + (apenas B + apenas C) + 171 + 17 = 300 → 240 + (apenas B + apenas C) = 300 → (apenas B + apenas C) = 300 − 240 = 60. Os números 84 e 64 são informações excedentes (distratores) desnecessárias para o cálculo pedido.",
+        "pegadinha": "Tentar usar os dados excedentes (84 e 64) e acabar somando-os novamente com os 171 que já representam todos os que trabalharam em exatamente dois ministérios.",
+        "resumo": "300 = (apenas A: 52) + (apenas B ou C) + (exatamente 2: 171) + (os 3: 17) → apenas B ou C = 300 − 240 = 60."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q24",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Lógica Proposicional – Equivalências Lógicas",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Suponha que a negação da proposição \"Você é a favor da ideologia X\" seja \"Você é contra a ideologia X\". A proposição condicional \"Se você é contra a ideologia A, então você é a favor da ideologia C\" é equivalente a",
+      "alternativas": [
+        "Você é a favor da ideologia A e você é a favor da ideologia C.",
+        "Ou você é a favor da ideologia A ou você é a favor da ideologia C, mas não de ambas.",
+        "Você é a favor da ideologia A ou você é contra a ideologia C.",
+        "Você é a favor da ideologia A ou você é a favor da ideologia C.",
+        "Você é contra a ideologia A e você é contra a ideologia C."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Seja P = \"Você é a favor da ideologia A\" (logo ¬P = \"Você é contra a ideologia A\") e Q = \"Você é a favor da ideologia C\". A condicional dada é: ¬P → Q. Pela equivalência fundamental da implicação (regra do \"NE-Y-MA\": nega a primeira OU mantém a segunda): (¬P → Q) ≡ ¬(¬P) ∨ Q ≡ P ∨ Q, ou seja: \"Você é a favor da ideologia A ou você é a favor da ideologia C\" (alternativa D).",
+        "pegadinha": "Marcar a disjunção exclusiva (\"Ou ... ou ..., mas não de ambas\", B) em vez da disjunção inclusiva (\"... ou ...\", D), ou negar a segunda proposição também (C).",
+        "resumo": "Equivalência da condicional: (¬P → Q) ≡ (P ∨ Q) — nega o antecedente, troca \"se... então\" por \"ou\" inclusivo, mantém o consequente."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q25",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Regra de Três Composta",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Um grupo de trabalho formado por 20 funcionários foi incumbido de realizar uma tarefa no prazo de 30 dias, trabalhando 6 horas por dia. Como no final do 18º dia apenas 3/7 da tarefa haviam sido concluídos, decidiu-se aumentar o número de funcionários do grupo a partir do 19º dia, trabalhando 8 horas por dia. Sabe-se que todos os funcionários trabalharam com desempenho igual, e que as demais condições mantiveram-se constantes.\n\nConsiderando que toda a tarefa foi concluída no final do prazo estabelecido, tem-se que o número de funcionários que foram incorporados ao grupo a partir do 19º dia foi",
+      "alternativas": [
+        "6.",
+        "12.",
+        "4.",
+        "10.",
+        "8."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Nos primeiros 18 dias, trabalharam 20 funcionários × 18 dias × 6 h/dia = 2.160 homens-hora para executar 3/7 da tarefa. Portanto, cada 1/7 da tarefa demanda 2.160 / 3 = 720 homens-hora. Para concluir os 4/7 restantes, são necessários 4 × 720 = 2.880 homens-hora. Restam 30 − 18 = 12 dias, com jornada de 8 h/dia, ou seja, 12 × 8 = 96 horas por funcionário. O número total de funcionários necessários na segunda etapa é 2.880 / 96 = 30 funcionários. Como já havia 20 funcionários, foram incorporados 30 − 20 = 10 funcionários.",
+        "pegadinha": "Esquecer de subtrair os 20 funcionários iniciais (ou usar 19 dias em vez de 12 dias restantes: do 19º ao 30º dia são 30 − 18 = 12 dias).",
+        "resumo": "3/7 = 20×18×6 = 2.160 h·h → 4/7 = 2.880 h·h. Em 12 dias × 8 h = 96 h/func → 2.880/96 = 30 func → incorporados = 30 − 20 = 10."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q27",
+      "disciplina": "Raciocínio Lógico e Matemática",
+      "topico": "Probabilidade – União de Eventos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Uma sala contém 20 homens e 30 mulheres em que todos são funcionários de uma empresa. Verifica-se que metade desses homens e metade dessas mulheres possuem nível superior. Escolhendo aleatoriamente uma pessoa dessa sala para realizar uma tarefa, a probabilidade de ela ser mulher ou possuir nível superior é igual a",
+      "alternativas": [
+        "2/3.",
+        "3/10.",
+        "5/6.",
+        "3/4.",
+        "4/5."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Total de pessoas na sala: 20 + 30 = 50. Mulheres: 30 (das quais 15 têm nível superior). Homens com nível superior: metade de 20 = 10. Pelo princípio da inclusão-exclusão, o total de pessoas que são mulheres OU possuem nível superior é: 30 (todas as mulheres) + 10 (homens com nível superior) = 40 pessoas (ou P(M ∪ S) = 30/50 + 25/50 − 15/50 = 40/50). Logo, a probabilidade é 40 / 50 = 4/5.",
+        "pegadinha": "Somar 30 mulheres + 25 pessoas com nível superior sem descontar as 15 mulheres que já possuem nível superior (interseção).",
+        "resumo": "30 mulheres + 10 homens com nível superior = 40 casos favoráveis em 50 → 40/50 = 4/5."
+      }
+    },
+    {
+      "id": "real-tjba23-q11",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Frações e Equações do 1º Grau",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Ana comprou um saco de jabuticabas e deu à Beth três quarto delas. Em seguida, Beth deu à Carla a metade de suas jabuticabas mais 5. Enfim, Carla percebeu que dando algumas jabuticabas para Ana, as três ficariam com a mesma quantidade de jabuticabas. O número de jabuticabas que havia no saco era",
+      "alternativas": [
+        "125",
+        "140",
+        "150",
+        "130",
+        "120"
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Sendo x o total, Beth recebe 3x/4 e, após dar metade mais 5 a Carla, fica com 3x/8 - 5. Como a transferência final ocorre só entre Carla e Ana, Beth já possui exatamente x/3; logo, 3x/8 - 5 = x/3 resulta em x/24 = 5, ou seja, x = 120.",
+        "pegadinha": "Tentar calcular quanto Carla passou para Ana é desnecessário e induz a erro algébrico, pois a quantia final de Beth já define x/3.",
+        "resumo": "Iguale a quantidade inalterada de Beth (3x/8 - 5) a um terço do total (x/3)."
+      }
+    },
+    {
+      "id": "real-tjba23-q12",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Aritmética e Divisão Proporcional",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "João e um grupo de 5 amigos foram jantar e a conta, dividida igualmente por todos, saiu a R$ 85,00 por pessoa. João decidiu fazer uma gentileza e pagar sozinho o vinho; o restante do valor é novamente dividido igualmente por todos. Se o valor pago por João foi R$ 210,00, então cada um dos 5 amigos de João pagou, em reais, o equivalente a",
+      "alternativas": [
+        "75,00",
+        "55,00",
+        "65,00",
+        "60,00",
+        "70,00"
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "São 6 pessoas ao todo (João mais 5 amigos), totalizando 6 × 85 = R$ 510,00. Como João pagou R$ 210,00, restaram R$ 300,00 divididos igualmente entre os 5 amigos, dando R$ 60,00 cada.",
+        "pegadinha": "Esquecer de incluir João na contagem inicial (usando 5 em vez de 6 pessoas) gera conta total errada.",
+        "resumo": "Total da conta (6 × 85 = 510) menos a parte de João (210), dividido por 5 amigos."
+      }
+    },
+    {
+      "id": "real-tjba23-q13",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Lógica Matemática e Fatoração",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Uma lista com seis números naturais foi colocada no quadro a seguir, mas alguns números foram apagados. Sabe-se que o produto dos primeiros três números é 30, o produto do segundo, do terceiro e do quarto número é 90 e o produto dos três últimos números é 270. Sabe-se também que os números apagados são distintos. A soma dos quatro números apagados é",
+      "alternativas": [
+        "26",
+        "24",
+        "21",
+        "29",
+        "16"
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "De 3·n2·n3 = 30, temos n2·n3 = 10; logo, em n2·n3·n4 = 90 obtemos n4 = 9, e em 9·3·n6 = 270 obtemos n6 = 10. Como os quatro apagados são distintos e n6 = 10, o par {n2, n3} só pode ser {2, 5}, somando 2 + 5 + 9 + 10 = 26.",
+        "pegadinha": "Adotar {1, 10} para {n2, n3} viola a restrição de que os números apagados são distintos, pois n6 = 10.",
+        "resumo": "Use n2·n3 = 10 para achar n4 = 9 e n6 = 10, impondo {n2, n3} = {2, 5}."
+      },
+      "textoApoio": "Quadro da sequência de 6 números naturais:\n1º = 3 | 2º = [apagado] | 3º = [apagado] | 4º = [apagado] | 5º = 3 | 6º = [apagado]"
+    },
+    {
+      "id": "real-tjba23-q14",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Princípio da Casa dos Pombos (Pior Caso)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Em uma urna há 15 cartões numerados de 1 a 15. Carla retira, sem olhar, um cartão por vez, até observar um múltiplo de 3. O maior número de cartões que Carla poderá retirar é",
+      "alternativas": [
+        "3",
+        "8",
+        "11",
+        "6",
+        "9"
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "De 1 a 15 existem 5 múltiplos de 3 (3, 6, 9, 12, 15) e 10 não múltiplos. No pior caso, Carla retira todos os 10 não múltiplos e, na 11ª retirada, obrigatoriamente tira um múltiplo de 3.",
+        "pegadinha": "Confundir o total de não múltiplos (10) ou de múltiplos (5) sem somar +1 para a retirada que encerra o processo.",
+        "resumo": "Pior caso: retire todos os não desejados (10) mais 1 cartão desejado = 11."
+      }
+    },
+    {
+      "id": "real-tjba23-q15",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Média Aritmética Ponderada",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Em uma empresa os funcionários recebem, em média, R$ 2.500,00. Um bônus será distribuído entre os funcionários, mas não igualmente. Um quarto dos funcionários receberá R$ 2.000,00 de bônus e os outros receberão R$ 3.000,00. A média dos recebimentos com os bônus, em reais, subirá para",
+      "alternativas": [
+        "5.125,00",
+        "5.250,00",
+        "4.825,00",
+        "5.000,00",
+        "4.750,00"
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A média do bônus é ponderada: (1/4)×2.000 + (3/4)×3.000 = 500 + 2.250 = R$ 2.750,00. Somando à média salarial inicial de R$ 2.500,00, obtém-se R$ 5.250,00.",
+        "pegadinha": "Tirar média simples dos bônus (2.500) leva ao distrator R$ 5.000,00, ignorando os pesos 1/4 e 3/4.",
+        "resumo": "Média final = média atual + média ponderada dos acréscimos (2.500 + 2.750)."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q20",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Equações do 1º grau e progressão aritmética",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Dois irmãos, André e Luís, depositaram em uma conta conjunta os valores de R$ 41.000,00 e R$ 33.000,00, respectivamente. A cada ano, André depositará R$ 4.000,00, Luís depositará R$ 6.000,00 e nenhuma quantia será retirada. No ano em que a soma dos depósitos de André for igual à soma dos depósitos de Luís, o total depositado pelos irmãos, em R$, será",
+      "alternativas": [
+        "104.000,00.",
+        "94.000,00.",
+        "84.000,00.",
+        "114.000,00.",
+        "124.000,00."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Após t anos: André = 41.000 + 4.000t e Luís = 33.000 + 6.000t. Igualando: 41.000 + 4.000t = 33.000 + 6.000t → 8.000 = 2.000t → t = 4 anos. Cada um terá 41.000 + 4 × 4.000 = R$ 57.000,00. O total depositado pelos dois será 2 × 57.000 = R$ 114.000,00.",
+        "pegadinha": "O enunciado pede o total depositado pelos dois irmãos juntos, não apenas o valor de um deles (R$ 57.000,00).",
+        "resumo": "41.000 + 4.000t = 33.000 + 6.000t ⇒ t = 4; total conjunto = 2 × 57.000 = R$ 114.000,00."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q21",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Sistemas de equações lineares",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Uma costureira faz, em um único dia, exatamente 7 panos de prato ou exatamente 6 aventais. Ela não faz panos de prato e aventais em um mesmo dia. Em 7 dias ela fez 45 peças, sendo elas aventais e/ou panos de prato. O número total de aventais feitos pela costureira nesse período de 7 dias foi",
+      "alternativas": [
+        "6.",
+        "12.",
+        "24.",
+        "18.",
+        "14."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Sejam x os dias fazendo panos de prato e y os dias fazendo aventais: x + y = 7 e 7x + 6y = 45. Substituindo x = 7 - y: 7(7 - y) + 6y = 45 → 49 - y = 45 → y = 4 dias. Total de aventais = 4 × 6 = 24.",
+        "pegadinha": "Não confundir a quantidade de dias (4) nem a quantidade de panos de prato (3 × 7 = 21) com o total de aventais (24).",
+        "resumo": "x + y = 7 e 7x + 6y = 45 ⇒ y = 4 dias ⇒ 4 × 6 = 24 aventais."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q22",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Associação lógica",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Os amigos Daniel, Eduardo e Fernando têm idades diferentes e praticam modalidades esportivas diferentes entre judô, remo e tênis. Daniel tem 17 anos e não pratica remo. Eduardo não pratica tênis e tem 19 anos. Quem pratica judô tem 18 anos. É correto afirmar que",
+      "alternativas": [
+        "Daniel pratica judô.",
+        "Eduardo pratica judô.",
+        "Fernando pratica tênis.",
+        "Fernando pratica remo.",
+        "Daniel pratica tênis."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Daniel tem 17 anos e Eduardo tem 19 anos; logo, quem tem 18 anos é Fernando, que pratica judô. Como Daniel não pratica remo nem judô, Daniel pratica tênis, restando o remo para Eduardo.",
+        "pegadinha": "Relacionar primeiro a idade única de 18 anos (judô) a Fernando elimina imediatamente as opções A, B, C e D.",
+        "resumo": "Fernando (18) = judô; Daniel (17) = tênis; Eduardo (19) = remo."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q23",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Equações diofantinas e porcentagem",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Em um jogo de dardos, cada lançamento pode valer, 0, 5, 8 ou 10 pontos. Em uma partida, um jogador fez 99 pontos e o número de lançamentos em que marcou 8 pontos foi o igual ao número de lançamentos em que marcou 10 pontos. Sabendo que em 25% de seus lançamentos ele não pontuou, o número total de lançamentos que esse jogador fez na partida foi",
+      "alternativas": [
+        "20.",
+        "15.",
+        "22.",
+        "18.",
+        "25."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Seja a o número de lançamentos de 8 pontos (= lançamentos de 10 pontos) e b o de 5 pontos: 8a + 10a + 5b = 99 → 18a + 5b = 99. Como 5b termina em 0 ou 5 e 18a é par, 18a deve terminar em 4, logo a = 3 (18 × 3 = 54; o próximo, a = 8, excede 99). Assim, 5b = 45 → b = 9. Os lançamentos pontuados são 3 + 3 + 9 = 15, equivalentes a 75% do total. Logo, N = 15 / 0,75 = 20 lançamentos.",
+        "pegadinha": "Marcar 15 (alternativa B) esquecendo de somar os 25% de lançamentos sem pontuação (5 lançamentos zerados).",
+        "resumo": "18a + 5b = 99 ⇒ a = 3, b = 9 ⇒ 15 lançamentos = 75% ⇒ total = 20."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q24",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Porcentagem e variação composta",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Uma passagem de avião custa R$ 1.200,00. O preço dessa passagem é composto por R$ 950,00 da tarifa, R$ 130,00 da bagagem de até 23 kg e R$ 120,00 da taxa do aeroporto. Se a taxa do aeroporto subir 10%, a tarifa subir 5% e o custo da bagagem se mantiver, o aumento percentual total do preço dessa passagem ficará entre",
+      "alternativas": [
+        "6,5% e 7,0%.",
+        "6,0% e 6,5%.",
+        "5,5% e 6,0%.",
+        "5,0% e 5,5%.",
+        "4,5% e 5,0%."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Aumento na taxa: 10% de 120 = R$ 12,00. Aumento na tarifa: 5% de 950 = R$ 47,50. Bagagem: R$ 0,00. Aumento total = 12 + 47,50 = R$ 59,50. Como 5% de R$ 1.200,00 é R$ 60,00, o aumento de R$ 59,50 equivale a 59,50 / 1.200 ≈ 4,96%, situando-se entre 4,5% e 5,0%.",
+        "pegadinha": "Ficar muito próximo de 5% (R$ 59,50 vs R$ 60,00) leva quem arredonda apressadamente a marcar a faixa acima de 5%.",
+        "resumo": "Aumento = R$ 12 + R$ 47,50 = R$ 59,50; 59,50 / 1.200 ≈ 4,96% (entre 4,5% e 5,0%)."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q11",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Equações do 1º Grau",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Numa eleição em que concorreram quatro candidatos e que contou com 963 votantes, o candidato vencedor teve 53 votos a mais do que o segundo classificado, 79 votos a mais do que o terceiro e 105 votos a mais do que o quarto classificado. A soma do número de votos do vencedor com o número de votos do perdedor é",
+      "alternativas": [
+        "495",
+        "547",
+        "300",
+        "416",
+        "468"
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Seja V o número de votos do vencedor. Os quatro candidatos obtiveram: V, (V − 53), (V − 79) e (V − 105). Somando: 4V − (53 + 79 + 105) = 963 → 4V − 237 = 963 → 4V = 1200 → V = 300. O quarto colocado (perdedor) recebeu 300 − 105 = 195 votos. Soma pedida: 300 + 195 = 495.",
+        "pegadinha": "Marcar apenas os votos do vencedor (300, alternativa C) ou somar as diferenças com sinal invertido.",
+        "resumo": "4V − 237 = 963 → V = 300; 4º colocado = 195; soma = 495."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q12",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Estatística Básica – Moda e Média",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "O número de solicitações mensais feitas no primeiro semestre ao departamento de Recursos Humanos foram 32, 27, 36, 42, 32 e 53.\n\nCom base nessas informações, podemos corretamente afirmar que:",
+      "alternativas": [
+        "A moda desse conjunto é 32 e é maior do que a média.",
+        "A moda desse conjunto é 54 e é menor do que a média.",
+        "A moda desse conjunto é 32 e a média é 37.",
+        "A moda desse conjunto é 41 e a média é 38.",
+        "A moda desse conjunto é 32 e a média é 41."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Moda é o valor mais frequente no conjunto: 32 (aparece duas vezes). Média aritmética: (32 + 27 + 36 + 42 + 32 + 53) / 6 = 222 / 6 = 37.",
+        "pegadinha": "Errar a soma dos 6 elementos ou confundir moda com mediana.",
+        "resumo": "Moda = valor mais frequente (32); Média = 222 / 6 = 37."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q13",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Porcentagem de Porcentagem",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Na assembleia geral de um clube estavam presentes 60% dos associados. Uma proposta da diretoria foi aprovada por 55% dos presentes. Em relação ao total de associados, o número de votos favoráveis à proposta da diretoria corresponde a",
+      "alternativas": [
+        "33% do total de associados.",
+        "36% do total de associados.",
+        "45% do total de associados.",
+        "47% do total de associados.",
+        "59% do total de associados."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Calcula-se 55% de 60%: 0,55 × 0,60 = 0,33 = 33% do total de associados.",
+        "pegadinha": "Subtrair ou somar percentuais em vez de multiplicá-los sucessivamente.",
+        "resumo": "Porcentagem de porcentagem se resolve por multiplicação: 0,55 × 0,60 = 33%."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q14",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Frações e Operações Aritméticas",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Em um congresso com 384 participantes presentes verificou-se que 1/4 dos presentes tomavam café só com açúcar, 5/8 dos presentes tomavam café com açúcar e leite, e 1/16 dos presentes tomavam café só com leite. O número dos demais congressistas presentes que tomavam café “puro”, sem açúcar e sem leite, é",
+      "alternativas": [
+        "42",
+        "32",
+        "40",
+        "24",
+        "56"
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Reduzindo ao denominador comum 16: 1/4 = 4/16; 5/8 = 10/16; 1/16 = 1/16. Soma das três frações: (4 + 10 + 1)/16 = 15/16. Logo, a fração restante (café puro) é 1 − 15/16 = 1/16. Aplicando ao total: 384 / 16 = 24 participantes.",
+        "pegadinha": "Errar o MMC ou calcular cada parcela separadamente e cometer erro na subtração.",
+        "resumo": "4/16 + 10/16 + 1/16 = 15/16; restam 1/16 de 384 = 24."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q15",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Associação Lógica",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Maria, Ivo e Pedro escolheram, para cada um, dois sabores diferentes de sorvete. As seis escolhas foram: Ameixa, Açaí, Baunilha, Chocolate, Creme e Menta. Um dos rapazes foi o único dentre os três que escolheu dois sabores cujos nomes começam com a mesma letra; Maria escolheu Ameixa, mas não escolheu Menta. Ivo escolheu Chocolate como um dos sabores. Pode-se afirmar corretamente que",
+      "alternativas": [
+        "Ivo escolheu Açaí.",
+        "Maria escolheu Creme.",
+        "Pedro escolheu Menta.",
+        "Maria escolheu Açaí.",
+        "Pedro escolheu Baunilha."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Os pares com mesma inicial são (Ameixa, Açaí) e (Chocolate, Creme). Como Maria escolheu Ameixa e foi UM DOS RAPAZES o único a escolher dois sabores com a mesma letra, Maria NÃO escolheu Açaí. Logo, o par de mesma inicial só pode ser (Chocolate, Creme) — e como Ivo escolheu Chocolate, Ivo ficou com Chocolate e Creme! Sobram Açaí, Baunilha e Menta para Maria (1 sabor) e Pedro (2 sabores). Como Maria não escolheu Açaí nem Menta, Maria ficou com Ameixa e Baunilha. Portanto, Pedro escolheu Açaí e Menta.",
+        "pegadinha": "Não perceber que \"um dos rapazes foi o único\" impede Maria de pegar Açaí junto com Ameixa e obriga o par de mesma inicial a ser (Chocolate, Creme).",
+        "resumo": "Ivo = Chocolate + Creme; Maria = Ameixa + Baunilha; Pedro = Açaí + Menta."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q11",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Média Aritmética e Porcentagem",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Na tabela, temos o registro do número semanal de livros novos recebidos pela biblioteca:\nSem 1: 15 | Sem 2: 8 | Sem 3: 12 | Sem 4: ? | Sem 5: ? | Sem 6: 30 | Sem 7: 26 | Sem 8: 35\n\nSabe-se que a média semanal de recebimento de livros é de 21 livros; no entanto, os números correspondentes às semanas 4 e 5 foram perdidos. A informação que foi recuperada é que o número de livros recebidos na semana 5 é 10% superior ao número da semana 4. Na semana 5 foram recebidos:",
+      "alternativas": [
+        "12 livros.",
+        "15 livros.",
+        "19 livros.",
+        "22 livros.",
+        "25 livros."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Com média 21 em 8 semanas, a soma total é 8 × 21 = 168 livros. Soma das 6 semanas conhecidas: 15 + 8 + 12 + 30 + 26 + 35 = 126. Logo, Sem 4 + Sem 5 = 168 − 126 = 42. Seja x = Sem 4; então Sem 5 = 1,1x. Assim: x + 1,1x = 42 → 2,1x = 42 → x = 20. Portanto, na semana 5 foram recebidos 1,1 × 20 = 22 livros.",
+        "pegadinha": "Encontrar x = 20 (semana 4) e esquecer de calcular a semana 5, ou subtrair 10% em vez de somar.",
+        "resumo": "Total = 168; conhecidas = 126; faltam 42 = x + 1,1x → x = 20 → Sem 5 = 22."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q12",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Porcentagens Sucessivas",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Em uma prestação de contas registrou-se que foram gastos 35% do total do orçamento na primeira semana, 20% da quantia restante na segunda semana e 25% do que ainda havia em caixa na terceira semana. Após esse último registro, verificou-se que restavam R$ 4.875,00 em caixa. O valor do orçamento inicial era de",
+      "alternativas": [
+        "R$ 10.000,00",
+        "R$ 12.500,00",
+        "R$ 14.000,00",
+        "R$ 15.500,00",
+        "R$ 17.000,00"
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A cada semana multiplica-se pelo fator complementar (o que resta): após gastar 35%, resta 0,65; após gastar 20% do restante, resta 0,80; após gastar 25% do que havia, resta 0,75. Produto: 0,65 × 0,80 × 0,75 = 0,39. Logo, 0,39 × Orçamento = 4.875 → Orçamento = 4.875 / 0,39 = R$ 12.500,00.",
+        "pegadinha": "Somar diretamente os percentuais gastos (35% + 20% + 25% = 80%), ignorando que cada percentual incide sobre o saldo restante.",
+        "resumo": "Descontos sucessivos sobre o saldo: 0,65 × 0,80 × 0,75 = 0,39; 4.875 / 0,39 = R$ 12.500,00."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q13",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Sistemas de Equações do 1º Grau",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Aldo e Beto têm, juntos, 235 figurinhas. Aldo tem 25 figurinhas a mais do que o dobro do número de figurinhas de Beto. A diferença entre o número de figurinhas de Aldo e de Beto é",
+      "alternativas": [
+        "100",
+        "125",
+        "85",
+        "105",
+        "95"
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A + B = 235 e A = 2B + 25. Substituindo: (2B + 25) + B = 235 → 3B = 210 → B = 70. Então A = 2(70) + 25 = 165. A diferença entre Aldo e Beto é A − B = 165 − 70 = 95.",
+        "pegadinha": "Esquecer de calcular A − B ao final ou montar a equação invertida (B = 2A + 25).",
+        "resumo": "3B + 25 = 235 → B = 70, A = 165 → A − B = 95."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q14",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Razão, Proporção e Equações",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "A produção de 864 veículos de uma fábrica foi planejada de forma que os números de veículos brancos e de veículos cinza produzidos fossem, respectivamente, o triplo e o quíntuplo do número de veículos pretos produzidos. O número de veículos pretos produzidos deve ser",
+      "alternativas": [
+        "96",
+        "105",
+        "121",
+        "130",
+        "136"
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Seja P o número de veículos pretos. Então Brancos = 3P e Cinza = 5P. Total: P + 3P + 5P = 864 → 9P = 864 → P = 864 / 9 = 96 veículos pretos.",
+        "pegadinha": "Dividir 864 por 8 (3 + 5), esquecendo de somar 1P referente aos próprios veículos pretos.",
+        "resumo": "P + 3P + 5P = 9P = 864 → P = 96."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q15",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Lógica Proposicional – Equivalências e Modus Tollens",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Se Adão vai ao cinema, Benedito consegue estudar e Carla não faz brigadeiro. Carla fez brigadeiro, então podemos afirmar que",
+      "alternativas": [
+        "Benedito conseguiu estudar.",
+        "Adão não foi ao cinema.",
+        "Benedito não conseguiu estudar.",
+        "Adão foi ao cinema.",
+        "Adão foi ao cinema se Benedito conseguiu estudar."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Representando simbolicamente: P → (Q ∧ ¬R), onde P = \"Adão vai ao cinema\", Q = \"Benedito consegue estudar\", ¬R = \"Carla não faz brigadeiro\". Sabendo que R é verdadeira (\"Carla fez brigadeiro\"), ¬R é falsa; logo a conjunção (Q ∧ ¬R) é necessariamente falsa. Para que a condicional P → (Q ∧ ¬R) seja verdadeira, o antecedente P também precisa ser falso (Modus Tollens): ¬P, ou seja, \"Adão não foi ao cinema\". Nada se pode concluir sobre Q (Benedito).",
+        "pegadinha": "Achar que a negação de ¬R implica também a negação de Q (Benedito não conseguiu estudar, alternativa C) — na conjunção, basta um termo falso para falsificá-la.",
+        "resumo": "P → (Q ∧ ¬R) e R verdadeiro ⇒ consequente falso ⇒ antecedente P falso (Adão não foi ao cinema)."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q11",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Estatística Básica – Média e Mediana",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Uma pesquisa de opinião realizada em sete cidades obteve os números de manifestações favoráveis a um produto dados pela tabela a seguir:\nCidade A: 65 | Cidade B: 42 | Cidade C: 87 | Cidade D: 91 | Cidade E: 34 | Cidade F: 53 | Cidade G: 62\n\nA diferença entre a média e a mediana desse conjunto de dados é:",
+      "alternativas": [
+        "0",
+        "3",
+        "8",
+        "10",
+        "15"
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Soma dos 7 valores: 65 + 42 + 87 + 91 + 34 + 53 + 62 = 434. Média aritmética = 434 / 7 = 62. Ordenando os dados em ordem crescente: 34, 42, 53, 62, 65, 87, 91. O termo central (4º elemento) é a mediana = 62. Logo, média − mediana = 62 − 62 = 0.",
+        "pegadinha": "Calcular a mediana sem ordenar previamente os valores da tabela (o 4º valor na tabela original é 91).",
+        "resumo": "Sempre ordene o rol antes de achar a mediana; aqui média = 62 e mediana = 62, diferença 0."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q12",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Divisibilidade e Fatoração",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Uma doação de 506 quilos de alimentos deve ser distribuída igualmente por um número par de famílias, de forma que atenda o maior número possível de famílias e que cada uma receba mais do que 5 quilos de alimentos. A soma do número de famílias atendidas e a quantidade de alimentos que cada família recebeu é:",
+      "alternativas": [
+        "57",
+        "46",
+        "32",
+        "63",
+        "54"
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Fatorando 506: 506 = 2 × 11 × 23. Os divisores pares de 506 são: 2, 22, 46 e 506. Testando o maior número par de famílias com cota > 5 kg: para 506 famílias, cada uma recebe 1 kg (inválido); para 46 famílias, cada uma recebe 506 / 46 = 11 kg (válido, pois 11 > 5). A soma pedida é 46 + 11 = 57.",
+        "pegadinha": "Marcar apenas o número de famílias (46, alternativa B) sem somar a quantidade recebida por cada família (11).",
+        "resumo": "506 = 46 × 11; 46 famílias (par, máximo com cota > 5) + 11 kg = 57."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q13",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Porcentagem e Misturas",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Quantidades iguais de soluções de álcool etílico, uma a 70% e outra a 50%, foram misturadas, obtendo uma nova solução. Obteremos uma nova solução de álcool a:",
+      "alternativas": [
+        "55%",
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Como são misturadas quantidades iguais (por exemplo, 100 mL de cada), a concentração resultante é a média aritmética simples das concentrações: (70% + 50%) / 2 = 60%.",
+        "pegadinha": "Complicar com equações ou confundir com média geométrica quando os volumes são rigorosamente iguais.",
+        "resumo": "Mistura de volumes iguais = média aritmética simples das concentrações: (70 + 50)/2 = 60%."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q14",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Operações Aritméticas e Proporcionalidade",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Um centro de distribuição recebeu 600 unidades de um produto A, 420 unidades de um produto B e 460 unidades de um produto C. As unidades dos produtos A, B e C foram embaladas em caixas com 12, 6 e 4 unidades, respectivamente. Em seguida foram montados kits com uma caixa do produto A, uma caixa do produto B e duas caixas do produto C. O número total de caixas restantes após a formação dos kits é",
+      "alternativas": [
+        "26",
+        "32",
+        "45",
+        "48",
+        "35"
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Quantidade de caixas: A = 600/12 = 50; B = 420/6 = 70; C = 460/4 = 115. Cada kit usa 1A, 1B e 2C. O número máximo de kits é limitado por min(50, 70, ⌊115/2⌋ = 57) = 50 kits. Após montar 50 kits, restam: A = 0, B = 70 − 50 = 20 caixas, C = 115 − (2 × 50) = 15 caixas. Total restante: 20 + 15 = 35 caixas.",
+        "pegadinha": "Esquecer que cada kit consome DUAS caixas do produto C (subtraindo 50 em vez de 100).",
+        "resumo": "Caixas: 50A, 70B, 115C; 50 kits consomem 50A, 50B, 100C; sobram 20 + 15 = 35 caixas."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q15",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Lógica Dedutiva",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Para descobrir qual é o código que dá acesso a um computador, foram feitas várias tentativas, para as quais foram geradas as mensagens que seguem:\nTentativa 1: 5 2 4 — Um número correto e corretamente posicionado\nTentativa 2: 5 4 6 — Nada correto\nTentativa 3: 8 6 2 — Um número correto, mas incorretamente posicionado\nTentativa 4: 3 6 9 — Dois números corretos, mas incorretamente posicionados\n\nDe acordo com as mensagens, o código correto é:",
+      "alternativas": [
+        "562",
+        "948",
+        "675",
+        "923",
+        "237"
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Pela Tentativa 2 (5, 4, 6 — nada correto), eliminamos 5, 4 e 6. Na Tentativa 1 (5, 2, 4), o único dígito restante é o 2, que está correto e na 2ª posição (_ 2 _). Na Tentativa 3 (8, 6, 2), o 2 já explica o único dígito correto fora de posição, eliminando 8. Na Tentativa 4 (3, 6, 9), como 6 não faz parte, 3 e 9 estão corretos mas fora de posição: 3 não pode ser o 1º e 9 não pode ser o 3º, logo 9 é o 1º e 3 é o 3º. Código: 923.",
+        "pegadinha": "Desconsiderar a Tentativa 2 como ponto de partida de eliminação rápida, complicando as combinações.",
+        "resumo": "Eliminando 5, 4 e 6 pela T2, fixa-se 2 no meio pela T1 e posicionam-se 9 e 3 pela T4: 923."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q11",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Frações e Equação do 1º Grau",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Em relação a uma turma sabe-se que 1/3 de seus alunos utilizam ônibus para ir à escola e 1/4 vão à escola caminhando. Os demais alunos utilizam condução própria. Em um dia chuvoso, todos os alunos compareceram à aula, mas metade dos alunos que costumam caminhar utilizou ônibus e a outra metade utilizou condução própria. Nesse dia chuvoso, 22 alunos utilizaram ônibus; logo, o número de alunos dessa turma é",
+      "alternativas": [
+        "42.",
+        "43.",
+        "40.",
+        "45.",
+        "48."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Seja T o total de alunos. No dia chuvoso, usaram ônibus: (1/3)T + metade de (1/4)T = (1/3)T + (1/8)T = (8T + 3T)/24 = 11T/24. Como 11T/24 = 22, temos T = 22 × 24 / 11 = 48.",
+        "pegadinha": "Não confundir a metade dos que caminham (1/8 do total) com metade da turma inteira.",
+        "resumo": "Some as frações com MMC(3,8)=24: 11/24 de T = 22, logo T = 48."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q12",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Probabilidade",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Em uma urna há cartões idênticos ao tato e numerados de 1 a 9. Retiram-se, ao acaso e sem reposição, três cartões dessa urna. A probabilidade de que os três cartões sorteados estejam numerados com números pares é de",
+      "alternativas": [
+        "1/2.",
+        "2/3.",
+        "1/21.",
+        "3/21.",
+        "7/15."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "De 1 a 9 há 4 números pares (2, 4, 6, 8) em 9 cartões. Sem reposição: P = (4/9) × (3/8) × (2/7) = 24 / 504 = 1/21.",
+        "pegadinha": "Lembrar que as retiradas são SEM reposição (tanto o numerador quanto o denominador diminuem em 1 a cada sorteio).",
+        "resumo": "P = (4/9)·(3/8)·(2/7) = 1/21."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q13",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Raciocínio Lógico e Problemas Aritméticos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Alberto e Breno são motoristas de caminhão em uma empresa de logística com sede na cidade A, onde não pagam o pernoite. A agenda dessa semana para os motoristas prevê que Alberto vá da cidade A para a cidade B na segunda-feira, da cidade B para a cidade D na terça-feira e lá deve ficar esperando o companheiro Breno. Breno vai da cidade A para a cidade C na segunda-feira, depois da cidade C para a cidade B na terça-feira, volta para a cidade A na quarta-feira e segue para a cidade B na quinta-feira. Na sexta-feira, vai para a cidade D, encontra com o colega Alberto e ambos vão para a cidade B no mesmo dia. No sábado, retornam para a cidade A.\n\nTabela — Valor do Pernoite (em R$):\n- Cidade B: 200,00\n- Cidade C: 180,00\n- Cidade D: 130,00\n\nUtilizando a tabela de preços, a quantia gasta com pernoites por Alberto e Breno para cumprir a agenda da semana foi de",
+      "alternativas": [
+        "R$ 1.570,00.",
+        "R$ 1.670,00.",
+        "R$ 1.770,00.",
+        "R$ 1.710,00.",
+        "R$ 1.660,00."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Pernoites de Alberto: seg em B (200), ter em D (130), qua em D (130), qui em D (130), sex em B (200), sáb em A (0) -> 790. Pernoites de Breno: seg em C (180), ter em B (200), qua em A (0), qui em B (200), sex em B (200), sáb em A (0) -> 780. Total: 790 + 780 = R$ 1.570,00.",
+        "pegadinha": "Na sexta-feira, Breno vai a D mas ambos seguem para B no mesmo dia, então nenhum deles pernoita em D na sexta (ambos pernoitam em B).",
+        "resumo": "Monte a linha do tempo dia a dia para cada motorista: Alberto = R$ 790 + Breno = R$ 780 = R$ 1.570."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q14",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Aritmética e Problemas Comerciais",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Um artesão vende um par de brincos por R$ 12,00 e uma pulseira por R$ 13,00. Ele faz uma oferta especial: vende um conjunto com um par de brincos e uma pulseira por R$ 20,00. No sábado, o artesão vendeu 55 pulseiras e 70 pares de brincos ao todo, sendo que dentre as vendas há 30 conjuntos da oferta. No sábado, o artesão arrecadou com suas vendas o valor de",
+      "alternativas": [
+        "R$ 1.450,00.",
+        "R$ 1.350,00.",
+        "R$ 1.205,00.",
+        "R$ 1.405,00.",
+        "R$ 1.505,00."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "30 conjuntos = 30 × R$ 20 = R$ 600,00 (consomem 30 pulseiras e 30 pares de brincos). Avulsos: 55 - 30 = 25 pulseiras × R$ 13 = R$ 325,00; 70 - 30 = 40 pares de brincos × R$ 12 = R$ 480,00. Total: 600 + 325 + 480 = R$ 1.405,00.",
+        "pegadinha": "Esquecer de subtrair os 30 itens já incluídos nos conjuntos antes de multiplicar pelo preço avulso.",
+        "resumo": "600 (conjuntos) + 325 (25 pulseiras) + 480 (40 pares de brincos) = R$ 1.405,00."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q15",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Regra de Três Simples",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Tânia viajou 200 km e usou 16 litros de gasolina. Se ela mantiver o mesmo consumo médio, com 34 litros de gasolina que lhe restam, ela poderá percorrer",
+      "alternativas": [
+        "425 km.",
+        "385 km.",
+        "415 km.",
+        "395 km.",
+        "405 km."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Consumo médio = 200 / 16 = 12,5 km/L. Com 34 litros: 34 × 12,5 = 425 km.",
+        "pegadinha": "Atenção na multiplicação decimal: 34 × 12 = 408; 34 × 0,5 = 17; 408 + 17 = 425.",
+        "resumo": "Regra de três direta: x = (200 × 34) / 16 = 425 km."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q11",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Porcentagem e Aritmética",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Um fabricante de sabonetes vende cada caixa por R$ 254,40. Uma caixa contém uma dúzia de embalagens e cada embalagem contém 4 sabonetes. Se um comprador solicita mais de 100 caixas, o fabricante faz um desconto de 5% no preço total. O fabricante recebeu um pedido de 6 000 sabonetes. O valor a ser pago pelo comprador é",
+      "alternativas": [
+        "R$ 28.620,00.",
+        "R$ 32.500,00.",
+        "R$ 31.800,00.",
+        "R$ 30.210,00.",
+        "R$ 33.390,00."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Cada caixa contém 12 × 4 = 48 sabonetes. Número de caixas = 6.000 / 48 = 125 caixas. Preço bruto = 125 × R$ 254,40 = R$ 31.800,00. Como 125 > 100, aplica-se desconto de 5%: 31.800 × 0,95 = R$ 30.210,00.",
+        "pegadinha": "A letra (C) traz R$ 31.800,00 (valor sem o desconto de 5%) e a letra (E) soma 5% em vez de subtrair (R$ 33.390,00).",
+        "resumo": "6.000 / 48 = 125 caixas; 125 × 254,40 = 31.800; menos 5% (1.590) = R$ 30.210,00."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q12",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Média Aritmética e Porcentagem",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Em uma equipe de remo, o peso de 8 mulheres, em quilogramas, é:\n\n63, 60, 57, 66, 62, 65, 69, 58.\n\nPara se tornar uma equipe mais competitiva, o treinador sugeriu que cada integrante da equipe deveria aumentar sua massa muscular, o que resultaria em um ganho de 2% no peso corporal total. Se todas as 8 mulheres conseguirem atingir exatamente a meta estipulada pelo treinador, o peso médio da equipe, em quilogramas, será de",
+      "alternativas": [
+        "61,75.",
+        "63,75.",
+        "60,50.",
+        "63,00.",
+        "62,50."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Soma dos 8 pesos = 63 + 60 + 57 + 66 + 62 + 65 + 69 + 58 = 500 kg. Média atual = 500 / 8 = 62,5 kg. Se todos os valores aumentam 2%, a média também aumenta 2%: 62,5 × 1,02 = 63,75 kg.",
+        "pegadinha": "A letra (E) mostra a média atual sem o aumento de 2% (62,50). Não é preciso calcular 2% de cada mulher separadamente — basta aplicar sobre a média.",
+        "resumo": "Propriedade da média: multiplicar todos os dados por 1,02 multiplica a média por 1,02 (62,5 × 1,02 = 63,75)."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q13",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Teoria dos Conjuntos (Diagrama de Venn)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Em um bairro, há 70 famílias e algumas possuem animais de estimação. Sabe-se que 30 famílias têm um cachorro, 18 têm um gato e 13 têm um pássaro. Além disso, 3 famílias têm um cachorro e um gato e 8 famílias têm um cachorro e um pássaro.\n\nSe nenhum gato convive com um pássaro, o número de famílias que NÃO possuem animais de estimação em casa é",
+      "alternativas": [
+        "20.",
+        "10.",
+        "22.",
+        "18.",
+        "15."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Pelo princípio da inclusão-exclusão: como nenhum gato convive com pássaro, |G ∩ P| = 0 e |C ∩ G ∩ P| = 0. Assim, |C ∪ G ∪ P| = 30 + 18 + 13 − 3 − 8 − 0 + 0 = 50 famílias com ao menos um animal. Logo, 70 − 50 = 20 famílias não possuem animais.",
+        "pegadinha": "A condição 'nenhum gato convive com um pássaro' zera simultaneamente a interseção dupla (G ∩ P) e a tripla (C ∩ G ∩ P).",
+        "resumo": "União = 30 + 18 + 13 − 3 − 8 = 50; sem animais = 70 − 50 = 20."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q14",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Probabilidade Complementar",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "A probabilidade de que uma lâmpada funcione por mais de 800 horas é 0,2. Temos três dessas lâmpadas em um ambiente. A probabilidade de que, logo após 800 horas de uso, pelo menos uma delas ainda esteja funcionando é de",
+      "alternativas": [
+        "0,384.",
+        "0,096.",
+        "0,488.",
+        "0,168.",
+        "0,128."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A probabilidade de uma lâmpada NÃO funcionar após 800 h é 1 − 0,2 = 0,8. Como os eventos são independentes, a probabilidade de nenhuma das 3 funcionar é 0,8³ = 0,512. Pelo evento complementar, P(pelo menos uma funcionar) = 1 − 0,512 = 0,488.",
+        "pegadinha": "Tentar somar 0,2 + 0,2 + 0,2 = 0,6 ou calcular apenas exatamente uma funcionando (3 × 0,2 × 0,8² = 0,384, distrator A).",
+        "resumo": "P(pelo menos uma) = 1 − P(nenhuma) = 1 − 0,8³ = 1 − 0,512 = 0,488."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q15",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "topico": "Equação do 1º Grau e Aritmética",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Uma biblioteca comprou manuais e livros e gastou um total de R$ 624,00. Pelos 15 livros, que custam o mesmo preço, pagou R$ 240,00. Se cada manual custou o dobro do que pagou em cada livro, a quantidade de manuais comprados é igual a",
+      "alternativas": [
+        "14.",
+        "20.",
+        "15.",
+        "10.",
+        "12."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Preço de cada livro = 240 / 15 = R$ 16,00. Preço de cada manual = 2 × 16 = R$ 32,00. Valor gasto com manuais = 624 − 240 = R$ 384,00. Quantidade de manuais = 384 / 32 = 12.",
+        "pegadinha": "Dividir 624 (total geral) por 32 sem antes descontar os R$ 240,00 gastos nos livros.",
+        "resumo": "Livro = R$ 16; Manual = R$ 32; Gasto em manuais = R$ 384; 384 / 32 = 12 manuais."
+      }
+    }
+  ]
+}

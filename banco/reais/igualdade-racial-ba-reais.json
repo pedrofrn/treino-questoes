@@ -1,0 +1,440 @@
+{
+  "modulo": "igualdade-racial-ba",
+  "disciplina": "Igualdade Racial e de Gênero",
+  "origem": "reais-e-lei-seca",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "ls-ba-029",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Conforme as definições expressamente estabelecidas no art. 2º da Lei estadual nº 13.182/2014 (Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia), é correto afirmar que",
+      "alternativas": [
+        "políticas públicas são os programas e medidas especiais adotados tanto pelo Estado quanto pela iniciativa privada para correção das desigualdades raciais.",
+        "ações afirmativas são ações, iniciativas e programas adotados exclusivamente pelo Estado no cumprimento de suas atribuições institucionais.",
+        "discriminação racial limita-se às condutas praticadas nos campos político e econômico da vida pública, não abrangendo o campo ambiental nem a vida privada.",
+        "desigualdade racial consiste exclusivamente na assimetria que acentua a distância social entre mulheres negras e os demais segmentos sociais.",
+        "racismo é a ideologia baseada em teorias e crenças que estabelecem hierarquias entre raças e etnias e que historicamente tem resultado em desvantagens sociais, econômicas, políticas, religiosas e culturais para pessoas e grupos étnico-raciais específicos por meio da discriminação, do preconceito e da intolerância."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O art. 2º da Lei estadual nº 13.182/2014 define: inciso IV — racismo (exatamente como reproduzido na alternativa correta); inciso II — políticas públicas (adotadas pelo Estado); inciso III — ações afirmativas (adotadas pelo Estado e pela iniciativa privada); inciso VI — discriminação racial ou étnico-racial (abrange campos político, social, econômico, cultural, ambiental ou qualquer outro da vida pública ou privada); inciso VIII — desigualdade racial (diferenciação negativa no acesso e fruição de bens, serviços e oportunidades); inciso IX — desigualdade de gênero e raça (distância social entre mulheres negras e demais segmentos).",
+        "pegadinha": "Diferentemente do Estatuto federal (Lei 12.288/2010), o Estatuto baiano traz definições próprias e autônomas de racismo (IV), racismo institucional (V) e intolerância religiosa (VII), além de incluir expressamente o campo ambiental na discriminação racial (VI).",
+        "resumo": "Art. 2º, IV: racismo = ideologia de hierarquia racial que gera desvantagens históricas."
+      }
+    },
+    {
+      "id": "ls-ba-030",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Nos termos do art. 5º da Lei estadual nº 13.182/2014, o Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia adota, como diretrizes político-jurídicas para projetos de desenvolvimento, políticas públicas e medidas de ação afirmativa, três dimensões expressas, a saber:",
+      "alternativas": [
+        "punitiva, assistencialista e meramente declaratória.",
+        "compensatória exclusiva do setor público, segregacionista e fiscalizatória.",
+        "reparatória e compensatória (inclusive em face dos povos de terreiros de religiões afro-brasileiras), inclusiva (nas esferas pública e privada) e otimizadora das relações socioculturais, econômicas e institucionais.",
+        "reparatória restrita à esfera judicial, inclusiva limitada à Administração direta e neutra sob o aspecto cultural.",
+        "indenizatória pecuniária, assistencial temporária e uniformizadora da cultura estadual."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O art. 5º da Lei 13.182/2014 estabelece literalmente as três dimensões das diretrizes político-jurídicas: I - reparatória e compensatória (para descendentes das vítimas da escravidão, do racismo e demais práticas históricas, inclusive em face dos povos de terreiros de religiões afro-brasileiras); II - inclusiva (nas esferas pública e privada, assegurando representação equilibrada dos segmentos étnico-raciais); III - otimizadora das relações socioculturais, econômicas e institucionais, pelos benefícios da diferença e da diversidade racial.",
+        "pegadinha": "Os distratores restringem a dimensão inclusiva ao setor público ou substituem o termo legal \"otimizadora\" por expressões restritivas ou punitivas.",
+        "resumo": "Art. 5º (3 dimensões): reparatória/compensatória, inclusiva e otimizadora."
+      }
+    },
+    {
+      "id": "ls-ba-031",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "De acordo com os arts. 7º, 8º e 10 da Lei estadual nº 13.182/2014, acerca do Sistema Estadual de Promoção da Igualdade Racial (SISEPIR) e da Ouvidoria de Promoção da Igualdade Racial, é correto afirmar que",
+      "alternativas": [
+        "o SISEPIR é coordenado pela Secretaria de Promoção da Igualdade Racial (SEPROMI), mantém articulação com o SINAPIR, admite a integração dos Municípios mediante participação no Fórum de Gestores de Promoção da Igualdade Racial ou declaração de anuência, e a Ouvidoria de Promoção da Igualdade Racial vincula-se à estrutura da Ouvidoria Geral do Estado.",
+        "o SISEPIR é coordenado pelo Conselho para o Desenvolvimento da Comunidade Negra (CDCN), vedada a participação de Municípios e da iniciativa privada.",
+        "a Ouvidoria de Promoção da Igualdade Racial integra a estrutura do Ministério Público do Estado e restringe-se ao registro de crimes de injúria racial, não abrangendo conflitos fundiários quilombolas.",
+        "a Comissão Estadual para a Sustentabilidade dos Povos e Comunidades Tradicionais (CESPCT) e o Centro de Referência de Combate ao Racismo e à Intolerância Religiosa não integram o SISEPIR.",
+        "o SISEPIR atua de forma isolada do Sistema Nacional de Promoção da Igualdade Racial (SINAPIR), sendo obrigatória e automática a adesão de todos os Municípios baianos."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Nos termos da Lei 13.182/2014: art. 7º institui o SISEPIR, admitindo integração dos Municípios via Fórum de Gestores ou declaração de anuência (§ 1º), articulação com o SINAPIR (§ 2º) e estímulo à sociedade civil e iniciativa privada (§ 3º); art. 8º lista os integrantes: SEPROMI (que o coordena — I), CDCN (II), CESPCT (III), Rede de Combate ao Racismo e à Intolerância Religiosa (IV), Centro de Referência (V) e Municípios aderentes (VI); art. 10 vincula a Ouvidoria de Promoção da Igualdade Racial à estrutura da Ouvidoria Geral do Estado, abrangendo racismo, discriminação, intolerância religiosa e conflitos fundiários envolvendo povos de terreiros e quilombolas.",
+        "pegadinha": "Cuidado com as vinculações institucionais: quem coordena o SISEPIR é a SEPROMI (não o CDCN); a Ouvidoria vincula-se à Ouvidoria Geral do Estado; e a adesão dos Municípios é facultativa (\"poderão integrar\").",
+        "resumo": "SISEPIR: coordenado pela SEPROMI, articulado ao SINAPIR; Ouvidoria vinculada à OGE."
+      }
+    },
+    {
+      "id": "ls-ba-032",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "À luz dos arts. 11 a 14, 88 e 90 da Lei estadual nº 13.182/2014, no que diz respeito ao Sistema de Financiamento das Políticas de Promoção da Igualdade Racial,",
+      "alternativas": [
+        "o financiamento das políticas previstas no Estatuto depende exclusivamente de recursos ordinários do Tesouro Estadual, vedado o recebimento de doações de organizações não governamentais internacionais ou Estados estrangeiros.",
+        "o art. 88 alterou a Lei estadual nº 7.988/2001 para garantir a destinação de no máximo 5% do orçamento anual do Fundo Estadual de Combate e Erradicação da Pobreza para ações do SISEPIR.",
+        "o monitoramento da execução intersetorial das políticas de promoção da igualdade racial dispensa a divulgação de relatório periódico de resultados.",
+        "além dos recursos ordinários, podem ser consignados nos orçamentos transferências voluntárias da União e doações de particulares, empresas, ONGs, fundos e Estados estrangeiros (mediante convênios, tratados e acordos internacionais), garantindo-se ainda, nos termos do art. 88, a destinação de no mínimo 10% do orçamento anual do Fundo de Combate à Pobreza (Lei nº 7.988/2001) para ações do SISEPIR.",
+        "os órgãos estaduais ficam desobrigados de observar as políticas de ação afirmativa previstas no Estatuto na elaboração e execução dos planos plurianuais e dos orçamentos anuais."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A Lei 13.182/2014 institui o Sistema de Financiamento (art. 11), exige observância das ações afirmativas nos PPAs e orçamentos anuais (art. 12), autoriza consignar transferências voluntárias da União e doações de particulares, empresas, ONGs, fundos e Estados estrangeiros por convênios/tratados/acordos (art. 13, I a V), e prevê divulgação de relatório anual de resultados (art. 14). Ademais, o art. 88 alterou o art. 4º, § 1º, da Lei nº 7.988/2001 para garantir no mínimo 10% do orçamento anual do Fundo de Combate à Pobreza para ações do SISEPIR.",
+        "pegadinha": "O percentual mínimo de 10% do orçamento anual do Fundo Estadual de Combate à Pobreza destinado ao SISEPIR (art. 88) é um dos números mais cobrados em provas estaduais da Bahia.",
+        "resumo": "Financiamento (arts. 13 e 88): doações externas e mínimo de 10% do Fundo de Pobreza."
+      }
+    },
+    {
+      "id": "ls-ba-033",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Sobre o direito à vida e à saúde da população negra previsto nos arts. 15 a 21 da Lei estadual nº 13.182/2014, é correto afirmar que",
+      "alternativas": [
+        "o preenchimento do quesito \"raça/cor\" nos instrumentos de coleta de dados dos órgãos estaduais de saúde é facultativo e definido por heteroidentificação do profissional de saúde.",
+        "as informações prestadas pelos órgãos estaduais de saúde e seus instrumentos de coleta de dados incluirão o quesito \"raça/cor\", reconhecido conforme a autodeclaração dos usuários; a Secretaria da Saúde monitorará doenças prevalentes (tanto geneticamente determinadas quanto agravadas por condições de vida); e será garantido pleno acesso de saúde às comunidades quilombolas, assegurando-se, sempre que possível, que as equipes sejam integradas por membros das comunidades.",
+        "as análises epidemiológicas da Secretaria da Saúde restringem-se às doenças geneticamente determinadas na população negra, excluídas aquelas causadas ou agravadas por condições de vida.",
+        "as ações de enfrentamento ao racismo institucional na saúde aplicam-se apenas à atenção básica, não abrangendo serviços de urgência e emergência.",
+        "é vedado ao Poder Público estadual prestar apoio técnico e financeiro aos Municípios para a atenção integral à saúde dos moradores de comunidades remanescentes de quilombo."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Na Lei 13.182/2014: art. 17 torna obrigatória a inclusão do quesito \"raça/cor\" nos órgãos estaduais de saúde conforme autodeclaração dos usuários; art. 18, parágrafo único, abrange doenças geneticamente determinadas ou causadas/agravadas por condições de vida; art. 21, parágrafo único, garante pleno acesso às comunidades remanescentes de quilombo (notadamente PSF e PACS), assegurando-se, sempre que possível, equipes integradas por membros das comunidades. Além disso, o art. 16, IV, inclui expressamente urgência e emergência no combate ao racismo institucional e o art. 15, § 2º, autoriza apoio técnico e financeiro aos Municípios.",
+        "pegadinha": "Três inversões típicas de banca: trocar autodeclaração por heteroidentificação no art. 17, excluir doenças ligadas às condições de vida no art. 18, p.ú., e omitir que equipes de saúde quilombolas devem incluir membros das próprias comunidades.",
+        "resumo": "Saúde (arts. 15-21): raça/cor por autodeclaração; genética + social; equipes quilombolas."
+      }
+    },
+    {
+      "id": "ls-ba-034",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Nos termos dos arts. 23 a 28 da Lei estadual nº 13.182/2014, relativamente ao direito à educação no Estado da Bahia, é correto afirmar que",
+      "alternativas": [
+        "os alunos adeptos de religiões afro-brasileiras que faltarem às aulas em função de atividade religiosa ficam dispensados de qualquer atividade compensatória, recebendo presença automática sem comprovação.",
+        "o ensino da História e da Cultura Africana, Afro-brasileira e Indígena é facultativo no Ensino Médio, e o Estado não pode conceder prêmios a práticas didáticas da rede privada.",
+        "é assegurado aos alunos adeptos de religiões afro-brasileiras o direito de realizar atividades compensatórias, sob orientação e supervisão dos professores, quando precisarem faltar por atividade religiosa comprovada; e o Calendário Escolar do Sistema Estadual de Ensino inserirá o mês de agosto, em memória à Revolta dos Búzios de 1798 e de seus Heróis.",
+        "na oferta de educação básica rural para comunidades quilombolas, o calendário escolar estadual é rigorosamente unificado, vedada a adequação às fases do ciclo agrícola ou às condições climáticas.",
+        "as ocorrências de racismo e intolerância religiosa nas escolas estaduais devem ser apuradas exclusivamente pela polícia judiciária, vedada a apuração administrativa pela Secretaria da Educação."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Disposições literais da Lei 13.182/2014: art. 24 assegura aos alunos adeptos de religiões afro-brasileiras atividades compensatórias (previamente definidas em ato normativo, sob orientação e supervisão dos professores) em caso de falta por atividade religiosa devidamente comprovada; art. 28 prevê no Calendário Escolar do Sistema Estadual de Ensino o mês de agosto, em memória à Revolta dos Búzios de 1798 e de seus Heróis. Ademais: art. 25, § 2º prevê incentivos e prêmios inclusive na rede privada; art. 26 determina apuração administrativa pela Secretaria da Educação; art. 27, II exige adequação do calendário rural ao ciclo agrícola e condições climáticas.",
+        "pegadinha": "A inserção do mês de AGOSTO (Revolta dos Búzios de 1798) no art. 28 e o direito a atividades compensatórias para alunos de religiões afro-brasileiras (art. 24) são marcas específicas da lei baiana!",
+        "resumo": "Educação (arts. 24 e 28): atividades compensatórias religiosas; agosto = Revolta dos Búzios."
+      }
+    },
+    {
+      "id": "ls-ba-035",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "À luz dos arts. 33 a 41 da Lei estadual nº 13.182/2014, no tocante ao direito à cultura, ao esporte e ao lazer,",
+      "alternativas": [
+        "o Programa Ouro Negro destina-se exclusivamente ao apoio financeiro durante o período do Carnaval, vedada a realização de suas ações ao longo do restante do ano.",
+        "o reconhecimento dos mestres e mestras dos saberes e fazeres das culturas tradicionais de matriz africana tem caráter meramente simbólico, sendo vedada a concessão de benefício pecuniário na forma de bolsa.",
+        "o exercício da atividade de capoeirista depende de registro obrigatório em conselho profissional de educação física e somente é reconhecido na modalidade esportiva.",
+        "nas seleções públicas de apoio a projetos culturais, é vedado adotar critérios de equidade na destinação de recursos a grupos de manifestação cultural da população negra.",
+        "fica reconhecido o Programa Ouro Negro — com ações realizadas durante todo o ano —, a categoria de mestres e mestras dos saberes e fazeres das culturas tradicionais de matriz africana (incluindo concessão de benefício pecuniário na forma de bolsa) e a atividade de capoeirista em todas as suas modalidades (esporte, luta, dança ou música), sendo livre o exercício no território estadual e facultado o ensino nas instituições públicas e privadas pelos capoeiristas e mestres tradicionais formalmente reconhecidos."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Reprodução literal da Lei 13.182/2014: art. 36 reconhece o Programa Ouro Negro (blocos/agremiações de matriz africana e indígena, afoxés, samba, reggae, samba-reggae, Hip-Hop e congêneres), com ações realizadas durante todo o ano; arts. 37 e 38 reconhecem os mestres e mestras dos saberes e fazeres das culturas tradicionais de matriz africana (ex.: Griô), incluindo concessão de bolsa pecuniária (art. 38, VI); art. 41 reconhece a atividade de capoeirista como esporte, luta, dança ou música, de livre exercício em todo o Estado, sendo facultado seu ensino em instituições públicas e privadas pelos capoeiristas e mestres tradicionais pública e formalmente reconhecidos (parágrafo único).",
+        "pegadinha": "Três detalhes literais frequentes em provas da Bahia: Programa Ouro Negro atua \"durante todo o ano\" (não só no Carnaval), mestres/mestras podem receber bolsa (art. 38, VI) e capoeira é esporte, luta, dança ou música (art. 41).",
+        "resumo": "Ouro Negro o ano todo; bolsa a mestres/mestras (art. 38); capoeira livre (art. 41)."
+      }
+    },
+    {
+      "id": "ls-ba-036",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "De acordo com os arts. 42 a 45 da Lei estadual nº 13.182/2014, no que concerne ao acesso à terra pelas comunidades remanescentes de quilombos e pelos povos de terreiros de religiões afro-brasileiras,",
+      "alternativas": [
+        "a regularização fundiária dos terrenos onde se situam templos e espaços de culto das religiões afro-brasileiras será efetivada pela expedição de título de domínio coletivo e pró-indiviso em nome da associação legalmente constituída que represente civilmente a comunidade, gravado com cláusula de inalienabilidade, impenhorabilidade e imprescritibilidade.",
+        "a regularização fundiária dos terrenos de templos de religiões afro-brasileiras far-se-á por título individual e alienável em nome do líder religioso da comunidade.",
+        "o título de domínio expedido em favor das comunidades de religião afro-brasileira é impenhorável, mas pode ser livremente alienado mediante aprovação por maioria simples dos associados.",
+        "as terras públicas estaduais devolutas ocupadas por espaços de preservação das tradições afro-brasileiras são insuscetíveis de reconhecimento de propriedade definitiva, admitindo-se apenas concessão precária de uso.",
+        "é vedada a realização de consulta prévia, livre e informada às comunidades quilombolas antes da adoção de medidas administrativas que as afetem diretamente."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O art. 44, parágrafo único, da Lei 13.182/2014 determina que a regularização fundiária dos terrenos onde se situam templos e espaços de culto das religiões afro-brasileiras será efetivada pela expedição de título de domínio coletivo e pró-indiviso em nome da associação legalmente constituída que represente civilmente a comunidade, gravado com cláusula de inalienabilidade, impenhorabilidade e imprescritibilidade. Ademais, o art. 42, parágrafo único, reconhece a propriedade definitiva das terras públicas estaduais, rurais e devolutas, dos espaços de preservação das tradições africanas e afro-brasileiras, e o art. 45 prevê consulta prévia, livre e informada.",
+        "pegadinha": "Memorize a tríade protetiva do art. 44, p.ú.: título COLETIVO e PRÓ-INDIVISO, em nome da ASSOCIAÇÃO legalmente constituída, com INALIENABILIDADE, IMPENHORABILIDADE e IMPRESCRITIBILIDADE.",
+        "resumo": "Terreiros (art. 44, p.ú.): título coletivo pró-indiviso à associação, inalienável/impenhorável/imprescritível."
+      }
+    },
+    {
+      "id": "ls-ba-037",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Nos termos dos arts. 48, 49, 50 e 52 da Lei estadual nº 13.182/2014, relativamente à reserva de vagas para a população negra e às medidas de igualdade no trabalho e nas contratações públicas,",
+      "alternativas": [
+        "a reserva mínima de 30% das vagas aplica-se exclusivamente aos concursos para cargos efetivos, não alcançando empregos públicos nem processos seletivos temporários sob Regime Especial de Direito Administrativo (REDA).",
+        "o Estatuto veda expressamente a reserva de vagas para a população negra em cargos de provimento temporário, por serem de livre nomeação e exoneração.",
+        "a reserva mínima de 30% das vagas abrange cargos efetivos, empregos públicos e processos seletivos temporários (REDA) da Administração Direta e Indireta do Poder Executivo; o Estatuto prevê reserva de vagas também para cargos de provimento temporário (observada equidade de gênero, definida em decreto); o quesito \"raça/cor\" é obrigatório nos cadastros de servidores; e as ações afirmativas do art. 49 têm vigência prevista de 10 anos a partir da publicação da Lei.",
+        "as ações afirmativas previstas no art. 49 têm vigência indeterminada e vitalícia, e o quesito \"raça/cor\" só deve constar dos cadastros de servidores efetivos ingressantes por cota.",
+        "nas contratações públicas estaduais de obras, produtos e serviços, é proibida a adoção de critérios e incentivos voltados a empresas que implementem programas de ação afirmativa."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Regras literais da Lei 13.182/2014: art. 48 (quesito \"raça/cor\" obrigatório nos cadastros para todos os cargos, empregos e funções); art. 49, § 1º (reserva mínima de 30% abrange cargos efetivos, empregos públicos e processos seletivos para contratações temporárias sob REDA na Administração Direta e Indireta do Poder Executivo); art. 49, § 4º (assegura reserva de vagas também para cargos de provimento temporário, observada equidade de gênero, definida em decreto); art. 50 (vigência por 10 anos a partir da publicação da Lei); art. 52 (critérios e incentivos em contratações públicas para empresas com programas de ação afirmativa).",
+        "pegadinha": "Três detalhes muito cobrados pela FCC: (1) a cota baiana de 30% inclui REDA (§ 1º); (2) há previsão expressa de reserva também em cargos temporários/comissionados com equidade de gênero (§ 4º); (3) prazo legal de vigência de 10 anos no art. 50.",
+        "resumo": "Art. 49: 30% inclui REDA e previsão em temporários; art. 50: vigência de 10 anos."
+      }
+    },
+    {
+      "id": "ls-ba-038",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Sobre o combate ao racismo institucional e a política de comunicação social disciplinados nos arts. 55 a 63 da Lei estadual nº 13.182/2014, é correto afirmar que",
+      "alternativas": [
+        "é permitido aos agentes policiais expor livremente à imprensa a imagem de pessoas custodiadas em estabelecimentos policiais estaduais, independentemente de requerimento ou justificativa.",
+        "os concursos públicos estaduais abordarão temas de relações étnico-raciais e políticas de promoção da igualdade racial; a capacitação para combate ao racismo institucional poderá ser requisito em processos de promoção dos servidores; a publicidade estatal observará o percentual da população negra na composição demográfica do Estado; e é vedada a exposição da imagem de pessoas custodiadas em estabelecimentos prisionais e policiais estaduais, salvo motivo de interesse público e proteção aos direitos humanos formalmente autorizado.",
+        "a eficácia do combate ao racismo institucional não pode ser utilizada como critério de avaliação externa ou interna da qualidade dos serviços públicos estaduais.",
+        "os cursos de capacitação para combate ao racismo institucional são vedados como requisito em processos de promoção dos servidores públicos estaduais.",
+        "a publicidade institucional do Estado da Bahia deve assegurar representação fixa e uniforme de 20% de pessoas negras, desconsiderando a composição demográfica do Estado."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Dispositivos literais da Lei 13.182/2014: art. 55 (conteúdo obrigatório de relações étnico-raciais nos concursos e processos seletivos estaduais); art. 57 (cursos de capacitação para combate ao racismo institucional podem ser requisito em processos de promoção de servidores); art. 58 (eficácia do combate ao racismo institucional é critério de avaliação externa e interna dos serviços públicos); art. 60 (representação justa e proporcional na publicidade observando o percentual da população negra na composição demográfica do Estado); art. 63 e § 1º (vedada exposição de imagem e divulgação vexatória de custodiados em estabelecimentos prisionais e policiais estaduais, salvo interesse público e proteção aos direitos humanos com autorização motivada).",
+        "pegadinha": "Não confundir a regra da Constituição Estadual (art. 289: +2 pessoas -> 1 negro) com o art. 60 da Lei 13.182/2014 (proporcionalidade segundo a composição demográfica do Estado). E memorize o art. 63 sobre vedação à exposição de custodiados!",
+        "resumo": "Concursos com tema racial (art. 55); promoção (art. 57); vedada exposição de custodiados (art. 63)."
+      }
+    },
+    {
+      "id": "ls-ba-039",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "À luz dos arts. 64 a 80 da Lei estadual nº 13.182/2014, que tratam das mulheres negras, da juventude negra, do acesso à justiça e da segurança pública, é correto afirmar:",
+      "alternativas": [
+        "O Plano Estadual para as Mulheres Negras possui natureza autônoma e desvinculada da Política Estadual para as Mulheres.",
+        "A Delegacia Especializada de Combate ao Racismo e à Intolerância Religiosa será criada na estrutura da Polícia Militar da Bahia, vinculada diretamente à SEPROMI.",
+        "A assistência integral às vítimas jovens de violência policial e de grupos de extermínio limita-se ao acompanhamento jurídico, não abrangendo familiares nem assistência psicológica e de saúde.",
+        "As ações específicas voltadas às mulheres negras constituirão o Plano Estadual para as Mulheres Negras, parte integrante da Política Estadual para as Mulheres; o Estado divulgará anualmente estatísticas sobre homicídios e lesão corporal contra a juventude negra; assegura-se assistência integral (social, psicológica, de saúde e jurídica) a jovens vítimas de violência policial e de grupos de extermínio e suas famílias; e será criada, na estrutura da Polícia Civil da Bahia (SSP), a Delegacia Especializada de Combate ao Racismo e à Intolerância Religiosa.",
+        "É dispensado o registro e monitoramento de ações de policiamento ostensivo que impliquem abordagem de pessoas e veículos ou flexibilização da inviolabilidade domiciliar."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Reprodução literal da Lei 13.182/2014: art. 67 (Plano Estadual para as Mulheres Negras é parte integrante da Política Estadual para as Mulheres); art. 70 (divulgação anual de estatísticas sobre violações de direitos humanos da juventude negra, especificamente homicídios e lesão corporal); art. 71, p.ú. (assistência integral social, psicológica, de saúde e jurídica a jovens vítimas de violência policial e grupos de extermínio e suas famílias); art. 79 (Delegacia Especializada de Combate ao Racismo e à Intolerância Religiosa na estrutura da Polícia Civil da Bahia, da Secretaria da Segurança Pública). Ademais, o art. 77 exige registro e monitoramento do policiamento ostensivo.",
+        "pegadinha": "Atenção à estrutura orgânica do art. 79 (Polícia Civil / SSP, e não Polícia Militar ou SEPROMI) e à periodicidade ANUAL do art. 70 (juventude negra — homicídios e lesão corporal) versus periodicidade \"periodicamente\" no art. 76 (população negra — homicídios).",
+        "resumo": "Plano Mulheres Negras (art. 67); estatísticas anuais juventude (art. 70); Delegacia na PC-BA (art. 79)."
+      }
+    },
+    {
+      "id": "ls-ba-040",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
+      "banca": "FCC",
+      "origem": "lei-seca",
+      "orgao": "Lei Seca BA",
+      "ano": 2026,
+      "cargo": "",
+      "enunciado": "Nos termos dos arts. 81 a 86 da Lei estadual nº 13.182/2014, acerca do combate ao racismo, do Centro de Referência e da defesa da liberdade religiosa,",
+      "alternativas": [
+        "o Centro de Referência de Combate ao Racismo e à Intolerância Religiosa somente pode atuar mediante provocação formal da vítima, sendo-lhe vedado verificar casos noticiados pela mídia.",
+        "o acesso ao acervo audiovisual e bibliográfico com ênfase na temática racial nas dependências do Centro de Referência depende do pagamento de taxa de manutenção.",
+        "o acesso de adeptos de religiões afro-brasileiras para prestar assistência religiosa restringe-se a estabelecimentos civis de internação coletiva, não abrangendo estabelecimentos militares estaduais.",
+        "as medidas de combate à intolerância contra as religiões afro-brasileiras limitam-se à proteção dos locais de culto, não alcançando a exploração comercial prejudicial de símbolos, vestuário, músicas ou culinária vinculados a essas religiões.",
+        "compete ao Centro de Referência de Combate ao Racismo e à Intolerância Religiosa receber e acompanhar denúncias, orientar atendimento psicológico, social e jurídico e atuar inclusive em casos noticiados pela mídia; e as medidas de combate à intolerância contra religiões afro-brasileiras compreendem coibir o discurso de ódio nos meios de comunicação, inventariar e proteger bens culturais, mananciais, flora e sítios arqueológicos, e proibir a exposição ou exploração comercial prejudiciais aos símbolos, expressões, músicas, danças, instrumentos, adereços, vestuário e culinária estritamente vinculados a essas religiões."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Reprodução literal da Lei 13.182/2014: art. 83 define as competências do Centro de Referência (receber/encaminhar/acompanhar denúncias — I; orientar atendimento psicológico, social e jurídico — II; verificar e atuar em casos noticiados pela mídia ou conhecidos por qualquer meio — III; acesso gratuito a acervo audiovisual e bibliográfico — VII); art. 85 assegura acesso para assistência religiosa em estabelecimentos civis e militares de internação coletiva estaduais; art. 86 elenca especialmente: I - coibir uso de meios de comunicação para desprezo ou ódio; II - inventariar, restaurar, preservar e proteger bens culturais, espaços públicos, monumentos, mananciais, flora, recursos ambientais e sítios arqueológicos; III - proibir exposição, exploração comercial, veiculação ou titulação prejudiciais a símbolos, expressões, músicas, danças, instrumentos, adereços, vestuário e culinária estritamente vinculados às religiões afro-brasileiras.",
+        "pegadinha": "O Centro de Referência pode atuar de ofício em casos noticiados pela mídia (art. 83, III), o acervo é gratuito (VII), a assistência religiosa inclui estabelecimentos militares (art. 85) e o art. 86 protege inclusive recursos ambientais, vestuário e culinária.",
+        "resumo": "Centro atua inclusive pela mídia (art. 83); art. 86 protege bens, ambiente, símbolos e culinária."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q58",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Lei Maria da Penha (Lei nº 11.340/2006)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "De acordo com a Lei federal nº 11.340/2006 (Lei Maria da Penha), a fim de preservar a integridade física e psicológica da mulher em situação de violência doméstica e familiar, o juiz",
+      "alternativas": [
+        "a ela assegurará o acesso prioritário à remoção quando servidora pública, integrante da Administração direta ou indireta.",
+        "a ela assegurará a manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, por até doze meses.",
+        "poderá aplicar pena de cesta básica ou substituir pena que implique o pagamento isolado da multa, desde que haja concordância expressa da ofendida.",
+        "aplicará pena de reclusão àquele que descumprir decisão judicial que deferir medida protetiva de urgência, dependendo, a configuração do crime, de competência criminal do juiz que a deferiu.",
+        "determinará que em todos os atos processuais, sem exceção, a ofendida esteja acompanhada de advogado, assegurando sua inclusão, por prazo indeterminado, no cadastro de programas assistenciais do governo federal, estadual ou municipal."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Literalidade do art. 9º, § 2º, I, da Lei nº 11.340/2006: o juiz assegurará à mulher em situação de violência doméstica e familiar, para preservar sua integridade física e psicológica, o acesso prioritário à remoção quando servidora pública, integrante da administração direta ou indireta. Erros: B — manutenção do vínculo trabalhista por até SEIS meses, não doze (art. 9º, § 2º, II); C — é vedada a aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como substituição por pagamento isolado de multa (art. 17); D — a configuração do crime de descumprimento de medida protetiva (art. 24-A, § 1º) INDEPENDE da competência civil ou criminal do juiz que deferiu as medidas (nota de atualização: a Lei 14.994/2024 alterou a pena do art. 24-A para reclusão de 2 a 5 anos, mas a parte final da alternativa continua frontalmente incorreta); E — há exceção para o pedido de medidas protetivas (art. 27 c/c art. 19) e a inclusão em programas assistenciais é por prazo DETERMINADO (art. 9º, § 1º).",
+        "pegadinha": "Trocar 6 meses por 12 meses (B), \"prazo determinado\" por \"indeterminado\" (E) ou \"independe\" por \"dependendo\" da competência criminal (D).",
+        "resumo": "Lei 11.340/2006 (art. 9º, § 2º): acesso prioritário à remoção (servidora direta/indireta); manutenção do vínculo por até 6 meses; programas assistenciais por prazo determinado."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q59",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Crimes de Racismo – Lei nº 7.716/1989",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Considere:\n\nI. Jadson, empregado de determinada empresa privada, por motivo de discriminação de raça, teve impedida sua ascensão funcional por seu chefe Flávio.\nII. Alisson exigiu, em anúncio de recrutamento de trabalhadores, aspectos de aparência próprios de raça ou etnia para emprego cujas atividades não justifiquem essas exigências.\n\nDe acordo com a Lei Federal nº 7.716/1989, que define os crimes resultantes de preconceito de raça ou de cor, Flávio",
+      "alternativas": [
+        "ficará sujeito às penas de multa e de prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial, enquanto que Alisson incorrerá na pena de reclusão.",
+        "incorrerá na pena de reclusão, enquanto que Alisson ficará sujeito às penas de multa e de prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial.",
+        "incorrerá na pena de detenção, enquanto que Alisson ficará sujeito às penas de multa ou de prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial.",
+        "incorrerá na pena de reclusão, enquanto que Alisson ficará sujeito à pena de detenção, não se sujeitando à prestação de serviços à comunidade.",
+        "e Alisson incorrerão na pena de reclusão, ficando, ainda, sujeitos às penas de multa ou de prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "De acordo com o art. 4º, § 1º, II, da Lei nº 7.716/1989, incorre na mesma pena do caput (reclusão de 2 a 5 anos) quem, por motivo de discriminação de raça ou de cor, impedir a ascensão funcional do empregado ou obstar outra forma de benefício profissional (conduta de Flávio). Já pelo art. 4º, § 2º, da mesma Lei, ficará sujeito às penas de multa e de prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial, quem, em anúncios ou qualquer outra forma de recrutamento de trabalhadores, exigir aspectos de aparência próprios de raça ou etnia para emprego cujas atividades não justifiquem essas exigências (conduta de Alisson).",
+        "pegadinha": "Achar que o anúncio discriminatório de recrutamento também é punido com reclusão (E) ou inverter as penas de Flávio e Alisson (A).",
+        "resumo": "Lei 7.716/89, art. 4º: impedir ascensão funcional (§ 1º) = reclusão (2 a 5 anos); anúncio discriminatório de aparência (§ 2º) = multa + prestação de serviços à comunidade."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q60",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Crimes de Tortura – Lei nº 9.455/1997",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Lindomar é agente público e foi condenado à pena de reclusão de quatro anos pela prática de tortura. De acordo com a Lei federal nº 9.455/1997, que define os crimes de tortura e dá outras providências, a condenação de Lindomar acarretará a",
+      "alternativas": [
+        "suspensão do seu cargo, função ou emprego público por dois anos.",
+        "perda do seu cargo, função ou emprego público e a interdição para seu exercício por quatro anos.",
+        "suspensão do seu cargo, função ou emprego público por quatro anos.",
+        "perda do seu cargo, função ou emprego público e a interdição para seu exercício por oito anos.",
+        "perda do seu cargo, função ou emprego público e a interdição permanente para seu exercício."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Nos termos do art. 1º, § 5º, da Lei nº 9.455/1997, \"A condenação acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada\". Como Lindomar foi condenado a 4 anos de reclusão, a interdição para o exercício será pelo dobro desse prazo: 2 × 4 = 8 anos (efeito automático da condenação).",
+        "pegadinha": "Marcar interdição pelo mesmo prazo da pena (4 anos, B) ou permanente (E), esquecendo a regra expressa do \"dobro do prazo da pena aplicada\".",
+        "resumo": "Lei 9.455/97, art. 1º, § 5º: condenação por tortura → perda do cargo/função/emprego + interdição pelo DOBRO do prazo da pena aplicada (4 × 2 = 8 anos)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q22",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Equidade de Raça, Gênero e Diversidade",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "De acordo com a Resolução nº 368/2023 do Conselho Superior da Justiça do Trabalho (CSJT), para fins do Programa de Equidade de Raça, Gênero e Diversidade no âmbito da Justiça do Trabalho, considera-se:",
+      "alternativas": [
+        "Interseccionalidade: integração dos conhecimentos e das diretrizes do referido Programa ao conjunto das políticas e das estratégias de ação institucionais, de modo a garantir sua implementação em todas as dimensões da organização.",
+        "Transversalidade: atração sexual e afetiva de um determinado indivíduo. Pessoas que se atraem pelo mesmo gênero são homossexuais; pessoas que se atraem pelo gênero oposto são heterossexuais; e pessoas que se atraem por ambos os gêneros são bissexuais.",
+        "Etarismo: modos de viver, costumes, afinidades linguísticas de um determinado povo que criam as condições de pertencimento.",
+        "Diversidade: respeito à vida e à dignidade de todos os seres humanos, com o reconhecimento das diversas maneiras de ser e as constituições múltiplas de grupos sociais e suas manifestações, sejam elas culturais, políticas, religiosas, regionais, raciais, de gênero, etárias, comportamentais, entre outras.",
+        "Raça: conjunto de características socialmente construídas — muitas vezes negativas e subordinatórias — atribuídas artificialmente aos diferentes sexos, a depender das diversas posições sociais ocupadas por membros de um mesmo grupo."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A alternativa (D) reproduz exatamente o conceito de Diversidade. Os demais itens trocam os conceitos entre si.",
+        "pegadinha": "Troca clássica de definições: (A) define Transversalidade; (B) define Orientação Sexual; (C) define Etnia; (E) define Gênero (estereótipos de gênero).",
+        "resumo": "Diversidade envolve o reconhecimento das múltiplas manifestações culturais, raciais, de gênero, etárias, religiosas e comportamentais."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q24",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Direitos dos Povos Indígenas (Declaração da ONU)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "De acordo com a Declaração das Nações Unidas sobre os direitos dos povos indígenas, os povos indígenas",
+      "alternativas": [
+        "têm o direito de conservar e reforçar suas próprias instituições políticas, jurídicas, econômicas, sociais e culturais, não mantendo, entretanto, o direito de participar plenamente da vida política e econômica do Estado.",
+        "têm o direito de determinar sua própria identidade conforme seus costumes e tradições. Porém, isso prejudica o direito dos indígenas de obterem a cidadania dos Estados onde vivem.",
+        "não têm o direito de determinar as estruturas e de eleger a composição de suas instituições em conformidade com seus próprios procedimentos.",
+        "junto com os Estados adotarão medidas eficazes para que as pessoas indígenas, em particular as crianças, com exceção das que vivem fora de suas comunidades, tenham acesso, quando possível, à educação em sua própria cultura e em seu próprio idioma.",
+        "têm o direito de estabelecer seus próprios meios de informação, em seus próprios idiomas, e de ter acesso a todos os demais meios de informação não indígenas, sem qualquer discriminação."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Art. 16.1 da Declaração da ONU sobre os Direitos dos Povos Indígenas: assegura o direito de estabelecer seus próprios meios de informação em seus próprios idiomas e de ter acesso a todos os demais meios de informação não indígenas, sem discriminação.",
+        "pegadinha": "As incorretas invertem o texto inserindo restrições inexistentes ('não mantendo', 'prejudica', 'não têm', 'com exceção das que vivem fora de suas comunidades' — o texto diz 'incluindo as que vivem fora').",
+        "resumo": "A Declaração da ONU protege a autodeterminação sem prejuízo da cidadania estatal nem da participação plena na vida política e informacional."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q25",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Igualdade de Gênero — Protocolo Facultativo à CEDAW",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "De acordo com o Protocolo Facultativo à Convenção sobre a Eliminação de Todas as Formas de Discriminação Contra a Mulher, as comunicações sobre a violação de quaisquer direitos estabelecidos na referida convenção, feitas ao Comitê sobre a Eliminação da Discriminação contra a Mulher,",
+      "alternativas": [
+        "podem ser apresentadas somente por indivíduos que se encontrem sob a jurisdição do Estado Parte e aleguem ser vítimas de violação de quaisquer dos direitos estabelecidos na Convenção por aquele Estado Parte, sendo vedada a apresentação de comunicação por grupos de indivíduos.",
+        "deverão ser feitas por escrito, podendo ser anônimas, sendo que nenhuma comunicação relacionada a um Estado Parte da Convenção que não seja parte do referido Protocolo será recebida pelo Comitê.",
+        "serão declaradas inadmissíveis, pelo Comitê, dentre outras hipóteses, quando tiverem como objeto fatos que tenham ocorrido antes da entrada em vigor do referido Protocolo para o Estado Parte em questão, a não ser no caso de tais fatos terem tido continuidade após aquela data.",
+        "serão sempre consideradas, ainda que não haja o reconhecimento de que todos os recursos da jurisdição interna tenham sido esgotados ou que a utilização desses recursos estaria sendo protelada além do razoável ou deixaria dúvida quanto a produzir o efetivo amparo.",
+        "não poderão ser declaradas inadmissíveis quando se referirem a assunto que já tiver sido examinado pelo Comitê ou tiver sido ou estiver sendo examinado sob outro procedimento internacional de investigação ou solução de controvérsias."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Art. 4º, item 2, 'e', do Protocolo Facultativo à CEDAW: o Comitê declarará inadmissível a comunicação quando os fatos objeto dela ocorreram antes da entrada em vigor do Protocolo para o Estado Parte, salvo se continuaram após essa data.",
+        "pegadinha": "(A) erra ao vedar grupos de indivíduos (art. 2º admite); (B) erra ao admitir anonimato (art. 3º veda comunicações anônimas); (D) ignora a regra do prévio esgotamento dos recursos internos (art. 4º.1); (E) inverte a vedação de duplicidade/coisa julgada internacional (art. 4º.2.'a').",
+        "resumo": "Comunicações à CEDAW: por escrito, não anônimas, por indivíduos ou grupos, após esgotamento interno e sobre fatos posteriores ou contínuos."
+      }
+    }
+  ]
+}

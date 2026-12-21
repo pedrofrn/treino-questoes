@@ -299,7 +299,7 @@
       "correta": 2,
       "explicacao": {
         "base": "Pela Lei 6.677/1994, o PAD deve iniciar em 5 dias e concluir-se em até 60 dias, prorrogáveis por igual período em circunstâncias excepcionais (art. 216). A revisão pode ser requerida a qualquer tempo mediante fatos novos ou circunstâncias que justifiquem a inocência ou inadequação da pena, com ônus da prova do requerente (art. 243), vedada pela simples alegação de injustiça (art. 244) e proibida a reformatio in pejus (art. 250, parágrafo único).",
-        "pegadinha": "Os distratores misturam prazos da sindicância (30 dias úteis prorrogáveis por igual período, comissão de 3 servidores estáveis, limitada a advertência ou suspensão de até 30 dias) com os do PAD (60 + 60 dias), além de inverter a vedação de agravamento na revisão e a regra de afastamento cautelar (que ocorre sem prejuízo da remuneração).",
+        "pegadinha": "Os distratores misturam prazos da sindicância (30 dias úteis prorrogáveis por igual período, comissão de 3 servidores estáveis, que após a Lei nº 14.803/2024 resulta em arquivamento, PAD ou celebração de TCD — revogados os §§ 1º a 3º do art. 206) com os do PAD (60 + 60 dias), além de inverter a vedação de agravamento na revisão e a regra de afastamento cautelar (que ocorre sem prejuízo da remuneração).",
         "resumo": "PAD: 60 + 60 dias; afastamento cautelar remunerado; revisão a qualquer tempo e sem agravamento da pena."
       }
     },
@@ -318,7 +318,7 @@
       ],
       "correta": 4,
       "explicacao": {
-        "base": "O art. 43 da Lei 12.209/2011 dispõe que os prazos são computados excluindo o dia do começo e incluindo o do vencimento (§ 1º), prorrogam-se até o primeiro dia útil seguinte se o vencimento cair em dia sem expediente ou com expediente encerrado antes da hora normal (§ 2º), e os prazos expressos em dias contam-se de modo contínuo, não se interrompendo nos feriados (§ 3º).",
+        "base": "O art. 42 da Lei 12.209/2011 dispõe que os prazos são computados excluindo o dia do começo e incluindo o do vencimento (§ 1º), prorrogam-se até o primeiro dia útil seguinte se o vencimento cair em dia sem expediente ou com expediente encerrado antes da hora normal (§ 2º), e os prazos expressos em dias contam-se de modo contínuo, não se interrompendo nos feriados (§ 3º).",
         "pegadinha": "Não confundir com o CPC (dias úteis): na Lei 12.209/2011 os prazos em dias são contínuos. Além disso, notificação convoca para integrar o processo (art. 49) e intimação dá ciência de atos/decisões; e a comunicação é obrigatoriamente pessoal quando envolver interesse de incapaz (art. 52).",
         "resumo": "Prazos na Lei 12.209/2011: exclui início, inclui fim, contínuos em dias e prorrogáveis se sem expediente."
       }

@@ -1,0 +1,200 @@
+{
+  "modulo": "dados-ia",
+  "disciplina": "Gestão de Dados, Transformação Digital e IA",
+  "origem": "reais-e-lei-seca",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "real-sefazba19-p2-q05",
+      "disciplina": "Gestão de Dados e IA",
+      "topico": "Ciência de Dados, BI e Data Mining",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Além dos indicadores reativos que, uma vez implantados, automaticamente detectam as ocorrências com base nos indicadores mapeados, existem também os controles proativos, que requerem que os gestores os promovam periodicamente. Uma das técnicas que os gestores podem usar requer que sejam selecionadas, exploradas e modeladas grandes quantidades de dados para revelar padrões, tendências e relações que podem ajudar a identificar casos de fraude e corrupção. Relações ocultas entre pessoas, entidades e eventos são identificadas e as relações suspeitas podem ser encaminhadas para apuração específica. As anomalias apontadas por esse tipo de técnica não necessariamente indicam a ocorrência de fraude e corrupção, mas eventos singulares que merecem avaliação individualizada para a exclusão da possibilidade de fraude e corrupção e, no caso da não exclusão, uma investigação.\n(Adaptado de: TCU – Tribunal de Contas da União)\n\nO texto se refere à técnica de",
+      "alternativas": [
+        "data mart.",
+        "data warehousing.",
+        "big data.",
+        "OLAP.",
+        "data mining."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Data mining (mineração de dados) é a técnica voltada à seleção, exploração e modelagem de grandes volumes de dados (frequentemente usando estatística e aprendizado de máquina) para descobrir padrões implícitos, tendências, anomalias e relações ocultas anteriormente desconhecidas — exatamente o conceito adotado pelo TCU para controles proativos antifraude. Diferenças: Data Warehouse (B) é o repositório central integrado e histórico de dados; Data Mart (A) é um subconjunto departamental/temático de um DW; OLAP (D) permite análises multidimensionais interativas (slice, dice, drill-down, roll-up); Big Data (C) refere-se ao ecossistema e características (Volume, Velocidade, Variedade) de dados massivos.",
+        "pegadinha": "Confundir o repositório de armazenamento (Data Warehouse/Data Mart) ou análise multidimensional (OLAP) com a técnica de descoberta de padrões ocultos e anomalias (Data Mining).",
+        "resumo": "Explorar e modelar dados para revelar padrões, relações ocultas e anomalias = Data Mining (mineração de dados)."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q06",
+      "disciplina": "Gestão de Dados e IA",
+      "topico": "Lógica de Programação e Algoritmos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Na programação de um software, deseja-se calcular a média aritmética entre os dois valores maiores em um universo de três números armazenados nas variáveis que suportam números reais a, b e c. A média será armazenada na variável r, que também suporta números reais. Para isso, se propôs o seguinte trecho de algoritmo:\n\nse (a<b E a<c)\n  então r = (b+c)/2\n  senão se (b<c)\n    então r = (a+c)/2\n    senão r = (a+b)/2\n  fim-se\nfim_se\n\nO trecho mostrado está",
+      "alternativas": [
+        "correto para o problema proposto.",
+        "incorreto, pois no lugar de senão se (b<c) deve ser colocado senão se (b<a E b<c).",
+        "incorreto, pois deve ser usado se (a<b OU a<c) no lugar de se (a<b E a<c).",
+        "incorreto, pois está faltando uma comparação para verificar se c é menor do que b e a.",
+        "incorreto, pois não pode haver uma comparação se dentro da outra."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O algoritmo está perfeitamente correto para quaisquer valores reais a, b e c (inclusive em casos de empate). Análise dos casos: (1) Se (a < b E a < c) for verdadeiro, \"a\" é estritamente o menor valor; logo, os dois maiores são b e c → r = (b + c) / 2. (2) Caso contrário (ramo senão), \"a\" NÃO é estritamente menor que ambos, ou seja, a ≥ b ou a ≥ c; isso garante que \"a\" é obrigatoriamente um dos dois maiores valores! Resta apenas escolher o maior entre b e c: se b < c, o maior entre eles é c → r = (a + c) / 2; caso contrário (b ≥ c), o maior é b → r = (a + b) / 2. Portanto, não falta nenhuma comparação e estruturas \"se\" aninhadas são perfeitamente válidas.",
+        "pegadinha": "Achar que o segundo \"se\" precisa testar novamente (b < a E b < c) (alternativa B), sem perceber que o primeiro \"senão\" já garante que \"a\" pertence ao par dos dois maiores.",
+        "resumo": "Se \"a\" não é o menor de todos, \"a\" já está entre os dois maiores; basta então comparar b e c para escolher o segundo maior."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q07",
+      "disciplina": "Gestão de Dados e IA",
+      "topico": "Bancos de Dados Relacionais – Linguagem SQL (DML)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Em uma tabela chamada Contribuinte de um banco de dados padrão SQL aberto e em condições ideais há o campo idContribuinte do tipo inteiro e chave primária. Há também o campo nomeContribuinte que é do tipo varchar. Nessa tabela, um Auditor Fiscal deseja alterar o nome do contribuinte de id 1 para 'Marcos Silva'. Para isso, terá que utilizar o comando",
+      "alternativas": [
+        "ALTER TABLE Contribuinte SET nomeContribuinte='Marcos Silva' WHERE idContribuinte=1;",
+        "UPDATE Contribuinte SET nomeContribuinte='Marcos Silva' WHERE idContribuinte=1;",
+        "UPDATE nomeContribuinte TO 'Marcos Silva' FROM Contribuinte WHERE idContribuinte=1;",
+        "ALTER TABLE Contribuinte FIELD nomeContribuinte='Marcos Silva' WHERE idContribuinte=1;",
+        "UPDATE TABLE Contribuinte FIELD nomeContribuinte='Marcos Silva' WHERE idContribuinte=1;"
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "No padrão SQL, para modificar valores de registros já existentes em uma tabela utiliza-se o comando DML UPDATE com a sintaxe: UPDATE <nome_tabela> SET <coluna> = <novo_valor> WHERE <condição>;. Assim, o comando correto é: UPDATE Contribuinte SET nomeContribuinte='Marcos Silva' WHERE idContribuinte=1;. Erros: ALTER TABLE (A e D) é comando DDL usado para alterar a ESTRUTURA da tabela (adicionar/remover colunas), não seus dados; C e E apresentam sintaxes inexistentes (\"UPDATE coluna TO\", \"UPDATE TABLE ... FIELD\").",
+        "pegadinha": "Confundir ALTER TABLE (DDL — altera a estrutura da tabela) com UPDATE (DML — altera os dados das linhas).",
+        "resumo": "Alterar dados em SQL = UPDATE <tabela> SET <coluna>=<valor> WHERE <condição> (DML). ALTER TABLE muda a estrutura (DDL)."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q08",
+      "disciplina": "Gestão de Dados e IA",
+      "topico": "Segurança da Informação – Códigos Maliciosos (Malware)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Uma vulnerabilidade existente no computador de um funcionário fez com que ele recebesse automaticamente, por meio da rede, um malware que passou a consumir grande quantidade de recursos, deixando o computador lento. Esse malware passou a enviar cópia de si mesmo para outras pessoas e a participar de um ataque de negação de serviço com objetivo de tirar o site do ar. As características descritas permitem concluir que o malware recebido pelo funcionário pode ser um",
+      "alternativas": [
+        "ransomware ou um vírus.",
+        "trojan ou um backdoor.",
+        "worm ou um bot [impresso \"dot\" no original da prova].",
+        "vírus ou um rootkit.",
+        "spyware ou um cavalo de troia."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "De acordo com a Cartilha de Segurança para Internet do CERT.br: (1) Worm é o programa capaz de se propagar automaticamente pelas redes, enviando cópias de si mesmo de computador para computador (explorando vulnerabilidades, sem precisar de arquivo hospedeiro ou execução pelo usuário), consumindo grande quantidade de recursos e degradando o desempenho; (2) Bot dispõe de mecanismos de comunicação com o invasor que permitem controle remoto, propagação automática semelhante ao worm e participação em redes zumbis (botnets) para ataques de negação de serviço distribuído (DDoS). Demais: ransomware sequestra/criptografa dados exigindo resgate; vírus precisa de hospedeiro; trojan/cavalo de troia disfarça-se de software legítimo; backdoor permite retorno do invasor; rootkit oculta a invasão; spyware monitora atividades.",
+        "pegadinha": "Na prova impressa original da FCC, houve um erro gráfico na alternativa C (\"dot\" em vez de \"bot\"), mas a questão não foi anulada por ser a única alternativa contendo \"worm\" e compatível com ataques DoS/propagação automática em rede.",
+        "resumo": "Propagação automática por vulnerabilidade de rede + consumo de recursos + ataque DoS = Worm ou Bot (botnet)."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q09",
+      "disciplina": "Gestão de Dados e IA",
+      "topico": "Redes de Computadores – Protocolos de Roteamento",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Para enviar pacotes da Internet para a rede interna de uma instituição e vice-versa utilizam-se roteadores, que são dispositivos encarregados de encaminhar pacotes de uma rede para outra utilizando protocolos de roteamento como",
+      "alternativas": [
+        "RIP e OSPF.",
+        "DHCP e LDAP.",
+        "SNMP e SMTP.",
+        "DCCP e SCTP.",
+        "POP e IMAP."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "RIP (Routing Information Protocol — baseado em vetor de distância / contagem de saltos) e OSPF (Open Shortest Path First — baseado em estado de enlace / algoritmo de Dijkstra) são clássicos protocolos de roteamento dinâmico (camada de rede) utilizados por roteadores para determinar rotas e encaminhar pacotes entre redes. Demais alternativas: DHCP atribui endereços IP e LDAP acessa serviços de diretório (B); SNMP gerencia redes e SMTP envia e-mails (C); DCCP e SCTP são protocolos da camada de transporte (D); POP e IMAP recebem/acessam e-mails (E).",
+        "pegadinha": "Confundir SNMP (gerenciamento de rede) ou DHCP (configuração dinâmica de IP) com protocolos de roteamento.",
+        "resumo": "Protocolos de roteamento dinâmico: RIP (vetor de distância), OSPF (estado de enlace) e BGP (entre sistemas autônomos)."
+      }
+    },
+    {
+      "id": "real-sefazba19-p2-q10",
+      "disciplina": "Gestão de Dados e IA",
+      "topico": "Engenharia de Software – Levantamento de Requisitos e UML",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Um profissional está usando um recurso de descoberta de requisitos para o desenvolvimento de um novo software, que consiste em mostrar através de um diagrama a interação dos atores com o sistema de software. Os atores podem ser pessoas ou outros sistemas e são representados por bonecos palito. Já as classes de interação são representadas por uma elipse. Linhas fazem a ligação entre os atores e as elipses. Baseado nessa descrição conclui-se que o profissional está utilizando o recurso de",
+      "alternativas": [
+        "etnografia.",
+        "prototipação.",
+        "brainstorm.",
+        "casos de uso.",
+        "encenação."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A descrição corresponde exatamente ao Diagrama de Casos de Uso (Use Case Diagram) da UML, amplamente adotado na engenharia de requisitos (ex.: Sommerville): os atores (pessoas, papéis ou sistemas externos que interagem com o software) são representados por bonecos palito; os casos de uso (funcionalidades/interações oferecidas pelo sistema) são representados por elipses; e linhas de associação ligam os atores às respectivas elipses.",
+        "pegadinha": "Etnografia, prototipação e brainstorm também são técnicas de elicitação/descoberta de requisitos, mas nenhuma delas usa a notação gráfica UML de bonecos palito + elipses + linhas.",
+        "resumo": "Diagrama UML com bonecos palito (atores) ligados por linhas a elipses (funcionalidades) = Casos de Uso."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q14",
+      "disciplina": "Inteligência Artificial e Inovação",
+      "topico": "Riscos e governança de IA generativa",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "No exercício das atividades de desenvolvimento e supervisão de soluções de Inteligência Artificial (IA) no Poder Judiciário, a equipe de inovação precisa avaliar cuidadosamente os riscos associados ao uso de sistemas de IA generativa. Considerando os principais desafios identificados na literatura e nas normativas sobre o tema, o uso de IA generativa pode implicar riscos relacionados",
+      "alternativas": [
+        "ao aumento da transparência nos dados e redução de vieses algorítmicos.",
+        "ao fortalecimento automático da autoria individual em conteúdos gerados.",
+        "à disseminação de desinformação e violação de direitos autorais.",
+        "à eliminação de impactos sociais decorrentes da automação de tarefas.",
+        "à proteção intrínseca dos dados sensíveis suprimindo a regulamentação adicional."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Sistemas de IA generativa podem produzir conteúdo falso ou impreciso (alucinações e deepfakes, alimentando desinformação) e reproduzir obras protegidas usadas no treinamento, gerando riscos de violação de direitos autorais.",
+        "pegadinha": "As demais alternativas invertem riscos reais em supostos benefícios automáticos (como transparência, redução de vieses ou proteção intrínseca de dados sensíveis).",
+        "resumo": "IA generativa traz riscos de desinformação, vieses, privacidade e violação de direitos autorais."
+      }
+    },
+    {
+      "id": "real-trf4-25-tec-q16",
+      "disciplina": "Inteligência Artificial e Inovação",
+      "topico": "Modelos de linguagem de larga escala (LLMs) no setor público",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Em um projeto de modernização do atendimento no Poder Judiciário, a equipe de inovação foi desafiada a criar uma solução capaz de compreender a linguagem natural dos usuários, gerar respostas contextualizadas a partir de dados disponíveis e, em alguns casos, propor redações automáticas de documentos iniciais para facilitar o acesso à Justiça. Considerando os conceitos de Inteligência Artificial (IA) aplicados ao setor público, a solução mais adequada para atender a esses requisitos corresponde ao uso de",
+      "alternativas": [
+        "modelo de linguagem de larga escala capaz de interpretar, gerar e adaptar textos com base em aprendizado profundo.",
+        "modelos simbólicos de IA, estruturados a partir de regras semânticas e léxicas estáticas, aplicados à representação do conhecimento jurídico.",
+        "agentes conversacionais programados com fluxos condicionais para responder a perguntas frequentes, baseados em esquemas pré-configurados de decisão.",
+        "sistemas híbridos com foco na automação de rotinas administrativas, combinando scripts estruturados e extração de dados não interpretativos.",
+        "algoritmos supervisionados voltados à categorização de documentos, sem mecanismos de geração textual ou análise interativa."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Compreender linguagem natural, produzir respostas contextualizadas e redigir textos automaticamente são capacidades típicas de Modelos de Linguagem de Larga Escala (LLMs), baseados em deep learning (arquitetura Transformer).",
+        "pegadinha": "Chatbots de fluxo condicional fixo (C), regras estáticas (B) e classificadores sem geração textual (E) não atendem ao requisito de geração contextualizada e redação automática.",
+        "resumo": "Compreensão de linguagem natural + geração contextualizada de textos = LLM (aprendizado profundo)."
+      }
+    }
+  ]
+}

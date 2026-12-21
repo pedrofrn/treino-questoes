@@ -68,7 +68,7 @@
       "disciplina": "Igualdade Racial e de Gênero",
       "topico": "Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014)",
       "banca": "FCC",
-      "enunciado": "Considere as afirmativas abaixo, à luz da Lei estadual nº 13.182/2014.\nI. É assegurada assistência religiosa aos adeptos de religiões de matriz africana internados em hospitais ou instituições de internação coletiva, inclusive aos submetidos a pena privativa de liberdade.\nII. O racismo institucional restringe-se a ações praticadas por órgãos públicos.\nIII. Considera-se população negra o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça do IBGE, ou que adotam autodefinição análoga.\nEstá correto o que se afirma APENAS em",
+      "enunciado": "Considere as afirmativas abaixo, à luz da Lei estadual nº 13.182/2014.\nI. É assegurado o acesso dos adeptos de religiões afro-brasileiras em estabelecimentos civis e militares de internação coletiva estaduais para prestar assistência religiosa, na forma prevista em regulamento.\nII. O racismo institucional restringe-se a ações praticadas por órgãos públicos.\nIII. Considera-se população negra o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça do IBGE, ou que adotam autodefinição análoga.\nEstá correto o que se afirma APENAS em",
       "alternativas": [
         "I.",
         "II.",
@@ -78,8 +78,8 @@
       ],
       "correta": 3,
       "explicacao": {
-        "base": "A Lei 13.182/2014 garante assistência religiosa aos praticantes de religiões de matriz africana em internação coletiva e no sistema prisional (I) e adota o conceito de população negra baseado na autodeclaração conforme o IBGE (III). O racismo institucional abrange ações ou omissões sistêmicas, de natureza pública e privada.",
-        "pegadinha": "O item II erra duas vezes: o racismo institucional inclui omissões e alcança também instituições privadas.",
+        "base": "A Lei estadual nº 13.182/2014 assegura o acesso dos adeptos de religiões afro-brasileiras em estabelecimentos civis e militares de internação coletiva estaduais para prestar assistência religiosa (art. 85 — item I) e adota o conceito de população negra baseado na autodeclaração conforme o IBGE (art. 2º, I — item III). Já o racismo institucional (art. 2º, V) abrange ações ou omissões sistêmicas, de natureza organizacional e institucional, pública e privada.",
+        "pegadinha": "O item II erra duas vezes: o racismo institucional inclui omissões e alcança também instituições privadas. Atenção também ao texto estadual do art. 85 (estabelecimentos civis e militares de internação coletiva estaduais), distinto da redação do art. 25 da Lei federal 12.288/2010.",
         "resumo": "Racismo institucional: ações ou omissões sistêmicas, públicas e privadas."
       }
     },

@@ -4,8 +4,8 @@
    quanto em subdiretórios do GitHub Pages (usuario.github.io/repo/).
    ========================================================= */
 
-const CACHE_SHELL = 'cq-shell-v3';
-const CACHE_DATA = 'cq-data-v3';
+const CACHE_SHELL = 'cq-shell-v4';
+const CACHE_DATA = 'cq-data-v4';
 
 const SHELL_FILES = [
   './',
@@ -54,7 +54,11 @@ async function descobrirJSONs() {
         const ed = await rEd.json();
         for (const m of ed.modulos || []) {
           if (m.arquivo) urls.add('./' + String(m.arquivo).replace(/^\.?\//, ''));
+          if (Array.isArray(m.arquivos)) {
+            for (const a of m.arquivos) urls.add('./' + String(a).replace(/^\.?\//, ''));
+          }
         }
+        if (ed.discursivas) urls.add('./' + String(ed.discursivas).replace(/^\.?\//, ''));
       } catch (_) {}
     }
   } catch (_) {}

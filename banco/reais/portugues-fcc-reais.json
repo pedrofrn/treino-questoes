@@ -1,0 +1,1090 @@
+{
+  "modulo": "portugues-fcc",
+  "disciplina": "Língua Portuguesa",
+  "origem": "reais-e-lei-seca",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "real-sefazba19-p1-q03",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Concordância, Crase e Correção Gramatical",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Está gramaticalmente correta a redação da seguinte frase:",
+      "alternativas": [
+        "A partir do fim do modernismo, considera-se apropriado para exposições de arte visual certos espaços cuja importância é superestimada.",
+        "Surge, em locais muitas vezes pouco chamativos, edifícios de arquitetura espetacular e arrojados, com o intuito de criar grandes centros de turismo cultural.",
+        "Encontram-se no acervo de alguns museus, como o do Prado, obras de grande relevância para a humanidade.",
+        "Cidades pouco chamativas como Bilbao, podem se transformar em polos turísticos devido à atrações arquitetônicas.",
+        "Museus como o de Bilbao, cujo edifício de fachadas ousadas constituem, a despeito do acervo exposto, uma atração cultural em si."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Em C, o verbo \"Encontram-se\" está na voz passiva sintética concordando corretamente no plural com o sujeito paciente posposto \"obras de grande relevância para a humanidade\", e o termo \"como o do Prado\" está devidamente isolado por vírgulas. Erros: A — sujeito plural \"certos espaços\" exige \"consideram-se apropriados\"; B — sujeito plural posposto \"edifícios\" exige \"Surgem\"; D — vírgula indevida separando sujeito e verbo (\"Bilbao, podem\") e crase proibida antes de plural com \"a\" no singular (\"à atrações\"); E — falta predicado à oração principal (frase fragmentada) e \"edifício\" (singular) exige \"constitui\".",
+        "pegadinha": "Ordem inversa com sujeito posposto em construções com partícula apassivadora \"se\" (A e C) ou verbo intransitivo (B).",
+        "resumo": "Na voz passiva sintética (VTD + se), o verbo concorda com o sujeito paciente posposto: \"Encontram-se... obras\"."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q05",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Pontuação e Conectivos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Considere as afirmações abaixo a respeito da pontuação de segmentos de texto:\n\nI. Mantendo-se a correção e o sentido original, os travessões podem ser substituídos por vírgulas em: \"O sistema de mercado – baseado na propriedade privada, nas trocas voluntárias e na formação de preços por meio de um processo competitivo reconhecidamente imperfeito – define...\".\nII. Sem prejuízo da correção, uma pontuação alternativa para um segmento é: \"A regra de ouro do mercado estabelece que, a recompensa material dos seus participantes, corresponderá ao valor monetário que os demais estiverem dispostos a atribuir, ao resultado de suas atividades.\"\nIII. Sem prejuízo da correção e da lógica, o sinal de dois-pontos pode ser substituído por \"pois\", precedido de vírgula, no segmento: \"é preciso ter uma visão clara do que podemos esperar que façam por nós: a ciência jamais aplacará a nossa fome de sentido...\".\nIV. Uma vírgula pode ser inserida imediatamente após \"Assim\", sem prejuízo do sentido original, em: \"Assim como a gramática não determina o teor das mensagens...\".\n\nEstá correto o que se afirma APENAS em",
+      "alternativas": [
+        "I e IV.",
+        "I e III.",
+        "I e II.",
+        "II, III e IV.",
+        "III e IV."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "I (correta): o segmento explicativo intercalado entre sujeito e verbo pode ser isolado por travessões ou por vírgulas duplas. II (incorreta): há vírgulas indevidas separando a conjunção integrante do sujeito (\"que, a recompensa...\"), o sujeito do verbo (\"participantes, corresponderá\") e o verbo do objeto indireto (\"atribuir, ao resultado\"). III (correta): os dois-pontos introduzem explicação/justificativa, podendo ser substituídos por \", pois\". IV (incorreta): \"Assim como\" é locução conjuntiva comparativa indivisível; colocar vírgula após \"Assim\" quebra a locução e altera o sentido (tornando \"Assim\" conclusivo).",
+        "pegadinha": "Achar que \"Assim\" em \"Assim como\" aceita vírgula depois dele — isso destruiria a locução comparativa.",
+        "resumo": "Travessões intercalados equivalem a vírgulas duplas; dois-pontos explicativos equivalem a \", pois\"; não se separa locução conjuntiva nem sujeito/verbo/complemento."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q06",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Concordância Verbal",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "O verbo em destaque (em MAIÚSCULAS) deve sua flexão à correlação com o segmento destacado entre colchetes (sublinhado no original) em:",
+      "alternativas": [
+        "A ciência moderna e a economia de mercado FIGURAM entre [as mais notáveis realizações humanas].",
+        "DEPENDERÁ tão somente da [disposição dos consumidores] em pagar, com parte do ganho do seu próprio trabalho...",
+        "... mas apenas [as regras das trocas verbais], também o mercado não estabelece de antemão o que será feito e escolhido pelos que dele PARTICIPAM.",
+        "... a recompensa material dos [seus participantes] corresponderá ao valor monetário que os demais ESTIVEREM dispostos a atribuir ao resultado de suas atividades...",
+        "Por mais brilhantes, entretanto, que SEJAM [suas inegáveis conquistas], é preciso ter uma visão clara do que podemos esperar..."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Em E, o verbo \"sejam\" está na 3ª pessoa do plural justamente por concordar com seu sujeito posposto \"suas inegáveis conquistas\" (na ordem direta: \"por mais brilhantes que suas inegáveis conquistas sejam\"). Nas demais, o segmento sublinhado não é o sujeito do verbo em destaque: em A, o sujeito de \"figuram\" é \"A ciência moderna e a economia de mercado\"; em B, o sujeito de \"Dependerá\" é elíptico (a remuneração de cada um), sendo \"da disposição dos consumidores\" objeto indireto; em C, o sujeito de \"participam\" é \"que\" (retomando \"os\" em \"pelos\"); em D, o sujeito de \"estiverem\" é \"os demais\".",
+        "pegadinha": "Confundir termos plurais próximos (objetos ou adjuntos) com o verdadeiro sujeito do verbo em frases com inversão sintática.",
+        "resumo": "Em orações concessivas com \"por mais ... que sejam\", o sujeito costuma vir posposto ao verbo."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q07",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Correção Gramatical, Regência e Concordância",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Está clara e correta a redação do seguinte comentário:",
+      "alternativas": [
+        "Todo um conjunto de regras de convivência na vida prática é determinado pelo sistema de mercado, que se apoia, entre outros, na propriedade privada, nas trocas voluntárias e na determinação de preços por meio de um processo competitivo.",
+        "Estima-se que a liberdade mercadológica seja delimitada por determinadas regras, regras estas nas quais estabelecem-se que as pessoas são livres para buscar seu próprio ganho financeiro.",
+        "Entre as grandes realizações humanas, acredita-se de que a Revolução Científica do século XVII e a Revolução Industrial do século XVIII, além da ciência moderna e da economia de mercado trouxeram maior liberdade aos indivíduos.",
+        "A despeito da intensidade dos desejos de consumo, do civismo das ações e do mérito moral, ou estético, a recompensa material dos participantes corresponde o valor monetário que os demais estiverem dispostos a atribuir à suas atividades.",
+        "Cada um dos participantes do mercado dependem do valor monetário que os demais estiverem dispostos a atribuir-lhes como resultado de suas atividades."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A alternativa A apresenta plena correção de concordância (\"conjunto... é determinado\", \"que se apoia\"), regência (apoiar-se em) e pontuação. Erros: B — o sujeito de \"estabelece-se\" é oracional (\"que as pessoas são livres...\"), exigindo verbo no singular e próclise após o relativo (\"nas quais se estabelece\"); C — erro de regência com \"de\" indevido (\"acredita-se que\", e não \"de que\") e falta a segunda vírgula fechando o trecho intercalado após \"mercado\"; D — \"corresponder\" exige preposição \"a\" (\"corresponde ao valor\") e há crase proibida antes de plural com \"a\" no singular (\"à suas atividades\"); E — \"Cada um\" exige verbo no singular (\"depende\").",
+        "pegadinha": "O uso coloquial de \"acredita-se de que\" (dequeísmo) e a atração do verbo para o plural por \"dos participantes\" após \"Cada um\".",
+        "resumo": "Sujeito com \"Cada um\" leva verbo ao singular; \"acreditar\" não admite \"de que\" nessa construção; \"corresponder\" rege preposição \"a\"."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q08",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Sintaxe do Período, Conectivos e Pontuação",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Atente para o que se afirma abaixo a respeito do fragmento: \"De tão difícil e cruel, a vida parece impossível e no entanto o povo vive, luta, ri, não se entrega.\"\n\nI. Na sequência de orações coordenadas, a última assinala noção de finalidade.\nII. No contexto, a primeira oração introduz noção de causa.\nIII. O sentido e as relações sintáticas se preservam com a substituição de \"e no entanto\" por \"embora\".\nIV. Isolando-se por vírgulas o segmento \"no entanto\", não haverá alteração do sentido e da correção.\n\nEstá correto o que se afirma APENAS em",
+      "alternativas": [
+        "III.",
+        "I e IV.",
+        "I.",
+        "II e IV.",
+        "II e III."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "I (incorreta): \"não se entrega\" encerra a enumeração coordenada assindética com valor aditivo/enfático, não de finalidade. II (correta): \"De tão difícil e cruel\" exprime a causa de a vida parecer impossível (por ser tão difícil e cruel). III (incorreta): \"e no entanto\" é coordenativa adversativa (com verbo no indicativo: \"vive\"); \"embora\" é subordinativa concessiva e exigiria alteração verbal para o subjuntivo (\"viva\") além de mudar a relação sintática de coordenação para subordinação. IV (correta): \"no entanto\" é locução conjuntiva adversativa deslocada após \"e\", podendo ficar isolada entre vírgulas (\"e, no entanto, o povo...\") sem alteração de sentido ou correção.",
+        "pegadinha": "Achar que \"no entanto\" pode ser trocado por \"embora\" sem alterar a sintaxe e o modo verbal (indicativo vs. subjuntivo).",
+        "resumo": "Adversativa (coordenação + indicativo) ≠ Concessiva (subordinação + subjuntivo); \"De tão + adjetivo\" introduz valor causal."
+      }
+    },
+    {
+      "id": "real-sefazba19-p1-q10",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Correção Gramatical, Pronomes Relativos e Crase",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "SEFAZ-BA",
+      "ano": 2019,
+      "cargo": "Auditor Fiscal",
+      "enunciado": "Está correta a redação do livre comentário que se encontra em:",
+      "alternativas": [
+        "Jorge Amado traça no livro Bahia de Todos-os-Santos, uma detalhada descrição de Salvador, cuja a topografia é privilegiada: situa-se entre o mar e o morro, abrindo-se para as águas.",
+        "A cidade representada por Jorge Amado no livro Bahia de Todos-os-Santos é um local onde se conversa muito e o tempo ainda não adquiriu a velocidade dos grandes centros urbanos.",
+        "Em relato sobre a cidade de Salvador, além de investigar a cartografia da cidade, Jorge Amado dispõe-se à criar uma crônica, dos costumes e hábitos da população baiana.",
+        "Apesar do esforço histórico, buscando esmiuçar os meandros de Salvador, Jorge Amado destaca, em seu guia da cidade, o mistério que lhe recobre, o qual não se sabe a origem.",
+        "Evita-se no guia de ruas de Jorge Amado, o caráter por demais pitoresco dos guias turísticos, de onde emerge as belezas, mas também as misérias, da capital baiana."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A alternativa B está inteiramente correta: \"onde\" retoma corretamente lugar (\"um local\"), \"se conversa\" apresenta indeterminação do sujeito no singular e a pontuação/concordância estão adequadas. Erros: A — uso proibido de artigo após \"cujo\" (\"cuja a\") e vírgula simples separando verbo de objeto direto; C — crase proibida antes de verbo (\"à criar\") e vírgula separando \"crônica\" de seu complemento; D — \"recobrir\" é VTD (exige \"o\", não \"lhe\") e falta preposição \"de\" antes de \"o qual\" (\"do qual não se sabe a origem\"); E — falta vírgula antes de \"no guia\" (adjunto intercalado) e \"emerge\" deveria ir para o plural (\"emergem as belezas...\").",
+        "pegadinha": "Misturar erros clássicos da FCC: \"cuja a\", crase antes de verbo, \"lhe\" como objeto direto e ausência de preposição no pronome relativo.",
+        "resumo": "Nunca usar artigo após \"cujo\" nem crase antes de verbo; \"onde\" é válido quando retoma claramente um lugar."
+      }
+    },
+    {
+      "id": "real-tjba23-q01",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Interpretação de Texto e Recursos Expressivos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "O cronista manifesta embaraço ao expor o seguinte evento:",
+      "alternativas": [
+        "– A maneira de ser de Duque – esclareceu ele – é abestalhada. (3º parágrafo).",
+        "Wolf cuida da frente, parte da casa onde absolutamente ninguém é bem recebido (a não ser os da casa mesmo, mas sem intimidades) (4º parágrafo).",
+        "Os cachorros daqui da casa de meu pai, como aliás todos os bichos que aparecem por aqui, são muito interessantes (1º parágrafo).",
+        "Uma vez, Lilico e Chiquita – como direi? – se engalfinharam amorosamente em plena sala (1º parágrafo).",
+        "Duque é um fila da envergadura de um hipopótamo e só um pouquinho mais pesado (2º parágrafo)."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A intercalação retórica '– como direi? –' expressa hesitação e embaraço bem-humorado do cronista ao buscar eufemismo para descrever o episódio em plena sala.",
+        "pegadinha": "Outras alternativas contêm humor ou comentários entre travessões, mas apenas a letra D traz marca explícita de hesitação/pudor do narrador.",
+        "resumo": "A pergunta intercalada 'como direi?' sinaliza embaraço e busca por eufemismo."
+      },
+      "textoApoio": "Texto de referência: crônica \"Encontrei todos bem\", de João Ubaldo Ribeiro (Arte e ciência de roubar galinha, 1998), na qual o cronista narra sua chegada à Bahia e comenta episódios envolvendo os animais domésticos da casa de seu pai."
+    },
+    {
+      "id": "real-tjba23-q02",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Interlocução e Funções da Linguagem",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "O cronista dirige-se explicitamente a seus leitores em:",
+      "alternativas": [
+        "Meu pai explicou que ambos são ótimos indivíduos, \"apenas temos de respeitar suas respectivas maneiras de ser\" (2º parágrafo).",
+        "Não houve, infelizmente, frutos desse e de outros acalorados idílios vividos por Chiquita e Lilico, mas por aí vocês já veem como os bichos aqui de casa são interessantes (1º parágrafo).",
+        "– Use a esquerda – aconselhou meu pai. – Pelo menos assim você ainda vai poder bater à máquina com a direita (5º parágrafo).",
+        "\"Creio que teremos nesta casa uma ninhada de cagatos\", disse-me ele com orgulho (1º parágrafo).",
+        "Agora temos dois cachorros, Duque e Wolfgang (embora este só atenda por Wolf ou Carrapicho) (2º parágrafo)."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O pronome de tratamento no plural 'vocês' em 'por aí vocês já veem' configura interlocução direta do cronista com seus leitores.",
+        "pegadinha": "Na alternativa C, 'você' aparece na fala do pai dirigida ao cronista, e não do cronista para os leitores.",
+        "resumo": "Identifique quem fala e a quem fala: 'vocês' em B interpela diretamente os leitores."
+      },
+      "textoApoio": "Texto de referência: crônica \"Encontrei todos bem\", de João Ubaldo Ribeiro."
+    },
+    {
+      "id": "real-tjba23-q03",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Classes de Palavras — Palavras Variáveis e Invariáveis",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "É invariável quanto a gênero e a número o termo destacado em:",
+      "alternativas": [
+        "meu pai ficou \"entusiasmado\".",
+        "carta patética a \"meu\" abnegado editor.",
+        "amorosamente em \"plena\" sala.",
+        "um \"ato\" de heroísmo da parte deles.",
+        "como \"aliás\" todos os bichos."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "'Aliás' é palavra denotativa/advérbio, classe invariável que não se flexiona em gênero nem em número.",
+        "pegadinha": "Adjetivos ('entusiasmado', 'plena'), pronomes possessivos ('meu') e substantivos ('ato') são variáveis.",
+        "resumo": "Advérbios e palavras denotativas (como 'aliás') são invariáveis em gênero e número."
+      }
+    },
+    {
+      "id": "real-tjba23-q04",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Semântica e Pragmática — Dêixis Espacial",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "De acordo com o Dicionário eletrônico Houaiss da língua portuguesa, os dêiticos são expressões linguísticas que \"se referem à situação em que o enunciado é produzido, ao momento da enunciação e aos atores do discurso\". Por exemplo, expressões como \"ali\", \"agora\" ou \"amanhã\" devem ser interpretadas em função de onde e em que momento se encontra o locutor, quando diz \"ali\", \"agora\" ou \"amanhã\". Verifica-se a ocorrência de um dêitico que se refere ao lugar da enunciação (ou seja, ao lugar onde se encontra o cronista) no seguinte trecho:",
+      "alternativas": [
+        "encontrei todos aqui muito bem.",
+        "A vida do escritor é muito dura.",
+        "estudei nos livros sobre treinamento de cães.",
+        "escrever uma carta patética a meu abnegado editor.",
+        "Minha mãe e o monsenhor fingiram que não viram."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O advérbio de lugar 'aqui' aponta diretamente para o espaço físico em que o locutor (cronista) se encontra no momento da enunciação.",
+        "pegadinha": "Possessivos como 'meu' e 'minha' (D e E) são dêiticos pessoais, não espaciais ('lugar da enunciação').",
+        "resumo": "Dêitico de lugar da enunciação = 'aqui' (indica onde está quem fala)."
+      }
+    },
+    {
+      "id": "real-tjba23-q05",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Figuras de Linguagem — Hipérbole",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Com finalidade humorística, o cronista recorre à figura de linguagem denominada hipérbole no trecho:",
+      "alternativas": [
+        "Wolf se levantou e rosnou, enfiando a cara pelas grades do canil.",
+        "Com o ar confiante que estudei nos livros sobre treinamento de cães, aproximei-me para fazer amizade, levantei a mão para afagá-lo.",
+        "Duque é um fila da envergadura de um hipopótamo e só um pouquinho mais pesado.",
+        "Os cachorros daqui da casa de meu pai, como aliás todos os bichos que aparecem por aqui, são muito interessantes.",
+        "escrever uma carta patética a meu abnegado editor, solicitando mais fundos para a realização da minha obra."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Comparar o porte e o peso de um cão fila a um hipopótamo ('e só um pouquinho mais pesado') constitui exagero intencional com efeito cômico, definição clássica de hipérbole.",
+        "pegadinha": "A letra E traz ironia/humor ('carta patética', 'abnegado editor'), mas não exagero dimensional ou quantitativo.",
+        "resumo": "Hipérbole = exagero expressivo intencional (cão mais pesado que um hipopótamo)."
+      }
+    },
+    {
+      "id": "real-tjba23-q06",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Transposição do Discurso Direto para o Indireto",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "– \"Use\" a esquerda – aconselhou meu pai. Ao se transpor o trecho acima para o discurso indireto, o verbo destacado assume a seguinte forma:",
+      "alternativas": [
+        "usava",
+        "usara",
+        "usou",
+        "usaria",
+        "usasse"
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Na passagem do discurso direto para o indireto com verbo dicendi no pretérito perfeito ('aconselhou'), o verbo no imperativo ('Use') converte-se em pretérito imperfeito do subjuntivo ('usasse'): 'Meu pai aconselhou que eu usasse a esquerda.'",
+        "pegadinha": "Confundir a transposição do imperativo com a do futuro do presente (que iria para 'usaria') ou do presente do indicativo ('usava').",
+        "resumo": "Imperativo no discurso direto vira pretérito imperfeito do subjuntivo no indireto."
+      }
+    },
+    {
+      "id": "real-tjba23-q07",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Orações Subordinadas Adverbiais — Concessão",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Agora temos dois cachorros, Duque e Wolfgang (embora este só atenda por Wolf ou Carrapicho). No contexto em que se insere, o trecho entre parênteses expressa ideia de",
+      "alternativas": [
+        "condição.",
+        "consequência.",
+        "concessão.",
+        "conclusão.",
+        "causa."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A conjunção subordinativa 'embora' introduz oração adverbial concessiva, apresentando uma ressalva/contraste que não invalida a afirmação principal.",
+        "pegadinha": "Distinguir concessão ('embora', 'ainda que') de condição ('caso', 'desde que') e causa ('porque').",
+        "resumo": "'Embora' + subjuntivo expressa sempre valor semântico de concessão."
+      }
+    },
+    {
+      "id": "real-tjba23-q08",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Pontuação — Uso da Vírgula em Enumeração",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "Verifica-se o emprego de vírgula para separar elementos de uma enumeração no seguinte trecho:",
+      "alternativas": [
+        "onde deverei basicamente pescar, mentir na praça do Mercado e, de quando em vez, escrever uma carta patética.",
+        "Wolf cuida da frente, parte da casa onde absolutamente ninguém é bem recebido.",
+        "A maneira de ser de Carrapicho, por assim dizer, é de inimigo de toda a Criação em geral.",
+        "Os cachorros daqui da casa de meu pai, como aliás todos os bichos que aparecem por aqui, são muito interessantes.",
+        "Não houve, infelizmente, frutos desse e de outros acalorados idílios vividos por Chiquita e Lilico."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Em 'pescar, mentir na praça do Mercado e [...] escrever uma carta patética', a vírgula após 'pescar' separa itens coordenados de mesma função sintática em uma enumeração de ações.",
+        "pegadinha": "As demais alternativas usam vírgulas para isolar aposto explicativo (B), expressão intercalada (C, D) ou adjunto adverbial deslocado (E).",
+        "resumo": "Vírgula enumerativa separa termos coordenados de mesma função (pescar, mentir e escrever)."
+      }
+    },
+    {
+      "id": "real-tjba23-q09",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Semântica e Conectivos — Substituição de Locuções",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "[...] parte da casa onde absolutamente ninguém é bem recebido (\"a não ser\" os da casa mesmo, mas sem intimidades) depois que ele assume o posto. O elemento destacado acima pode ser substituído, sem prejuízo para o sentido do texto, por:",
+      "alternativas": [
+        "a propósito",
+        "aliás",
+        "isto é",
+        "exceto",
+        "inclusive"
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A locução 'a não ser' tem valor de exclusão/ressalva, equivalendo exatamente à preposição acidental 'exceto' ('exceto os da casa mesmo').",
+        "pegadinha": "'Inclusive' expressa inclusão (sentido oposto), enquanto 'isto é' introduz retificação/explicação.",
+        "resumo": "'A não ser' indica exceção e pode ser substituído por 'exceto' ou 'salvo'."
+      }
+    },
+    {
+      "id": "real-tjba23-q10",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Sintaxe — Função Sintática (Objeto Direto)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "cargo": "Téc. Jud. Escrevente",
+      "enunciado": "A expressão destacada em Preferi \"adiar a experiência\" exerce a mesma função sintática daquela destacada em:",
+      "alternativas": [
+        "Duque me cumprimentou \"com efusão\".",
+        "Agora temos \"dois cachorros\".",
+        "\"A vida do escritor\" é muito dura.",
+        "Fui chegando \"aqui à Bahia\".",
+        "Wolfgang é \"um rottweiler alemão\"."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Em 'Preferi adiar a experiência', o verbo 'preferir' é transitivo direto e o segmento destacado funciona como objeto direto (oracional). Em 'Agora temos dois cachorros', 'dois cachorros' também é objeto direto do verbo transitivo direto 'ter'.",
+        "pegadinha": "'Um rottweiler alemão' (E) é predicativo do sujeito (verbo de ligação 'ser'), e 'A vida do escritor' (C) é sujeito.",
+        "resumo": "Quem prefere, prefere algo (OD); quem tem, tem algo (OD) — mesma função sintática."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q03",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Reescrita de Frases e Correção Gramatical",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Uma nova redação da frase \"Fica sempre uma fração larga de mundo a que não atingem os nossos desejos fraternos\" mostra-se correta e coerente com o sentido original na seguinte formulação: \"Nossos desejos fraternos...\"",
+      "alternativas": [
+        "não alcançam sempre senão à uma parte menor da largueza do mundo.",
+        "deixam sempre de contemplar uma parcela considerável de mundo.",
+        "se esquivam da maior porção de mundo cujo intento era de atingir.",
+        "jamais cumprem seu objetivo de culminar em boa seção de mundo.",
+        "ignoram sempre a largueza da fração de mundo que pretenderiam atender."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A reescrita em B preserva com fidelidade o sentido original (\"uma fração larga de mundo\" = \"uma parcela considerável de mundo\"; \"a que não atingem\" = \"deixam de contemplar\") e mantém plena correção gramatical. Erros das demais: A usa crase indevida antes de artigo indefinido (\"à uma\"); C emprega \"cujo\" incorretamente e distorce o sentido (\"maior porção\"); D e E alteram o sentido original e usam regências/combinações impróprias.",
+        "pegadinha": "Focar apenas na semelhança vocabular (\"largueza\", \"fração\") em A e E sem notar os erros de crase e sentido.",
+        "resumo": "A reescrita correta substitui equivalentes semânticos com rigor gramatical e sem alterar o sentido."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q04",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Concordância Verbal",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "As normas de concordância verbal estão plenamente observadas na frase:",
+      "alternativas": [
+        "A execução de todos os nossos desejos caberia aos dias que dezembro faz correr.",
+        "Dispõe-se no canteiro que há dentro de nós alguns afetos junto a ervas ingratas.",
+        "Não se podem pretender que os cartões de natal exprimam desejos mais objetivos.",
+        "A quais desejos sinceros se poderiam dar forma em cartões tão convencionais?",
+        "São de se imaginar que esses cartões de natal transmitam os votos mais sinceros?"
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Em A, o núcleo do sujeito é \"execução\" (singular), concordando corretamente com \"caberia\", e \"dezembro\" concorda com \"faz correr\". Erros: B — voz passiva sintética com sujeito plural \"alguns afetos\" exige \"Dispõem-se\"; C — sujeito oracional (\"que os cartões...\") exige singular (\"Não se pode pretender\"); D — sujeito paciente singular \"forma\" exige \"poderia dar forma\"; E — sujeito oracional (\"que esses cartões...\") exige singular (\"É de se imaginar\").",
+        "pegadinha": "Concordar o verbo com termos plurais que integram o objeto ou a oração subordinada, em vez de identificar sujeitos oracionais (sempre no singular) e o núcleo do sujeito paciente.",
+        "resumo": "Sujeito oracional leva verbo ao singular; na voz passiva sintética, o verbo concorda com o núcleo do sujeito paciente."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q05",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Regência Verbal e Pronomes Relativos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "A frase \"Há uma grande quantidade de pessoas [em cuja existência sequer reparamos]\" continuará gramaticalmente correta caso se substitua o elemento destacado entre colchetes (sublinhado no original) por:",
+      "alternativas": [
+        "de cujo valor jamais damos crédito.",
+        "à quem não dedicamos atenção.",
+        "por cuja importância não nos damos conta.",
+        "onde não discriminamos virtudes próprias.",
+        "para cujos méritos não atentamos."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O verbo \"atentar\" (no sentido de prestar atenção, reparar) rege a preposição \"para\" (ou \"em\"/\"a\"): atentar para os méritos das pessoas → \"para cujos méritos não atentamos\". Erros: A — dar crédito exige \"a\" (\"a cujo valor\"); B — crase proibida antes de \"quem\"; C — dar-se conta exige \"de\" (\"de cuja importância\"); D — \"onde\" só retoma lugar físico, não \"pessoas\".",
+        "pegadinha": "Errar a preposição exigida pelo verbo/nome antes do pronome relativo \"cujo\" ou deixar passar crase antes de \"quem\".",
+        "resumo": "Atentar PARA → \"para cujos méritos\"; nunca usar crase antes de \"quem\" nem \"onde\" para pessoas."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q08",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Coesão, Articulação de Períodos e Conectivos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Considere as seguintes orações:\n\nI. O menino perdeu seus pais.\nII. A perda dos pais desesperou o menino.\nIII. O menino encontrou a paz da descrença.\n\nEssas orações articulam-se com clareza, correção e coerência no seguinte período único:",
+      "alternativas": [
+        "Porquanto encontrasse a paz da descrença, o menino se desesperou com a perda dos pais.",
+        "A perda dos pais levou o menino ao desespero característico da paz da descrença.",
+        "Conquanto se haja desesperado, o menino obteve a paz na descrença da perda dos pais.",
+        "Embora perdesse os pais, o menino se desesperou até que achasse a paz da descrença.",
+        "A paz da descrença foi assumida pelo menino que se desesperara com a perda dos pais."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A alternativa E articula os três fatos em sequência temporal e lógica impecável (usando o pretérito mais-que-perfeito \"desesperara\" para o desespero anterior à paz da descrença) e com plena correção gramatical. Erros: A inverte causa e consequência (\"porquanto\" = porque); B confunde desespero com característica da paz; C distorce o sentido (\"descrença da perda dos pais\"); D usa concessiva \"embora\" impropriamente entre perda dos pais e desespero.",
+        "pegadinha": "Confundir \"porquanto\" (causal/explicativo) com \"conquanto\" (concessivo) ou ignorar o desvio lógico gerado por \"embora\".",
+        "resumo": "Na fusão de períodos, verifique a relação lógica real (causa/tempo) e o emprego correto dos conectivos."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q09",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Semântica e Figuras de Linguagem",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Constitui um recurso expressivo de linguagem figurada o uso da expressão",
+      "alternativas": [
+        "um supremo humorista do nosso país.",
+        "não me lembra mais a sensação.",
+        "puxando-se pelos próprios cabelos.",
+        "um dos analistas e intérpretes mais críticos.",
+        "depois de eu chorar não sei quanto tempo."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "\"Puxando-se pelos próprios cabelos\" é expressão metafórica/figurada (alusão ao Barão de Münchhausen) que significa salvar-se ou erguer-se pelo próprio esforço, sem auxílio externo. As demais alternativas apresentam linguagem em sentido literal (denotativo).",
+        "pegadinha": "Achar que adjetivos intensificadores (\"supremo\", \"mais críticos\") ou construções pronominais pouco usuais (\"não me lembra\") constituem sentido figurado.",
+        "resumo": "Linguagem figurada (conotativa) emprega imagem simbólica fora do sentido literal."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q10",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Correção Gramatical – Sintaxe, Regência, Pontuação e Verbos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Está absolutamente correta a redação da seguinte frase:",
+      "alternativas": [
+        "Ao dizer que “não tem nenhum intermediário”, Millôr acentua o caráter de sua plena solidão.",
+        "“Não há interface” é a convicção de cuja o menino Millôr assume ao perder os pais.",
+        "Ao se deparar, com a morte dos pais, o menino interviu em seu próprio destino.",
+        "Lucidez, humor e crítica são ingredientes onde raramente conseguem conciliar-se.",
+        "Ao desespero seguiu-se a paz cuja descrença o menino se aproveitou para seguir sua vida."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A frase A está inteiramente correta (as aspas reproduzem a fala coloquial de Millôr, e a oração principal segue a norma culta). Erros: B — \"de cuja\" sem substantivo subsequente e com preposição indevida (\"assumir\" é VTD); C — vírgula separando verbo de complemento (\"deparar, com\") e conjugação errada de \"intervir\" (o certo é \"interveio\", conjugado como \"vir\"); D — \"onde\" inadequado para \"ingredientes\" (e falta o sujeito \"que\"); E — \"aproveitar-se\" exige preposição \"de\" (\"de cuja descrença\").",
+        "pegadinha": "Em A, achar erro em \"não tem\" dentro das aspas de citação direta da entrevista; em C, aceitar \"interviu\" no lugar de \"interveio\".",
+        "resumo": "Intervir conjuga-se como vir (interveio); \"cujo\" nunca fica sem substantivo e exige a preposição regida pelo verbo."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q01",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Enunciação e Interlocução (Verbos no Imperativo)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "O narrador dirige-se explicitamente a seus leitores no seguinte trecho:",
+      "alternativas": [
+        "O ferro ao pescoço era aplicado aos escravos fujões. Imaginai uma coleira grossa, com a haste grossa também, à direita ou à esquerda, até ao alto da cabeça e fechada atrás com chave.",
+        "Não cito alguns aparelhos senão por se ligarem a certo ofício. Um deles era o ferro ao pescoço; outro, o ferro ao pé.",
+        "Era grotesca tal máscara, mas a ordem social e humana nem sempre se alcança sem o grotesco, e alguma vez o cruel. Os funileiros as tinham penduradas, à venda, na porta das lojas.",
+        "Pesava, naturalmente, mas era menos castigo que sinal. Escravo que fugia assim, onde quer que andasse, mostrava um reincidente, e com pouco era pegado.",
+        "Quem perdia um escravo por fuga dava algum dinheiro a quem lho levasse. Punha anúncios nas folhas públicas, com os sinais do fugido, o nome, a roupa, o defeito físico, se o tinha, o bairro por onde andava e a quantia de gratificação."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O emprego do verbo no modo imperativo em 2ª pessoa do plural (\"Imaginai\") estabelece interpelação direta do narrador aos seus leitores. Na alternativa B (\"Não cito\"), o narrador apenas se manifesta em 1ª pessoa sem interpelar explicitamente o interlocutor.",
+        "pegadinha": "Marcar B confundindo presença da 1ª pessoa do narrador (\"cito\") com interlocução explícita voltada ao leitor (\"Imaginai\").",
+        "resumo": "Interlocução explícita com o leitor se marca pelo imperativo ou 2ª pessoa (\"Imaginai\")."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q02",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Orações Subordinadas e Valores Semânticos (Concessão)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "\"Casos houve, [ainda que raros], em que o escravo de contrabando, apenas comprado no Valongo, deitava a correr\"\n\nNo contexto em que se insere, o trecho destacado entre colchetes (sublinhado no original) expressa ideia de",
+      "alternativas": [
+        "comparação.",
+        "consequência.",
+        "causa.",
+        "concessão.",
+        "condição."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A locução conjuntiva \"ainda que\" (= embora, mesmo que, posto que) introduz oração subordinada adverbial concessiva (aqui com verbo elíptico: \"ainda que [fossem] raros\"), indicando um contraste que não impede a ocorrência do fato principal.",
+        "pegadinha": "Confundir \"ainda que\" (concessiva) com locuções condicionais (\"caso\", \"contanto que\").",
+        "resumo": "\"Ainda que\", \"embora\", \"conquanto\", \"posto que\" = conjunções concessivas."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q03",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Pontuação – Vírgula por Elipse Verbal (Zeugma)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Verifica-se o emprego de vírgula para assinalar a elipse de um verbo em:",
+      "alternativas": [
+        "Escravo que fugia assim, onde quer que andasse, mostrava um reincidente, e com pouco era pegado.",
+        "Imaginai uma coleira grossa, com a haste grossa também, à direita ou à esquerda, até ao alto da cabeça e fechada atrás com chave.",
+        "Não cito alguns aparelhos senão por se ligarem a certo ofício. Um deles era o ferro ao pescoço; outro, o ferro ao pé.",
+        "Há meio século, os escravos fugiam com frequência. Eram muitos, e nem todos gostavam da escravidão.",
+        "Grande parte era apenas repreendida; havia alguém de casa que servia de padrinho, e o mesmo dono não era mau; além disso, o sentimento da propriedade moderava a ação, porque dinheiro também dói."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Em \"Um deles era o ferro ao pescoço; outro, o ferro ao pé\", a vírgula após \"outro\" assinala a elipse (zeugma) do verbo \"era\" já expresso na oração anterior (\"outro [era] o ferro ao pé\").",
+        "pegadinha": "Confundir vírgulas de orações intercaladas (A), adjuntos adverbiais deslocados (D) ou conjunções (E) com vírgula vicária/elíptica.",
+        "resumo": "Vírgula após sujeito em estrutura paralela omitindo verbo repetido = elipse verbal (zeugma)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q04",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Sintaxe – Função Sintática do Pronome Relativo e do Sujeito",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Em \"Escravo [que] fugia assim\", o termo destacado entre colchetes (sublinhado no original) exerce a mesma função sintática da expressão destacada em:",
+      "alternativas": [
+        "Era grotesca [tal máscara].",
+        "Havia também [a máscara de folha de flandres].",
+        "Tinha só [três buracos].",
+        "não cuidemos [de máscaras].",
+        "os escravos fugiam [com frequência]."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Em \"Escravo que fugia assim\", o pronome relativo \"que\" retoma \"escravo\" e exerce função de SUJEITO de \"fugia\". Em \"Era grotesca tal máscara\", o termo \"tal máscara\" é o SUJEITO posposto de \"Era grotesca\" (\"Tal máscara era grotesca\"). Nas demais: B e C são objetos diretos (\"haver\" no sentido de existir é impessoal e VTD); D é objeto indireto; E é adjunto adverbial.",
+        "pegadinha": "Marcar B achando que \"a máscara de folha de flandres\" é sujeito de \"Havia\" — mas \"haver\" existencial é verbo impessoal sem sujeito, tendo objeto direto.",
+        "resumo": "\"Tal máscara\" (sujeito posposto) tem a mesma função de \"que\" sujeito; \"haver\" existencial tem objeto direto, não sujeito."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q05",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Morfologia – Preposição, Pronome e Artigo",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "\"Quem perdia um escravo por fuga dava algum dinheiro [a] quem lho levasse. Punha anúncios nas folhas públicas, com os sinais do fugido, o nome, a roupa, o defeito físico, se [o] tinha, o bairro por onde andava e [a] quantia de gratificação.\"\n\nOs termos destacados entre colchetes (sublinhados no original) constituem, respectivamente,",
+      "alternativas": [
+        "uma preposição, um artigo e um pronome.",
+        "um pronome, um artigo e um pronome.",
+        "um artigo, um pronome e um artigo.",
+        "um pronome, um pronome e um artigo.",
+        "uma preposição, um pronome e um artigo."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "1º) \"a\" em \"dava algum dinheiro a quem lho levasse\" é PREPOSIÇÃO (rege o objeto indireto de \"dava\"); 2º) \"o\" em \"se o tinha\" é PRONOME pessoal oblíquo átono (retoma \"o defeito físico\", objeto direto de \"tinha\"); 3º) \"a\" em \"e a quantia de gratificação\" é ARTIGO definido feminino (determina o substantivo \"quantia\").",
+        "pegadinha": "Achar que o segundo \"o\" (\"se o tinha\") é artigo em vez de pronome oblíquo retomando \"defeito físico\".",
+        "resumo": "a quem = preposição; se o tinha = pronome oblíquo; a quantia = artigo definido."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q07",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Modos Verbais e Valores Semânticos (Frase Optativa)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Expressa um desejo o seguinte verso:",
+      "alternativas": [
+        "Eu sou um internado num manicômio sem manicômio.",
+        "Mal sei como conduzir-me na vida",
+        "Com este mal-estar a fazer-me pregas na alma!",
+        "Se ao menos endoidecesse deveras!",
+        "Estou dormindo desperto com sonhos que são loucura"
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A estrutura \"Se ao menos + pretérito imperfeito do subjuntivo\" (\"Se ao menos endoidecesse deveras!\") caracteriza uma frase exclamativa de valor optativo, isto é, que expressa um desejo ou anseio.",
+        "pegadinha": "Marcar C apenas pela presença do ponto de exclamação, sem verificar o valor optativo da construção com \"Se ao menos\".",
+        "resumo": "\"Se ao menos + subjuntivo\" expressa desejo (valor optativo)."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q08",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Figuras de Linguagem – Hipérbole",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Verifica-se o emprego da figura de linguagem conhecida como hipérbole no seguinte verso:",
+      "alternativas": [
+        "Esta velha angústia,",
+        "Esta angústia que trago há séculos em mim,",
+        "Em grandes emoções súbitas sem sentido nenhum.",
+        "Mal sei como conduzir-me na vida",
+        "Um internado num manicômio é, ao menos, alguém."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A hipérbole consiste no exagero intencional para reforçar a expressividade. Dizer que traz uma angústia \"há séculos em mim\" extrapola a duração possível da vida humana, configurando clara hipérbole.",
+        "pegadinha": "Confundir simples adjetivos intensos (\"velha\", \"grandes\") com exagero hiperbólico propriamente dito.",
+        "resumo": "Hipérbole = exagero expressivo (\"há séculos em mim\")."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q09",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Figuras de Linguagem – Paradoxo",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Recorre-se a um enunciado paradoxal no seguinte verso:",
+      "alternativas": [
+        "Mal sei como conduzir-me na vida",
+        "Esta velha angústia,",
+        "Estou lúcido e louco,",
+        "Um internado num manicômio é, ao menos, alguém.",
+        "Estou assim..."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O paradoxo (oxímoro) reúne ideias logicamente excludentes aplicadas simultaneamente ao mesmo sujeito, como em \"Estou lúcido e louco\" (estar plenamente lúcido e louco ao mesmo tempo).",
+        "pegadinha": "Desconsiderar a simultaneidade contraditória de \"lúcido e louco\" no mesmo estado do sujeito.",
+        "resumo": "Paradoxo = combinação de ideias contraditórias/excludentes no mesmo referente (\"lúcido e louco\")."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q10",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Formação de Palavras – Derivação Imprópria (Conversão)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "\"As palavras podem mudar de classe gramatical sem sofrer modificação na forma. A este processo de enriquecimento vocabular pela mudança de classe das palavras dá-se o nome de 'derivação imprópria'.\"\n(Adaptado de CUNHA, Celso. Gramática essencial. Rio de Janeiro: Lexikon, 2013)\n\nConstitui exemplo de derivação imprópria o vocábulo destacado entre colchetes (sublinhado no original) em:",
+      "alternativas": [
+        "Esta [velha] angústia,",
+        "Este [quase],",
+        "Transbordou da [vasilha],",
+        "Porque não [são] sonhos.",
+        "Estou [assim]..."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Em \"Este quase\", o vocábulo \"quase\" — originalmente um advérbio — passa a funcionar como SUBSTANTIVO por estar determinado pelo pronome demonstrativo adjetivo \"Este\", caracterizando derivação imprópria (conversão/substantivação). Nas demais, todas as palavras mantêm suas classes originais (velha = adjetivo; vasilha = substantivo; são = verbo; assim = advérbio).",
+        "pegadinha": "Não notar que \"quase\" (advérbio) foi substantivado pela anteposição do determinante \"Este\".",
+        "resumo": "Derivação imprópria = mudança de classe gramatical sem alterar a forma (\"Este quase\": advérbio → substantivo)."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q03",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Tempos e Modos Verbais",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "\"Raciocinava perfeitamente nas coisas triviais, insistindo porém em que sua vida mudara. Ofereceu emprego a um, deu a outro uma fazenda de gado.\"\n\nNo trecho acima, o cronista relata alguns fatos ocorridos no passado. Um fato anterior a esse tempo passado está indicado pela seguinte forma verbal:",
+      "alternativas": [
+        "“Raciocinava”.",
+        "“mudara”.",
+        "“insistindo”.",
+        "“Ofereceu”.",
+        "“deu”."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A forma verbal \"mudara\" está no pretérito mais-que-perfeito do indicativo, tempo empregado justamente para expressar um fato passado anterior a outro fato também passado (\"passado do passado\").",
+        "pegadinha": "Candidatos costumam confundir \"mudara\" (sem acento, pretérito mais-que-perfeito) com o futuro do presente (\"mudará\", oxítona acentuada) ou optar pelo imperfeito \"raciocinava\".",
+        "resumo": "Pretérito mais-que-perfeito (-ra átono) indica passado anterior a outro passado."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q04",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Coesão e Referenciação Pronominal",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "– Certo Juca Ludovico, oficial de carpinteiro, acordou um dia com a alma transformada. Começou por faltar ao serviço, a [que] era assíduo.\n– O pior é que não endoidecera; estava dominado pelo Capeta, que no sono [lhe] inflara o apetite de glória.\n\nOs pronomes destacados entre colchetes (sublinhados no original) referem-se, respectivamente, a",
+      "alternativas": [
+        "“serviço” e “Capeta”.",
+        "“Juca Ludovico” e “coisa”.",
+        "“assíduo” e “apetite de glória”.",
+        "“Juca Ludovico” e “Juca Ludovico”.",
+        "“serviço” e “Juca Ludovico”."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O pronome relativo \"que\" retoma o antecedente imediato \"serviço\" (era assíduo ao serviço). Já o pronome pessoal oblíquo \"lhe\" (objeto indireto de \"inflara\") refere-se a Juca Ludovico, sujeito oculto de \"não endoidecera\" e \"estava dominado\", a quem o Capeta inflara o apetite de glória.",
+        "pegadinha": "O termo \"Capeta\" aparece logo antes de \"que no sono lhe inflara\", induzindo o erro de associar \"lhe\" a \"Capeta\" (alternativa A).",
+        "resumo": "\"que\" retoma \"serviço\" e \"lhe\" (beneficiário/destinatário) retoma \"Juca Ludovico\"."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q05",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Discurso Direto e Indireto / Modos Verbais",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "\"Pedia apenas que [esperassem] duas semanas\"\n\nAo se transpor o trecho acima para o discurso direto, o termo destacado entre colchetes (sublinhado no original) assume a seguinte forma:",
+      "alternativas": [
+        "esperam.",
+        "esperaram.",
+        "esperem.",
+        "esperavam.",
+        "esperariam."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Na passagem do discurso indireto para o discurso direto, o verbo que expressa um pedido no pretérito imperfeito do subjuntivo (\"esperassem\") converte-se no modo imperativo (\"Esperem duas semanas\", pediu ele).",
+        "pegadinha": "Escolher tempos do indicativo (\"esperam\", \"esperavam\") em vez do imperativo, ignorando o valor injuntivo do verbo introdutor \"pedia\".",
+        "resumo": "Discurso indireto com imperfeito do subjuntivo em pedido passa ao imperativo (\"esperem\") no discurso direto."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q06",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Morfologia – Classes de Palavras",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "É invariável quanto a gênero e a número o termo destacado entre colchetes (sublinhado no original) em:",
+      "alternativas": [
+        "acordou um dia com a alma [transformada].",
+        "Abanquem-se e tomem parte na [minha] satisfação.",
+        "Pedia [apenas] que esperassem duas semanas.",
+        "Faça um sinal com a [ponta] do dedo mindinho.",
+        "Aqui está, meu padrinho, a [multidão] que eu trouxe."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "\"Apenas\" é advérbio (ou palavra denotativa de exclusão/limitação), classe gramatical invariável em gênero e número. \"Transformada\" (adjetivo/particípio) e \"minha\" (pronome possessivo) variam em gênero e número; \"ponta\" e \"multidão\" (substantivos) variam em número.",
+        "pegadinha": "Confundir substantivos de gênero fixo (\"ponta\", \"multidão\") com palavras invariáveis — eles variam em número (pontas, multidões).",
+        "resumo": "Advérbios (como \"apenas\") são invariáveis tanto em gênero quanto em número."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q07",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Sintaxe – Funções Sintáticas (Sujeito)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Em \"[Os ouvintes] pasmavam e bebiam.\", a expressão destacada entre colchetes (sublinhada no original) exerce a mesma função sintática da expressão destacada em:",
+      "alternativas": [
+        "Ele me procurou [esta noite].",
+        "deu a outro [uma fazenda de gado].",
+        "Depende do senhor, [padrinho].",
+        "Vão acontecer [grandes coisas].",
+        "Vai e faze brilhar [o nosso nome]."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "\"Os ouvintes\" é o sujeito simples de \"pasmavam e bebiam\". Em \"Vão acontecer grandes coisas\", o verbo \"acontecer\" é intransitivo e \"grandes coisas\" é o sujeito posposto (\"Grandes coisas vão acontecer\"). Nas demais: \"esta noite\" (adjunto adverbial), \"uma fazenda de gado\" (objeto direto), \"padrinho\" (vocativo) e \"o nosso nome\" (sujeito da oração reduzida/objeto direto de \"faze\" na estrutura causativa).",
+        "pegadinha": "O sujeito posposto ao verbo intransitivo (\"Vão acontecer grandes coisas\") costuma ser confundido com objeto direto pela posição após o verbo.",
+        "resumo": "Verbo intransitivo + termo posposto com o qual concorda = sujeito posposto."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q09",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Coesão Textual – Pronome Oblíquo vs. Artigo e Preposição",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Retoma um termo mencionado anteriormente no texto a palavra destacada entre colchetes (sublinhada no original) no seguinte trecho:",
+      "alternativas": [
+        "E estendendo-se [o] braço, a mão pousou no ombro de Juca.",
+        "Ofereceu emprego a um, deu [a] outro uma fazenda de gado.",
+        "Ele me procurou esta noite e disse: Vai e faze brilhar [o] nosso nome.",
+        "Tenho de distribuir mercês [a] amigos e inimigos, atrair incrédulos.",
+        "Eu [o] estou cumprindo, agora é a sua vez."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Em \"Eu o estou cumprindo\", \"o\" é pronome pessoal oblíquo átono com valor anafórico, retomando termo anterior (no contexto, \"nosso trato\"). Nas alternativas A e C, \"o\" é artigo definido; em B e D, \"a\" é preposição.",
+        "pegadinha": "Todas as alternativas destacam formas homônimas (\"o\" ou \"a\"), exigindo distinguir o pronome oblíquo anafórico de artigos e preposições.",
+        "resumo": "\"o\" antes de verbo (\"o estou cumprindo\") é pronome pessoal oblíquo com função anafórica."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q10",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Vozes Verbais",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Verifica-se o emprego de voz passiva no seguinte trecho:",
+      "alternativas": [
+        "Era o Diabo que explodia, de ódio.",
+        "Ouviu-se um estouro no adro.",
+        "O dedo de são José não se mexeu.",
+        "O pior é que não endoidecera.",
+        "Raciocinava perfeitamente nas coisas triviais."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "\"Ouviu-se um estouro no adro\" apresenta voz passiva sintética (pronominal): verbo transitivo direto (\"ouvir\") + pronome apassivador \"se\" + sujeito paciente (\"um estouro\"), equivalendo a \"Um estouro foi ouvido no adro\".",
+        "pegadinha": "Em \"O dedo de são José não se mexeu\" (C), o \"se\" tem valor reflexivo/pronominal, não configurando voz passiva sintética.",
+        "resumo": "VTD + \"se\" (pronome apassivador) + sujeito paciente = voz passiva sintética."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q04",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Concordância Verbal",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "As normas de concordância verbal encontram-se plenamente respeitadas na frase:",
+      "alternativas": [
+        "Não foi suficiente passar dois mil e quinhentos anos para que viesse a apagar-se o valor desses dramas.",
+        "A esses velhos dramas gregos correspondiam um máximo interesse da parte dos espectadores da época.",
+        "O que restaram de tantos dramas gregos da época clássica foram um temário estudado por especialistas.",
+        "Caberiam aos homens e mulheres que sofrem e lutam o direito maior de se emocionarem com os dramas de Sófocles.",
+        "Resulta numa impressão de serenidade os traumas vividos pelos protagonistas daqueles dramas gregos."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Em (A), o sujeito oracional 'passar dois mil e quinhentos anos' leva o verbo 'ser' ao singular ('foi suficiente'), e o sujeito paciente 'o valor desses dramas' concorda no singular com 'viesse a apagar-se'.",
+        "pegadinha": "A FCC desloca sujeitos para depois do verbo (ordem indireta): em (B) o sujeito é 'um máximo interesse' (singular -> correspondia); em (C) 'O que restou... foi'; em (D) 'o direito maior' (singular -> caberia); em (E) 'os traumas vividos' (plural -> resultam).",
+        "resumo": "Na FCC, sempre localize o núcleo do sujeito posposto para conferir a concordância."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q08",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Regência e Pronomes Relativos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "É adequado o emprego do elemento destacado (entre colchetes) na frase:",
+      "alternativas": [
+        "É fundamental o papel político [aonde o] desempenham os três Poderes constituídos.",
+        "A expressão \"separação dos poderes\" confundirá quem [dela] se acerque apressadamente.",
+        "A separação dos poderes é uma exigência política [para a qual] o Estado não deve abrir mão.",
+        "Arbitrariedade e autoritarismo são condições [de cujas] nenhum cidadão pode se submeter.",
+        "As esferas de atuação dos Poderes são instâncias [que sua] autonomia deve preservar-se."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O verbo 'acercar-se' rege a preposição 'de' (quem se acerca, acerca-se de algo), portanto 'dela' (= de + ela, retomando a expressão) está perfeito em (B).",
+        "pegadinha": "Em (A) 'desempenhar' é VTD ('que desempenham', sem 'aonde' nem 'o' pleonástico); em (C) 'abrir mão' exige 'de' ('da qual'); em (D) 'submeter-se' exige 'a' e 'cujo' exige substantivo posse ('às quais'); em (E) 'que sua' é coloquialismo no lugar de 'cuja autonomia'.",
+        "resumo": "Verifique a regência do verbo na oração subordinada antes do pronome relativo."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q09",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Reescrita de Frases",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "A separação dos poderes, em última instância, objetiva evitar a arbitrariedade e o autoritarismo.\n\nPreservam-se o sentido, a clareza e a correção do período acima nesta nova redação:",
+      "alternativas": [
+        "Ainda que em último lugar, objetiva-se mesmo a separação dos poderes evitando-se a arbitrariedade e o autoritarismo.",
+        "A arbitrariedade e o autoritarismo, em último caso, carecem da separação dos poderes para serem assim evitados.",
+        "O objetivo de evitar a arbitrariedade assim como o autoritarismo faz-se, de fato, para além do concurso da separação dos poderes.",
+        "A derradeira prerrogativa da separação dos poderes conflita, por fim, com a arbitrariedade e o autoritarismo que deles derivariam.",
+        "Definitivamente, é objetivo da separação dos poderes não dar margem ao exercício da arbitrariedade e do autoritarismo."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A alternativa (E) preserva integralmente a relação de finalidade ('é objetivo da separação dos poderes') e a ideia de impedir ('não dar margem ao exercício da arbitrariedade e do autoritarismo') com correção gramatical.",
+        "pegadinha": "(A) introduz concessão ('Ainda que') e inverte o sujeito; (B) distorce o sentido ao dizer que a arbitrariedade 'carece' da separação; (C) usa 'para além do concurso' (nega o papel da separação); (D) altera para 'conflita' e 'que deles derivariam'.",
+        "resumo": "Na reescrita FCC, preserve o sujeito lógico e elimine conectivos que mudem a relação semântica."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q10",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Vozes Verbais",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Transpondo-se para a voz passiva a frase \"A dinâmica da História pode alterar a natureza dos poderes políticos\", a forma verbal resultante deverá ser:",
+      "alternativas": [
+        "poder-se alterá-la.",
+        "podem alterar-se.",
+        "podem ser alterados.",
+        "pode ser alterada.",
+        "poderão se alterar."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Na voz ativa, a locução é 'pode alterar' (auxiliar no presente do indicativo + infinitivo) e o objeto direto é 'a natureza dos poderes políticos' (núcleo feminino singular: 'natureza'). Na passiva analítica: 'A natureza dos poderes políticos pode ser alterada pela dinâmica da História'.",
+        "pegadinha": "O adjunto adnominal plural 'dos poderes políticos' tenta induzir ao plural ('podem ser alterados'), mas o núcleo do sujeito paciente é 'natureza' (feminino singular).",
+        "resumo": "Na transposição de locução verbal para a voz passiva: mantém-se o auxiliar concordando com o núcleo do sujeito paciente + 'ser' + particípio."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q02",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Regência e Pronomes Relativos",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Está correto o emprego do elemento destacado (entre colchetes) na frase:",
+      "alternativas": [
+        "As violências históricas são fenômenos [que sua] memória não deve se perder.",
+        "Sempre há distorções históricas [com as quais] é difícil de encontrar justificativa.",
+        "A escravidão é a cruel instituição [de cujo] uso a humanidade não se redimiu.",
+        "Os escravocratas eram indivíduos [de quem] faltavam escrúpulos humanitários.",
+        "A infância de cada um de nós é um tempo [aonde] tudo tende à idealização."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Em (C), o verbo 'redimir-se' exige a preposição 'de' (redimir-se de algo), e 'cujo' estabelece corretamente a relação de posse entre 'instituição' e 'uso' (uso da instituição -> de cujo uso).",
+        "pegadinha": "(A) 'que sua' deve ser 'cuja memória'; (B) 'justificativa' rege 'para' ('para as quais'); (D) 'faltar' rege 'a' ('a quem faltavam'); (E) 'aonde' exige ideia de lugar/movimento com preposição 'a', não serve para 'tempo' ('em que').",
+        "resumo": "Com 'cujo': identifique a preposição exigida pelo verbo/nome posterior e coloque-a antes de 'cujo'."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q06",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Vozes Verbais",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Transpondo-se para a voz passiva a frase \"É preciso que reconsideremos a Lua de maneira nova\", a forma verbal resultante deverá ser",
+      "alternativas": [
+        "reconsiderarmos.",
+        "seja reconsiderada.",
+        "venhamos a reconsiderar.",
+        "fosse reconsiderado.",
+        "tenhamos reconsiderado."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O verbo 'reconsideremos' está no presente do subjuntivo (voz ativa) e seu objeto direto é 'a Lua' (feminino singular). Na voz passiva analítica, o auxiliar 'ser' assume o mesmo tempo e modo (presente do subjuntivo -> 'seja') seguido do particípio concordando com o sujeito paciente feminino singular: 'É preciso que a Lua seja reconsiderada de maneira nova'.",
+        "pegadinha": "Trocar o tempo verbal para imperfeito do subjuntivo ('fosse') ou manter a voz ativa em locução ('venhamos a reconsiderar').",
+        "resumo": "Presente do subjuntivo na ativa ('reconsideremos') -> Presente do subjuntivo de 'ser' + particípio ('seja reconsiderada')."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q10",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Reescrita de Frases",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Quem ama a Lua realmente não se contenta em contemplá-la como uma imagem convencional.\n\nUma nova redação correta e coerente do período acima se estabelece em:",
+      "alternativas": [
+        "Reconhecer a Lua de uma forma convencional não satisfaz a quem efetivamente a ame.",
+        "Nenhuma imagem convencional da Lua pode ser contemplada com tal amor verdadeiro.",
+        "A contemplação da imagem convencional da Lua caracteriza-se por quem amar a Lua.",
+        "Somente ama de fato a Lua quem não se ater ao convencionalismo de sua própria imagem.",
+        "Não caberia contemplar a Lua a quem a ela se dedica através de uma imagem convencional."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A alternativa (A) mantém o sentido original com plena correção gramatical: 'não se contenta em contemplá-la como uma imagem convencional' equivale a 'reconhecer a Lua de uma forma convencional não satisfaz', e 'quem ama a Lua realmente' equivale a 'a quem efetivamente a ame'.",
+        "pegadinha": "(D) traz erro clássico de conjugação verbal do derivado de 'ter': no futuro do subjuntivo, o correto é 'se ativer' (e não 'se ater').",
+        "resumo": "Na reescrita FCC, fique atento à conjugação de verbos derivados de 'ter/vir/pôr/ver' (ater -> ativer)."
+      }
+    }
+  ]
+}

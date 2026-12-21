@@ -1,38 +1,15 @@
 /**
  * storage.js — persistência no localStorage, revisão espaçada, notas pessoais,
- * histórico de simulados e backup/exportação.
- *
- * Estrutura salva em localStorage['cq:v1']:
- * {
- *   schema: 1,
- *   editalAtivo: "pge-ba-b02",
- *   progresso: {
- *     "<question_id>": {
- *       tentativas, acertos, sequencia,
- *       ultimoStatus: "errou" | "acertou",
- *       proximaRevisao: "YYYY-MM-DD",
- *       favorita: boolean,
- *       chutou?: boolean,
- *       nota?: string,
- *       tempoTotalMs?: number,
- *       ultimaVez: ISO datetime
- *     }
- *   },
- *   dias: { "YYYY-MM-DD": { respondidas, acertos } },
- *   simulados: [ { data, editalId, total, acertos, taxa, tempoTotalMs, porModulo } ],
- *   prefs: { quantidade: 10, tema: "auto" | "claro" | "escuro" }
- * }
+ * histórico e auto-save de simulados, rascunhos de discursiva e backup JSON.
  */
 
 const KEY = 'cq:v1';
+const SIM_ATIVO_KEY = 'cq:simulado-ativo';
 const SCHEMA = 1;
-const MAX_TEMPO_Q_MS = 5 * 60 * 1000; // limita a 5 min/questão para não distorcer a média
+const MAX_TEMPO_Q_MS = 5 * 60 * 1000;
 
-/** Intervalos (em dias) após acertos consecutivos: 1º, 2º, 3º, 4º, 5º+ acerto. */
 export const INTERVALOS = [1, 3, 7, 15, 30];
-/** Errou (ou acertou no chute) → volta em 1 dia. */
 export const INTERVALO_ERRO = 1;
-/** Sequência a partir da qual a questão é considerada "dominada". */
 export const SEQ_DOMINADA = 3;
 
 function estadoVazio() {
@@ -42,7 +19,13 @@ function estadoVazio() {
     progresso: {},
     dias: {},
     simulados: [],
-    prefs: { quantidade: 10, tema: 'auto' },
+    discursivas: {},
+    prefs: {
+      quantidade: 10,
+      simuladoQtd: 25,
+      filtroOrigem: 'todas',
+      tema: 'auto',
+    },
   };
 }
 
@@ -83,6 +66,7 @@ function normalizar(raw) {
     progresso: raw.progresso && typeof raw.progresso === 'object' ? raw.progresso : {},
     dias: raw.dias && typeof raw.dias === 'object' ? raw.dias : {},
     simulados: Array.isArray(raw.simulados) ? raw.simulados.slice(-20) : [],
+    discursivas: raw.discursivas && typeof raw.discursivas === 'object' ? raw.discursivas : {},
     prefs: { ...base.prefs, ...(raw.prefs || {}) },
   };
 }
@@ -160,10 +144,6 @@ export function getTodoProgresso() {
   return load().progresso;
 }
 
-/**
- * Registra uma resposta e recalcula a próxima revisão.
- * Regra: errou → 1 dia (zera sequência); acertou → 1, 3, 7, 15, 30 dias.
- */
 export function registrarResposta(qid, acertou, { tempoMs = 0 } = {}) {
   const s = load();
   const hoje = hojeISO();
@@ -197,10 +177,6 @@ export function registrarResposta(qid, acertou, { tempoMs = 0 } = {}) {
   return p;
 }
 
-/**
- * Calibração do SRS: mantém o acerto na estatística, mas força revisão em 1 dia
- * quando o usuário sinaliza que acertou "no chute". Retorna estado anterior para desfazer.
- */
 export function marcarChute(qid) {
   const p = garantirRegistro(qid);
   const anterior = { sequencia: p.sequencia, proximaRevisao: p.proximaRevisao };
@@ -244,7 +220,6 @@ export function salvarNota(qid, texto) {
   return limpo;
 }
 
-/** Revisão vencida = já respondida e proximaRevisao <= hoje. */
 export function isVencida(p, hoje = hojeISO()) {
   return !!(p && p.tentativas > 0 && p.proximaRevisao && p.proximaRevisao <= hoje);
 }
@@ -253,7 +228,7 @@ export function isDominada(p) {
   return !!(p && p.sequencia >= SEQ_DOMINADA);
 }
 
-/* ---------------- Simulados ---------------- */
+/* ---------------- Simulados (histórico + auto-save em andamento) ---------------- */
 
 export function registrarSimulado(resumo) {
   const s = load();
@@ -271,9 +246,69 @@ export function getSimulados(editalId) {
   return editalId ? lista.filter((x) => x.editalId === editalId) : lista;
 }
 
+export function salvarSimuladoAtivo(sessao, editalId) {
+  if (memoryOnly || !sessao || !sessao.modoSimulado || sessao.finalizada) return;
+  try {
+    const riscadasObj = {};
+    for (const [k, set] of sessao.riscadas.entries()) {
+      if (set && set.size) riscadasObj[k] = [...set];
+    }
+    const payload = {
+      editalId,
+      titulo: sessao.titulo,
+      quantidade: sessao.quantidade,
+      filtroOrigem: sessao.filtroOrigem || 'todas',
+      ids: sessao.itens.map((it) => it.q.id),
+      idx: sessao.idx,
+      marcacoes: sessao.marcacoes,
+      temposMs: sessao.temposMs,
+      riscadas: riscadasObj,
+      limiteMs: sessao.limiteMs || 0,
+      decorridoMs: (sessao.tempoDecorridoBaseMs || 0) + (Date.now() - sessao.inicio),
+      salvoEm: new Date().toISOString(),
+    };
+    localStorage.setItem(SIM_ATIVO_KEY, JSON.stringify(payload));
+  } catch (e) {
+    console.warn('[storage] Falha ao auto-salvar simulado.', e);
+  }
+}
+
+export function lerSimuladoAtivo(editalId) {
+  if (memoryOnly) return null;
+  try {
+    const raw = JSON.parse(localStorage.getItem(SIM_ATIVO_KEY));
+    if (!raw || !Array.isArray(raw.ids) || !raw.ids.length) return null;
+    if (editalId && raw.editalId !== editalId) return null;
+    return raw;
+  } catch {
+    return null;
+  }
+}
+
+export function limparSimuladoAtivo() {
+  if (memoryOnly) return;
+  try {
+    localStorage.removeItem(SIM_ATIVO_KEY);
+  } catch {}
+}
+
+/* ---------------- Rascunhos de Discursiva ---------------- */
+
+export function getRascunhoDiscursiva(id) {
+  return (load().discursivas && load().discursivas[id]) || '';
+}
+
+export function salvarRascunhoDiscursiva(id, texto) {
+  const s = load();
+  if (!s.discursivas) s.discursivas = {};
+  const val = String(texto || '');
+  if (!val.trim()) delete s.discursivas[id];
+  else s.discursivas[id] = val;
+  save();
+}
+
 /* ---------------- Estatísticas ---------------- */
 
-/** Dias seguidos de estudo (conta hoje ou, se hoje ainda não estudou, até ontem). */
 export function calcularStreak() {
   const dias = load().dias;
   let cursor = hojeISO();
@@ -290,7 +325,6 @@ export function getDia(iso = hojeISO()) {
   return load().dias[iso] || { respondidas: 0, acertos: 0 };
 }
 
-/** Últimos N dias (mais antigo → mais recente). */
 export function historicoDias(n = 14) {
   const hoje = hojeISO();
   const out = [];
@@ -330,10 +364,6 @@ export function exportarBackup() {
   );
 }
 
-/**
- * Importa um backup (texto JSON). Substitui o progresso atual.
- * Aceita tanto o formato exportado ({app, dados}) quanto o estado puro.
- */
 export function importarBackup(texto) {
   let obj;
   try {
@@ -357,5 +387,6 @@ export function resetarProgresso() {
   state = estadoVazio();
   state.prefs = prefs;
   state.editalAtivo = edital;
+  limparSimuladoAtivo();
   save();
 }

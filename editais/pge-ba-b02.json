@@ -5,6 +5,7 @@
   "banca": "FCC",
   "dataProva": "2027-04-25",
   "notaCorte": 70,
+  "discursivas": "banco/especificos/discursivas-fcc.json",
   "grupos": [
     "Conhecimentos Gerais",
     "Conhecimentos Específicos"
@@ -14,7 +15,10 @@
       "id": "portugues-fcc",
       "nome": "Língua Portuguesa (FCC)",
       "nomeCurto": "Português",
-      "arquivo": "banco/core/portugues-fcc.json",
+      "arquivos": [
+        "banco/core/portugues-fcc.json",
+        "banco/reais/portugues-fcc-reais.json"
+      ],
       "grupo": "Conhecimentos Gerais",
       "prioridade": 1,
       "modo": "celular",
@@ -31,7 +35,10 @@
       "id": "igualdade-racial-ba",
       "nome": "Relações Étnico-Raciais, Igualdade Racial e Gênero",
       "nomeCurto": "Igualdade Racial",
-      "arquivo": "banco/especificos/igualdade-racial-ba.json",
+      "arquivos": [
+        "banco/especificos/igualdade-racial-ba.json",
+        "banco/reais/igualdade-racial-ba-reais.json"
+      ],
       "grupo": "Conhecimentos Gerais",
       "prioridade": 1,
       "modo": "celular",
@@ -48,7 +55,10 @@
       "id": "rlm",
       "nome": "Raciocínio Lógico-Matemático",
       "nomeCurto": "RLM",
-      "arquivo": "banco/core/rlm.json",
+      "arquivos": [
+        "banco/core/rlm.json",
+        "banco/reais/rlm-reais.json"
+      ],
       "grupo": "Conhecimentos Gerais",
       "prioridade": 2,
       "modo": "mesa",
@@ -64,7 +74,10 @@
       "id": "administracao",
       "nome": "Administração",
       "nomeCurto": "Administração",
-      "arquivo": "banco/core/administracao.json",
+      "arquivos": [
+        "banco/core/administracao.json",
+        "banco/reais/administracao-reais.json"
+      ],
       "grupo": "Conhecimentos Específicos",
       "prioridade": 1,
       "modo": "celular",
@@ -80,7 +93,10 @@
       "id": "dados-ia",
       "nome": "Gestão de Dados, Transformação Digital e IA",
       "nomeCurto": "Dados e IA",
-      "arquivo": "banco/core/dados-ia.json",
+      "arquivos": [
+        "banco/core/dados-ia.json",
+        "banco/reais/dados-ia-reais.json"
+      ],
       "grupo": "Conhecimentos Específicos",
       "prioridade": 1,
       "modo": "celular",
@@ -96,7 +112,10 @@
       "id": "direito-constitucional",
       "nome": "Direito Constitucional",
       "nomeCurto": "Constitucional",
-      "arquivo": "banco/core/direito-constitucional.json",
+      "arquivos": [
+        "banco/core/direito-constitucional.json",
+        "banco/reais/direito-constitucional-reais.json"
+      ],
       "grupo": "Conhecimentos Específicos",
       "prioridade": 2,
       "modo": "celular",
@@ -112,7 +131,10 @@
       "id": "direito-administrativo",
       "nome": "Direito Administrativo",
       "nomeCurto": "Administrativo",
-      "arquivo": "banco/core/direito-administrativo.json",
+      "arquivos": [
+        "banco/core/direito-administrativo.json",
+        "banco/reais/direito-administrativo-reais.json"
+      ],
       "grupo": "Conhecimentos Específicos",
       "prioridade": 1,
       "modo": "celular",
@@ -128,7 +150,10 @@
       "id": "legislacao-ba",
       "nome": "Legislação Estadual da Bahia (PGE-BA)",
       "nomeCurto": "Legislação BA",
-      "arquivo": "banco/especificos/legislacao-ba.json",
+      "arquivos": [
+        "banco/especificos/legislacao-ba.json",
+        "banco/reais/legislacao-ba-reais.json"
+      ],
       "grupo": "Conhecimentos Específicos",
       "prioridade": 1,
       "modo": "celular",
@@ -144,7 +169,10 @@
       "id": "afo-casp",
       "nome": "Direito Financeiro e Contabilidade Pública (CASP)",
       "nomeCurto": "AFO e CASP",
-      "arquivo": "banco/especificos/afo-casp.json",
+      "arquivos": [
+        "banco/especificos/afo-casp.json",
+        "banco/reais/afo-casp-reais.json"
+      ],
       "grupo": "Conhecimentos Específicos",
       "prioridade": 2,
       "modo": "mesa",

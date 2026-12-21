@@ -1,0 +1,65 @@
+{
+  "versao": 1,
+  "temas": [
+    {
+      "id": "disc-tjba-2023",
+      "titulo": "Cortejador de massas vs. opinião do povo",
+      "orgao": "TJ-BA",
+      "ano": 2023,
+      "banca": "FCC",
+      "origem": "real",
+      "textoMotivador": "Numa entrevista concedida já há cinquenta anos, o compositor Dorival Caymmi explicitou uma distinção que considerou importante: \"Não sou cortejador de massas, mas adoro a opinião do povo. Faço canções especificamente para que o povo goste e respeite.\"",
+      "comando": "Redija um texto dissertativo-argumentativo, no qual você exponha com clareza a distinção estabelecida por Caymmi nesse trecho da entrevista e considere se essa distinção faz sentido para você.",
+      "linhasMin": 20,
+      "linhasMax": 30
+    },
+    {
+      "id": "disc-pge-ia-adm",
+      "titulo": "Inteligência artificial e supervisão humana no serviço público",
+      "orgao": "PGE-BA (treino)",
+      "ano": 2026,
+      "banca": "FCC",
+      "origem": "inedita",
+      "textoMotivador": "A adoção de sistemas de inteligência artificial na Administração Pública promete celeridade na análise de processos, redução de custos e maior eficiência. Contudo, decisões automatizadas opacas ou baseadas em dados enviesados podem comprometer a impessoalidade, a motivação dos atos e a confiança do cidadão nas instituições.",
+      "comando": "Redija um texto dissertativo-argumentativo discutindo em que medida a automação e a inteligência artificial podem fortalecer a eficiência administrativa sem enfraquecer a responsabilidade pública e o controle humano.",
+      "linhasMin": 20,
+      "linhasMax": 30
+    },
+    {
+      "id": "disc-pge-igualdade",
+      "titulo": "Igualdade formal, ações afirmativas e coesão social",
+      "orgao": "PGE-BA (treino)",
+      "ano": 2026,
+      "banca": "FCC",
+      "origem": "inedita",
+      "textoMotivador": "Embora as constituições contemporâneas proclamem a igualdade de todos perante a lei, desigualdades históricas de raça e gênero continuam a produzir barreiras concretas de acesso a espaços de poder, cargos públicos e oportunidades econômicas.",
+      "comando": "Redija um texto dissertativo-argumentativo analisando o papel do Estado na passagem da igualdade meramente formal para a igualdade material, considerando os limites e desafios das políticas afirmativas.",
+      "linhasMin": 20,
+      "linhasMax": 30
+    },
+    {
+      "id": "disc-pge-transparencia",
+      "titulo": "Transparência pública e proteção de dados pessoais",
+      "orgao": "PGE-BA (treino)",
+      "ano": 2026,
+      "banca": "FCC",
+      "origem": "inedita",
+      "textoMotivador": "Na sociedade digital, o Estado enfrenta o desafio simultâneo de ampliar a publicidade dos atos administrativos — permitindo amplo controle social — e resguardar a privacidade dos cidadãos diante da coleta massiva de dados pessoais.",
+      "comando": "Redija um texto dissertativo-argumentativo examinando como conciliar o princípio constitucional da publicidade com a proteção de dados pessoais na atuação do Poder Público.",
+      "linhasMin": 20,
+      "linhasMax": 30
+    },
+    {
+      "id": "disc-pge-burocracia",
+      "titulo": "Controle de procedimentos vs. foco em resultados no setor público",
+      "orgao": "PGE-BA (treino)",
+      "ano": 2026,
+      "banca": "FCC",
+      "origem": "inedita",
+      "textoMotivador": "O excesso de formalismo processual costuma ser criticado por retardar entregas à população, mas a flexibilização irrestrita de controles pode abrir brechas para arbitrariedades e desvios de recursos públicos.",
+      "comando": "Redija um texto dissertativo-argumentativo refletindo sobre o equilíbrio entre legalidade estrita, controle interno e eficiência na entrega de serviços públicos ao cidadão.",
+      "linhasMin": 20,
+      "linhasMax": 30
+    }
+  ]
+}
