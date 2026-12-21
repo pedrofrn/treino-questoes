@@ -65,10 +65,10 @@ function classeTaxa(taxa, meta) {
 function badgeOrigem(q) {
   if (q.origem === 'real') {
     const info = [q.orgao, q.ano].filter(Boolean).join(' ');
-    return `<span class="badge real">🏛️ Real${info ? ' · ' + esc(info) : ''}</span>`;
+    return `<span class="badge real">Prova real${info ? ' · ' + esc(info) : ''}</span>`;
   }
   if (q.origem === 'lei-seca') {
-    return `<span class="badge leiseca">📜 Lei Seca</span>`;
+    return `<span class="badge leiseca">Lei Seca</span>`;
   }
   return q.banca ? `<span class="badge">${esc(q.banca)} · Inédita</span>` : '';
 }
@@ -108,7 +108,7 @@ function countdown(edital) {
 function avisosCarga(edital) {
   const falhas = edital.modulos.filter((m) => m.erro);
   if (!falhas.length) return '';
-  return `<div class="warn-box">⚠️ ${falhas.length === 1 ? 'Um módulo não pôde ser carregado' : falhas.length + ' módulos não puderam ser carregados'}
+  return `<div class="warn-box">${falhas.length === 1 ? 'Um módulo não pôde ser carregado' : falhas.length + ' módulos não puderam ser carregados'}
     (${falhas.map((m) => esc(m.nomeCurto)).join(', ')}). Conecte-se à internet uma vez para baixar.</div>`;
 }
 
@@ -137,8 +137,8 @@ export function renderTreinar({ edital, indice, quantidade, simuladoQtd = 25, fi
   const barraOrigem = orig.reais > 0
     ? `<div class="origin-bar" role="group" aria-label="Filtrar origem das questões">
         <button class="origin-pill" data-action="filtro-origem" data-v="todas" aria-pressed="${filtroEfetivo === 'todas'}">Todas (${orig.total})</button>
-        <button class="origin-pill" data-action="filtro-origem" data-v="real" aria-pressed="${filtroEfetivo === 'real'}">🏛️ Reais FCC (${orig.reais})</button>
-        <button class="origin-pill" data-action="filtro-origem" data-v="inedita" aria-pressed="${filtroEfetivo === 'inedita'}">📜 Lei Seca / Inéd. (${orig.ineditas})</button>
+        <button class="origin-pill" data-action="filtro-origem" data-v="real" aria-pressed="${filtroEfetivo === 'real'}">Reais FCC (${orig.reais})</button>
+        <button class="origin-pill" data-action="filtro-origem" data-v="inedita" aria-pressed="${filtroEfetivo === 'inedita'}">Lei Seca / Inéd. (${orig.ineditas})</button>
       </div>`
     : '';
 
@@ -187,8 +187,8 @@ export function renderTreinar({ edital, indice, quantidade, simuladoQtd = 25, fi
 
   <div class="today" aria-label="Resumo de hoje">
     <span class="chip">Hoje: <b>${hoje.respondidas}</b> ${hoje.respondidas === 1 ? 'questão' : 'questões'}</span>
-    <span class="chip">🔥 <b>${streak}</b> ${streak === 1 ? 'dia seguido' : 'dias seguidos'}</span>
-    ${st.vencidas ? `<span class="chip">⏰ <b>${st.vencidas}</b> p/ revisar</span>` : ''}
+    <span class="chip"><b>${streak}</b> ${streak === 1 ? 'dia seguido' : 'dias seguidos'}</span>
+    ${st.vencidas ? `<span class="chip"><b>${st.vencidas}</b> p/ revisar</span>` : ''}
   </div>
 
   ${barraOrigem}
@@ -267,12 +267,12 @@ function drawerTopicos(m, meta) {
       return `
       <div class="topic-item">
         <div class="topic-info">
-          <span class="topic-name">${esc(t.topico)}${t.reais ? ` <small class="topic-real">(${t.reais} real${t.reais > 1 ? 'is' : ''})</small>` : ''}</span>
+          <span class="topic-name">${esc(t.topico)}${t.reais ? ` <small class="topic-real">(${t.reais} ${t.reais > 1 ? 'reais' : 'real'})</small>` : ''}</span>
           <span class="topic-stat">${t.respondidas}/${t.total} · <b class="rate ${cls}">${t.taxa == null ? 'sem dados' : t.taxa + '%'}</b></span>
         </div>
         <div class="topic-actions">
           <button class="btn-mini" data-action="treinar-topico" data-id="${esc(m.id)}" data-topico="${esc(t.topico)}">Treinar</button>
-          <button class="btn-mini ai" data-action="prompt-topico" data-id="${esc(m.id)}" data-topico="${esc(t.topico)}" title="Copiar prompt para gerar 10 questões em JSON deste tópico">🧩 +10 JSON</button>
+          <button class="btn-mini ai" data-action="prompt-topico" data-id="${esc(m.id)}" data-topico="${esc(t.topico)}" title="Copiar prompt para gerar 10 questões em JSON deste tópico">+10 JSON</button>
         </div>
       </div>`;
     })
@@ -281,7 +281,7 @@ function drawerTopicos(m, meta) {
   return `
   <div class="topic-drawer">
     ${linhas}
-    <button class="btn-mini ai full" data-action="prompt-modulo" data-id="${esc(m.id)}">🧩 Copiar prompt para criar +10 questões em JSON (${esc(m.nomeCurto)})</button>
+    <button class="btn-mini ai full" data-action="prompt-modulo" data-id="${esc(m.id)}">Copiar prompt para criar +10 questões em JSON (${esc(m.nomeCurto)})</button>
   </div>`;
 }
 
@@ -300,9 +300,9 @@ function cardModulo(m, meta, aberto) {
         <div>
           <div class="module-name">${esc(m.nome)}</div>
           <div class="module-meta">
-            ${m.modo === 'celular' ? '<span class="badge cel">📱 Celular</span>' : '<span class="badge mesa">📓 Mesa</span>'}
+            ${m.modo === 'celular' ? '<span class="badge cel">Celular</span>' : '<span class="badge mesa">Mesa</span>'}
             <span class="badge ${m.prioridade === 1 ? 'p1' : ''}">P${m.prioridade}</span>
-            ${s.reais ? `<span class="badge real">🏛️ ${s.reais} reais</span>` : ''}
+            ${s.reais ? `<span class="badge real">${s.reais} reais</span>` : ''}
             ${s.vencidas ? `<span class="badge err">${s.vencidas} p/ revisar</span>` : ''}
             ${m.erro ? '<span class="badge err">não carregado</span>' : ''}
           </div>
@@ -413,7 +413,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
   <div class="metrics">
     <div class="metric"><div class="val">${st.respondidas}<small style="font-size:14px;color:var(--muted);font-weight:600"> /${st.total}</small></div><div class="lbl">questões resolvidas<br>${st.tentativas} respostas${st.ritmoSeg ? ` · ~${st.ritmoSeg}s/q` : ''}</div></div>
     <div class="metric"><div class="val ${cls === 'ok' ? 'ok' : cls === 'low' ? 'low' : ''}">${st.taxa == null ? '—' : st.taxa + '%'}</div><div class="lbl">taxa média de acerto<br>meta: ${edital.notaCorte}%</div></div>
-    <div class="metric"><div class="val">🔥 ${streak}</div><div class="lbl">${streak === 1 ? 'dia seguido' : 'dias seguidos'} de estudo</div></div>
+    <div class="metric"><div class="val">${streak}</div><div class="lbl">${streak === 1 ? 'dia seguido' : 'dias seguidos'} de estudo</div></div>
     <div class="metric"><div class="val">${dominadas}<small style="font-size:14px;color:var(--muted);font-weight:600"> vs ${pendentes}</small></div><div class="lbl">dominadas vs pendentes de revisão</div></div>
   </div>
 
@@ -472,7 +472,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
     <div class="qty" style="margin:0">
       <span class="qty-label">Tema</span>
       <div class="seg" role="group" aria-label="Tema">
-        ${[['auto', 'Auto'], ['claro', 'Claro'], ['escuro', 'Escuro']]
+        ${[['auto', 'Papel'], ['claro', 'Branco'], ['escuro', 'Escuro']]
           .map(([v, l]) => `<button data-action="tema" data-v="${v}" aria-pressed="${tema === v}">${l}</button>`)
           .join('')}
       </div>
@@ -501,13 +501,13 @@ function renderBlocoIA({ qIdx, aberto = true, acertou = false }) {
       <button class="btn btn-sm" data-action="prompt-reforco" data-qidx="${qIdx}">${ICON.copy} Copiar prompt (+3 exerc.)</button>
       <button class="btn btn-sm" data-action="abrir-chatgpt" data-qidx="${qIdx}">${ICON.spark} Abrir ChatGPT</button>
     </div>
-    <button class="btn btn-sm btn-block ai-json-btn" data-action="prompt-json" data-qidx="${qIdx}">🧩 Copiar prompt JSON (+3 questões pro app)</button>`;
+    <button class="btn btn-sm btn-block ai-json-btn" data-action="prompt-json" data-qidx="${qIdx}">Copiar prompt JSON (+3 questões pro app)</button>`;
 
   if (aberto) {
     return `
     <section class="ai-box" aria-label="Aprofundar com IA">
       <div class="ai-head">
-        <h3>🤖 Consolidar com IA</h3>
+        <h3>Consolidar com IA</h3>
         <span>leva enunciado + sua resposta</span>
       </div>
       ${botoes}
@@ -516,7 +516,7 @@ function renderBlocoIA({ qIdx, aberto = true, acertou = false }) {
 
   return `
   <details class="collapse ai-collapse">
-    <summary>🤖 ${acertou ? 'Aprofundar ou gerar +3 questões com IA' : 'Consolidar com IA'}</summary>
+    <summary>${acertou ? 'Aprofundar ou gerar +3 questões com IA' : 'Consolidar com IA'}</summary>
     <div class="collapse-body">${botoes}</div>
   </details>`;
 }
@@ -526,7 +526,7 @@ function renderBlocoNota(qid) {
   return `
   <details class="collapse note-collapse" ${nota ? 'open' : ''}>
     <summary>
-      <span>📝 Nota pessoal / mnemônico</span>
+      <span>Nota pessoal / mnemônico</span>
       <span class="note-status" id="note-status">${nota ? 'salva ✓' : 'opcional'}</span>
     </summary>
     <div class="collapse-body">
@@ -565,7 +565,7 @@ export function renderQuestao(sessao) {
 
   const blocoTextoApoio = q.textoApoio
     ? `<details class="collapse texto-apoio" open>
-        <summary>📄 Texto de apoio (toque para recolher)</summary>
+        <summary>Texto de apoio (toque para recolher)</summary>
         <div class="collapse-body"><p class="texto-apoio-body">${esc(q.textoApoio)}</p></div>
       </details>`
     : '';
@@ -612,12 +612,12 @@ export function renderQuestao(sessao) {
     </div>
     ${resp.acertou ? `
       <button class="chute-btn ${chutou ? 'on' : ''}" data-action="chute" aria-pressed="${chutou}">
-        🎲 ${chutou ? 'Marcado como chute · volta amanhã (toque p/ desfazer)' : 'Acertei no chute — revisar amanhã'}
+        ${chutou ? 'Marcado como chute · volta amanhã (toque p/ desfazer)' : 'Acertei no chute — revisar amanhã'}
       </button>` : ''}
     <section class="explain" aria-label="Explicação">
-      ${ex.base ? `<div class="xblock base"><h3>📘 Base da resposta</h3><p>${esc(ex.base)}</p></div>` : ''}
-      ${ex.pegadinha ? `<div class="xblock trap"><h3>⚠️ Pegadinha da banca</h3><p>${esc(ex.pegadinha)}</p></div>` : ''}
-      ${ex.resumo ? `<div class="xblock rule"><h3>💡 Regra de bolso</h3><p>${esc(ex.resumo)}</p></div>` : ''}
+      ${ex.base ? `<div class="xblock base"><h3>Base da resposta</h3><p>${esc(ex.base)}</p></div>` : ''}
+      ${ex.pegadinha ? `<div class="xblock trap"><h3>Pegadinha da banca</h3><p>${esc(ex.pegadinha)}</p></div>` : ''}
+      ${ex.resumo ? `<div class="xblock rule"><h3>Regra de bolso</h3><p>${esc(ex.resumo)}</p></div>` : ''}
     </section>
     ${renderBlocoIA({ qIdx: sessao.idx, aberto: !resp.acertou || chutou, acertou: resp.acertou })}
     ${renderBlocoNota(q.id)}`;
@@ -668,7 +668,7 @@ export function renderQuestao(sessao) {
       <span>${esc(q.topico)}</span>
     </div>
     ${blocoTextoApoio}
-    <p class="qtext">${esc(q.enunciado)}</p>
+    <p class="qtext"><span class="qnum">${sessao.idx + 1}.</span>${esc(q.enunciado)}</p>
     ${!respondida ? '<p class="strike-hint">Dica: toque em <b>—</b> (ou pressione a alternativa) para riscar eliminadas.</p>' : ''}
     <ol class="alts" aria-label="Alternativas">${alts}</ol>
     ${feedback}
@@ -688,16 +688,16 @@ function renderDetalheQuestaoSimulado(sessao, idx) {
   return `
   <div class="card sim-detail">
     <div class="qtopic"><span class="badge">Q${idx + 1}</span>${badgeOrigem(q)}<span>${esc(m.nomeCurto)} · ${esc(q.topico)}</span></div>
-    ${q.textoApoio ? `<details class="collapse texto-apoio"><summary>📄 Ver texto de apoio</summary><div class="collapse-body"><p class="texto-apoio-body">${esc(q.textoApoio)}</p></div></details>` : ''}
+    ${q.textoApoio ? `<details class="collapse texto-apoio"><summary>Ver texto de apoio</summary><div class="collapse-body"><p class="texto-apoio-body">${esc(q.textoApoio)}</p></div></details>` : ''}
     <p class="sim-enunciado">${esc(q.enunciado)}</p>
     <p class="sim-gabarito ${acertou ? 'ok' : 'err'}">
       ${r.pulada ? 'Em branco' : acertou ? `✓ Você acertou (${LETRAS[q.correta]})` : `✗ Você marcou ${LETRAS[escolhida]} · Gabarito: ${LETRAS[q.correta]}`}
     </p>
     <p class="note" style="margin-top:6px;color:var(--text)"><b>Correta (${LETRAS[q.correta]}):</b> ${esc(q.alternativas[q.correta])}</p>
     <section class="explain" style="margin-top:10px">
-      ${q.explicacao.base ? `<div class="xblock base"><h3>📘 Base da resposta</h3><p>${esc(q.explicacao.base)}</p></div>` : ''}
-      ${q.explicacao.pegadinha ? `<div class="xblock trap"><h3>⚠️ Pegadinha da banca</h3><p>${esc(q.explicacao.pegadinha)}</p></div>` : ''}
-      ${q.explicacao.resumo ? `<div class="xblock rule"><h3>💡 Regra de bolso</h3><p>${esc(q.explicacao.resumo)}</p></div>` : ''}
+      ${q.explicacao.base ? `<div class="xblock base"><h3>Base da resposta</h3><p>${esc(q.explicacao.base)}</p></div>` : ''}
+      ${q.explicacao.pegadinha ? `<div class="xblock trap"><h3>Pegadinha da banca</h3><p>${esc(q.explicacao.pegadinha)}</p></div>` : ''}
+      ${q.explicacao.resumo ? `<div class="xblock rule"><h3>Regra de bolso</h3><p>${esc(q.explicacao.resumo)}</p></div>` : ''}
     </section>
     ${renderBlocoIA({ qIdx: idx, aberto: !acertou, acertou })}
     ${renderBlocoNota(q.id)}
@@ -714,7 +714,7 @@ export function renderResumo(sessao, edital) {
   const cor = !respondidas.length ? 'var(--muted)' : pct >= meta ? 'var(--ok-border)' : pct >= meta - 20 ? '#eab308' : 'var(--err-border)';
   const titulo = !respondidas.length
     ? 'Sessão encerrada'
-    : pct >= 90 ? 'Excelente! 🎯' : pct >= meta ? 'Acima da meta! 👏' : pct >= meta - 20 ? 'Quase lá! 💪' : 'Bora revisar! 📚';
+    : pct >= 90 ? 'Excelente! ' : pct >= meta ? 'Acima da meta! ' : pct >= meta - 20 ? 'Quase lá! ' : 'Bora revisar! ';
 
   const tempoSessao = sessao.tempoTotalMs || ((sessao.tempoDecorridoBaseMs || 0) + (Date.now() - sessao.inicio));
   const segPorQ = respondidas.length ? Math.max(1, Math.round(tempoSessao / respondidas.length / 1000)) : null;
@@ -799,7 +799,7 @@ export function renderFlashcards(fc) {
       <div class="ring" style="--p:${fc.cards.length ? Math.round((fc.lembrados / fc.cards.length) * 100) : 100};--c:var(--primary)">
         <div><strong>${fc.lembrados}/${fc.cards.length}</strong><span>lembradas</span></div>
       </div>
-      <h1>Revisão relâmpago concluída! ⚡</h1>
+      <h1>Revisão relâmpago concluída! </h1>
       <p class="sub">${fc.revisar ? `${fc.revisar} marcada${fc.revisar > 1 ? 's' : ''} para continuar na fila de revisão.` : 'Todas as regras de bolso revisadas com sucesso.'}</p>
       <div class="actions">
         <button class="btn btn-primary btn-lg btn-block" data-action="flashcards">${ICON.cards} Revisar outro lote</button>
@@ -817,7 +817,7 @@ export function renderFlashcards(fc) {
   <header class="qhead">
     <div class="qhead-row">
       <span class="qcount">${fc.idx + 1}/${total}</span>
-      <span class="qdisc">⚡ Caderno Relâmpago · ${esc(m.nomeCurto)}</span>
+      <span class="qdisc">Caderno Relâmpago · ${esc(m.nomeCurto)}</span>
       <button class="icon-btn" data-action="sair" aria-label="Sair">${ICON.close}</button>
     </div>
     <div class="qprogress" aria-hidden="true"><i style="width:${pct}%"></i></div>
@@ -837,11 +837,11 @@ export function renderFlashcards(fc) {
       ${fc.revelado ? `
         <div class="fc-back">
           <div class="xblock rule">
-            <h3>💡 Regra de bolso</h3>
+            <h3>Regra de bolso</h3>
             <p>${esc(q.explicacao.resumo || q.explicacao.base)}</p>
           </div>
-          ${q.explicacao.base ? `<div class="xblock base"><h3>📘 Base</h3><p>${esc(q.explicacao.base)}</p></div>` : ''}
-          ${nota ? `<div class="xblock trap"><h3>📝 Sua nota pessoal</h3><p>${esc(nota)}</p></div>` : ''}
+          ${q.explicacao.base ? `<div class="xblock base"><h3>Base</h3><p>${esc(q.explicacao.base)}</p></div>` : ''}
+          ${nota ? `<div class="xblock trap"><h3>Sua nota pessoal</h3><p>${esc(nota)}</p></div>` : ''}
           <button class="btn btn-sm btn-block" style="margin-top:8px" data-action="fc-prompt">${ICON.copy} Copiar prompt IA sobre este ponto</button>
         </div>` : `
         <button class="fc-tap" data-action="fc-revelar">Toque para revelar a regra de bolso</button>`}
@@ -873,7 +873,7 @@ export function renderDiscursiva({ edital, idx = 0 }) {
   return `
   <header class="qhead">
     <div class="qhead-row">
-      <span class="qcount">✍️ ${idx + 1}/${temas.length}</span>
+      <span class="qcount">${idx + 1}/${temas.length}</span>
       <span class="qdisc">Discursiva FCC · corte ${edital.notaCorte}/100</span>
       <button class="icon-btn" data-action="sair" aria-label="Sair">${ICON.close}</button>
     </div>
@@ -883,13 +883,13 @@ export function renderDiscursiva({ edital, idx = 0 }) {
     <div class="field" style="margin-bottom:14px">
       <label for="disc-select">Tema</label>
       <select id="disc-select" class="select" data-change="disc-tema">
-        ${temas.map((x, i) => `<option value="${i}" ${i === idx ? 'selected' : ''}>${x.origem === 'real' ? '🏛️ ' : '✨ '}${esc(x.titulo)} (${esc(x.orgao || 'FCC')}${x.ano ? ' ' + x.ano : ''})</option>`).join('')}
+        ${temas.map((x, i) => `<option value="${i}" ${i === idx ? 'selected' : ''}>${x.origem === 'real' ? '' : ''}${esc(x.titulo)} (${esc(x.orgao || 'FCC')}${x.ano ? ' ' + x.ano : ''})</option>`).join('')}
       </select>
     </div>
 
     <section class="card stack">
       <div class="qtopic">
-        ${t.origem === 'real' ? `<span class="badge real">🏛️ Real · ${esc(t.orgao)} ${t.ano || ''}</span>` : '<span class="badge">✨ Treino PGE-BA</span>'}
+        ${t.origem === 'real' ? `<span class="badge real">Real · ${esc(t.orgao)} ${t.ano || ''}</span>` : '<span class="badge">Treino PGE-BA</span>'}
         <span class="badge">${t.linhasMin || 20}–${t.linhasMax || 30} linhas</span>
       </div>
       <h2 style="font-size:18px;line-height:1.3">${esc(t.titulo)}</h2>
