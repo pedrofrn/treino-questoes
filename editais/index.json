@@ -3,10 +3,17 @@
   "editais": [
     {
       "id": "pge-ba-b02",
-      "nome": "PGE-BA — Analista Apoio Administrativo (B02)",
+      "nome": "PGE-BA – Analista Apoio Administrativo (B02)",
       "nomeCurto": "PGE-BA · Apoio Adm. (B02)",
       "banca": "FCC",
       "arquivo": "editais/pge-ba-b02.json"
+    },
+    {
+      "id": "ifba-assistente-adm",
+      "nome": "IFBA – Assistente em Administração (TAE)",
+      "nomeCurto": "IFBA · Assistente Adm.",
+      "banca": "Instituto AOCP",
+      "arquivo": "editais/ifba-assistente-adm.json"
     }
   ]
 }
