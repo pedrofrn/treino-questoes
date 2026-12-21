@@ -122,6 +122,366 @@
         "pegadinha": "“Anexo” deve variar (“seguem anexos os documentos”); com artigo, “proibido” concorda (“É proibida a entrada”); “meio” como advérbio é invariável; “menos” não varia e “haver” (existir) fica no singular.",
         "resumo": "Anexo e próprio variam; meio (advérbio) e menos não variam."
       }
+    },
+    {
+      "id": "pt-007",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Ortografia oficial",
+      "banca": "FCC",
+      "enunciado": "Assinale a alternativa em que todas as palavras estão grafadas corretamente, conforme a ortografia oficial.",
+      "alternativas": [
+        "A sessão de arquivo autorizou a cessão dos autos, mas houve atrazos na entrega.",
+        "A seção de protocolo registrou a cessão de bens durante a sessão extraordinária.",
+        "O servidor obteve excessão para encaminhar o processo sem a devida analise.",
+        "Os analistas analizaram o documento com excessiva rijidez na triagem.",
+        "Não houve paralização no atendimento, embora o sistema apresentasse deficiencia."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "“Seção” designa departamento ou divisão; “cessão” é o ato de ceder/transferir; “sessão” é o tempo de uma reunião ou assembleia. Todas as demais palavras também seguem a grafia oficial.",
+        "pegadinha": "Formas corretas dos desvios: “atrasos”, “exceção”, “análise”, “analisaram”, “rigidez”, “paralisação” (com s, de paralisar) e “deficiência”.",
+        "resumo": "Seção = setor; cessão = ceder; sessão = reunião; paralisação com S."
+      }
+    },
+    {
+      "id": "pt-008",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Acentuação gráfica",
+      "banca": "FCC",
+      "enunciado": "De acordo com o Acordo Ortográfico vigente, todas as palavras estão corretamente acentuadas em:",
+      "alternativas": [
+        "A assembléia aprovou o relatório com idéias para modernizar a gestão.",
+        "Os servidores lêem as portarias antes de iniciar o vôo institucional.",
+        "O setor mantêm os arquivos atualizados, mas não pôde concluir a revisão.",
+        "A equipe recebeu um bônus após revisar os ítens do contrato público.",
+        "Os técnicos têm autonomia para rever a proposta, que contém dados públicos."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "“Técnicos” e “públicos” são proparoxítonas; “têm” leva circunflexo na 3ª pessoa do plural; “contém” leva acento agudo na 3ª pessoa do singular (derivado de ter).",
+        "pegadinha": "O Acordo eliminou o acento em ditongos abertos paroxítonos (“assembleia”, “ideias”) e em hiatos “ee/oo” (“leem”, “voo”); “itens” (terminada em -ens) não tem acento; com “o setor” (singular), é “mantém”.",
+        "resumo": "Sem acento em assembleia, ideias, leem, voo e itens; têm (plural), contém (singular)."
+      }
+    },
+    {
+      "id": "pt-009",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Pontuação",
+      "banca": "FCC",
+      "enunciado": "Em relação ao emprego dos sinais de pontuação, está plenamente correta a frase:",
+      "alternativas": [
+        "A comissão analisou três aspectos essenciais: a legalidade do ato, a adequação orçamentária e a eficiência do serviço.",
+        "Os pareceres foram arquivados; porém, a chefia, solicitou nova revisão.",
+        "Durante a audiência o procurador apresentou, documentos, pareceres e ofícios.",
+        "O prazo terminou ontem, portanto; os recursos enviados hoje são intempestivos.",
+        "Os analistas que concluíram o curso; receberão certificado de capacitação."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Os dois-pontos introduzem corretamente o aposto enumerativo (“a legalidade..., a adequação... e a eficiência...”), cujos termos coordenados são separados por vírgula.",
+        "pegadinha": "Não se separa por vírgula ou ponto e vírgula o sujeito do verbo nem o verbo do objeto direto; além disso, o ponto e vírgula vem antes (não depois) da conjunção conclusiva (“; portanto,”).",
+        "resumo": "Dois-pontos anunciam enumeração; nunca separe sujeito, verbo e complemento."
+      }
+    },
+    {
+      "id": "pt-010",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Crase",
+      "banca": "FCC",
+      "enunciado": "O emprego do sinal indicativo de crase está correto em:",
+      "alternativas": [
+        "O analista passou à trabalhar no setor de contratos desde março.",
+        "Os documentos foram entregues à pessoas responsáveis pela triagem.",
+        "À medida que os processos chegam, a equipe os distribui às unidades competentes.",
+        "O protocolo funciona de segunda à sexta-feira, das 8h às 18h.",
+        "O relatório fazia referência àquele prazo, mas não à este despacho."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A locução conjuntiva proporcional feminina “à medida que” leva crase obrigatória; em “distribui às unidades”, há fusão da preposição “a” com o artigo “as”.",
+        "pegadinha": "Não há crase antes de verbo (“a trabalhar”), de “a” singular diante de palavra no plural (“a pessoas”), sem paralelismo (“de segunda a sexta”) nem antes de “este” (“a este”).",
+        "resumo": "“À medida que” tem crase; “a” singular antes de plural não tem."
+      }
+    },
+    {
+      "id": "pt-011",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Classes de palavras",
+      "banca": "FCC",
+      "enunciado": "No trecho “O parecer que o analista elaborou esclareceu que o contrato era válido”, as duas ocorrências da palavra “que” exercem, respectivamente, a função de:",
+      "alternativas": [
+        "conjunção integrante e pronome relativo.",
+        "pronome relativo e pronome relativo.",
+        "conjunção explicativa e conjunção integrante.",
+        "pronome relativo e conjunção integrante.",
+        "conjunção integrante e conjunção consecutiva."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O primeiro “que” retoma “o parecer” (equivale a “o qual”) e introduz oração adjetiva: é pronome relativo. O segundo inicia oração substantiva objetiva direta (“esclareceu isso”): é conjunção integrante.",
+        "pegadinha": "Teste prático: troque por “o qual” para identificar o pronome relativo; troque toda a oração por “isso” para reconhecer a conjunção integrante.",
+        "resumo": "“Que” = “o qual” → relativo; “que...” = “isso” → conjunção integrante."
+      }
+    },
+    {
+      "id": "pt-012",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Emprego de tempos e modos verbais",
+      "banca": "FCC",
+      "enunciado": "Está correta a flexão e a correlação dos tempos e modos verbais em:",
+      "alternativas": [
+        "Se o órgão intervisse no contrato, evitaria prejuízos ao erário.",
+        "Quando a equipe mantiver o cronograma atualizado, conseguirá cumprir todas as metas.",
+        "Caso os servidores verem alguma inconsistência, devem avisar a chefia.",
+        "Se a comissão reavesse os documentos perdidos, retomava a análise ontem.",
+        "Embora o analista propor novas soluções, a diretoria manteve o procedimento antigo."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "“Manter” conjuga-se como “ter” (tiver → mantiver). O futuro do subjuntivo (“Quando mantiver”) correlaciona-se adequadamente com o futuro do presente do indicativo (“conseguirá”).",
+        "pegadinha": "“Intervir” segue “vir” (“interviesse”); “reaver” segue “haver” (“reouvesse”); “ver” faz “virem” (e “caso” pede “vejam”); “embora” exige subjuntivo (“proponha/propusesse”).",
+        "resumo": "Manter segue ter (mantiver); intervir segue vir (interviesse); reaver segue haver (reouvesse)."
+      }
+    },
+    {
+      "id": "pt-013",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Vozes do verbo",
+      "banca": "FCC",
+      "enunciado": "Transpondo-se para a voz passiva analítica a frase “Os analistas haviam revisado os contratos administrativos”, obtém-se corretamente:",
+      "alternativas": [
+        "Os contratos administrativos foram revisados pelos analistas.",
+        "Os contratos administrativos eram revisados pelos analistas.",
+        "Os contratos administrativos haviam sido revisados pelos analistas.",
+        "Os contratos administrativos teriam sido revisados pelos analistas.",
+        "Os contratos administrativos serão revisados pelos analistas."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Na passagem da ativa para a passiva analítica, o objeto direto vira sujeito paciente e preserva-se o tempo verbal: “haviam revisado” (mais-que-perfeito composto) torna-se “haviam sido revisados”.",
+        "pegadinha": "Na FCC, os distratores quase sempre alteram o tempo do verbo auxiliar (“foram”, “eram”, “teriam sido”, “serão”). Conte os verbos: a passiva ganha sempre mais um verbo (o auxiliar “ser”).",
+        "resumo": "Passiva analítica mantém o tempo exato e acrescenta “ser”: haviam revisado → haviam sido revisados."
+      }
+    },
+    {
+      "id": "pt-014",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Vozes do verbo",
+      "banca": "FCC",
+      "enunciado": "A frase que admite transposição para a voz passiva é:",
+      "alternativas": [
+        "A comissão revisou todos os pareceres antes da sessão.",
+        "O novo sistema parece eficiente para o controle de prazos.",
+        "Os servidores confiam na transparência dos atos administrativos.",
+        "A reunião terminou rapidamente após a leitura da ata.",
+        "Todos os presentes concordaram com a proposta da diretoria."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Apenas verbos transitivos diretos (ou diretos e indiretos) admitem voz passiva. “Revisar” tem objeto direto (“todos os pareceres”), permitindo: “Todos os pareceres foram revisados pela comissão...”.",
+        "pegadinha": "Verbo de ligação (“parece”), verbo intransitivo (“terminou”) e verbos transitivos indiretos (“confiam em”, “concordaram com”) não possuem objeto direto e não aceitam transposição passiva.",
+        "resumo": "Só há voz passiva quando existe objeto direto (VTD ou VTDI)."
+      }
+    },
+    {
+      "id": "pt-015",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Colocação pronominal",
+      "banca": "FCC",
+      "enunciado": "De acordo com a norma-padrão, a colocação do pronome oblíquo átono está correta em:",
+      "alternativas": [
+        "Me informaram que o prazo do edital foi prorrogado.",
+        "Não entregaram-lhe os autos antes do encerramento do expediente.",
+        "Os analistas tinham enviado-nos o relatório na segunda-feira.",
+        "O parecer que enviaram-me ontem já foi protocolado.",
+        "Encaminhar-se-ão os documentos à diretoria assim que forem assinados."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Com verbo no futuro do presente em início de período (sem fator de próclise), proíbem-se a próclise inicial e a ênclise ao futuro, tornando obrigatória a mesóclise: “Encaminhar-se-ão”.",
+        "pegadinha": "Não se inicia frase com pronome átono (“Me informaram”); palavras negativas (“Não”) e pronomes relativos (“que”) atraem próclise; não se usa ênclise em particípio (“enviado-nos”).",
+        "resumo": "Futuro sem atrativo no início exige mesóclise; negativa e relativo pedem próclise."
+      }
+    },
+    {
+      "id": "pt-016",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Emprego de pronomes",
+      "banca": "FCC",
+      "enunciado": "O emprego do pronome relativo está inteiramente adequado à norma-padrão em:",
+      "alternativas": [
+        "O cargo que o candidato aspirava exige formação superior.",
+        "A norma cujo o texto foi alterado entra em vigor amanhã.",
+        "O momento onde o prazo vence deve ser acompanhado no sistema.",
+        "A resolução a que o parecer faz referência foi publicada no Diário Oficial.",
+        "O processo que o servidor se referiu já recebeu despacho favorável."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Quem faz referência, faz referência a algo; por isso, a preposição “a” antecede obrigatoriamente o pronome relativo: “a resolução a que o parecer faz referência”.",
+        "pegadinha": "“Aspirar” (desejar) e “referir-se” exigem “a” antes de “que” (“a que”); “cujo” não admite artigo depois dele (“cujo texto”); “onde” indica apenas lugar físico, não tempo (“em que”).",
+        "resumo": "Verbo/nome pede preposição? Ela vem antes do relativo; “cujo” rejeita artigo."
+      }
+    },
+    {
+      "id": "pt-017",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Coesão e coerência",
+      "banca": "FCC",
+      "enunciado": "No período “O orçamento foi reduzido; ___, o órgão manteve a qualidade do atendimento”, mantém-se a relação de sentido adversativa ao preencher a lacuna com:",
+      "alternativas": [
+        "portanto",
+        "contudo",
+        "porquanto",
+        "logo",
+        "assim"
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "“Contudo” é conjunção coordenativa adversativa (equivalente a “porém”, “todavia”, “entretanto”), expressando o contraste entre a redução orçamentária e a manutenção da qualidade.",
+        "pegadinha": "“Portanto”, “logo” e “assim” têm valor conclusivo; “porquanto” é explicativa/causal (equivale a “porque”) e costuma enganar candidatos que a confundem com “conquanto” ou “contudo”.",
+        "resumo": "Contudo = porém (adversativa); porquanto = porque (causal/explicativa)."
+      }
+    },
+    {
+      "id": "pt-018",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Concordância verbal",
+      "banca": "FCC",
+      "enunciado": "Quanto à concordância verbal, está em conformidade com a norma-padrão:",
+      "alternativas": [
+        "Trata-se de demandas complexas que exigem análise detalhada.",
+        "Devem haver recursos suficientes para a reforma do edifício.",
+        "Mais de um servidor protocolaram o pedido fora do horário.",
+        "Precisam-se de novos equipamentos para o setor de protocolo.",
+        "Foi encaminhado à secretaria os memorandos assinados pela chefia."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Em “Trata-se de demandas complexas”, o verbo é transitivo indireto com “se” (índice de indeterminação do sujeito), ficando obrigatoriamente na 3ª pessoa do singular; “exigem” concorda com “demandas complexas”.",
+        "pegadinha": "“Haver” (existir) torna o auxiliar impessoal (“Deve haver”); “Mais de um” leva o verbo ao singular (“protocolou”); “precisar de” + “se” fica no singular (“Precisa-se”); sujeito posposto plural pede plural (“Foram encaminhados os memorandos”).",
+        "resumo": "VTI + “se” fica no singular (Trata-se, Precisa-se); “Deve haver” também."
+      }
+    },
+    {
+      "id": "pt-019",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Regência nominal e verbal",
+      "banca": "FCC",
+      "enunciado": "Está inteiramente correta, segundo a norma-padrão, a regência empregada em:",
+      "alternativas": [
+        "A nova medida implicará em aumento imediato das despesas administrativas.",
+        "O projeto apresentado não é compatível à dotação orçamentária disponível.",
+        "A proposta visa ao aprimoramento do atendimento e é favorável aos cidadãos.",
+        "Os técnicos chegaram no auditório antes do início da palestra.",
+        "O relatório fazia alusão com as metas definidas no planejamento anual."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "“Visar” no sentido de objetivar/ter por fim é transitivo indireto e rege a preposição “a” (“visa ao aprimoramento”); “favorável” também rege “a” (“favorável aos cidadãos”).",
+        "pegadinha": "“Implicar” (acarretar) é transitivo direto (sem “em”); “compatível” pede “com”; “chegar” pede “a” (“ao auditório”); “alusão” pede “a” (“às metas”).",
+        "resumo": "Visar (objetivar), chegar e alusão pedem “a”; implicar (acarretar) não leva “em”."
+      }
+    },
+    {
+      "id": "pt-020",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Coordenação e subordinação",
+      "banca": "FCC",
+      "enunciado": "Em “O servidor organizou os arquivos digitais a fim de que a auditoria transcorresse sem atrasos”, a oração “a fim de que a auditoria transcorresse sem atrasos” expressa ideia de:",
+      "alternativas": [
+        "consequência.",
+        "concessão.",
+        "proporção.",
+        "condição.",
+        "finalidade."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A locução conjuntiva “a fim de que” (equivalente a “para que”) introduz oração subordinada adverbial final, indicando o objetivo pelo qual os arquivos foram organizados.",
+        "pegadinha": "Não confunda finalidade (“para que”, “a fim de que”) com consequência (“tanto que”, “de modo que”) ou causa (“já que”, “porque”): a finalidade aponta uma intenção futura.",
+        "resumo": "“A fim de que” e “para que” introduzem oração subordinada adverbial final."
+      }
+    },
+    {
+      "id": "pt-021",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Reescrita de frases",
+      "banca": "FCC",
+      "enunciado": "Mantendo-se o sentido original e a correção gramatical, a frase “Como houve queda de energia, a audiência foi suspensa” pode ser reescrita como:",
+      "alternativas": [
+        "A audiência foi suspensa, uma vez que houve queda de energia.",
+        "A audiência foi suspensa, embora tenha havido queda de energia.",
+        "A audiência foi suspensa, de modo que houve queda de energia.",
+        "Caso houvesse queda de energia, a audiência foi suspensa.",
+        "Houveram quedas de energia, por isso a audiência foi suspensa."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "“Como” no início do período expressa causa, exatamente preservada pela locução causal “uma vez que” na reescrita, mantendo o verbo “houve” no singular.",
+        "pegadinha": "“Embora” muda para concessão; “de modo que” inverte causa e consequência; “caso” cria hipótese com erro de correlação verbal; “Houveram” é erro de concordância com verbo impessoal.",
+        "resumo": "“Como” inicial causal = “uma vez que” = “já que” = “visto que”."
+      }
+    },
+    {
+      "id": "pt-022",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Interpretação, tipos e gêneros textuais",
+      "banca": "FCC",
+      "enunciado": "Leia: “Verifique o número do processo no protocolo eletrônico, anexe os comprovantes em formato PDF e clique em ‘Enviar’ para concluir o peticionamento.” Quanto à tipologia textual, esse trecho é predominantemente:",
+      "alternativas": [
+        "narrativo, pois relata acontecimentos em sequência cronológica com personagens.",
+        "descritivo, pois enumera características estáticas de um sistema eletrônico.",
+        "injuntivo, pois orienta o leitor passo a passo por meio de comandos no imperativo.",
+        "dissertativo-argumentativo, pois defende uma tese com base em provas e contra-argumentos.",
+        "expositivo-poético, pois prioriza o sentido figurado e a expressividade subjetiva."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O tipo injuntivo (ou instrucional) tem o objetivo de orientar, instruir ou conduzir a ação do interlocutor, utilizando frequentemente verbos no modo imperativo (“Verifique”, “anexe”, “clique”).",
+        "pegadinha": "Não confunda sequência de instruções (injuntivo, como manuais e tutoriais) com narrativa (relato de fatos já ocorridos com enredo e personagens).",
+        "resumo": "Verbos no imperativo + instruções passo a passo = tipologia injuntiva."
+      }
+    },
+    {
+      "id": "pt-023",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Discurso direto e indireto",
+      "banca": "FCC",
+      "enunciado": "Passando para o discurso indireto a fala — O coordenador afirmou: “Enviarei este relatório amanhã” —, obtém-se corretamente:",
+      "alternativas": [
+        "O coordenador afirmou que enviará este relatório amanhã.",
+        "O coordenador afirmou que enviaria aquele relatório no dia seguinte.",
+        "O coordenador afirmou que enviava aquele relatório naquele dia.",
+        "O coordenador afirmou que tinha enviado este relatório no dia anterior.",
+        "O coordenador afirmou que envie aquele relatório no dia seguinte."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Na transposição com verbo dicendi no passado (“afirmou”), o futuro do presente (“enviarei”) passa a futuro do pretérito (“enviaria”), o demonstrativo “este” passa a “aquele” e “amanhã” passa a “no dia seguinte”.",
+        "pegadinha": "Manter “enviara/enviará”, “este” ou “amanhã” deixa marcas do discurso direto; “enviava” corresponde ao presente (“envio”), e “naquele dia” corresponde a “hoje”.",
+        "resumo": "Discurso indireto: enviarei → enviaria; este → aquele; amanhã → no dia seguinte."
+      }
+    },
+    {
+      "id": "pt-024",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Redação oficial",
+      "banca": "FCC",
+      "enunciado": "Com base no Manual de Redação da Presidência da República, assinale a afirmação correta sobre comunicações oficiais.",
+      "alternativas": [
+        "Ao dirigir-se a um destinatário por “Vossa Excelência”, devem-se usar verbos e pronomes possessivos na 2ª pessoa do plural.",
+        "O fecho “Atenciosamente,” deve ser empregado exclusivamente em comunicações dirigidas a autoridades superiores.",
+        "A impessoalidade na redação oficial exige linguagem subjetiva para valorizar o estilo pessoal da autoridade signatária.",
+        "Os pronomes de tratamento, como “Vossa Excelência” e “Vossa Senhoria”, levam o verbo e os possessivos à 3ª pessoa, e o fecho “Respeitosamente,” destina-se a autoridades superiores.",
+        "Em “Vossa Excelência está satisfeito”, há erro de concordância, pois o adjetivo deve ficar sempre no feminino por causa da palavra “Excelência”."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Segundo o Manual de Redação da Presidência da República, pronomes de tratamento concordam na 3ª pessoa (verbo e possessivos: “sua”, não “vossa”), e usam-se apenas dois fechos: “Respeitosamente,” (autoridades superiores) e “Atenciosamente,” (mesma hierarquia ou inferior).",
+        "pegadinha": "Embora contenham “Vossa”, esses pronomes não levam o verbo à 2ª pessoa; já o adjetivo concorda com o gênero da pessoa a quem se refere (“Vossa Excelência está satisfeito/satisfeita”).",
+        "resumo": "Tratamento: verbo/possessivo em 3ª pessoa; Respeitosamente = superior; Atenciosamente = igual/inferior."
+      }
     }
   ]
 }

@@ -4,8 +4,8 @@
    quanto em subdiretórios do GitHub Pages (usuario.github.io/repo/).
    ========================================================= */
 
-const CACHE_SHELL = 'cq-shell-v2';
-const CACHE_DATA = 'cq-data-v2';
+const CACHE_SHELL = 'cq-shell-v3';
+const CACHE_DATA = 'cq-data-v3';
 
 const SHELL_FILES = [
   './',
@@ -99,7 +99,7 @@ self.addEventListener('activate', (event) => {
 async function networkFirst(request, cacheName) {
   const cache = await caches.open(cacheName);
   try {
-    const fresh = await fetch(request);
+    const fresh = await fetch(request, { cache: 'no-cache' });
     if (fresh && fresh.ok) {
       cache.put(request, fresh.clone());
     }

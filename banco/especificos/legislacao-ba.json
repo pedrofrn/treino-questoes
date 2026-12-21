@@ -202,6 +202,326 @@
         "pegadinha": "Anulação decorre de ilegalidade e é um dever; revogação decorre de mérito (conveniência/oportunidade) e é uma faculdade. Os distratores trocam os dois institutos.",
         "resumo": "Ilegal: anular (dever). Inconveniente: revogar (faculdade)."
       }
+    },
+    {
+      "id": "lba-011",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "De acordo com a Lei estadual nº 6.677/1994, no que concerne às formas de provimento de cargo público e à readaptação do servidor estadual,",
+      "alternativas": [
+        "a readaptação integra o rol taxativo das formas de provimento derivado, importando na investidura em novo cargo de atribuições afins.",
+        "a reversão consiste no retorno do servidor estável ao cargo anteriormente ocupado em decorrência de invalidação de sua demissão.",
+        "a recondução é o retorno à atividade do servidor aposentado por invalidez quando declarados insubsistentes os motivos da aposentadoria.",
+        "são formas de provimento a nomeação, a reversão, o aproveitamento, a reintegração e a recondução, enquanto a readaptação consiste no cometimento de novas atribuições compatíveis com a limitação física ou mental comprovada por junta médica oficial.",
+        "a readaptação da servidora gestante depende de aprovação em novo estágio probatório e implica redução proporcional de vantagens transitórias."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O art. 10 da Lei 6.677/1994 prevê cinco formas de provimento: nomeação, reversão, aproveitamento, reintegração e recondução. Já a readaptação (art. 43) é o cometimento ao servidor de novas atribuições compatíveis com a limitação física ou mental comprovada por junta médica oficial, garantida a remuneração do cargo de que é titular — e seu parágrafo único assegura atribuições compatíveis à gestante mediante recomendação clínica, sem prejuízo de vencimentos e vantagens.",
+        "pegadinha": "Diferentemente da Lei federal 8.112/1990, a Lei baiana 6.677/1994 não inclui a readaptação no rol de formas de provimento do art. 10. Os distratores também trocam os conceitos de reversão (aposentado por invalidez), reintegração (demissão invalidada) e recondução (retorno do estável ao cargo de origem).",
+        "resumo": "Provimento na BA (art. 10): nomeação, reversão, aproveitamento, reintegração e recondução. Readaptação (art. 43): novas atribuições, sem mudar de cargo."
+      }
+    },
+    {
+      "id": "lba-012",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "Nos termos expressos do art. 44 da Lei estadual nº 6.677/1994, a vacância do cargo público no âmbito do Estado da Bahia decorrerá de",
+      "alternativas": [
+        "exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.",
+        "exoneração, demissão, aposentadoria e falecimento.",
+        "exoneração, demissão, disponibilidade, aposentadoria e falecimento.",
+        "exoneração, demissão, recondução, aposentadoria e falecimento.",
+        "demissão, aposentadoria, falecimento e abandono de cargo."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O art. 44 da Lei estadual nº 6.677/1994 dispõe expressamente que a vacância do cargo público decorrerá de apenas quatro hipóteses: exoneração, demissão, aposentadoria e falecimento.",
+        "pegadinha": "Clássica armadilha de comparação com a Lei federal 8.112/1990 (que lista sete hipóteses, incluindo promoção, readaptação e posse em outro cargo inacumulável). No estatuto baiano são apenas quatro.",
+        "resumo": "Vacância na BA (art. 44): exoneração, demissão, aposentadoria e falecimento."
+      }
+    },
+    {
+      "id": "lba-013",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "Sobre o regime de licenças previsto na Lei estadual nº 6.677/1994, é correto afirmar que",
+      "alternativas": [
+        "a licença concedida dentro de 30 dias do término de outra da mesma espécie será considerada como nova licença autônoma.",
+        "a licença para tratamento de saúde só pode ser concedida a pedido do servidor, vedada a concessão de ofício pela Administração.",
+        "o servidor poderá permanecer em licença para tratamento de saúde por prazo indeterminado, sem necessidade de nova inspeção para readaptação ou aposentadoria por invalidez.",
+        "a licença para prestar serviço militar obrigatório não integra o rol de licenças previstas no estatuto estadual.",
+        "a licença concedida dentro de 60 dias do término de outra da mesma espécie será considerada como prorrogação."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Conforme o art. 99 da Lei 6.677/1994, a licença concedida dentro de 60 dias do término de outra da mesma espécie será considerada como prorrogação. Além disso, a licença para tratamento de saúde (arts. 145-149) pode ser concedida a pedido ou de ofício mediante perícia médica, com limite de 24 meses consecutivos ou interpolados (se o intervalo não superar 60 dias), após o qual cabe nova inspeção para readaptação ou aposentadoria por invalidez.",
+        "pegadinha": "Trocar o prazo de 60 dias por 30 dias ou afirmar que a licença médica é ilimitada e apenas a pedido. O serviço militar obrigatório consta expressamente no art. 98.",
+        "resumo": "Mesma licença dentro de 60 dias = prorrogação (art. 99)."
+      }
+    },
+    {
+      "id": "lba-014",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "Em processo administrativo disciplinar regido pela Lei estadual nº 6.677/1994, apurou-se que determinado servidor acumulava ilegalmente dois cargos públicos efetivos. Conforme o estatuto baiano,",
+      "alternativas": [
+        "provada a boa-fé, o servidor poderá optar por um dos cargos; provada a má-fé, perderá ambos os cargos e restituirá o que tiver percebido indevidamente.",
+        "em qualquer hipótese de acumulação ilegal, independentemente de boa-fé ou má-fé, o servidor perderá ambos os cargos e deverá restituir os valores percebidos.",
+        "provada a má-fé, o servidor perderá apenas o cargo mais recente, mantendo o cargo em que já havia adquirido estabilidade.",
+        "provada a boa-fé, o servidor poderá manter ambos os cargos pelo prazo de um ano enquanto solicita exoneração de um deles.",
+        "a acumulação ilegal de cargos sujeita o servidor à penalidade máxima de suspensão de 90 dias, não ensejando demissão."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A Lei 6.677/1994 veda a acumulação fora das hipóteses constitucionais com compatibilidade de horários (art. 177) e a tipifica como causa de demissão (art. 192, XI). Pelo art. 193, comprovada a boa-fé, o servidor optará por um dos cargos; provada a má-fé, perderá ambos os cargos (inclusive o mais antigo) e restituirá o que percebeu indevidamente.",
+        "pegadinha": "Na má-fé, a perda alcança todos os cargos acumulados (não apenas o segundo) e impõe ressarcimento ao erário. Na boa-fé, faculta-se a opção por um dos cargos.",
+        "resumo": "Acumulação ilegal: boa-fé → opção; má-fé → perda de ambos os cargos + restituição."
+      }
+    },
+    {
+      "id": "lba-015",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Estatuto dos Servidores da BA (Lei 6.677/1994)",
+      "banca": "FCC",
+      "enunciado": "À luz do Título V da Lei estadual nº 6.677/1994, que disciplina a sindicância, o processo administrativo disciplinar (PAD) e a revisão,",
+      "alternativas": [
+        "o prazo de conclusão do processo administrativo disciplinar é de 30 dias úteis, improrrogáveis, e o afastamento cautelar do servidor suspende o pagamento de sua remuneração.",
+        "a revisão do processo disciplinar somente pode ser requerida no prazo decadencial de 5 anos e pode resultar no agravamento da penalidade originalmente aplicada.",
+        "o processo disciplinar deve ser concluído em prazo não excedente a 60 dias, admitida prorrogação por igual período em face de circunstâncias excepcionais, e da revisão do processo não poderá resultar agravamento da penalidade.",
+        "a comissão de sindicância será composta por cinco servidores, admitida a participação de ocupantes exclusivamente de cargos em comissão, e pode aplicar diretamente a pena de demissão.",
+        "a simples alegação de injustiça da penalidade aplicada constitui fundamento suficiente para a admissão do pedido de revisão, cabendo à Administração o ônus da prova."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Pela Lei 6.677/1994, o PAD deve iniciar em 5 dias e concluir-se em até 60 dias, prorrogáveis por igual período em circunstâncias excepcionais (art. 216). A revisão pode ser requerida a qualquer tempo mediante fatos novos ou circunstâncias que justifiquem a inocência ou inadequação da pena, com ônus da prova do requerente (art. 243), vedada pela simples alegação de injustiça (art. 244) e proibida a reformatio in pejus (art. 250, parágrafo único).",
+        "pegadinha": "Os distratores misturam prazos da sindicância (30 dias úteis prorrogáveis por igual período, comissão de 3 servidores estáveis, limitada a advertência ou suspensão de até 30 dias) com os do PAD (60 + 60 dias), além de inverter a vedação de agravamento na revisão e a regra de afastamento cautelar (que ocorre sem prejuízo da remuneração).",
+        "resumo": "PAD: 60 + 60 dias; afastamento cautelar remunerado; revisão a qualquer tempo e sem agravamento da pena."
+      }
+    },
+    {
+      "id": "lba-016",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "enunciado": "Conforme a Lei estadual nº 12.209/2011, relativamente à contagem dos prazos e aos atos de comunicação no processo administrativo estadual,",
+      "alternativas": [
+        "os prazos expressos em dias contam-se apenas em dias úteis, suspendendo-se automaticamente nos finais de semana e feriados.",
+        "na contagem dos prazos, inclui-se o dia do começo e exclui-se o dia do vencimento.",
+        "notificação é o ato pelo qual se dá ciência de decisão punitiva, enquanto intimação é o ato inicial que convoca o interessado a integrar o processo.",
+        "a comunicação dos atos processuais será feita exclusivamente por via eletrônica, mesmo quando o processo envolver interesse de incapaz.",
+        "salvo disposição em contrário, computam-se os prazos excluindo o dia do começo e incluindo o do vencimento, contando-se de modo contínuo os prazos expressos em dias, com prorrogação até o primeiro dia útil seguinte se o vencimento cair em dia sem expediente."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O art. 43 da Lei 12.209/2011 dispõe que os prazos são computados excluindo o dia do começo e incluindo o do vencimento (§ 1º), prorrogam-se até o primeiro dia útil seguinte se o vencimento cair em dia sem expediente ou com expediente encerrado antes da hora normal (§ 2º), e os prazos expressos em dias contam-se de modo contínuo, não se interrompendo nos feriados (§ 3º).",
+        "pegadinha": "Não confundir com o CPC (dias úteis): na Lei 12.209/2011 os prazos em dias são contínuos. Além disso, notificação convoca para integrar o processo (art. 49) e intimação dá ciência de atos/decisões; e a comunicação é obrigatoriamente pessoal quando envolver interesse de incapaz (art. 52).",
+        "resumo": "Prazos na Lei 12.209/2011: exclui início, inclui fim, contínuos em dias e prorrogáveis se sem expediente."
+      }
+    },
+    {
+      "id": "lba-017",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "enunciado": "À luz da Lei estadual nº 12.209/2011, quanto ao recurso hierárquico e ao pedido de reconsideração no processo administrativo do Estado da Bahia, é correto afirmar:",
+      "alternativas": [
+        "O recurso hierárquico contra decisão definitiva deve ser interposto, em regra, no prazo de 10 dias, dirigido à autoridade que proferiu a decisão, a qual poderá reconsiderá-la em 10 dias ou, não o fazendo, encaminhá-lo à autoridade superior.",
+        "O pedido de reconsideração cabe contra qualquer decisão interlocutória e pode ser renovado uma única vez mediante apresentação de novas razões jurídicas.",
+        "O prazo geral para interposição de recurso hierárquico é de 15 dias úteis, tendo o recurso efeito suspensivo automático em todos os processos, inclusive nos de invalidação.",
+        "Das decisões de competência originária do Chefe do Poder Executivo estadual não cabe pedido de reconsideração, mas apenas recurso hierárquico dirigido à Assembleia Legislativa.",
+        "O recurso hierárquico é interposto diretamente perante a autoridade superior, sendo vedado à autoridade prolatora exercer juízo de retratação."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Pelo art. 54 da Lei 12.209/2011, contra decisões definitivas cabe recurso hierárquico, salvo prazo específico, em 10 dias da ciência ou divulgação oficial (§ 1º), dirigido à autoridade que proferiu a decisão, que tem 10 dias para reconsiderar antes de remetê-lo à autoridade superior (§ 2º). Já o pedido de reconsideração específico (art. 68) cabe em 10 dias contra decisões de competência originária do Chefe do Executivo ou dirigente máximo de entidade da indireta e não pode ser renovado.",
+        "pegadinha": "Na Lei baiana, o prazo de reconsideração pela autoridade prolatora é de 10 dias (na Lei federal 9.784/99 é de 5 dias). O pedido de reconsideração do art. 68 não é renovável, e os recursos em geral não têm efeito suspensivo automático (ex.: art. 132, VI).",
+        "resumo": "Recurso hierárquico: 10 dias → prolatora (10 dias p/ reconsiderar) → superior. Reconsideração (art. 68): 10 dias, irrepetível."
+      }
+    },
+    {
+      "id": "lba-018",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Processo Administrativo da BA (Lei 12.209/2011)",
+      "banca": "FCC",
+      "enunciado": "Em processo administrativo instaurado no Estado da Bahia com três postulantes, um deles protocola manifestação escrita desistindo integralmente do pedido formulado. Conforme o art. 36 da Lei estadual nº 12.209/2011,",
+      "alternativas": [
+        "a desistência acarreta a extinção imediata e obrigatória do processo em relação a todos os postulantes, vedada a sua continuação de ofício.",
+        "a desistência exige concordância expressa da autoridade julgadora para produzir efeitos, atingindo inclusive os demais postulantes litisconsortes.",
+        "a desistência pode ser manifestada verbalmente em audiência e impede a Administração de prosseguir na apuração, ainda que presente relevante interesse público.",
+        "a desistência atinge somente quem a tenha formulado e não prejudica o prosseguimento do processo caso a Administração Pública considere que o interesse público exige a sua continuação.",
+        "a renúncia a direitos indisponíveis é válida no âmbito do processo administrativo estadual, desde que formalizada por termo escrito nos autos."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O art. 36 da Lei 12.209/2011 permite ao postulante, por manifestação escrita, desistir total ou parcialmente do pedido ou renunciar a direitos disponíveis. Havendo vários postulantes, a desistência ou renúncia atinge somente quem a formulou (§ 1º) e não prejudica o prosseguimento do processo se a Administração considerar que o interesse público exige sua continuação (§ 2º).",
+        "pegadinha": "Três pontos-chave que a FCC adora inverter: (1) manifestação escrita; (2) só atinge quem desistiu; (3) não impede o prosseguimento quando houver interesse público; e (4) a renúncia só abrange direitos disponíveis.",
+        "resumo": "Desistência escrita (art. 36): efeito individual e não obsta prosseguimento por interesse público."
+      }
+    },
+    {
+      "id": "lba-019",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Licitações e Contratos da BA (Lei 14.634/2023)",
+      "banca": "FCC",
+      "enunciado": "Sobre o âmbito de aplicação da Lei estadual nº 14.634/2023, que disciplina licitações e contratos administrativos no Estado da Bahia, é correto afirmar que",
+      "alternativas": [
+        "se aplica exclusivamente aos órgãos da Administração direta do Poder Executivo estadual, excluindo autarquias, fundações e demais Poderes.",
+        "abrange a Administração direta, autárquica e fundacional do Poder Executivo e os Poderes Legislativo e Judiciário, TCE, TCM, MPE e DPE no exercício de função administrativa, mas não abrange empresas públicas, sociedades de economia mista e suas subsidiárias.",
+        "abrange integralmente as empresas públicas e sociedades de economia mista estaduais, afastando no âmbito da Bahia o regime da Lei federal nº 13.303/2016.",
+        "revogou a aplicação direta da Lei federal nº 14.133/2021 no Estado da Bahia, instituindo regime licitatório estadual totalmente autônomo.",
+        "submete os consórcios públicos integrados pelo Estado da Bahia ao seu regime próprio, afastando a Lei federal nº 11.107/2005."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Conforme os arts. 1º e 2º da Lei estadual nº 14.634/2023, a lei aplica-se à Administração direta, autárquica e fundacional do Poder Executivo, bem como aos Poderes Legislativo e Judiciário, TCE, TCM, MPE e DPE quando no exercício de função administrativa, além de fundos especiais e entidades controladas. O § 1º do art. 1º exclui expressamente empresas públicas, sociedades de economia mista e subsidiárias (regidas pela Lei 13.303/2016), e o § 2º ressalva os consórcios públicos (Lei 11.107/2005). O art. 2º prevê a aplicação direta da Lei federal nº 14.133/2021.",
+        "pegadinha": "Estatais (empresas públicas e sociedades de economia mista) seguem a Lei das Estatais (13.303/2016), não a Lei 14.634/2023. E a lei estadual complementa — não afasta — a Lei federal 14.133/2021.",
+        "resumo": "Lei 14.634/2023: aplica-se à direta, autarquias, fundações e Poderes/órgãos autônomos em função administrativa; exclui estatais."
+      }
+    },
+    {
+      "id": "lba-020",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Licitações da BA – Competências (Decreto 22.885/2024)",
+      "banca": "FCC",
+      "enunciado": "O Decreto estadual nº 22.885/2024 regulamenta o art. 21 da Lei estadual nº 14.634/2023 no âmbito do Poder Executivo da Bahia. No tocante aos agentes públicos que atuam nas licitações e contratos,",
+      "alternativas": [
+        "dispensa a designação formal de gestores e fiscais de contrato, atribuindo a fiscalização automaticamente ao agente de contratação que conduziu o certame.",
+        "veda que o agente de contratação atue como pregoeiro nas licitações processadas sob a modalidade pregão.",
+        "disciplina a atuação do agente de contratação — que atua como pregoeiro no pregão —, da comissão de contratação, bem como dos gestores e fiscais de contratos, exigindo designação formal e caráter preventivo, rotineiro e sistemático na fiscalização.",
+        "restringe sua aplicação às sociedades de economia mista estaduais, não alcançando a Administração direta, autárquica e fundacional.",
+        "permite que a equipe de apoio substitua integralmente o agente de contratação na tomada de decisões e no julgamento das propostas."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O Decreto estadual nº 22.885/2024 regulamenta o art. 21 da Lei 14.634/2023 para a Administração direta, autárquica e fundacional do Poder Executivo baiano, dispondo sobre as atribuições e requisitos do agente de contratação (que atua como pregoeiro no pregão), da comissão de contratação e dos gestores e fiscais de contratos, cuja atuação deve ser formalmente designada e exercida de forma preventiva, rotineira e sistemática.",
+        "pegadinha": "Pelo princípio da segregação de funções, quem conduz a licitação não acumula automaticamente a fiscalização contratual; e no pregão, o agente de contratação atua exatamente como pregoeiro.",
+        "resumo": "Decreto 22.885/2024: agente de contratação (pregoeiro no pregão), comissão, gestor e fiscal formalmente designados."
+      }
+    },
+    {
+      "id": "lba-021",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Pesquisa de Preços na BA (Decreto 22.886/2024)",
+      "banca": "FCC",
+      "enunciado": "Nos termos do Decreto estadual nº 22.886/2024, que regulamenta a pesquisa de preços para aquisição de bens e contratação de serviços em geral no Estado da Bahia,",
+      "alternativas": [
+        "serão utilizados, como métodos para obtenção do preço estimado, a média, a mediana ou o menor dos valores obtidos na pesquisa de preços, desde que o cálculo incida sobre um conjunto de 3 ou mais preços, desconsiderados os valores inexequíveis, inconsistentes e os excessivamente elevados.",
+        "a pesquisa direta com fornecedores exige a obtenção de, no mínimo, 5 cotações, válidas por até 12 meses antes da divulgação do edital.",
+        "o único método admitido para definição do preço estimado é a média aritmética simples, sendo vedada a adoção da mediana ou do menor valor.",
+        "os valores excessivamente elevados devem ser obrigatoriamente mantidos na amostra estatística para evitar subestimação do orçamento da licitação.",
+        "é vedada a consulta a sistemas oficiais de governo, como o SIMPAS e o Comprasnet.BA, bem como à base de notas fiscais eletrônicas."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O art. 8º do Decreto estadual nº 22.886/2024 estabelece que serão utilizados como métodos para obtenção do preço estimado a média, a mediana ou o menor dos valores obtidos, incidindo sobre conjunto de 3 ou mais preços oriundos dos parâmetros do art. 5º (como SIMPAS, Comprasnet.BA, contratações similares até 1 ano, pesquisa direta com no mínimo 3 fornecedores até 6 meses e notas fiscais eletrônicas até 1 ano), desconsiderados os valores inexequíveis, inconsistentes e excessivamente elevados.",
+        "pegadinha": "O decreto admite três métodos básicos (média, mediana ou menor valor) — e outros justificados (§ 1º) —, exige amostra mínima de 3 preços (não 5) e determina o descarte de valores extremos/inconsistentes.",
+        "resumo": "Decreto 22.886/2024 (art. 8º): média, mediana ou menor preço sobre ≥ 3 preços válidos, descartando distorções."
+      }
+    },
+    {
+      "id": "lba-022",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Acesso à Informação na BA (Lei 12.618/2012)",
+      "banca": "FCC",
+      "enunciado": "De acordo com a Lei estadual nº 12.618/2012, que regula o acesso a informações no âmbito do Poder Executivo do Estado da Bahia, se não for possível conceder o acesso imediato, o órgão ou entidade deverá responder ao pedido no prazo de",
+      "alternativas": [
+        "10 dias corridos, prorrogáveis por mais 5 dias, cabendo recurso único ao Governador do Estado no prazo de 15 dias.",
+        "15 dias úteis, improrrogáveis, cabendo recurso exclusivamente ao Poder Judiciário em caso de negativa.",
+        "30 dias corridos, prorrogáveis por igual período, cabendo recurso em última instância administrativa à Secretaria da Fazenda.",
+        "20 dias corridos, prorrogáveis por mais 20 dias, cabendo recurso em 5 dias à autoridade superior, que decidirá em 10 dias.",
+        "20 dias corridos, prorrogáveis por mais 10 dias mediante justificativa expressa, cabendo, em caso de indeferimento, recurso em 10 dias à autoridade hierarquicamente superior e, persistindo a negativa, recurso em última instância administrativa ao Comitê Gestor de Acesso à Informação (CGAI)."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Pela Lei estadual nº 12.618/2012, o prazo para fornecimento da informação é de 20 dias corridos, prorrogáveis por mais 10 dias mediante justificativa expressa com ciência do requerente. Negado o acesso, cabe recurso em 10 dias à autoridade hierarquicamente superior (que se manifesta em 15 dias — art. 13) e, mantida a negativa, recurso em última instância administrativa ao Comitê Gestor de Acesso à Informação — CGAI (art. 14).",
+        "pegadinha": "Atenção às particularidades da Lei baiana 12.618/2012: o prazo da resposta segue 20 + 10 dias e o 1º recurso é em 10 dias, mas a autoridade superior tem 15 dias para responder (diferente dos 5 dias da LAI federal) e a instância recursal final no Executivo estadual é o CGAI.",
+        "resumo": "LAI-BA: resposta em 20 + 10 dias; recurso em 10 dias (superior decide em 15 dias); última instância = CGAI."
+      }
+    },
+    {
+      "id": "lba-023",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Acesso à Informação na BA (Lei 12.618/2012)",
+      "banca": "FCC",
+      "enunciado": "Nos termos da Lei estadual nº 12.618/2012, quanto aos graus de classificação de informações imprescindíveis à segurança da sociedade ou do Estado da Bahia e seus prazos máximos de restrição de acesso,",
+      "alternativas": [
+        "a informação classificada como ultrassecreta tem prazo máximo de restrição de 50 anos, prorrogável indefinidamente.",
+        "os prazos máximos de restrição de acesso são de 25 anos para a informação ultrassecreta, 15 anos para a secreta e 5 anos para a reservada.",
+        "as informações que puderem colocar em risco a segurança do Governador, do Vice-Governador e de seus cônjuges e filhos serão classificadas como ultrassecretas por 25 anos.",
+        "os prazos máximos de restrição de acesso são de 30 anos para a informação ultrassecreta, 20 anos para a secreta e 10 anos para a reservada.",
+        "é vedada a reavaliação, de ofício ou mediante provocação, da classificação de informações sigilosas antes do término do prazo fixado."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A Lei estadual nº 12.618/2012 fixa os prazos máximos de restrição de acesso em: 25 anos (ultrassecreta), 15 anos (secreta) e 5 anos (reservada). Informações que possam pôr em risco a segurança do Governador, do Vice-Governador e respectivos cônjuges e filhos ficam classificadas como reservadas até o término do mandato em exercício ou do último mandato em caso de reeleição.",
+        "pegadinha": "Trocar os prazos (25/15/5) ou classificar como 'ultrassecreta' a informação ligada à segurança do Governador e família (que é reservada e dura até o fim do mandato/reeleição). O CGAI pode rever de ofício ou mediante provocação a classificação.",
+        "resumo": "Sigilo na Lei 12.618/2012: Ultrassecreta 25a | Secreta 15a | Reservada 5a."
+      }
+    },
+    {
+      "id": "lba-024",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "RPPS da Bahia (Lei 11.357/2009)",
+      "banca": "FCC",
+      "enunciado": "Sobre a organização do Regime Próprio de Previdência dos Servidores Públicos do Estado da Bahia (RPPS), disciplinada pela Lei estadual nº 11.357/2009, é correto afirmar que",
+      "alternativas": [
+        "os servidores ocupantes exclusivamente de cargos em comissão, sem vínculo efetivo, são segurados obrigatórios do RPPS estadual.",
+        "o FUNPREV destina-se aos servidores ingressantes a partir de 1º de janeiro de 2008, enquanto o BAPREV abrange os servidores que ingressaram até 31 de dezembro de 2007.",
+        "tanto o FUNPREV quanto o BAPREV operam exclusivamente sob o regime financeiro de repartição simples, sendo geridos pelo Instituto Nacional do Seguro Social (INSS).",
+        "há segregação de massas entre o FUNPREV, fundo financeiro que abrange servidores ingressantes até 31 de dezembro de 2007, e o BAPREV, fundo previdenciário que abrange servidores ingressantes a partir de 1º de janeiro de 2008, sob gestão da SUPREV.",
+        "a Lei nº 11.357/2009 aplica-se apenas aos servidores civis do Poder Executivo, excluindo servidores dos Poderes Legislativo e Judiciário."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A Lei estadual nº 11.357/2009 organiza o RPPS dos servidores efetivos (civis e militares) de todos os Poderes da Bahia, gerido pela Superintendência de Previdência (SUPREV), segregando os segurados entre o FUNPREV (fundo financeiro/repartição simples — ingressantes até 31/12/2007) e o BAPREV (fundo previdenciário/capitalização — ingressantes a partir de 01/01/2008). Ocupantes exclusivamente de cargo em comissão vinculam-se ao RGPS.",
+        "pegadinha": "Inverter as datas e finalidades de FUNPREV (até 31/12/2007, financeiro) e BAPREV (a partir de 01/01/2008, previdenciário/capitalização), ou incluir comissionados puros no RPPS.",
+        "resumo": "RPPS-BA (SUPREV): FUNPREV (até 31/12/2007) vs BAPREV (a partir de 01/01/2008). Comissionado exclusivo = RGPS."
+      }
+    },
+    {
+      "id": "lba-025",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Lei Orgânica da PGE-BA (LC 59/2025)",
+      "banca": "FCC",
+      "enunciado": "Nos termos da Lei Complementar estadual nº 59/2025 (Lei Orgânica da Procuradoria Geral do Estado da Bahia), a Procuradoria Geral do Estado",
+      "alternativas": [
+        "é órgão auxiliar do Poder Judiciário estadual, encarregado exclusivamente da cobrança judicial da dívida ativa tributária.",
+        "exerce a representação judicial apenas da Administração direta, não compreendendo a orientação jurídica de autarquias e fundações públicas.",
+        "é instituição essencial à justiça que tem por função constitucional exercer a representação judicial e extrajudicial, a consultoria e o assessoramento jurídico do Estado, bem como a orientação jurídica das autarquias e fundações públicas.",
+        "tem como órgão máximo colegiado o Conselho Superior, cuja presidência compete exclusivamente ao Procurador Corregedor.",
+        "não integra a Administração Superior o Centro de Estudos e Aperfeiçoamento, cujo Procurador-Chefe é impedido de compor o Conselho Superior."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O art. 2º da Lei Complementar nº 59/2025 define a PGE-BA como instituição essencial à justiça com função constitucional de exercer a representação judicial e extrajudicial, a consultoria e o assessoramento jurídico do Estado, bem como a orientação jurídica das entidades da Administração indireta (autarquias e fundações públicas). O Conselho Superior é presidido pelo Procurador-Geral do Estado e tem entre seus membros natos os Procuradores-Gerais Adjuntos, o Procurador Corregedor, os Procuradores-Chefes das Especializadas e o Procurador-Chefe do Centro de Estudos e Aperfeiçoamento.",
+        "pegadinha": "A PGE não pertence ao Judiciário (é função essencial à justiça ligada ao Executivo), atua também extrajudicialmente e orienta autarquias e fundações públicas. Quem preside o Conselho Superior é o Procurador-Geral do Estado.",
+        "resumo": "PGE-BA (LC 59/2025): representação judicial/extrajudicial + consultoria/assessoramento do Estado + orientação a autarquias/fundações."
+      }
+    },
+    {
+      "id": "lba-026",
+      "disciplina": "Legislação Estadual da Bahia",
+      "topico": "Lei Orgânica da PGE-BA (LC 59/2025)",
+      "banca": "FCC",
+      "enunciado": "De acordo com o art. 59 da Lei Complementar estadual nº 59/2025 (Lei Orgânica da PGE-BA), entre as atribuições do Procurador Corregedor inclui-se",
+      "alternativas": [
+        "instaurar apurações preliminares, correições e inspeções, encaminhar ao Conselho Superior relatório e parecer conclusivo sobre estágio probatório e promoção por merecimento dos Procuradores e propor à autoridade competente soluções consensuais alternativas ao PAD ou a instauração de sindicâncias e PADs.",
+        "julgar em última instância, de forma monocrática e irrecorrível, todos os processos administrativos disciplinares movidos contra Procuradores do Estado.",
+        "exercer com exclusividade a representação judicial do Estado da Bahia perante os Tribunais Superiores em Brasília.",
+        "elaborar a proposta orçamentária anual do Estado e encaminhá-la diretamente à Assembleia Legislativa, independentemente do Governador.",
+        "substituir automaticamente o Governador do Estado em seus impedimentos e licenças temporárias."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O art. 59 da LC estadual nº 59/2025 elenca entre as atribuições do Procurador Corregedor: expedir atos de orientação e fiscalização nas unidades da PGE (I); instaurar apurações preliminares, correições e inspeções (II); encaminhar ao Conselho Superior relatório e parecer conclusivo sobre estágio probatório e promoção por merecimento da carreira (III); dar ciência ao PGE e ao Conselho Superior das correições (IV); propor medidas de aperfeiçoamento (V); propor soluções consensuais alternativas ao PAD (VI) e propor a instauração de sindicâncias e PADs (VII).",
+        "pegadinha": "O Procurador Corregedor orienta, fiscaliza, faz correições e propõe a instauração de sindicâncias/PADs ou soluções consensuais alternativas — não julga monocraticamente em última instância irrecorrível nem exerce funções típicas do Governador ou de chefia orçamentária.",
+        "resumo": "Procurador Corregedor (art. 59 LC 59/2025): correições/inspeções, parecer sobre estágio/merecimento, propor PAD ou solução consensual."
+      }
     }
   ]
 }

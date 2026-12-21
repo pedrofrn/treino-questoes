@@ -19,70 +19,29 @@
       "prioridade": 1,
       "modo": "celular",
       "topicos": [
-        "Reescrita de frases",
-        "Concordância verbal e nominal",
-        "Regência verbal e nominal",
-        "Crase",
-        "Pontuação"
+        "Ortografia e acentuação gráfica",
+        "Pontuação e crase",
+        "Verbos, vozes verbais e pronomes",
+        "Concordância e regência",
+        "Coesão, reescrita e interpretação",
+        "Redação oficial"
       ]
     },
     {
-      "id": "dados-ia",
-      "nome": "Governança de Dados e IA",
-      "nomeCurto": "Dados e IA",
-      "arquivo": "banco/core/dados-ia.json",
+      "id": "igualdade-racial-ba",
+      "nome": "Relações Étnico-Raciais, Igualdade Racial e Gênero",
+      "nomeCurto": "Igualdade Racial",
+      "arquivo": "banco/especificos/igualdade-racial-ba.json",
       "grupo": "Conhecimentos Gerais",
       "prioridade": 1,
       "modo": "celular",
       "topicos": [
-        "Governança e qualidade de dados",
-        "IA generativa e LLMs",
-        "Engenharia de prompts",
-        "Vieses e supervisão humana",
-        "LGPD no setor público"
-      ]
-    },
-    {
-      "id": "direito-constitucional",
-      "nome": "Direito Constitucional",
-      "nomeCurto": "Constitucional",
-      "arquivo": "banco/core/direito-constitucional.json",
-      "grupo": "Conhecimentos Gerais",
-      "prioridade": 2,
-      "modo": "celular",
-      "topicos": [
-        "Direitos e garantias fundamentais",
-        "Administração Pública (art. 37)",
-        "Organização do Estado e competências"
-      ]
-    },
-    {
-      "id": "direito-administrativo",
-      "nome": "Direito Administrativo",
-      "nomeCurto": "Administrativo",
-      "arquivo": "banco/core/direito-administrativo.json",
-      "grupo": "Conhecimentos Gerais",
-      "prioridade": 2,
-      "modo": "celular",
-      "topicos": [
-        "Atos administrativos",
-        "Poderes administrativos",
-        "Licitações e Contratos (Lei 14.133/2021)",
-        "Improbidade Administrativa"
-      ]
-    },
-    {
-      "id": "administracao",
-      "nome": "Administração Geral e Pública",
-      "nomeCurto": "Administração",
-      "arquivo": "banco/core/administracao.json",
-      "grupo": "Conhecimentos Gerais",
-      "prioridade": 2,
-      "modo": "celular",
-      "topicos": [
-        "Funções administrativas (PODC)",
-        "Modelos de Administração Pública",
-        "Planejamento estratégico e SWOT"
+        "Lei BA 13.182/2014 e Decreto BA 15.353/2014",
+        "CF/88, Constituição da BA e Lei 12.288/2010",
+        "Lei 7.716/1989 e Injúria Racial (Lei 14.532/2023)",
+        "Convenções Internacionais (ONU, OEA, CEDAW, Belém do Pará)",
+        "Lei Maria da Penha, Igualdade Salarial e Assédio",
+        "Racismo estrutural/institucional e nome social"
       ]
     },
     {
@@ -91,34 +50,83 @@
       "nomeCurto": "RLM",
       "arquivo": "banco/core/rlm.json",
       "grupo": "Conhecimentos Gerais",
-      "prioridade": 3,
+      "prioridade": 2,
       "modo": "mesa",
       "topicos": [
-        "Equivalências e negações lógicas",
-        "Porcentagem",
-        "Análise combinatória"
+        "Lógica proposicional, negações e equivalências",
+        "Relações arbitrárias, sequências e orientação",
+        "Conjuntos, frações e múltiplos/divisores",
+        "Razão, proporção, regra de três e porcentagem",
+        "Estatística básica e tabelas"
       ]
     },
     {
-      "id": "igualdade-racial-ba",
-      "nome": "Igualdade Racial e de Gênero",
-      "nomeCurto": "Igualdade Racial",
-      "arquivo": "banco/especificos/igualdade-racial-ba.json",
+      "id": "administracao",
+      "nome": "Administração",
+      "nomeCurto": "Administração",
+      "arquivo": "banco/core/administracao.json",
       "grupo": "Conhecimentos Específicos",
       "prioridade": 1,
       "modo": "celular",
       "topicos": [
-        "Estatuto da Igualdade Racial da BA (Lei 13.182/2014)",
-        "Decreto BA 15.353/2014",
-        "Estatuto da Igualdade Racial (Lei 12.288/2010)",
-        "Lei 7.716/1989 e Injúria Racial",
-        "Lei Maria da Penha (Lei 11.340/2006)",
-        "Racismo estrutural e institucional"
+        "Administração Pública, governança e 3Es",
+        "Processo organizacional, processos, projetos e contratos",
+        "Qualidade, riscos, controles e planejamento estratégico",
+        "Gestão de pessoas, competências e comportamento",
+        "Materiais, patrimônio, gestão documental e conhecimento"
+      ]
+    },
+    {
+      "id": "dados-ia",
+      "nome": "Gestão de Dados, Transformação Digital e IA",
+      "nomeCurto": "Dados e IA",
+      "arquivo": "banco/core/dados-ia.json",
+      "grupo": "Conhecimentos Específicos",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "Governança, tratamento, qualidade e análise de dados",
+        "Visualização, KPIs e planilhas eletrônicas",
+        "Transformação digital e automação",
+        "IA, aprendizado de máquina, IA generativa e prompts",
+        "Uso responsável de IA, segurança da informação e LGPD"
+      ]
+    },
+    {
+      "id": "direito-constitucional",
+      "nome": "Direito Constitucional",
+      "nomeCurto": "Constitucional",
+      "arquivo": "banco/core/direito-constitucional.json",
+      "grupo": "Conhecimentos Específicos",
+      "prioridade": 2,
+      "modo": "celular",
+      "topicos": [
+        "Princípios, direitos individuais, sociais e nacionalidade",
+        "Organização político-administrativa do Estado",
+        "Administração Pública e servidores públicos",
+        "Advocacia Pública (arts. 131–132 CF)",
+        "Constituição do Estado da Bahia (Adm. Pública e PGE-BA)"
+      ]
+    },
+    {
+      "id": "direito-administrativo",
+      "nome": "Direito Administrativo",
+      "nomeCurto": "Administrativo",
+      "arquivo": "banco/core/direito-administrativo.json",
+      "grupo": "Conhecimentos Específicos",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "Princípios, organização administrativa e poderes",
+        "Atos administrativos, agentes e serviços públicos",
+        "Licitações e Contratos (Lei 14.133/2021)",
+        "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
+        "LAI (Lei 12.527/2011) e LGPD no Poder Público"
       ]
     },
     {
       "id": "legislacao-ba",
-      "nome": "Legislação Estadual da Bahia",
+      "nome": "Legislação Estadual da Bahia (PGE-BA)",
       "nomeCurto": "Legislação BA",
       "arquivo": "banco/especificos/legislacao-ba.json",
       "grupo": "Conhecimentos Específicos",
@@ -126,21 +134,26 @@
       "modo": "celular",
       "topicos": [
         "Estatuto dos Servidores da BA (Lei 6.677/1994)",
-        "Processo Administrativo da BA (Lei 12.209/2011)"
+        "Processo Administrativo da BA (Lei 12.209/2011)",
+        "Licitações BA (Lei 14.634/2023 e Decretos 22.885/22.886)",
+        "RPPS BA (Lei 11.357/2009) e LAI BA (Lei 12.618/2012)",
+        "Lei Orgânica da PGE-BA (LC 59/2025)"
       ]
     },
     {
       "id": "afo-casp",
-      "nome": "AFO e Contabilidade Pública (CASP)",
+      "nome": "Direito Financeiro e Contabilidade Pública (CASP)",
       "nomeCurto": "AFO e CASP",
       "arquivo": "banco/especificos/afo-casp.json",
       "grupo": "Conhecimentos Específicos",
       "prioridade": 2,
       "modo": "mesa",
       "topicos": [
-        "Princípios orçamentários e PPA/LDO/LOA",
-        "Estágios da despesa e Lei 4.320/1964",
-        "LRF (LC 101/2000) e MCASP"
+        "Lei 4.320/1964, PPA/LDO/LOA, ciclo e princípios",
+        "Receita, despesa, créditos adicionais, RAP e DEA",
+        "LRF (LC 101/2000) e fiscalização orçamentária",
+        "CASP: regimes, naturezas, PCASP e patrimônio público",
+        "Adiantamento, encerramento e Demonstrações Contábeis"
       ]
     }
   ]

@@ -242,6 +242,246 @@
         "pegadinha": "Confundir com a concepção individualista (desvio de indivíduos) ou com uma visão restrita da institucional; o racismo estrutural independe de dolo explícito.",
         "resumo": "Racismo estrutural: integra o funcionamento normal da sociedade, não é exceção."
       }
+    },
+    {
+      "id": "ir-ba-013",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Constituição Federal (arts. 1º, 3º, 4º, 5º e 7º, XXX)",
+      "banca": "FCC",
+      "enunciado": "À luz das disposições da Constituição Federal sobre igualdade racial e de gênero, é correto afirmar que",
+      "alternativas": [
+        "o repúdio ao terrorismo e ao racismo está previsto expressamente como objetivo fundamental da República Federativa do Brasil no art. 3º.",
+        "a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei, e é proibida a diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil.",
+        "a promoção do bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação, é princípio específico das relações internacionais da República no art. 4º.",
+        "a prática do racismo constitui crime inafiançável, porém prescritível, sujeito à pena de detenção, nos termos do art. 5º, XLII.",
+        "a vedação constitucional de diferença de salários prevista no art. 7º, XXX, refere-se exclusivamente aos critérios de sexo e cor, não mencionando idade nem estado civil."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O art. 5º, XLII, da CF/88 estabelece que a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei. Já o art. 7º, XXX, proíbe diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil.",
+        "pegadinha": "Trocar a topografia constitucional: o repúdio ao terrorismo e ao racismo é princípio das relações internacionais (art. 4º, VIII), enquanto promover o bem de todos sem preconceitos é objetivo fundamental (art. 3º, IV); além disso, a pena do racismo é reclusão, não detenção.",
+        "resumo": "Art. 3º IV = objetivo; art. 4º VIII = relações internacionais; art. 5º XLII = reclusão, inafiançável e imprescritível; art. 7º XXX = sexo, idade, cor ou estado civil."
+      }
+    },
+    {
+      "id": "ir-ba-014",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Constituição do Estado da Bahia (Capítulo XXIII — Do Negro)",
+      "banca": "FCC",
+      "enunciado": "Considere as afirmativas abaixo, conforme o Capítulo XXIII (“Do Negro”, arts. 286 a 290) da Constituição do Estado da Bahia.\nI. Com países que mantiverem política oficial de discriminação racial, o Estado não poderá admitir participação, ainda que indireta, por meio de empresas neles sediadas, em licitação da Administração Pública direta ou indireta, nem manter intercâmbio cultural ou desportivo por delegações oficiais.\nII. A rede estadual de ensino e os cursos de formação e aperfeiçoamento do servidor público civil e militar incluirão em seus programas disciplina que valorize a participação do negro na formação histórica da sociedade brasileira.\nIII. Sempre que for veiculada publicidade estadual com mais de duas pessoas, será assegurada a inclusão de uma da raça negra.\nIV. O dia 13 de maio será considerado, no calendário oficial estadual, como Dia da Consciência Negra.\nEstá correto o que se afirma APENAS em",
+      "alternativas": [
+        "I e II.",
+        "II e III.",
+        "I, III e IV.",
+        "I, II e III.",
+        "II, III e IV."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Os itens I, II e III reproduzem exatamente os arts. 287, 288 e 289 da Constituição do Estado da Bahia. O item IV está incorreto porque o art. 290 define o dia 20 de novembro — e não 13 de maio — como Dia da Consciência Negra no calendário oficial.",
+        "pegadinha": "Trocar 20 de novembro por 13 de maio (data da abolição) ou duvidar dos números e alcances literais do texto baiano, como “mais de duas pessoas” na publicidade (art. 289) e a inclusão dos servidores militares nos cursos de formação (art. 288).",
+        "resumo": "CE-BA arts. 287-290: veda licitação/intercâmbio com países racistas; disciplina na rede e para servidores civis e militares; publicidade com +2 pessoas exige 1 negro; 20/11 Dia da Consciência Negra."
+      }
+    },
+    {
+      "id": "ir-ba-015",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial (Decreto 65.810/1969)",
+      "banca": "FCC",
+      "enunciado": "Nos termos do Artigo 1º, parágrafo 4º, da Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial (Decreto nº 65.810/1969), as medidas especiais tomadas para assegurar progresso adequado de certos grupos raciais ou étnicos que necessitem de proteção para o igual gozo de direitos humanos",
+      "alternativas": [
+        "não serão consideradas discriminação racial, desde que não conduzam à manutenção de direitos separados para diferentes grupos raciais e não prossigam após alcançados os seus objetivos.",
+        "constituem discriminação racial justificada, razão pela qual devem vigorar em caráter permanente, independentemente de atingirem seus objetivos.",
+        "somente serão admitidas se voltadas a indivíduos isolados, sendo vedada a adoção de medidas especiais destinadas a grupos raciais ou étnicos.",
+        "não serão consideradas discriminação racial apenas quando previstas na constituição interna de cada Estado-Parte, dispensada qualquer limitação temporal.",
+        "serão consideradas discriminação racial reversa se implicarem tratamento preferencial no acesso à educação ou ao mercado de trabalho."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O Artigo 1º, § 4º, da Convenção (Decreto 65.810/1969) estabelece que medidas especiais (ações afirmativas) destinadas a assegurar progresso adequado de grupos raciais ou étnicos ou de indivíduos que necessitem de proteção não são consideradas discriminação racial, contanto que não mantenham direitos separados e cessem quando alcançados os seus objetivos.",
+        "pegadinha": "Afirmar que tais medidas são permanentes ou que configuram “discriminação reversa”. A Convenção legitima as ações afirmativas sob duas condições: não segregação permanente e temporalidade.",
+        "resumo": "Decreto 65.810/1969 (art. 1º, § 4º): medidas especiais temporárias não são discriminação; cessam quando atingem o objetivo."
+      }
+    },
+    {
+      "id": "ir-ba-016",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Convenção Interamericana contra o Racismo (Decreto 10.932/2022)",
+      "banca": "FCC",
+      "enunciado": "A Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância, promulgada no Brasil pelo Decreto nº 10.932/2022,",
+      "alternativas": [
+        "possui status normativo supralegal, abaixo da Constituição Federal, por não ter sido aprovada sob o rito qualificado do art. 5º, § 3º, da Constituição.",
+        "tem força de lei ordinária federal, restringindo-se a definir a discriminação racial direta praticada na esfera pública.",
+        "define discriminação múltipla ou agravada como aquela que ocorre apenas quando um mesmo agente pratica reiteradamente atos de racismo contra a mesma vítima.",
+        "admite a discriminação racial indireta sempre que o critério adotado seja formalmente neutro, ainda que desprovido de justificativa razoável e legítima.",
+        "foi incorporada com equivalência de emenda constitucional e define discriminação múltipla ou agravada como a preferência, distinção, exclusão ou restrição baseada, de modo concomitante, em dois ou mais fatores de discriminação."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Aprovada pelo Congresso Nacional nos termos do art. 5º, § 3º, da CF/88 (dois turnos, três quintos dos votos em cada Casa), a Convenção promulgada pelo Decreto 10.932/2022 possui status equivalente ao de emenda constitucional. Em seu Artigo 1º, item 3, define discriminação múltipla ou agravada como a baseada, de modo concomitante, em dois ou mais critérios discriminatórios (interseccionalidade).",
+        "pegadinha": "Atribuir status meramente supralegal (como ocorre com tratados de direitos humanos aprovados pelo rito comum) ou confundir discriminação múltipla com reincidência do agressor.",
+        "resumo": "Decreto 10.932/2022: status de emenda constitucional (art. 5º, § 3º); discriminação múltipla = 2 ou mais fatores concomitantes."
+      }
+    },
+    {
+      "id": "ir-ba-017",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "CEDAW (Decreto 4.377/2002)",
+      "banca": "FCC",
+      "enunciado": "De acordo com a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher — CEDAW (Decreto nº 4.377/2002), é correto afirmar:",
+      "alternativas": [
+        "O conceito de discriminação contra a mulher limita-se às restrições ocorridas nos campos político e econômico, excluído o âmbito civil e familiar.",
+        "As medidas especiais de proteção à maternidade são consideradas discriminatórias, devendo ser substituídas por regras neutras aplicáveis indistintamente a homens e mulheres.",
+        "A adoção de medidas especiais temporárias destinadas a acelerar a igualdade de fato entre o homem e a mulher, bem como de medidas especiais de proteção à maternidade, não será considerada discriminatória.",
+        "A definição de discriminação contra a mulher prevista no Artigo 1º depende do estado civil da mulher para produzir efeitos jurídicos.",
+        "As medidas especiais temporárias previstas no Artigo 4º não podem ser encerradas, mesmo após alcançados os objetivos de igualdade de oportunidade e de tratamento."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O Artigo 4º da CEDAW (Decreto 4.377/2002) dispõe expressamente que não serão consideradas discriminatórias: (1) as medidas especiais de caráter temporário destinadas a acelerar a igualdade de fato entre homem e mulher, que cessarão quando alcançados os objetivos; e (2) as medidas especiais que visem à proteção da maternidade.",
+        "pegadinha": "Restringir o Artigo 1º (que vale independentemente do estado civil e alcança os campos político, econômico, social, cultural, civil ou qualquer outro) ou tratar a proteção à maternidade como discriminação.",
+        "resumo": "CEDAW (art. 4º): medidas especiais temporárias e proteção à maternidade NÃO são discriminatórias."
+      }
+    },
+    {
+      "id": "ir-ba-018",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Convenção de Belém do Pará (Decreto 1.973/1996)",
+      "banca": "FCC",
+      "enunciado": "Nos termos dos Artigos 1º e 2º da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher — Convenção de Belém do Pará (Decreto nº 1.973/1996), a violência contra a mulher",
+      "alternativas": [
+        "compreende apenas os atos ocorridos no âmbito doméstico ou familiar, desde que o agressor coabite com a vítima.",
+        "abrange a violência física, sexual e psicológica ocorrida tanto na esfera privada quanto na esfera pública, inclusive a perpetrada ou tolerada pelo Estado e seus agentes, onde quer que ocorra.",
+        "restringe-se às condutas que resultem em lesão corporal ou morte, não incluindo o sofrimento psicológico.",
+        "exclui os atos praticados na comunidade por pessoas sem vínculo familiar com a vítima, por se tratarem de violência urbana comum.",
+        "não alcança condutas omissivas de agentes estatais, exigindo ação direta e comissiva para responsabilização."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O Artigo 1º define violência contra a mulher como qualquer ato ou conduta baseada no gênero que cause morte, dano ou sofrimento físico, sexual ou psicológico, tanto na esfera pública como na privada. O Artigo 2º especifica que ela abrange a violência ocorrida na família/unidade doméstica (quer o agressor compartilhe ou não a mesma residência), na comunidade (perpetrada por qualquer pessoa) e a perpetrada ou tolerada pelo Estado e seus agentes.",
+        "pegadinha": "Reduzir a Convenção à esfera doméstica ou exigir coabitação/dano físico; o tratado rompe a dicotomia público/privado e inclui a violência tolerada (omissão) pelo Estado.",
+        "resumo": "Belém do Pará: violência física, sexual e psicológica; esfera pública e privada; inclui família, comunidade e Estado."
+      }
+    },
+    {
+      "id": "ir-ba-019",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Lei da Igualdade Salarial (Lei 14.611/2023)",
+      "banca": "FCC",
+      "enunciado": "De acordo com o art. 5º da Lei federal nº 14.611/2023 (Lei da Igualdade Salarial), as pessoas jurídicas de direito privado com 100 ou mais empregados devem publicar semestralmente relatórios de transparência salarial e de critérios remuneratórios. Sobre essa obrigação, é correto afirmar:",
+      "alternativas": [
+        "Os relatórios devem divulgar nominalmente a remuneração individual de cada empregado, prevalecendo a transparência sobre a Lei Geral de Proteção de Dados Pessoais.",
+        "A obrigação alcança apenas empresas com mais de 500 empregados e tem periodicidade anual.",
+        "Verificada desigualdade salarial, a empresa fica dispensada de elaborar plano de ação caso recolha a multa administrativa correspondente.",
+        "Os dados devem ser anonimizados, observada a proteção de dados pessoais; o descumprimento da publicação sujeita o empregador a multa administrativa de até 3% da folha de salários, limitada a 100 salários mínimos.",
+        "O plano de ação para mitigação de desigualdade identificada no relatório será elaborado unilateralmente pela diretoria da empresa, vedada a participação de entidades sindicais."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O art. 5º da Lei 14.611/2023 exige das pessoas jurídicas de direito privado com 100 ou mais empregados a publicação semestral de relatórios com dados anonimizados, observada a LGPD. Identificada desigualdade, deve ser implementado plano de ação com metas, prazos e participação de entidades sindicais e representantes dos empregados (§ 2º). O descumprimento da publicação acarreta multa administrativa de até 3% da folha de salários, limitada a 100 salários mínimos (§ 3º).",
+        "pegadinha": "Alterar o piso de empregados (100), a periodicidade (semestral), o teto da multa (3% da folha, limite de 100 salários mínimos) ou afastar a LGPD e a participação sindical.",
+        "resumo": "Lei 14.611/2023: 100+ empregados, relatório semestral anonimizado (LGPD), multa até 3% da folha (teto 100 SM)."
+      }
+    },
+    {
+      "id": "ir-ba-020",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Prevenção e enfrentamento do assédio sexual (Lei 14.540/2023)",
+      "banca": "FCC",
+      "enunciado": "A Lei federal nº 14.540/2023 instituiu o Programa de Prevenção e Enfrentamento ao Assédio Sexual e demais Crimes contra a Dignidade Sexual e à Violência Sexual. Nos termos dessa lei, é correto afirmar que o Programa",
+      "alternativas": [
+        "aplica-se à administração pública direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, bem como às instituições privadas prestadoras de serviços públicos por concessão, permissão, autorização ou outra forma de delegação.",
+        "aplica-se exclusivamente aos órgãos da administração pública federal direta, cabendo a cada Estado decidir discricionariamente pela sua adoção.",
+        "faculta ao servidor público comunicar fatos de que tenha conhecimento, inexistindo dever legal de denúncia.",
+        "restringe a proteção contra retaliações exclusivamente à vítima, não contemplando testemunhas ou auxiliares em investigações.",
+        "não abrange a capacitação de agentes públicos, limitando-se à aplicação de sanções disciplinares após a ocorrência do ilícito."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Os arts. 1º e 2º da Lei 14.540/2023 abrangem toda a administração pública direta e indireta federal, estadual, distrital e municipal, estendendo-se às instituições privadas prestadoras de serviços públicos mediante concessão, permissão, autorização ou delegação (§ 1º). Além disso, o art. 4º inclui a capacitação de agentes públicos e o art. 5º prevê o dever legal de denúncia (§ 1º) e a apuração de retaliações contra vítimas, testemunhas e auxiliares (§ 2º).",
+        "pegadinha": "Limitar a lei à esfera federal ou excluir concessionárias/permissionárias, além de negar o dever legal de denúncia e a proteção a testemunhas.",
+        "resumo": "Lei 14.540/2023: toda a Adm. (direta/indireta, todos os entes) + delegatárias privadas; dever de denúncia e proteção contra retaliações."
+      }
+    },
+    {
+      "id": "ir-ba-021",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Igualdade formal, igualdade material e ações afirmativas (STF ADPF 186 e ADC 41)",
+      "banca": "FCC",
+      "enunciado": "A respeito dos princípios da igualdade formal e material e da jurisprudência consolidada do Supremo Tribunal Federal sobre ações afirmativas (ADPF 186 e ADC 41), é correto afirmar:",
+      "alternativas": [
+        "A igualdade prevista na Constituição Federal limita-se à dimensão formal, vedando qualquer tratamento diferenciado fundado em critério étnico-racial.",
+        "Na ADPF 186, o STF declarou inconstitucionais as cotas étnico-raciais em universidades públicas, admitindo apenas critérios exclusivamente socioeconômicos.",
+        "Na ADC 41, o STF considerou ilegítima a utilização de bancas de heteroidentificação em concursos públicos, admitindo apenas a autodeclaração pura do candidato.",
+        "As ações afirmativas possuem natureza definitiva e vitalícia, pois não guardam relação com a superação de desigualdades históricas.",
+        "O STF reconheceu a constitucionalidade das ações afirmativas de reserva de vagas em universidades (ADPF 186) e em concursos públicos (ADC 41) como instrumentos transitórios de efetivação da igualdade material, admitindo critérios subsidiários de heteroidentificação, respeitada a dignidade da pessoa humana e o contraditório."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Na ADPF 186 (cotas universitárias) e na ADC 41 (cotas em concursos públicos — Lei 12.990/2014), o STF afirmou que a CF/88 consagra a igualdade material, legitimando ações afirmativas proporcionais e transitórias para corrigir desigualdades históricas. Na ADC 41, validou também a utilização de critérios subsidiários de heteroidentificação (bancas), desde que respeitados a dignidade da pessoa humana, o contraditório e a ampla defesa.",
+        "pegadinha": "Contrariar as teses unânimes do STF: tanto as cotas étnico-raciais quanto as bancas de heteroidentificação foram declaradas constitucionais, e as ações afirmativas têm caráter transitório.",
+        "resumo": "ADPF 186 + ADC 41: igualdade material valida cotas transitórias e heteroidentificação subsidiária com contraditório."
+      }
+    },
+    {
+      "id": "ir-ba-022",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Discriminação direta e discriminação indireta",
+      "banca": "FCC",
+      "enunciado": "Uma empresa privada estabelece, em processo seletivo para vagas administrativas sem qualquer demanda física específica, exigência aparentemente neutra de altura mínima de 1,75 m, sem justificativa razoável e legítima. Na prática, o critério exclui desproporcionalmente candidatas mulheres. À luz do Direito Antidiscriminatório e dos tratados ratificados pelo Brasil, essa prática caracteriza",
+      "alternativas": [
+        "discriminação direta, pois a norma menciona expressamente o sexo como fator de exclusão.",
+        "discriminação indireta, pois um critério aparentemente neutro acarreta desvantagem desproporcional a determinado grupo sem justificativa razoável e legítima.",
+        "exercício regular da autonomia privada, insuscetível de controle por não haver intenção discriminatória explícita.",
+        "ação afirmativa lícita voltada à padronização do quadro de pessoal.",
+        "discriminação estrutural irrelevante juridicamente, pois a ausência de dolo afasta qualquer ilicitude."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A discriminação indireta (teoria do impacto desproporcional, consagrada inclusive no Artigo 1º, item 2, da Convenção Interamericana contra o Racismo) ocorre quando uma norma, prática ou critério aparentemente neutro produz desvantagem particular para pessoas pertencentes a um grupo protegido, sem objetivo ou justificativa razoável e legítima — independentemente de intenção explícita de discriminar.",
+        "pegadinha": "Confundir com discriminação direta (quando o fator proibido é usado abertamente) ou achar que a falta de dolo explícito torna o critério lícito.",
+        "resumo": "Discriminação indireta: critério aparentemente neutro + impacto desproporcional sem justificativa legítima (independe de dolo)."
+      }
+    },
+    {
+      "id": "ir-ba-023",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Discriminação por orientação sexual e identidade de gênero (STF ADO 26)",
+      "banca": "FCC",
+      "enunciado": "No julgamento conjunto da Ação Direta de Inconstitucionalidade por Omissão (ADO) 26 e do Mandado de Injunção (MI) 4.733, o Supremo Tribunal Federal decidiu que, até que sobrevenha lei específica editada pelo Congresso Nacional,",
+      "alternativas": [
+        "as condutas homofóbicas e transfóbicas configuram apenas ilícito civil, não podendo ser punidas na esfera penal por força da reserva legal estrita.",
+        "a homotransfobia deve ser punida exclusivamente como contravenção penal, de ação penal privada.",
+        "as condutas homofóbicas e transfóbicas enquadram-se nos tipos penais definidos na Lei nº 7.716/1989, sob a concepção social de racismo, ressalvada a liberdade religiosa, desde que não configure discurso de ódio.",
+        "o exercício da liberdade religiosa em templos foi proibido de abordar temas relacionados à sexualidade, mesmo sem incitação à violência ou discriminação.",
+        "os crimes de homotransfobia tornaram-se afiançáveis e prescritíveis, com regime distinto do previsto no art. 5º, XLII, da Constituição Federal."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Na ADO 26 e no MI 4.733 (2019), o STF reconheceu a mora inconstitucional do Congresso e conferiu interpretação conforme a Constituição para enquadrar a homofobia e a transfobia nos crimes da Lei 7.716/1989 (conceito social de racismo, logo inafiançáveis e imprescritíveis), até que seja editada lei específica. A Corte ressalvou expressamente a liberdade religiosa, desde que as manifestações não configurem discurso de ódio (incitação à discriminação, hostilidade ou violência).",
+        "pegadinha": "Negar a aplicação da Lei 7.716/1989, afirmar que a liberdade religiosa foi abolida ou afastar a imprescritibilidade e inafiançabilidade próprias do racismo.",
+        "resumo": "STF ADO 26: homotransfobia = racismo social (Lei 7.716/1989) até lei específica; preserva liberdade religiosa sem discurso de ódio."
+      }
+    },
+    {
+      "id": "ir-ba-024",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "topico": "Nome social na Administração Pública (Decreto 8.727/2016)",
+      "banca": "FCC",
+      "enunciado": "Nos termos do Decreto federal nº 8.727/2016, que dispõe sobre o uso do nome social e o reconhecimento da identidade de gênero de pessoas travestis e transexuais no âmbito da administração pública federal direta, autárquica e fundacional, é correto afirmar:",
+      "alternativas": [
+        "A inclusão do nome social nos registros de sistemas de informação e documentos oficiais somente pode ser requerida no ato do ingresso no serviço público ou do primeiro atendimento.",
+        "Nos sistemas de informação e cadastros, o nome civil deve aparecer em destaque principal, ficando o nome social restrito a anotações internas.",
+        "É facultado ao órgão público recusar o uso do nome social caso o interessado ainda não tenha obtido a retificação judicial do registro civil.",
+        "A pessoa travesti ou transexual pode requerer, a qualquer tempo, a inclusão de seu nome social, devendo os cadastros e sistemas exibir o campo “nome social” em destaque, acompanhado do nome civil apenas para fins administrativos internos.",
+        "O órgão público pode empregar livremente o nome civil em qualquer ato externo, independentemente de necessidade para o interesse público ou salvaguarda de direitos de terceiros."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O Decreto 8.727/2016 assegura que a pessoa travesti ou transexual pode requerer a inclusão do nome social a qualquer tempo (art. 6º), sem exigir retificação judicial prévia. Os sistemas e cadastros devem conter o campo “nome social” em destaque, ficando o nome civil restrito a fins administrativos internos (art. 3º). O emprego do nome civil acompanhado do nome social só se admite quando estritamente necessário ao interesse público e à salvaguarda de direitos de terceiros (art. 5º), sendo vedadas expressões pejorativas e discriminatórias (art. 2º, parágrafo único).",
+        "pegadinha": "Inverter qual nome fica em destaque (o nome social é que fica em destaque), exigir decisão judicial prévia ou limitar o momento do requerimento.",
+        "resumo": "Decreto 8.727/2016: requerimento a qualquer tempo; nome social em destaque; nome civil só para fins internos ou estrita necessidade."
+      }
     }
   ]
 }

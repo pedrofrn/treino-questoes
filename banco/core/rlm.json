@@ -62,6 +62,346 @@
         "pegadinha": "Usar arranjo (5 × 4 × 4 = 80), que conta a mesma comissão duas vezes, ou C(9,3) = 84, que ignora a exigência de exatamente 2 analistas.",
         "resumo": "Comissão não tem ordem: combinação de cada grupo, depois multiplique."
       }
+    },
+    {
+      "id": "rlm-004",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Equivalências lógicas",
+      "banca": "FCC",
+      "enunciado": "Uma proposição logicamente equivalente a “Se o processo é urgente, então ele tem prioridade na fila” é:",
+      "alternativas": [
+        "Se o processo não é urgente, então ele não tem prioridade na fila.",
+        "Se o processo não tem prioridade na fila, então ele não é urgente.",
+        "Se o processo tem prioridade na fila, então ele é urgente.",
+        "O processo é urgente e não tem prioridade na fila.",
+        "O processo é urgente ou não tem prioridade na fila."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Pela contrapositiva, “Se P, então Q” equivale a “Se não Q, então não P”: inverte-se a ordem das proposições e negam-se ambas.",
+        "pegadinha": "Apenas inverter (“Se Q, então P”) ou apenas negar (“Se ~P, então ~Q”) não produz equivalência lógica; “P e ~Q” é a negação da condicional.",
+        "resumo": "Equivalência contrapositiva: P → Q ≡ ~Q → ~P (inverte e nega tudo)."
+      }
+    },
+    {
+      "id": "rlm-005",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Equivalências lógicas",
+      "banca": "FCC",
+      "enunciado": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a “Se chove em Salvador, então o trânsito fica lento”.",
+      "alternativas": [
+        "Chove em Salvador ou o trânsito não fica lento.",
+        "Não chove em Salvador e o trânsito fica lento.",
+        "Chove em Salvador e o trânsito não fica lento.",
+        "Não chove em Salvador ou o trânsito fica lento.",
+        "Não chove em Salvador ou o trânsito não fica lento."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A condicional “Se P, então Q” equivale à disjunção “~P ou Q” (regra do NEYMA: nega a primeira, troca por “ou” e mantém a segunda).",
+        "pegadinha": "Trocar por “e” (“Chove e não fica lento”) gera a negação da condicional; negar ambas com “ou” (~P ∨ ~Q) não mantém a mesma tabela-verdade.",
+        "resumo": "P → Q ≡ ~P ∨ Q: nega a primeira, usa “ou” e mantém a segunda."
+      }
+    },
+    {
+      "id": "rlm-006",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Negação de proposições",
+      "banca": "FCC",
+      "enunciado": "A negação lógica da proposição “O edital foi publicado e o prazo de inscrição está aberto” é:",
+      "alternativas": [
+        "O edital não foi publicado ou o prazo de inscrição não está aberto.",
+        "O edital não foi publicado e o prazo de inscrição não está aberto.",
+        "O edital foi publicado ou o prazo de inscrição não está aberto.",
+        "Se o edital não foi publicado, então o prazo de inscrição não está aberto.",
+        "O edital não foi publicado, logo o prazo de inscrição está aberto."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Pela Lei de De Morgan, a negação da conjunção “P e Q” é “~P ou ~Q”: negam-se as duas proposições simples e troca-se o conectivo “e” por “ou”.",
+        "pegadinha": "Manter o conectivo “e” (“não foi publicado e não está aberto”) é o erro mais comum: para falsificar uma conjunção, basta que uma das partes seja falsa.",
+        "resumo": "De Morgan: ~(P ∧ Q) ≡ ~P ∨ ~Q (nega tudo e troca “e” por “ou”)."
+      }
+    },
+    {
+      "id": "rlm-007",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Tabela-verdade",
+      "banca": "FCC",
+      "enunciado": "Considere falsa a proposição composta: “Se Ana revisa o parecer, então Bruno arquiva os autos ou Carla protocola o ofício”. Com base nisso, é necessariamente verdade que:",
+      "alternativas": [
+        "Ana não revisa o parecer e Bruno arquiva os autos.",
+        "Ana revisa o parecer e Carla protocola o ofício.",
+        "Bruno arquiva os autos ou Carla protocola o ofício.",
+        "Se Bruno não arquiva os autos, então Ana não revisa o parecer.",
+        "Ana revisa o parecer, Bruno não arquiva os autos e Carla não protocola o ofício."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A condicional P → (Q ∨ R) só é falsa quando o antecedente P é verdadeiro e o consequente (Q ∨ R) é falso. Para a disjunção Q ∨ R ser falsa, tanto Q quanto R precisam ser falsos.",
+        "pegadinha": "Na disjunção inclusiva (“ou”), ser falsa exige que ambas as parcelas sejam falsas (não apenas uma delas). Assim, P = V, Q = F e R = F.",
+        "resumo": "Condicional falsa = antecedente V e consequente F; “ou” falso = ambos F."
+      }
+    },
+    {
+      "id": "rlm-008",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Quantificadores lógicos",
+      "banca": "FCC",
+      "enunciado": "A negação lógica da afirmação “Todos os contratos deste setor foram digitalizados” é:",
+      "alternativas": [
+        "Nenhum contrato deste setor foi digitalizado.",
+        "Todos os contratos deste setor não foram digitalizados.",
+        "Apenas um contrato deste setor não foi digitalizado.",
+        "Pelo menos um contrato deste setor não foi digitalizado.",
+        "Pelo menos um contrato deste setor foi digitalizado."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A negação do quantificador universal “Todo A é B” é o existencial “Algum A não é B” (ou “Pelo menos um A não é B”). Basta um contrato não digitalizado para falsificar “todos”.",
+        "pegadinha": "“Nenhum” nunca nega “Todo” (ambos podem ser falsos ao mesmo tempo); “apenas um” restringe demais a quantidade de exceções.",
+        "resumo": "Negação de “Todo A é B” = “Pelo menos um A não é B”."
+      }
+    },
+    {
+      "id": "rlm-009",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Dedução lógica",
+      "banca": "FCC",
+      "enunciado": "Três servidores — Lucas, Mariana e Pedro — atuam em setores distintos: Protocolo, Contratos e Finanças, não necessariamente nessa ordem. Sabe-se que: I) Lucas não atua em Contratos nem em Finanças; II) Mariana não atua em Finanças. Logo, é correto afirmar que:",
+      "alternativas": [
+        "Lucas atua em Contratos e Pedro atua em Protocolo.",
+        "Mariana atua em Contratos e Pedro atua em Finanças.",
+        "Mariana atua em Protocolo e Lucas atua em Finanças.",
+        "Pedro atua em Contratos e Mariana atua em Protocolo.",
+        "Lucas atua em Protocolo e Pedro atua em Contratos."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Como Lucas não está em Contratos nem em Finanças, ele atua no Protocolo. Restam Contratos e Finanças: como Mariana não está em Finanças, ela atua em Contratos, ficando Pedro em Finanças.",
+        "pegadinha": "Sempre comece pela pista que elimina mais opções (Lucas elimina dois setores) antes de distribuir os demais para evitar combinações inválidas.",
+        "resumo": "Elimine passo a passo: Lucas → Protocolo; Mariana → Contratos; Pedro → Finanças."
+      }
+    },
+    {
+      "id": "rlm-010",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Raciocínio sequencial",
+      "banca": "FCC",
+      "enunciado": "As letras da sigla PGEBA são repetidas indefinidamente, formando a sequência: P, G, E, B, A, P, G, E, B, A, ... Qual letra ocupa a 138ª posição dessa sequência?",
+      "alternativas": [
+        "P.",
+        "G.",
+        "E.",
+        "B.",
+        "A."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O ciclo tem 5 letras (P=1, G=2, E=3, B=4, A=5/resto 0). Dividindo 138 por 5, obtém-se quociente 27 e resto 3. A 3ª letra do ciclo é E.",
+        "pegadinha": "Usar o quociente ou confundir resto 0 (última letra do ciclo, A) com a primeira letra. O resto da divisão indica diretamente a posição dentro do ciclo.",
+        "resumo": "Sequência cíclica: divida a posição pelo tamanho do ciclo e olhe o resto."
+      }
+    },
+    {
+      "id": "rlm-011",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Orientação temporal",
+      "banca": "FCC",
+      "enunciado": "Uma reunião ocorreu em uma quarta-feira. Exatamente 100 dias depois dessa data, ocorrerá uma nova reunião. Em qual dia da semana será essa nova reunião?",
+      "alternativas": [
+        "Quinta-feira.",
+        "Sábado.",
+        "Terça-feira.",
+        "Segunda-feira.",
+        "Sexta-feira."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A semana tem ciclo de 7 dias. Dividindo 100 por 7, temos 14 semanas completas e resto 2 (100 = 7 × 14 + 2). Avançando 2 dias a partir de quarta-feira: quinta (+1), sexta-feira (+2).",
+        "pegadinha": "Contar quarta-feira como o 1º dia avançado levaria equivocadamente a quinta-feira; o resto 2 significa somar 2 dias ao dia de referência.",
+        "resumo": "Calendário: divida os dias por 7 e some apenas o resto ao dia inicial."
+      }
+    },
+    {
+      "id": "rlm-012",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Teoria dos conjuntos",
+      "banca": "FCC",
+      "enunciado": "Em um órgão público com 120 servidores, 75 participaram de um curso de Direito Administrativo, 60 participaram de um curso de Planilhas e 15 não participaram de nenhum dos dois cursos. Quantos servidores participaram de ambos os cursos?",
+      "alternativas": [
+        "30.",
+        "15.",
+        "20.",
+        "25.",
+        "45."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Dos 120 servidores, 120 − 15 = 105 participaram de pelo menos um curso. Pela inclusão-exclusão: 75 + 60 − x = 105 → 135 − x = 105 → x = 30 servidores em ambos.",
+        "pegadinha": "Esquecer de subtrair os 15 que não fizeram nenhum curso leva a 135 − 120 = 15 (erro clássico em diagramas de Venn).",
+        "resumo": "Interseção = (A + B) − (Total − Nenhum)."
+      }
+    },
+    {
+      "id": "rlm-013",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Frações e operações",
+      "banca": "FCC",
+      "enunciado": "Um analista precisava revisar um lote de processos. Na segunda-feira, revisou 2/5 do total; na terça-feira, revisou 1/3 do restante; na quarta-feira, revisou os últimos 48 processos, concluindo o lote. Quantos processos havia inicialmente no lote?",
+      "alternativas": [
+        "90.",
+        "100.",
+        "120.",
+        "150.",
+        "180."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Após revisar 2/5, restaram 3/5 do total. Na terça, revisou 1/3 de 3/5 = 1/5 do total. Assim, sobraram 3/5 − 1/5 = 2/5 do total, que correspondem a 48 processos: T = 48 × 5 / 2 = 120.",
+        "pegadinha": "Somar diretamente 2/5 + 1/3 ignora a expressão “do restante”, o que gera fração incorreta para a quarta-feira.",
+        "resumo": "“Fração do restante”: multiplique a fração pelo que sobrou, nunca some direto."
+      }
+    },
+    {
+      "id": "rlm-014",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Múltiplos e divisores",
+      "banca": "FCC",
+      "enunciado": "Em um sistema de monitoramento da Procuradoria, o backup automático do banco de dados ocorre a cada 12 horas, e a auditoria de logs ocorre a cada 18 horas. Se ambos os procedimentos foram executados juntos às 8h de segunda-feira, em qual dia e horário ocorrerão novamente juntos pela primeira vez?",
+      "alternativas": [
+        "Terça-feira, às 14h.",
+        "Terça-feira, às 8h.",
+        "Quarta-feira, às 8h.",
+        "Terça-feira, às 20h.",
+        "Quarta-feira, às 20h."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Eventos periódicos coincidem novamente após o MMC dos intervalos: MMC(12, 18) = 36 horas. Somando 36 horas a segunda-feira 8h: +24h = terça-feira 8h; +12h = terça-feira 20h.",
+        "pegadinha": "Somar 12 + 18 = 30 horas (terça 14h) ou usar o MDC(12, 18) = 6; encontros periódicos futuros exigem sempre o MMC.",
+        "resumo": "Eventos que voltam a coincidir no futuro = MMC dos períodos."
+      }
+    },
+    {
+      "id": "rlm-015",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Razões e proporções",
+      "banca": "FCC",
+      "enunciado": "Uma verba de R$ 45.000,00 será dividida entre três coordenações em partes diretamente proporcionais ao número de servidores de cada uma: 4, 5 e 6 servidores. Quanto receberá a coordenação com mais servidores?",
+      "alternativas": [
+        "R$ 12.000,00.",
+        "R$ 18.000,00.",
+        "R$ 15.000,00.",
+        "R$ 20.000,00.",
+        "R$ 22.500,00."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Soma das partes: 4 + 5 + 6 = 15 partes. Cada parte vale R$ 45.000,00 / 15 = R$ 3.000,00. A coordenação com 6 servidores receberá 6 × R$ 3.000,00 = R$ 18.000,00.",
+        "pegadinha": "Dividir igualmente por 3 (R$ 15.000,00) ou calcular a menor cota (R$ 12.000,00) sem observar que o enunciado pede a coordenação com mais servidores.",
+        "resumo": "Divisão direta: ache o valor de 1 parte (total ÷ soma) e multiplique."
+      }
+    },
+    {
+      "id": "rlm-016",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Regra de três simples",
+      "banca": "FCC",
+      "enunciado": "Com o mesmo ritmo de trabalho, 6 analistas concluem a digitalização de um acervo em 20 dias. Mantendo-se o mesmo ritmo individual, em quantos dias 8 analistas concluiriam esse mesmo serviço?",
+      "alternativas": [
+        "15 dias.",
+        "12 dias.",
+        "16 dias.",
+        "18 dias.",
+        "24 dias."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Mais analistas concluem o mesmo serviço em menos dias (grandezas inversamente proporcionais). Logo, o produto é constante: 6 × 20 = 8 × d → 120 = 8d → d = 15 dias.",
+        "pegadinha": "Multiplicar em cruz como se fossem diretamente proporcionais aumenta o prazo em vez de reduzi-lo; analise sempre o sentido das setas antes de montar a conta.",
+        "resumo": "Mais pessoas, menos tempo (inversa): multiplique em linha (6 × 20 = 8 × d)."
+      }
+    },
+    {
+      "id": "rlm-017",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Porcentagem",
+      "banca": "FCC",
+      "enunciado": "Na compra de equipamentos de informática, um órgão obteve 15% de desconto sobre o preço de tabela e pagou R$ 6.800,00. Qual era o preço de tabela antes do desconto?",
+      "alternativas": [
+        "R$ 7.820,00.",
+        "R$ 7.500,00.",
+        "R$ 7.900,00.",
+        "R$ 8.200,00.",
+        "R$ 8.000,00."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Um desconto de 15% significa que o valor pago corresponde a 85% (0,85) do preço original P. Assim: 0,85 × P = 6.800 → P = 6.800 / 0,85 = R$ 8.000,00.",
+        "pegadinha": "Somar 15% sobre R$ 6.800,00 gera R$ 7.820,00 — erro clássico, pois o desconto de 15% incidiu sobre o valor original, não sobre o valor já descontado.",
+        "resumo": "Para desfazer desconto de 15%, divida por 0,85; nunca multiplique por 1,15."
+      }
+    },
+    {
+      "id": "rlm-018",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Estatística",
+      "banca": "FCC",
+      "enunciado": "Em uma seleção interna, o candidato obteve nota 7,0 na prova objetiva (peso 3) e nota 9,0 na prova prática (peso 2). Qual foi sua média aritmética ponderada?",
+      "alternativas": [
+        "8,0.",
+        "7,8.",
+        "7,5.",
+        "8,2.",
+        "7,6."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Multiplica-se cada nota pelo respectivo peso e divide-se pela soma dos pesos: (7,0 × 3 + 9,0 × 2) / (3 + 2) = (21 + 18) / 5 = 39 / 5 = 7,8.",
+        "pegadinha": "Calcular a média aritmética simples (7,0 + 9,0) / 2 = 8,0 ignora que a prova objetiva tem peso maior.",
+        "resumo": "Média ponderada = soma de (valor × peso) dividida pela soma dos pesos."
+      }
+    },
+    {
+      "id": "rlm-019",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Estatística",
+      "banca": "FCC",
+      "enunciado": "A quantidade de atendimentos realizados por um guichê durante 6 dias úteis foi: 18, 12, 22, 14, 18 e 16. A mediana, a moda e a amplitude desse conjunto de dados são, respectivamente:",
+      "alternativas": [
+        "18, 18 e 10.",
+        "17, 16 e 10.",
+        "16, 18 e 12.",
+        "17, 18 e 10.",
+        "17, 18 e 12."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Ordenando os dados: 12, 14, 16, 18, 18, 22. Mediana (média dos dois centrais) = (16 + 18) / 2 = 17; Moda (valor mais frequente) = 18; Amplitude (máximo − mínimo) = 22 − 12 = 10.",
+        "pegadinha": "Calcular a mediana sem ordenar a lista antes leva à média de 22 e 14 (= 18), errando a posição central real.",
+        "resumo": "Mediana: ordene primeiro; Moda: mais repete; Amplitude: maior menos menor."
+      }
+    },
+    {
+      "id": "rlm-020",
+      "disciplina": "Raciocínio Lógico-Matemático",
+      "topico": "Interpretação de tabelas",
+      "banca": "FCC",
+      "enunciado": "A tabela indica o número de processos protocolados em um setor no 1º quadrimestre: Jan: 160 | Fev: 200 | Mar: 180 | Abr: 260. Considerando esses quatro meses, qual foi a média mensal de processos e o aumento percentual de janeiro para fevereiro, respectivamente?",
+      "alternativas": [
+        "200 processos e 20%.",
+        "190 processos e 25%.",
+        "200 processos e 25%.",
+        "210 processos e 25%.",
+        "200 processos e 40%."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Média mensal = (160 + 200 + 180 + 260) / 4 = 800 / 4 = 200 processos. Aumento de jan (160) para fev (200): diferença de 40 sobre a base inicial 160 → 40 / 160 = 0,25 = 25%.",
+        "pegadinha": "Dividir a diferença (40) pelo valor final (200) resulta em 20%; no cálculo de variação percentual, o denominador é sempre o valor inicial (referência).",
+        "resumo": "Variação percentual = (Final − Inicial) ÷ Inicial."
+      }
     }
   ]
 }

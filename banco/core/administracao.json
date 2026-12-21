@@ -62,6 +62,426 @@
         "pegadinha": "Classificar a lei como força por ser positiva, ou a deficiência da equipe como ameaça por ser negativa: o critério primeiro é interno × externo.",
         "resumo": "Interno: forças e fraquezas; externo: oportunidades e ameaças."
       }
+    },
+    {
+      "id": "adm-004",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Governança pública",
+      "banca": "FCC",
+      "enunciado": "De acordo com o Referencial Básico de Governança do TCU e o Decreto federal nº 9.203/2017, a governança pública compreende um conjunto de mecanismos de liderança, estratégia e controle postos em prática para",
+      "alternativas": [
+        "avaliar, direcionar e monitorar a gestão, com vistas à condução de políticas públicas e à prestação de serviços de interesse da sociedade.",
+        "planejar, executar e fiscalizar diretamente as rotinas operacionais de cada setor, substituindo a função da gestão administrativa.",
+        "centralizar a tomada de decisão na alta cúpula, eliminando a necessidade de prestação de contas e de gestão de riscos.",
+        "assegurar exclusivamente a conformidade contábil das despesas, sem considerar o valor público entregue ao cidadão.",
+        "substituir os controles internos por auditorias externas periódicas, concentrando os mecanismos em normas, sanções e hierarquia."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Pelo art. 2º, I, do Decreto nº 9.203/2017 e pelo referencial do TCU, governança pública usa os mecanismos de liderança, estratégia e controle para avaliar, direcionar e monitorar (ADM) a gestão, gerando valor público à sociedade.",
+        "pegadinha": "Confundir governança com gestão: a gestão planeja, executa e controla o dia a dia operacional; a governança atua em nível superior avaliando, direcionando e monitorando a gestão.",
+        "resumo": "Governança: mecanismos LEC (liderança, estratégia, controle) + funções ADM (avaliar, direcionar, monitorar)."
+      }
+    },
+    {
+      "id": "adm-005",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Eficiência, eficácia e efetividade",
+      "banca": "FCC",
+      "enunciado": "Uma procuradoria implantou um programa de conciliação fiscal: reduziu o custo unitário por processo analisado, atingiu 100% da meta anual de acordos firmados e elevou de forma duradoura a arrecadação líquida revertida em serviços à população. Esses três resultados correspondem, respectivamente, a",
+      "alternativas": [
+        "eficácia, efetividade e eficiência.",
+        "efetividade, eficiência e eficácia.",
+        "eficiência, eficácia e efetividade.",
+        "eficiência, efetividade e eficácia.",
+        "eficácia, eficiência e efetividade."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Eficiência refere-se ao melhor uso dos recursos e redução de custos (meios); eficácia mede o alcance das metas planejadas (resultados imediatos); efetividade avalia o impacto real e duradouro gerado na sociedade.",
+        "pegadinha": "Trocar eficácia por efetividade: cumprir 100% da meta interna é eficácia; transformar a realidade social ou arrecadatória de forma sustentável é efetividade.",
+        "resumo": "Eficiência = meios/custo; Eficácia = metas; Efetividade = impacto social."
+      }
+    },
+    {
+      "id": "adm-006",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Processo organizacional: planejamento e departamentalização",
+      "banca": "FCC",
+      "enunciado": "Sobre os níveis de planejamento e os critérios de departamentalização na estrutura organizacional, é correto afirmar:",
+      "alternativas": [
+        "O planejamento operacional é elaborado pela alta cúpula, tem horizonte de longo prazo e abrange a organização como um todo.",
+        "A departamentalização funcional elimina o risco de visão fragmentada entre áreas, pois integra equipes multidisciplinares em torno de entregas temporárias.",
+        "O planejamento estratégico detalha tarefas rotineiras e procedimentos individuais de curto prazo para cada posto de trabalho.",
+        "A departamentalização por processos substitui completamente a hierarquia, extinguindo a necessidade de coordenação gerencial.",
+        "O planejamento tático atua no nível intermediário, traduzindo diretrizes estratégicas em planos departamentais de médio prazo, enquanto a estrutura matricial combina critérios funcional e por projetos, gerando dupla subordinação."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O planejamento divide-se em estratégico (institucional, longo prazo, global), tático (intermediário/departamental, médio prazo) e operacional (execução de tarefas, curto prazo). Já a departamentalização matricial combina estrutura funcional e por projetos, quebrando a unidade de comando (dupla subordinação).",
+        "pegadinha": "Inverter os níveis de planejamento (estratégico × operacional) ou atribuir à estrutura funcional a integração multidisciplinar que é própria da estrutura por projetos/matricial.",
+        "resumo": "Estratégico (longo/global), Tático (médio/setorial), Operacional (curto/tarefas); Matricial = dupla subordinação."
+      }
+    },
+    {
+      "id": "adm-007",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Direção e comunicação organizacional",
+      "banca": "FCC",
+      "enunciado": "Em uma unidade administrativa, relatórios de dificuldades operacionais encaminhados pela equipe técnica à chefia sofrem sucessivos cortes de dados negativos pelos supervisores intermediários antes de chegarem à diretoria. Esse fenômeno ilustra um fluxo de comunicação e uma barreira denominados, respectivamente,",
+      "alternativas": [
+        "comunicação descendente e sobrecarga de informação.",
+        "comunicação ascendente e filtragem.",
+        "comunicação lateral e percepção seletiva.",
+        "comunicação diagonal e ruído físico.",
+        "comunicação ascendente e feedback corretivo."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A comunicação ascendente parte dos níveis operacionais em direção aos superiores hierárquicos. A filtragem ocorre quando o emissor ou intermediário manipula ou omite informações para torná-las mais favoráveis ao receptor.",
+        "pegadinha": "Confundir filtragem (omissão intencional por quem transmite) com percepção seletiva (interpretação enviesada por quem recebe) ou trocar ascendente (de baixo para cima) por descendente (de cima para baixo).",
+        "resumo": "Base → topo = ascendente; omitir dados negativos no caminho = filtragem."
+      }
+    },
+    {
+      "id": "adm-008",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão de processos (BPM)",
+      "banca": "FCC",
+      "enunciado": "No gerenciamento de processos de negócio (BPM) aplicado a um órgão público, o mapeamento da situação atual com seus gargalos e retrabalhos, o redesenho do fluxo futuro otimizado e o enquadramento das rotinas de folha de pagamento e compras internas correspondem, respectivamente, a",
+      "alternativas": [
+        "modelagem TO-BE, modelagem AS-IS e processos finalísticos.",
+        "modelagem AS-IS, modelagem TO-BE e processos gerenciais.",
+        "modelagem TO-BE, modelagem AS-IS e processos de apoio.",
+        "modelagem AS-IS, modelagem TO-BE e processos de apoio.",
+        "cadeia de valor, benchmarking e processos finalísticos."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "AS-IS retrata o processo como é hoje (diagnóstico de gargalos); TO-BE desenha o processo futuro melhorado. Processos de apoio (ou suporte), como RH, TI e compras internas, viabilizam os processos finalísticos (entrega direta ao cidadão) e distinguem-se dos gerenciais (planejamento, monitoramento e decisão).",
+        "pegadinha": "Inverter AS-IS e TO-BE ou classificar compras internas e folha de pagamento como finalísticos: processos finalísticos entregam valor diretamente ao destinatário externo.",
+        "resumo": "AS-IS = atual; TO-BE = futuro; Apoio = suporte interno; Finalístico = entrega ao cidadão."
+      }
+    },
+    {
+      "id": "adm-009",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão de contratos",
+      "banca": "FCC",
+      "enunciado": "Na execução de contratos administrativos sob a ótica da boa governança contratual e da Lei nº 14.133/2021, a segregação de funções entre gestor e fiscal do contrato estabelece que compete, tipicamente,",
+      "alternativas": [
+        "ao fiscal acompanhar in loco a execução do objeto, anotar ocorrências em registro próprio e atestar entregas provisórias, enquanto ao gestor cabe coordenar o acompanhamento administrativo, instruir alterações, prorrogações e eventual apuração de sanções.",
+        "ao fiscal celebrar termos aditivos de valor e aplicar diretamente multas rescisórias à contratada, cabendo ao gestor apenas conferir a presença diária dos terceirizados.",
+        "ao gestor executar exclusivamente a conferência física dos bens entregues no almoxarifado, ficando vedado a ele acompanhar o cronograma financeiro do ajuste.",
+        "ao fiscal e ao gestor acumularem obrigatoriamente as funções de pregoeiro e ordenador de despesas no mesmo processo, para acelerar o fluxo de pagamentos.",
+        "ao fiscal dispensar registros formais de falhas contratuais quando a empresa contratada prometer verbalmente a regularização no mês seguinte."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O fiscal atua próximo à execução técnica/operacional do objeto (vistoria, registro de ocorrências, recebimento provisório). O gestor coordena a gestão global do contrato: acompanha relatórios dos fiscais, conduz aditivos, prorrogações, reequilíbrios, recebimento definitivo e encaminha sanções.",
+        "pegadinha": "Inverter os papéis entre gestor e fiscal ou ignorar o princípio da segregação de funções (art. 5º da Lei nº 14.133/2021), que veda concentrar funções incompatíveis no mesmo agente.",
+        "resumo": "Fiscal = acompanhamento in loco e registro de ocorrências; Gestor = coordenação geral, aditivos e sanções."
+      }
+    },
+    {
+      "id": "adm-010",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão de projetos",
+      "banca": "FCC",
+      "enunciado": "Durante o planejamento de um projeto de implantação de sistema eletrônico em um órgão público, o gerente decompôs hierarquicamente todas as entregas do projeto e identificou a sequência de atividades cuja soma de durações define o menor prazo possível de conclusão, sem folga disponível. Esses dois conceitos correspondem, respectivamente, a",
+      "alternativas": [
+        "termo de abertura do projeto (TAP) e matriz de responsabilidades (RACI).",
+        "tripla restrição e curva S de custos.",
+        "estrutura analítica do projeto (EAP/WBS) e caminho crítico.",
+        "cronograma de marcos e análise de valor agregado.",
+        "plano de comunicações e folga livre."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A EAP (ou WBS — Work Breakdown Structure) decompõe hierarquicamente o escopo do projeto em pacotes de trabalho orientados a entregas. O caminho crítico é a sequência de atividades com folga zero que determina a duração mínima total do projeto: qualquer atraso nele atrasa o projeto inteiro.",
+        "pegadinha": "Confundir EAP com TAP (documento que autoriza formalmente o projeto) ou achar que caminho crítico é o caminho mais curto: ele é o mais longo em duração, definindo o menor prazo total possível.",
+        "resumo": "EAP/WBS = decomposição de entregas; Caminho crítico = folga zero, define a duração mínima."
+      }
+    },
+    {
+      "id": "adm-011",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão da qualidade e ferramentas",
+      "banca": "FCC",
+      "enunciado": "Para reduzir o tempo de tramitação de processos, uma equipe aplicou o ciclo PDCA e utilizou duas ferramentas: a primeira organizou as possíveis causas raiz do atraso em categorias (método, mão de obra, máquina, material, medida e meio ambiente); a segunda priorizou os poucos tipos de falhas responsáveis por cerca de 80% das ocorrências. Essas ferramentas são, respectivamente,",
+      "alternativas": [
+        "5W2H e fluxograma.",
+        "gráfico de controle e folha de verificação.",
+        "diagrama de Pareto e histograma.",
+        "diagrama de Ishikawa e diagrama de Pareto.",
+        "matriz GUT e diagrama de dispersão."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O Diagrama de Ishikawa (causa e efeito ou espinha de peixe) organiza causas raiz em categorias como os 6Ms. O Diagrama de Pareto baseia-se na regra 80/20 para identificar os poucos problemas vitais responsáveis pela maior parte dos efeitos. Já o 5W2H estrutura planos de ação.",
+        "pegadinha": "Inverter a ordem (colocar Pareto antes de Ishikawa) ou confundir Ishikawa (causa-efeito) com 5W2H (plano de ação: o quê, por quê, onde, quando, quem, como, quanto).",
+        "resumo": "Causas (6Ms) = Ishikawa; Priorização 80/20 = Pareto; Plano de ação = 5W2H."
+      }
+    },
+    {
+      "id": "adm-012",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão de riscos e controles internos",
+      "banca": "FCC",
+      "enunciado": "À luz do modelo COSO e do modelo das três linhas (ou três linhas de defesa) na gestão de riscos e controles internos no setor público, é correto afirmar:",
+      "alternativas": [
+        "A primeira linha corresponde à auditoria interna, que deve executar os controles diários das operações administrativas.",
+        "A primeira linha engloba os gestores operacionais responsáveis por gerenciar riscos e aplicar controles no dia a dia; a segunda linha apoia e monitora gestão de riscos e conformidade; e a terceira linha é a auditoria interna, que presta avaliação independente.",
+        "O apetite a risco representa a eliminação absoluta de toda incerteza organizacional, pois órgãos públicos não podem conviver com riscos residuais.",
+        "A mitigação de riscos consiste exclusivamente em transferir o risco a terceiros mediante contratação de seguro, sendo vedada a adoção de controles preventivos internos.",
+        "O controle interno é responsabilidade exclusiva da controladoria ou auditoria interna, dispensando a participação dos servidores das áreas finalísticas."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "No modelo das três linhas: 1ª linha = gestão operacional (executa e responde pelos controles diários); 2ª linha = funções de gestão de riscos, compliance e controle gerencial (monitora e orienta); 3ª linha = auditoria interna (avaliação independente e objetiva). Apetite a risco é o nível de risco que a organização aceita assumir para atingir objetivos.",
+        "pegadinha": "Atribuir a responsabilidade pelos controles internos apenas à auditoria (3ª linha) ou confundir mitigar (reduzir probabilidade/impacto com controles) com transferir/compartilhar o risco.",
+        "resumo": "1ª linha = gestores; 2ª = riscos/compliance; 3ª = auditoria interna independente."
+      }
+    },
+    {
+      "id": "adm-013",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Planejamento estratégico: Balanced Scorecard (BSC)",
+      "banca": "FCC",
+      "enunciado": "O Balanced Scorecard (BSC) traduz a estratégia organizacional em objetivos e indicadores equilibrados sob quatro perspectivas clássicas. Acerca de sua estrutura e aplicação ao setor público, é correto afirmar:",
+      "alternativas": [
+        "Suas quatro perspectivas são planejamento, organização, direção e controle, sendo os indicadores exclusivamente financeiros.",
+        "A perspectiva de aprendizado e crescimento trata da satisfação dos cidadãos e da imagem institucional perante a sociedade.",
+        "A perspectiva de processos internos concentra-se na lucratividade de curto prazo e no retorno sobre o capital investido.",
+        "O BSC dispensa relações de causa e efeito entre indicadores, pois cada perspectiva é avaliada de forma isolada e sem vínculo com o mapa estratégico.",
+        "Suas quatro perspectivas são financeira, clientes, processos internos e aprendizado e crescimento; no setor público, a perspectiva financeira costuma atuar como restrição orçamentária ou meio, colocando-se a missão institucional e o atendimento ao cidadão no topo."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Criado por Kaplan e Norton, o BSC integra 4 perspectivas ligadas por relações de causa e efeito no mapa estratégico: Financeira, Clientes, Processos Internos e Aprendizado e Crescimento (pessoas, sistemas e cultura). Em órgãos públicos, o lucro não é o fim: a missão/cidadão vai ao topo e o orçamento funciona como meio/restrição.",
+        "pegadinha": "Confundir as 4 perspectivas do BSC com PODC ou afirmar que o setor público mantém o lucro/retorno financeiro como objetivo máximo.",
+        "resumo": "BSC: Financeira, Clientes, Processos Internos e Aprendizado e Crescimento (no setor público, cidadão/missão no topo)."
+      }
+    },
+    {
+      "id": "adm-014",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Indicadores de desempenho",
+      "banca": "FCC",
+      "enunciado": "Na avaliação de resultados da Administração Pública, dois indicadores são frequentemente utilizados para mensurar, respectivamente, a obtenção de insumos ao menor custo possível sem perda de padrão mínimo de qualidade e o grau de conformidade dos serviços prestados a padrões elevados de qualidade e satisfação do usuário. Trata-se das dimensões de",
+      "alternativas": [
+        "economicidade e excelência.",
+        "efetividade e execução.",
+        "eficácia e legalidade.",
+        "eficiência e impessoalidade.",
+        "excelência e economicidade."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "No modelo dos 6Es de indicadores de desempenho no setor público (GesPública), economicidade mede a capacidade de obter e utilizar recursos com menor custo mantendo padrões de qualidade; excelência mede a conformidade a critérios e padrões de qualidade/satisfação na prestação do serviço.",
+        "pegadinha": "Inverter a ordem dos conceitos ou confundir economicidade (foco no custo de aquisição/obtenção dos insumos) com execução (realização física/orçamentária dos processos e projetos).",
+        "resumo": "6Es: Economicidade (menor custo nos insumos), Execução, Eficiência, Eficácia, Efetividade e Excelência (padrão de qualidade)."
+      }
+    },
+    {
+      "id": "adm-015",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão por competências",
+      "banca": "FCC",
+      "enunciado": "A gestão por competências na Administração Pública orienta ações de recrutamento, capacitação e avaliação de desempenho com base no modelo CHA e no mapeamento de lacunas (gaps). Nesse contexto, é correto afirmar:",
+      "alternativas": [
+        "Competência limita-se aos títulos acadêmicos e ao tempo de serviço do servidor, independentemente de sua entrega no trabalho.",
+        "No modelo CHA, a letra A representa a autoridade hierárquica conferida ao cargo ocupado pelo servidor.",
+        "A competência articula conhecimentos (saber), habilidades (saber fazer) e atitudes (querer fazer), e o mapeamento de lacunas compara as competências necessárias à estratégia do órgão com as já existentes na equipe para direcionar capacitações.",
+        "O mapeamento de lacunas deve ser realizado apenas após a realização dos cursos de treinamento, para justificar o orçamento já gasto.",
+        "Atitudes correspondem ao domínio teórico das normas legais, enquanto conhecimentos equivalem à predisposição comportamental do servidor."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O modelo CHA reúne Conhecimento (saber teórico), Habilidade (saber fazer prático) e Atitude (querer fazer / postura comportamental) mobilizados para gerar entrega. O mapeamento de gaps identifica a diferença entre competências requeridas e disponíveis, orientando planos de desenvolvimento e alocação.",
+        "pegadinha": "Trocar os significados do CHA (ex.: chamar conhecimento de atitude ou A de autoridade) ou reduzir competência a diplomas sem aplicação prática.",
+        "resumo": "CHA = Conhecimento (saber) + Habilidade (saber fazer) + Atitude (querer fazer); Gap = necessário − existente."
+      }
+    },
+    {
+      "id": "adm-016",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Comportamento organizacional: motivação",
+      "banca": "FCC",
+      "enunciado": "Considerando as teorias motivacionais de Maslow, Herzberg e Vroom no comportamento organizacional, é correto afirmar:",
+      "alternativas": [
+        "Para Herzberg, melhores salários e condições físicas adequadas são fatores motivacionais capazes de gerar, por si sós, alto nível de motivação duradoura.",
+        "Na teoria dos dois fatores de Herzberg, fatores higiênicos (extrínsecos, como salário e ambiente físico) evitam a insatisfação, enquanto fatores motivacionais (intrínsecos, como realização e reconhecimento) geram efetiva satisfação e motivação.",
+        "Na hierarquia de Maslow, as necessidades de autorrealização ocupam a base da pirâmide e devem ser atendidas antes das necessidades fisiológicas.",
+        "Na teoria da expectativa de Vroom, a motivação independe do valor atribuído pelo indivíduo à recompensa (valência), bastando que o chefe ordene a tarefa.",
+        "Segundo Herzberg, o oposto de satisfação no trabalho é a insatisfação, razão pela qual corrigir falhas salariais produz automaticamente motivação elevada."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Para Herzberg, satisfação e insatisfação não são polos opostos: fatores higiênicos (extrínsecos) levam da insatisfação à não insatisfação; fatores motivacionais (intrínsecos, ligados ao conteúdo do trabalho) levam da não satisfação à satisfação. Em Maslow, a base são as necessidades fisiológicas e o topo é a autorrealização; em Vroom, motivação = Expectativa × Instrumentalidade × Valência.",
+        "pegadinha": "Classificar salário e benefícios como fatores motivacionais em Herzberg ou dizer que o oposto de satisfação é insatisfação (o oposto de satisfação é não satisfação).",
+        "resumo": "Herzberg: Higiênicos evitam insatisfação; Motivacionais geram satisfação. Vroom: E × I × V."
+      }
+    },
+    {
+      "id": "adm-017",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Liderança",
+      "banca": "FCC",
+      "enunciado": "Um coordenador administrativo inspira sua equipe com visão de propósito público, estimula o pensamento crítico para soluções criativas e acompanha o desenvolvimento individual de cada servidor, indo além da simples troca de cumprimento de metas por recompensas formais. Essa atuação caracteriza predominantemente a liderança",
+      "alternativas": [
+        "liberal (laissez-faire).",
+        "autocrática.",
+        "transacional.",
+        "transformacional.",
+        "burocrático-punitiva."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A liderança transformacional inspira seguidores a transcender interesses individuais em prol de uma visão compartilhada, mediante influência idealizada, motivação inspiradora, estímulo intelectual e consideração individualizada. Já a liderança transacional baseia-se na troca estruturada de desempenho por recompensas ou correções.",
+        "pegadinha": "Confundir transformacional com transacional (esta foca em metas, trocas e controle por exceção) ou com liberal/laissez-faire (em que o líder se omite e delega sem orientar).",
+        "resumo": "Transacional = troca/metas/recompensas; Transformacional = visão, inspiração e desenvolvimento."
+      }
+    },
+    {
+      "id": "adm-018",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Cultura e clima organizacional",
+      "banca": "FCC",
+      "enunciado": "No estudo do comportamento organizacional, a distinção correta entre cultura organizacional e clima organizacional estabelece que",
+      "alternativas": [
+        "a cultura consiste no conjunto profundo e mais estável de valores, crenças e pressupostos compartilhados (manifestos inclusive em artefatos visíveis), enquanto o clima reflete a percepção compartilhada e mais transitória dos servidores sobre o ambiente de trabalho em dado momento.",
+        "o clima organizacional é imutável e independe do estilo de liderança, ao passo que a cultura se altera completamente a cada semana conforme o humor da equipe.",
+        "cultura e clima são sinônimos exatos, pois ambos medem exclusivamente o nível de remuneração praticado pelo órgão.",
+        "na classificação de Edgar Schein, os pressupostos básicos representam a camada mais superficial e facilmente visível da cultura, como o layout físico e os uniformes.",
+        "a pesquisa de clima organizacional serve para punir servidores insatisfeitos, não tendo relação com o diagnóstico do ambiente interno."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Cultura organizacional é estrutural, construída ao longo do tempo e mais resistente à mudança (em Schein: artefatos visíveis, valores declarados e pressupostos básicos profundos). Clima organizacional é a atmosfera psicológica percebida no momento, mais sensível a mudanças de liderança, políticas e eventos recentes.",
+        "pegadinha": "Inverter estabilidade (dizer que cultura muda rápido e clima é permanente) ou inverter os níveis de Schein (artefatos são visíveis/superficiais; pressupostos básicos são profundos e inconscientes).",
+        "resumo": "Cultura = valores/pressupostos profundos e estáveis; Clima = percepção momentânea do ambiente."
+      }
+    },
+    {
+      "id": "adm-019",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gerenciamento de conflitos",
+      "banca": "FCC",
+      "enunciado": "Diante de um impasse entre duas diretorias sobre a prioridade de recursos de TI, a gestora promoveu diálogo aberto para compreender integralmente as necessidades de ambas as áreas e construiu uma solução integrativa que atendeu plenamente aos objetivos das duas partes. Nos estilos de gestão de conflitos, essa estratégia corresponde à",
+      "alternativas": [
+        "evitação.",
+        "competição.",
+        "acomodação.",
+        "concessão (compromisso).",
+        "colaboração."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "No modelo de Thomas-Kilmann (assertividade × cooperação), a colaboração combina alta assertividade e alta cooperação, buscando solução integrativa (ganha-ganha) que satisfaça plenamente todas as partes.",
+        "pegadinha": "Confundir colaboração com compromisso/concessão: no compromisso cada parte abre mão de algo (solução intermediária); na acomodação uma parte cede totalmente; na competição há ganha-perde; na evitação foge-se do conflito.",
+        "resumo": "Colaboração = ganha-ganha pleno; Compromisso = cada lado cede parte; Acomodação = ceder; Competição = impor."
+      }
+    },
+    {
+      "id": "adm-020",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão da mudança organizacional",
+      "banca": "FCC",
+      "enunciado": "No modelo clássico de mudança organizacional proposto por Kurt Lewin, a sequência correta das etapas para conduzir uma transformação sustentável na rotina de um órgão público é",
+      "alternativas": [
+        "planejar, executar e auditar, dispensando o engajamento das pessoas afetadas.",
+        "recongelar, descongelar e movimentar, iniciando pela fixação de normas antes do diagnóstico.",
+        "descongelar (preparar e quebrar a inércia do status quo), mudar/movimentar (implementar novos comportamentos e processos) e recongelar (estabilizar e incorporar a mudança à cultura).",
+        "mudar, competir e substituir, priorizando a imposição coercitiva para eliminar resistências imediatamente.",
+        "descongelar, delegar e desmobilizar, mantendo a organização em estado permanente de ruptura sem consolidação."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Kurt Lewin estruturou a mudança em 3 fases: descongelamento (criar consciência da necessidade e reduzir resistências), mudança/movimento (transição para novos hábitos e práticas) e recongelamento (consolidar e institucionalizar o novo padrão). John Kotter expandiu essa lógica em 8 passos, começando pelo senso de urgência e terminando na incorporação à cultura.",
+        "pegadinha": "Inverter a ordem das etapas de Lewin ou imaginar que a mudança termina na implantação técnica sem o recongelamento (que evita o retorno às práticas antigas).",
+        "resumo": "Lewin: Descongelar → Mudar (movimentar) → Recongelar (consolidar)."
+      }
+    },
+    {
+      "id": "adm-021",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Inovação na Administração Pública",
+      "banca": "FCC",
+      "enunciado": "A respeito da inovação na Administração Pública contemporânea, é correto afirmar:",
+      "alternativas": [
+        "Inovar no setor público resume-se à compra de softwares avançados, não abrangendo redesenho de serviços, processos ou modelos de atendimento.",
+        "A inovação pode ser incremental (aprimoramentos contínuos em serviços existentes) ou radical/disruptiva, e ganha efetividade quando envolve prototipagem, laboratórios de inovação e coprodução com foco nas necessidades do cidadão.",
+        "Por força do princípio da legalidade, órgãos públicos são proibidos de testar soluções em ambiente controlado ou de adotar abordagens centradas no usuário, como o design thinking.",
+        "A inovação pública prescinde de tolerância controlada ao erro durante experimentos e protótipos, pois toda iniciativa deve nascer definitiva e sem ajustes.",
+        "A coprodução de serviços públicos significa transferir integralmente a responsabilidade estatal para empresas privadas, excluindo a participação social."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Inovação no setor público envolve criar ou aprimorar serviços, processos, políticas ou formas organizacionais que gerem valor público. Pode ser incremental ou radical, utilizando laboratórios de inovação (iLabs), design thinking, prototipagem em pequena escala e coprodução com cidadãos e servidores.",
+        "pegadinha": "Reduzir inovação a tecnologia de TI ou achar que o princípio da legalidade impede laboratórios de inovação e testes (hoje expressamente estimulados, inclusive pela Lei do Governo Digital e pelo Marco Legal das Startups).",
+        "resumo": "Inovação pública = valor público (incremental ou radical), prototipagem, iLabs e foco no cidadão."
+      }
+    },
+    {
+      "id": "adm-022",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão de recursos materiais e patrimoniais",
+      "banca": "FCC",
+      "enunciado": "Na gestão de materiais e patrimônio de um órgão público, o método de classificação de estoques que agrupa os itens segundo sua representatividade no valor total de consumo, o momento que dispara nova requisição de compra considerando consumo médio, tempo de reposição e estoque de segurança, e o registro formal que identifica individualmente um bem permanente correspondem, respectivamente, a",
+      "alternativas": [
+        "método PEPS, inventário rotativo e baixa patrimonial.",
+        "curva ABC, estoque máximo e depreciação.",
+        "classificação XYZ, lote econômico e alienação.",
+        "curva ABC, ponto de pedido e tombamento.",
+        "curva ABC, estoque mínimo e cessão."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Na Curva ABC (Pareto), itens A são poucos itens de alto valor de consumo (~80% do valor), B são intermediários e C são muitos itens de baixo valor. O ponto de pedido (PP = consumo médio × tempo de reposição + estoque mínimo) indica quando emitir novo pedido. O tombamento identifica e registra formalmente cada bem permanente no patrimônio.",
+        "pegadinha": "Confundir ponto de pedido com estoque mínimo (o estoque mínimo/de segurança é a reserva contra variações, somada ao consumo no tempo de reposição para formar o ponto de pedido) ou confundir tombamento com inventário (levantamento periódico) e baixa (retirada do controle patrimonial).",
+        "resumo": "ABC = valor de consumo; Ponto de pedido = hora de comprar; Tombamento = registro de bem permanente."
+      }
+    },
+    {
+      "id": "adm-023",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão documental",
+      "banca": "FCC",
+      "enunciado": "Segundo a teoria arquivística das três idades e os instrumentos de gestão documental aplicados aos órgãos públicos, é correto afirmar:",
+      "alternativas": [
+        "Os documentos percorrem as fases corrente (uso frequente junto ao setor produtor), intermediária (uso pouco frequente, aguardando destinação) e permanente (valor histórico, probatório ou informativo de guarda definitiva), sendo a tabela de temporalidade o instrumento que fixa prazos de guarda e destinação final.",
+        "Documentos do arquivo permanente podem ser eliminados a qualquer momento por decisão do setor de protocolo, desde que estejam digitalizados.",
+        "O arquivo intermediário reúne apenas documentos de valor histórico definitivo, sendo vedada a eliminação de documentos nessa fase.",
+        "A tabela de temporalidade aplica-se exclusivamente a documentos em papel, não alcançando processos eletrônicos.",
+        "O valor primário do documento surge somente na fase permanente, quando cessam seus efeitos administrativos e jurídicos."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Na teoria das 3 idades: corrente (consulta frequente, valor primário), intermediário (consulta eventual, aguarda eliminação ou recolhimento, valor primário residual) e permanente (valor secundário/histórico/probatório, guarda definitiva e inalienável). A tabela de temporalidade estabelece prazos de guarda nas fases corrente e intermediária e a destinação final (eliminação ou guarda permanente), valendo para documentos físicos e digitais.",
+        "pegadinha": "Trocar valor primário (administrativo/legal, fases corrente e intermediária) por secundário (histórico/cultural, fase permanente) ou admitir eliminação de documentos permanentes.",
+        "resumo": "3 idades: Corrente (frequente) → Intermediário (espera) → Permanente (definitivo). Tabela de temporalidade = prazos e destinação."
+      }
+    },
+    {
+      "id": "adm-024",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão do conhecimento (modelo SECI)",
+      "banca": "FCC",
+      "enunciado": "No modelo SECI de criação do conhecimento organizacional de Nonaka e Takeuchi, quando um analista experiente transforma sua prática acumulada em um manual padronizado de procedimentos e, posteriormente, um servidor recém-empossado estuda esse manual e o incorpora à sua rotina prática, ocorrem, respectivamente, os processos de",
+      "alternativas": [
+        "socialização e combinação.",
+        "combinação e externalização.",
+        "externalização e internalização.",
+        "internalização e socialização.",
+        "externalização e combinação."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "No modelo SECI: Socialização (tácito → tácito, ex.: observação/mentoria); Externalização (tácito → explícito, ex.: transformar experiência em manual); Combinação (explícito → explícito, ex.: consolidar relatórios/manuais); Internalização (explícito → tácito, ex.: aprender fazendo a partir de documentos).",
+        "pegadinha": "Confundir externalização com combinação (combinação junta conhecimentos já explícitos) ou confundir internalização com socialização (socialização ocorre de pessoa para pessoa sem documentação formal).",
+        "resumo": "SECI: Socialização (T→T), Externalização (T→E), Combinação (E→E), Internalização (E→T)."
+      }
     }
   ]
 }

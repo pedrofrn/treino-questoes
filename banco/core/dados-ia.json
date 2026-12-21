@@ -122,6 +122,366 @@
         "pegadinha": "Achar que o consentimento é a única base legal (o art. 7º prevê dez hipóteses) ou que o uso de IA escapa à LGPD: qualquer tratamento de dados pessoais, inclusive em ferramentas de IA, se submete à lei.",
         "resumo": "Poder público: políticas públicas são base legal própria (art. 7º, III)."
       }
+    },
+    {
+      "id": "dia-007",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Governança de dados: metadados, catálogo e linhagem",
+      "banca": "FCC",
+      "enunciado": "Em uma iniciativa de governança de dados de uma procuradoria, a equipe estruturou um inventário pesquisável que descreve tabelas, responsáveis e regras de negócio, além de mapear a origem, as transformações e o destino de cada indicador exibido nos painéis gerenciais. Esses recursos correspondem, respectivamente, a",
+      "alternativas": [
+        "anonimização de dados e criptografia simétrica.",
+        "backup incremental e plano de contingência.",
+        "mineração de dados e aprendizado por reforço.",
+        "catálogo de dados (baseado em metadados) e linhagem de dados (data lineage).",
+        "normalização relacional e particionamento de disco."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Metadados são dados que descrevem outros dados (origem, formato, significado, responsável). O catálogo de dados organiza esses metadados num inventário pesquisável. Já a linhagem de dados (data lineage) rastreia todo o percurso do dado — origem, transformações e consumo — ao longo de seu ciclo de vida.",
+        "pegadinha": "Confundir linhagem (rastreabilidade do fluxo e das transformações do dado) com backup ou mineração de dados (descoberta de padrões estatísticos).",
+        "resumo": "Metadados descrevem dados; Catálogo organiza metadados; Linhagem rastreia origem e transformações."
+      }
+    },
+    {
+      "id": "dia-008",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Organização e tratamento de dados (ETL/ELT)",
+      "banca": "FCC",
+      "enunciado": "Sobre os processos de organização e tratamento de dados para análise gerencial (ETL, ELT, limpeza e normalização), é correto afirmar:",
+      "alternativas": [
+        "No ETL, os dados são extraídos, transformados (limpeza, padronização e integração) e depois carregados no repositório analítico; no ELT, os dados brutos são carregados primeiro no destino e transformados posteriormente usando o poder de processamento da própria plataforma.",
+        "A limpeza de dados deve ocorrer apenas após a publicação dos painéis gerenciais, pois valores duplicados e nulos não afetam médias nem totalizações.",
+        "ETL e ELT são processos idênticos que dispensam qualquer padronização de formatos de data, unidade monetária ou remoção de duplicidades.",
+        "A normalização de dados consiste em excluir todas as chaves primárias de um banco relacional para multiplicar intencionalmente a redundância.",
+        "O processo ELT impede a auditoria dos dados originais, pois descarta permanentemente os registros brutos antes da carga."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "ETL (Extract, Transform, Load) transforma os dados em área intermediária antes de carregar no destino; ELT (Extract, Load, Transform) carrega dados brutos primeiro (ex.: data lake/warehouse em nuvem) e transforma depois, preservando rastreabilidade. Limpeza corrige nulos, duplicatas e erros; normalização organiza/padroniza estruturas ou escalas.",
+        "pegadinha": "Inverter a ordem de ETL e ELT ou supor que dados sujos (duplicados/nulos) não distorcem métricas analíticas.",
+        "resumo": "ETL: transforma antes de carregar; ELT: carrega bruto e transforma depois."
+      }
+    },
+    {
+      "id": "dia-009",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Qualidade de dados: dimensões",
+      "banca": "FCC",
+      "enunciado": "Na auditoria de uma base cadastral de processos administrativos, identificaram-se três falhas distintas: (I) 18% dos registros não tinham o campo “data de autuação” preenchido; (II) o mesmo processo aparecia cadastrado duas vezes com números internos diferentes; e (III) o valor registrado da causa divergia do valor real constante na petição inicial. Essas falhas violam, respectivamente, as dimensões de",
+      "alternativas": [
+        "acurácia, validade e tempestividade.",
+        "validade, tempestividade e completude.",
+        "completude, unicidade e acurácia.",
+        "tempestividade, completude e unicidade.",
+        "unicidade, acurácia e validade."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Completude mede a ausência de lacunas/campos obrigatórios em branco; unicidade garante que cada entidade real exista uma única vez na base (sem duplicidades); acurácia (ou exatidão) avalia se o dado reflete fielmente a realidade do mundo real.",
+        "pegadinha": "Confundir acurácia (correspondência com o fato real) com validade (respeito ao formato/domínio esperado, ex.: número válido) ou tempestividade (disponibilidade no tempo adequado).",
+        "resumo": "Faltou campo = completude; Duplicou = unicidade; Divergiu da realidade = acurácia."
+      }
+    },
+    {
+      "id": "dia-010",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Tipos de análise de dados",
+      "banca": "FCC",
+      "enunciado": "Uma unidade de gestão utiliza quatro painéis de análise de dados: o primeiro mostra quantos processos foram arquivados no trimestre; o segundo investiga as causas do aumento de atrasos em determinada regional; o terceiro estima a probabilidade de crescimento da demanda no próximo semestre; e o quarto sugere a realocação ideal de analistas para reduzir gargalos. Esses quatro tipos de análise são, respectivamente,",
+      "alternativas": [
+        "diagnóstica, descritiva, prescritiva e preditiva.",
+        "descritiva, preditiva, diagnóstica e prescritiva.",
+        "preditiva, diagnóstica, descritiva e prescritiva.",
+        "descritiva, diagnóstica, prescritiva e preditiva.",
+        "descritiva, diagnóstica, preditiva e prescritiva."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Os 4 níveis de maturidade em analytics são: Descritiva (o que aconteceu?), Diagnóstica (por que aconteceu?), Preditiva (o que tende a acontecer?) e Prescritiva (o que devemos fazer / qual a melhor ação?).",
+        "pegadinha": "Trocar preditiva (prever cenários futuros/probabilidades) por prescritiva (recomendar ações ótimas diante dos cenários previstos).",
+        "resumo": "Descritiva (o quê) → Diagnóstica (por quê) → Preditiva (o que virá) → Prescritiva (o que fazer)."
+      }
+    },
+    {
+      "id": "dia-011",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Visualização de dados e painéis gerenciais",
+      "banca": "FCC",
+      "enunciado": "Na construção de painéis gerenciais (dashboards) e na aplicação de storytelling com dados para subsidiar decisões de gestores públicos, constitui boa prática",
+      "alternativas": [
+        "utilizar gráficos de pizza com mais de quinze fatias em efeito 3D para comparar pequenas variações percentuais entre unidades.",
+        "escolher o gráfico compatível com o objetivo analítico — como linhas para séries temporais e barras para comparação entre categorias —, destacar poucos KPIs alinhados à estratégia e evitar poluição visual que distorça escalas.",
+        "exibir simultaneamente todas as colunas brutas do banco de dados na tela inicial, para que o gestor faça os cálculos manualmente.",
+        "truncar arbitrariamente o eixo vertical de gráficos de barras sem aviso, a fim de exagerar visualmente diferenças irrelevantes.",
+        "dispensar rótulos, títulos explicativos e fontes dos dados, priorizando cores vibrantes e animações contínuas."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Boa visualização prioriza clareza, integridade visual (escalas honestas) e escolha adequada do gráfico: linhas para evolução temporal, barras/colunas para comparação entre categorias, dispersão para correlação. Painéis gerenciais devem focar KPIs relevantes e contar uma narrativa clara (storytelling).",
+        "pegadinha": "Gráficos de pizza com muitas fatias e efeitos 3D dificultam a leitura de ângulos e distorcem proporções; truncar o eixo zero em gráficos de barras induz o leitor a erro.",
+        "resumo": "Linha = tempo; Barra = comparação; Dispersão = correlação; Evite pizza poluída e escalas distorcidas."
+      }
+    },
+    {
+      "id": "dia-012",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Planilhas eletrônicas: referências e busca",
+      "banca": "FCC",
+      "enunciado": "Em uma planilha eletrônica (Excel ou Calc), um analista deseja multiplicar cada valor da coluna B (de B2 a B50) por uma taxa fixa armazenada na célula E1, arrastando a fórmula para baixo, e também consultar uma tabela de servidores retornando uma coluna situada à esquerda da coluna de pesquisa. Para isso, deve empregar, respectivamente,",
+      "alternativas": [
+        "referência relativa =B2*E1 e a função PROCV com busca padrão.",
+        "referência absoluta =$B$2*$E$1 e a função CONT.SE.",
+        "referência mista =B$2*E1 e a função SOMASE.",
+        "referência com célula fixa =B2*$E$1 e a função PROCX (ou combinação ÍNDICE e CORRESP).",
+        "referência circular =B2*B2 e a função PROCH."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O cifrão ($) fixa coluna e/ou linha: em =B2*$E$1, B2 varia ao arrastar (B3, B4...), enquanto $E$1 permanece travada. O PROCV só pesquisa na primeira coluna à esquerda do intervalo e retorna valores à direita; já o PROCX (ou ÍNDICE+CORRESP) busca em qualquer direção, inclusive retornando colunas à esquerda.",
+        "pegadinha": "Usar =B2*E1 (ao arrastar vira E2, E3...) ou =$B$2*$E$1 (trava também B2 em todas as linhas), e achar que o PROCV retorna colunas à esquerda sem artifícios.",
+        "resumo": "$ trava linha/coluna ($E$1); PROCV só busca para a direita; PROCX busca em qualquer direção."
+      }
+    },
+    {
+      "id": "dia-013",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Planilhas eletrônicas: funções condicionais e Tabela Dinâmica",
+      "banca": "FCC",
+      "enunciado": "Um analista possui uma planilha com 15.000 linhas de despesas contratuais (colunas: Unidade, Natureza, Situação e Valor) e precisa somar rapidamente os valores apenas da unidade “Salvador”, contar quantos registros têm situação “Pendente” e cruzar totais por Unidade e Natureza sem alterar a base original. Os recursos mais adequados são, respectivamente,",
+      "alternativas": [
+        "função SOMASE, função CONT.SE e Tabela Dinâmica.",
+        "função SOMA, função MÉDIA e formatação condicional.",
+        "função PROCV, função SE aninhado e congelar painéis.",
+        "função CONT.VALORES, função MÁXIMO e validação de dados.",
+        "função SOMASE, função PROCH e filtro simples sem subtotalização."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "SOMASE soma células que atendem a um critério específico; CONT.SE conta ocorrências que satisfazem uma condição; e a Tabela Dinâmica agrupa, resume e cruza grandes volumes de dados por múltiplas dimensões de forma interativa, preservando intacta a tabela de origem.",
+        "pegadinha": "Confundir CONT.SE (conta com critério) com CONT.VALORES (conta todas as células não vazias) ou esquecer que a Tabela Dinâmica não modifica nem apaga os registros originais.",
+        "resumo": "SOMASE = soma condicional; CONT.SE = contagem condicional; Tabela Dinâmica = resumo cruzado sem alterar a base."
+      }
+    },
+    {
+      "id": "dia-014",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Transformação digital e Governo Digital (Lei nº 14.129/2021)",
+      "banca": "FCC",
+      "enunciado": "À luz da Lei nº 14.129/2021 (Lei do Governo Digital) e das diretrizes de transformação digital na Administração Pública, é correto afirmar:",
+      "alternativas": [
+        "A transformação digital consiste apenas em digitalizar formulários em PDF para envio por e-mail, mantendo intactas todas as etapas burocráticas presenciais.",
+        "Os órgãos públicos devem exigir do cidadão, a cada novo requerimento, cópias autenticadas de certidões já constantes em bases oficiais do próprio poder público.",
+        "São diretrizes do Governo Digital a oferta de plataforma única de acesso a serviços públicos (balcão único), o incentivo ao autosserviço, a simplificação de processos e a interoperabilidade de sistemas para evitar solicitar novamente dados que a Administração já possui.",
+        "A prestação digital de serviços públicos elimina o dever de acessibilidade e exclui cidadãos sem acesso à internet do atendimento estatal.",
+        "A interoperabilidade impede o compartilhamento seguro de dados entre órgãos estaduais, exigindo que cada secretaria opere em sistemas isolados."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A Lei nº 14.129/2021 estabelece princípios como desburocratização, modernização, autosserviço, plataforma única de acesso (balcão único), acessibilidade inclusiva e interoperabilidade — dispensando o cidadão de reapresentar informações já disponíveis em bases governamentais (princípio “uma só vez”).",
+        "pegadinha": "Reduzir transformação digital a simples digitalização de papel (gerar PDF) ou achar que o governo digital extingue o atendimento inclusivo/acessível.",
+        "resumo": "Lei 14.129/2021: balcão único, autosserviço, simplificação e interoperabilidade (não pedir de novo o que o Estado já tem)."
+      }
+    },
+    {
+      "id": "dia-015",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Automação de processos (RPA e fluxos digitais)",
+      "banca": "FCC",
+      "enunciado": "Uma procuradoria avalia implantar Automação Robótica de Processos (RPA) associada a fluxos digitais de trabalho. O cenário mais adequado para aplicação de RPA é",
+      "alternativas": [
+        "a elaboração autônoma de pareceres jurídicos inéditos sobre temas constitucionais controvertidos, sem revisão de procuradores.",
+        "a mediação presencial de conflitos interpessoais complexos entre chefias de setores distintos.",
+        "a definição estratégica das prioridades orçamentárias anuais do órgão com base em julgamento político-institucional.",
+        "a execução de atividades raras, sem regras definidas e com documentos manuscritos totalmente despadronizados.",
+        "a execução de tarefas administrativas repetitivas, de alto volume e baseadas em regras bem definidas, como extrair dados estruturados de protocolos e lançá-los em sistemas legados."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "RPA (Robotic Process Automation) usa robôs de software para reproduzir interações humanas em interfaces digitais. É ideal para rotinas repetitivas, volumosas, estáveis e baseadas em regras claras, reduzindo erros manuais e liberando servidores para atividades analíticas.",
+        "pegadinha": "Indicar RPA para decisões discricionárias, criativas, estratégicas ou tarefas sem regras padronizadas: RPA executa regras explícitas, não substitui julgamento humano complexo.",
+        "resumo": "RPA = tarefas repetitivas + alto volume + regras claras + integração entre sistemas."
+      }
+    },
+    {
+      "id": "dia-016",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Fundamentos de Aprendizado de Máquina (Machine Learning)",
+      "banca": "FCC",
+      "enunciado": "Nos fundamentos de aprendizado de máquina (machine learning), a distinção correta entre os paradigmas de treinamento estabelece que",
+      "alternativas": [
+        "no aprendizado supervisionado o algoritmo opera sem nenhum exemplo rotulado, descobrindo agrupamentos espontâneos por tentativa e erro.",
+        "no aprendizado supervisionado o modelo aprende a partir de dados rotulados (como em tarefas de classificação e regressão); no não supervisionado identifica padrões ou agrupamentos em dados sem rótulos; e no aprendizado por reforço aprende por interação com o ambiente mediante recompensas e penalidades.",
+        "tarefas de classificação preveem valores numéricos contínuos (como o orçamento exato em reais), enquanto tarefas de regressão atribuem categorias discretas (como deferido ou indeferido).",
+        "o aprendizado por reforço é utilizado exclusivamente para preencher células vazias de planilhas estáticas sem nenhum ciclo de feedback.",
+        "todos os modelos de aprendizado de máquina dependem de programação manual de todas as regras condicionais (se-então) pelo desenvolvedor."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Supervisionado usa exemplos rotulados: classificação prevê categorias discretas (ex.: urgente/normal) e regressão prevê valores numéricos contínuos (ex.: prazo em dias). Não supervisionado trabalha com dados sem rótulo (ex.: clustering/agrupamento). Por reforço aprende políticas de ação via recompensas e penalidades.",
+        "pegadinha": "Inverter classificação (categorias) e regressão (números contínuos), ou confundir supervisionado (com rótulos) com não supervisionado (sem rótulos).",
+        "resumo": "Supervisionado = rotulado (classificação/regressão); Não supervisionado = sem rótulo (agrupamento); Reforço = recompensas."
+      }
+    },
+    {
+      "id": "dia-017",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Avaliação de modelos: overfitting e underfitting",
+      "banca": "FCC",
+      "enunciado": "Um modelo de aprendizado de máquina treinado para classificar petições alcançou 99% de acerto nos dados históricos de treinamento, mas caiu para 54% de acerto ao ser testado em processos novos que nunca havia visto. Esse comportamento caracteriza",
+      "alternativas": [
+        "sobreajuste (overfitting), pois o modelo memorizou padrões específicos e ruídos do conjunto de treino, perdendo capacidade de generalização.",
+        "subajuste (underfitting), pois o modelo foi excessivamente simples para capturar padrões até mesmo nos dados de treinamento.",
+        "desempenho ideal, já que a única métrica relevante para colocar um modelo em produção é a acurácia no conjunto de treinamento.",
+        "aprendizado não supervisionado perfeito, dispensando validação com dados de teste.",
+        "falha exclusiva de criptografia no banco de dados de origem."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Overfitting (sobreajuste) ocorre quando o modelo se ajusta demais aos dados de treino — inclusive ao ruído — obtendo ótimo desempenho no treino e desempenho ruim em dados inéditos (baixa generalização). Underfitting (subajuste) ocorre quando o modelo é simples demais e vai mal tanto no treino quanto no teste.",
+        "pegadinha": "Confundir overfitting (ótimo no treino, ruim no teste) com underfitting (ruim em ambos), ou avaliar o modelo olhando apenas a nota no treino.",
+        "resumo": "Overfitting = decorou o treino e falha no teste; Underfitting = aprende mal no treino e no teste."
+      }
+    },
+    {
+      "id": "dia-018",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "IA generativa: temperatura, janela de contexto e RAG",
+      "banca": "FCC",
+      "enunciado": "Uma procuradoria pretende usar um grande modelo de linguagem (LLM) para responder dúvidas internas sobre portarias recentes publicadas após a data de treinamento do modelo, exigindo respostas mais previsíveis e fundamentadas nos documentos oficiais do órgão. A configuração mais adequada envolve",
+      "alternativas": [
+        "aumentar a temperatura ao máximo para incentivar respostas mais criativas e dispensar a consulta a documentos externos.",
+        "desativar a janela de contexto para que o modelo ignore as instruções fornecidas no prompt.",
+        "confiar exclusivamente na memória interna de treinamento do modelo, pois LLMs atualizam automaticamente seus pesos a cada nova lei publicada.",
+        "adotar RAG (Retrieval-Augmented Generation), recuperando trechos das portarias atualizadas para compor o contexto da resposta, associado a temperatura baixa para reduzir aleatoriedade e alucinações.",
+        "dividir cada palavra em um único token fixo, o que garante acesso imediato a bancos de dados privados sem integração."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "LLMs têm data de corte de conhecimento (cutoff) e limite de janela de contexto (volume de tokens processados por interação). A técnica RAG (Geração Aumentada por Recuperação) busca trechos relevantes em uma base documental atualizada e os fornece no contexto ao modelo, fundamentando a resposta. Temperatura baixa torna a geração mais determinística e conservadora.",
+        "pegadinha": "Achar que temperatura alta aumenta a precisão factual (na verdade aumenta criatividade/aleatoriedade) ou que LLMs se atualizam sozinhos após o treinamento.",
+        "resumo": "RAG = consulta base atualizada para fundamentar a IA; Temperatura baixa = mais precisão e menos aleatoriedade."
+      }
+    },
+    {
+      "id": "dia-019",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Engenharia de prompts: técnicas",
+      "banca": "FCC",
+      "enunciado": "Ao estruturar instruções para um modelo de IA generativa auxiliar na conferência de requisitos de um processo administrativo complexo, um analista forneceu dois exemplos completos de entrada e saída esperada e pediu ao modelo que detalhasse o raciocínio etapa por etapa antes da conclusão final, além de instruir explicitamente: “caso algum dado não conste no texto, informe ‘não localizado’ em vez de supor”. Essas práticas combinam, respectivamente,",
+      "alternativas": [
+        "zero-shot, redução de janela de contexto e overfitting.",
+        "aprendizado por reforço, mineração de texto e criptografia.",
+        "few-shot, cadeia de pensamento (chain-of-thought) e definição de restrições para conter alucinações.",
+        "zero-shot, aumento de temperatura e anonimização irreversível.",
+        "treinamento não supervisionado, normalização e RPA."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Few-shot fornece poucos exemplos demonstrativos no prompt (diferente do zero-shot, sem exemplos). Chain-of-Thought (cadeia de pensamento) orienta o modelo a explicitar o raciocínio passo a passo, melhorando o desempenho em tarefas lógicas/complexas. Restrições explícitas (“informe não localizado”) reduzem preenchimentos inventados.",
+        "pegadinha": "Confundir zero-shot (zero exemplos) com few-shot (alguns exemplos fornecidos no próprio prompt), ou confundir engenharia de prompt com retreinamento dos pesos do modelo.",
+        "resumo": "Zero-shot = sem exemplos; Few-shot = com exemplos; Chain-of-Thought = raciocínio passo a passo."
+      }
+    },
+    {
+      "id": "dia-020",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Aplicação da IA às atividades administrativas",
+      "banca": "FCC",
+      "enunciado": "No apoio às rotinas de uma área administrativa de procuradoria — como triagem inicial de expedientes, síntese de autos volumosos e redação de minutas de ofícios —, o uso adequado de ferramentas de IA generativa pressupõe",
+      "alternativas": [
+        "a expedição automática de ofícios e decisões administrativas diretamente pela IA, sem leitura prévia pelo servidor responsável.",
+        "o emprego da IA como ferramenta auxiliar de produtividade, com conferência obrigatória de fatos, citações normativas e adequação técnica por agente humano antes da validação e assinatura do ato.",
+        "a substituição integral da motivação dos atos administrativos por textos genéricos gerados sem vínculo com os autos do processo.",
+        "a proibição absoluta de utilizar a IA para resumir textos públicos ou revisar clareza redacional de rascunhos.",
+        "a validação da minuta apenas quando o servidor desconfiar da ortografia, pois referências a artigos de lei geradas pela IA são sempre exatas."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A IA generativa agrega valor em triagem, sumarização e elaboração de rascunhos/minutas, mas não substitui a análise técnica nem a responsabilidade do servidor. Toda saída deve passar por revisão humana (human-in-the-loop), conferindo fatos, datas, números e fundamentação legal.",
+        "pegadinha": "Presumir que boa redação gramatical implica correção jurídica/factual, ou defender expedição automática sem validação humana.",
+        "resumo": "IA gera rascunho e agiliza triagem/resumo; servidor confere fatos/leis e valida sempre."
+      }
+    },
+    {
+      "id": "dia-021",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Governança e uso responsável de IA",
+      "banca": "FCC",
+      "enunciado": "Os princípios de governança e uso responsável da inteligência artificial no setor público exigem transparência, explicabilidade, mitigação de vieses e accountability. Acerca desses pilares, é correto afirmar:",
+      "alternativas": [
+        "Explicabilidade significa manter em sigilo absoluto os critérios utilizados por sistemas decisórios públicos, para proteger segredos algorítmicos contra qualquer auditoria.",
+        "O princípio da accountability transfere a responsabilidade administrativa pelo ato público ao algoritmo, isentando gestores e órgãos de prestar contas.",
+        "Uma vez validado na implantação inicial, o sistema de IA não precisa de monitoramento contínuo, pois os padrões dos dados jamais mudam ao longo do tempo.",
+        "Transparência impede qualquer documentação sobre limitações do sistema, pois divulgar margens de erro reduz a confiança no órgão.",
+        "A explicabilidade busca tornar compreensíveis, na medida aplicável, como o sistema chega às recomendações; a transparência informa cidadãos e gestores sobre o uso e os limites da IA; e a accountability assegura responsabilização clara e prestação de contas do órgão e dos agentes públicos."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Uso responsável de IA no setor público exige: transparência (informar quando e como a IA é usada), explicabilidade (possibilitar compreensão e contestação dos critérios), monitoramento contínuo de desempenho/vieses (evitando degradação/drift) e accountability (prestação de contas e responsabilização humana/institucional).",
+        "pegadinha": "Inverter explicabilidade (tornando-a sigilo) ou accountability (transferindo responsabilidade à máquina). Modelos também sofrem degradação com mudanças nos dados ao longo do tempo, exigindo monitoramento contínuo.",
+        "resumo": "IA responsável: transparência + explicabilidade + auditoria de vieses + monitoramento + accountability humana."
+      }
+    },
+    {
+      "id": "dia-022",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Segurança da informação: princípios (CID)",
+      "banca": "FCC",
+      "enunciado": "Um sistema de processo eletrônico garante que: (I) peças sigilosas só sejam visualizadas por usuários autorizados; (II) nenhum documento seja alterado indevidamente sem detecção; (III) o sistema permaneça acessível aos usuários legítimos quando necessário; e (IV) um servidor que assinou digitalmente um despacho com certificado ICP-Brasil não possa negar posteriormente a autoria do ato. Esses requisitos correspondem, respectivamente, a",
+      "alternativas": [
+        "confidencialidade, integridade, disponibilidade e não repúdio (irretratabilidade).",
+        "integridade, confidencialidade, autenticidade e disponibilidade.",
+        "disponibilidade, autenticidade, confidencialidade e integridade.",
+        "confidencialidade, disponibilidade, integridade e anonimização.",
+        "autenticidade, integridade, não repúdio e confidencialidade."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A tríade CID reúne Confidencialidade (acesso restrito a autorizados), Integridade (proteção contra alterações não autorizadas) e Disponibilidade (acesso garantido quando necessário). Complementam-na Autenticidade (comprovar identidade da origem) e Não Repúdio/Irretratabilidade (impedir que o autor negue ter praticado o ato, assegurado pela assinatura digital).",
+        "pegadinha": "Trocar integridade (não alteração) por confidencialidade (sigilo) ou confundir não repúdio com anonimização.",
+        "resumo": "CID: Confidencialidade (sigilo), Integridade (sem alteração), Disponibilidade (no ar) + Autenticidade e Não Repúdio."
+      }
+    },
+    {
+      "id": "dia-023",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Segurança da informação: controles, ameaças e backup",
+      "banca": "FCC",
+      "enunciado": "Como medidas preventivas contra ataques de phishing, vazamentos e indisponibilidade de dados institucionais, constitui conjunto coerente de boas práticas de segurança da informação",
+      "alternativas": [
+        "conceder perfil de administrador a todos os servidores para agilizar o trabalho, desativar a autenticação multifator e guardar cópia única de backup no mesmo servidor de produção.",
+        "utilizar criptografia apenas na transmissão de arquivos pela internet, mantendo bases sensíveis em texto claro nos discos locais sem controle de acesso.",
+        "clicar imediatamente em links de e-mails urgentes que pedem recadastramento de senha institucional para testar a segurança do navegador.",
+        "aplicar o princípio do menor privilégio com autenticação multifator (MFA), adotar criptografia em trânsito e em repouso, capacitar equipes contra engenharia social e manter backup seguindo a regra 3-2-1.",
+        "compartilhar senhas setoriais entre servidores da mesma sala para simplificar a auditoria de logs de acesso."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Menor privilégio concede apenas as permissões estritamente necessárias à função; MFA soma fatores de autenticação (algo que sabe + algo que possui/é); criptografia protege dados em trânsito (rede) e em repouso (armazenamento); treinamento combate phishing/engenharia social; e o backup 3-2-1 mantém 3 cópias em 2 mídias diferentes, sendo 1 fora do local principal (offsite).",
+        "pegadinha": "Aceitar senhas compartilhadas (destrói rastreabilidade/responsabilização), perfil administrador amplo ou backup apenas no mesmo servidor (perde tudo em caso de ransomware ou incêndio).",
+        "resumo": "Menor privilégio + MFA + criptografia (trânsito e repouso) + antiphishing + backup 3-2-1."
+      }
+    },
+    {
+      "id": "dia-024",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "LGPD no ambiente digital e uso de IA",
+      "banca": "FCC",
+      "enunciado": "Um servidor copiou integralmente um processo disciplinar contendo CPF, endereço residencial e laudos médicos de um cidadão e colou o texto em uma ferramenta pública gratuita de IA generativa, sem autorização institucional nem anonimização, para solicitar um resumo. À luz do art. 6º da LGPD (Lei nº 13.709/2018), essa conduta viola diretamente princípios como",
+      "alternativas": [
+        "a livre comercialização de dados sensíveis e a presunção de consentimento tácito na internet.",
+        "apenas a estética da redação oficial, não havendo implicação jurídica por se tratar de ferramenta de inteligência artificial.",
+        "a finalidade, a adequação, a necessidade (minimização) e a segurança, expondo dados pessoais e sensíveis de saúde a tratamento indevido e risco de vazamento.",
+        "exclusivamente o princípio da economicidade, uma vez que a ferramenta utilizada era gratuita.",
+        "nenhum princípio legal, pois dados constantes em processos internos do órgão tornam-se automaticamente públicos e livres para envio a plataformas externas."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Pelo art. 6º da LGPD, o tratamento deve observar finalidade (propósito legítimo e específico), adequação (compatibilidade com a finalidade), necessidade (limitação ao mínimo indispensável) e segurança (medidas contra acessos não autorizados e vazamentos). Laudos médicos são dados pessoais sensíveis (art. 5º, II) e enviá-los a plataformas públicas de IA sem salvaguardas ou anonimização configura grave exposição indevida.",
+        "pegadinha": "Supor que a gratuidade da ferramenta afasta riscos (muitos planos públicos reutilizam prompts para treinamento) ou que dados internos do órgão são automaticamente públicos.",
+        "resumo": "Nunca cole dados pessoais/sensíveis em IA pública: fere finalidade, adequação, necessidade e segurança (art. 6º LGPD)."
+      }
     }
   ]
 }

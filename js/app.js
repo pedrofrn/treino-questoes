@@ -174,6 +174,7 @@ function render({ rolarTopo = false } = {}) {
     } else {
       viewEl.innerHTML = renderTreinar({
         edital: ctx.edital,
+        indice: ctx.indice,
         quantidade: Number(getPref('quantidade')) || 10,
       });
     }
@@ -491,6 +492,17 @@ viewEl.addEventListener('click', (ev) => {
   const action = el.dataset.action;
 
   switch (action) {
+    case 'trocar-edital': {
+      const novoId = el.dataset.id;
+      if (!novoId || (ctx.edital && novoId === ctx.edital.id)) break;
+      selecionarEdital(novoId)
+        .then(() => {
+          render({ rolarTopo: true });
+          toast(`Edital ativo: ${ctx.edital.nomeCurto}`);
+        })
+        .catch((e) => toast('Erro ao trocar de edital: ' + (e.message || e)));
+      break;
+    }
     case 'expressa':
       iniciarSessao({ tipo: 'expressa' });
       break;

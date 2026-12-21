@@ -62,6 +62,466 @@
         "pegadinha": "O chamado 'regime misto' é leitura do art. 35 aplicada apenas ao aspecto orçamentário; não se aplica ao reconhecimento patrimonial, que é sempre por competência.",
         "resumo": "Patrimonial: competência. Orçamentário: receita arrecadada, despesa empenhada."
       }
+    },
+    {
+      "id": "afo-004",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Exercício financeiro e regime orçamentário (Lei 4.320/1964)",
+      "banca": "FCC",
+      "enunciado": "De acordo com os arts. 34 e 35 da Lei nº 4.320/1964, o exercício financeiro",
+      "alternativas": [
+        "inicia-se em 1º de julho e encerra-se em 30 de junho do ano seguinte, pertencendo a ele as receitas lançadas e as despesas pagas.",
+        "coincide com o ano civil, pertencendo a ele as receitas nele arrecadadas e as despesas nele legalmente empenhadas.",
+        "coincide com o ano civil, pertencendo a ele as receitas nele previstas e as despesas nele efetivamente pagas.",
+        "pode ser fixado livremente por lei ordinária de cada ente federativo, pertencendo a ele as receitas recolhidas e as despesas liquidadas.",
+        "coincide com o ano civil, pertencendo a ele exclusivamente as receitas lançadas e as despesas liquidadas até 31 de dezembro."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O art. 34 da Lei 4.320/1964 determina que o exercício financeiro coincidirá com o ano civil (1º de janeiro a 31 de dezembro). Pelo art. 35, pertencem ao exercício financeiro: I - as receitas nele arrecadadas; II - as despesas nele legalmente empenhadas.",
+        "pegadinha": "A FCC frequentemente troca 'arrecadadas' por 'previstas' ou 'lançadas', e 'legalmente empenhadas' por 'liquidadas' ou 'pagas'.",
+        "resumo": "Exercício = ano civil; receitas arrecadadas + despesas empenhadas (arts. 34-35)."
+      }
+    },
+    {
+      "id": "afo-005",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Orçamento público – Espécies",
+      "banca": "FCC",
+      "enunciado": "A técnica orçamentária que exige a revisão crítica de todos os programas e despesas a cada novo exercício, partindo da estaca zero sem tomar automaticamente como base os gastos do ano anterior, e a técnica que vincula o orçamento ao planejamento governamental mediante objetivos, metas e programas denominam-se, respectivamente,",
+      "alternativas": [
+        "orçamento incremental e orçamento clássico.",
+        "orçamento participativo e orçamento de desempenho.",
+        "orçamento tradicional e orçamento-programa.",
+        "orçamento-programa e orçamento base zero.",
+        "orçamento base zero e orçamento-programa."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "No orçamento base zero (OBZ), cada unidade precisa justificar todos os seus gastos desde o início a cada exercício, evitando a inércia incremental. Já o orçamento-programa é o elo entre planejamento e finanças públicas, estruturando a alocação de recursos em programas com objetivos, metas e indicadores de resultado.",
+        "pegadinha": "Atenção à palavra 'respectivamente': a alternativa que traz 'orçamento-programa e orçamento base zero' inverte a ordem do enunciado. Já o orçamento tradicional (clássico) foca apenas no objeto de gasto (o que se compra), sem vínculo com planejamento.",
+        "resumo": "Estaca zero = OBZ. Planejamento + programas/metas = Orçamento-programa."
+      }
+    },
+    {
+      "id": "afo-006",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "PPA, LDO e LOA (CF/1988 e LRF)",
+      "banca": "FCC",
+      "enunciado": "Nos termos do art. 165 da Constituição Federal e da Lei de Responsabilidade Fiscal (LC nº 101/2000), a Lei de Diretrizes Orçamentárias (LDO)",
+      "alternativas": [
+        "compreende as metas e prioridades da Administração Pública, orienta a elaboração da LOA, dispõe sobre alterações na legislação tributária e deve ser integrada pelos Anexos de Metas Fiscais e de Riscos Fiscais.",
+        "estabelece, de forma regionalizada, as diretrizes, objetivos e metas da Administração Pública para as despesas de capital e para as relativas aos programas de duração continuada, com vigência de quatro anos.",
+        "compreende o orçamento fiscal, o orçamento de investimento das empresas estatais e o orçamento da seguridade social.",
+        "tem vigência coincidente com o mandato do Chefe do Poder Executivo, entrando em vigor no primeiro dia de janeiro do primeiro ano de mandato.",
+        "dispensa o Anexo de Riscos Fiscais quando o ente federativo não possuir passivos contingentes inscritos em dívida ativa."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Pelo art. 165, § 2º, da CF, a LDO compreende as metas e prioridades da Administração, estabelece diretrizes de política fiscal, orienta a elaboração da LOA, dispõe sobre alterações na legislação tributária e estabelece a política de aplicação das agências financeiras oficiais de fomento. Pela LRF (art. 4º, §§ 1º e 3º), integram a LDO o Anexo de Metas Fiscais e o Anexo de Riscos Fiscais.",
+        "pegadinha": "Diretrizes, objetivos e metas (DOM) de forma regionalizada por 4 anos pertencem ao PPA (cuja vigência vai do 2º ano de um mandato ao 1º do seguinte). Os três orçamentos (fiscal, investimento e seguridade) integram a LOA.",
+        "resumo": "LDO: metas e prioridades + orienta LOA + Anexos de Metas e Riscos Fiscais."
+      }
+    },
+    {
+      "id": "afo-007",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Ciclo orçamentário e emendas (CF/1988)",
+      "banca": "FCC",
+      "enunciado": "Segundo o art. 166, § 3º, da Constituição Federal, as emendas parlamentares ao projeto de lei do orçamento anual somente podem ser aprovadas caso",
+      "alternativas": [
+        "indiquem como fonte de recursos a anulação de dotações destinadas a despesas com pessoal e seus encargos ou ao serviço da dívida.",
+        "sejam compatíveis apenas com a Lei de Diretrizes Orçamentárias, dispensada a compatibilidade com o Plano Plurianual.",
+        "sejam compatíveis com o PPA e a LDO e indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, excluídas as que incidam sobre dotações para pessoal e seus encargos, serviço da dívida e transferências tributárias constitucionais para Estados, Municípios e Distrito Federal.",
+        "aumentem a previsão da receita corrente líquida por mera estimativa política, independentemente de erro ou omissão de ordem técnica ou legal.",
+        "sejam apresentadas exclusivamente pelo Poder Executivo após a votação em plenário pelo Poder Legislativo."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O art. 166, § 3º, da CF exige que as emendas ao projeto de LOA sejam compatíveis com o PPA e a LDO e indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesa — excluídas as que incidam sobre: a) dotações para pessoal e seus encargos; b) serviço da dívida; c) transferências tributárias constitucionais para Estados, Municípios e DF —, ou ainda sejam relacionadas com a correção de erros ou omissões ou com os dispositivos do texto do projeto de lei.",
+        "pegadinha": "As três vedações de anulação (pessoal e encargos, serviço da dívida e transferências tributárias constitucionais) são o alvo predileto da FCC.",
+        "resumo": "Emenda à LOA: compatível com PPA/LDO + anulação de despesa (vedado mexer em pessoal, serviço da dívida e transferências constitucionais)."
+      }
+    },
+    {
+      "id": "afo-008",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Princípios orçamentários",
+      "banca": "FCC",
+      "enunciado": "Sobre os princípios orçamentários previstos na Constituição Federal e na Lei nº 4.320/1964, é correto afirmar que",
+      "alternativas": [
+        "o princípio da exclusividade proíbe que a LOA contenha autorização para abertura de créditos suplementares e contratação de operações de crédito por antecipação de receita.",
+        "o princípio do orçamento bruto determina que as receitas tributárias sejam registradas na LOA já deduzidas as despesas com sua arrecadação e fiscalização.",
+        "o princípio da não afetação veda a vinculação de receita de taxas e contribuições de melhoria a órgão, fundo ou despesa específica.",
+        "o princípio da exclusividade determina que a LOA não conterá dispositivo estranho à previsão da receita e à fixação da despesa, ressalvadas a autorização para abertura de créditos suplementares e a contratação de operações de crédito, ainda que por antecipação de receita.",
+        "o princípio da universalidade exige que a LOA registre apenas as receitas correntes e as despesas de capital, deixando as demais em orçamento paralelo."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Pelo princípio da exclusividade (art. 165, § 8º, da CF), a LOA não conterá dispositivo estranho à previsão da receita e à fixação da despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e a contratação de operações de crédito, ainda que por antecipação de receita (ARO).",
+        "pegadinha": "Três pegadinhas clássicas nos distratores: (1) orçamento bruto proíbe deduções (art. 6º Lei 4.320); (2) não afetação (art. 167, IV, CF) aplica-se a IMPOSTOS, não a taxas ou contribuições; (3) universalidade exige incluir TODAS as receitas e despesas na LOA.",
+        "resumo": "Exclusividade: só receita e despesa, exceto créditos suplementares e operações de crédito (inclusive ARO)."
+      }
+    },
+    {
+      "id": "afo-009",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Receita pública – Classificação",
+      "banca": "FCC",
+      "enunciado": "Segundo a Lei nº 4.320/1964 e a doutrina de Direito Financeiro, classificam-se como receita derivada e como receita orçamentária de capital, respectivamente,",
+      "alternativas": [
+        "os aluguéis de imóveis públicos e a arrecadação de impostos.",
+        "a arrecadação de impostos e a receita proveniente de alienação de bens móveis inservíveis ou amortização de empréstimos concedidos.",
+        "os dividendos de empresas estatais e a receita de contribuições sociais.",
+        "a receita de taxas de poder de polícia e a receita patrimonial de juros de aplicações financeiras.",
+        "as operações de crédito e a cobrança da dívida ativa tributária."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Receitas derivadas decorrem do poder de império estatal (como tributos — impostos, taxas e contribuições — e penalidades). Já receitas originárias derivam da exploração do patrimônio próprio ou de atividade econômica (aluguéis, dividendos). Quanto à categoria econômica (art. 11 da Lei 4.320/1964), são receitas de capital: operações de crédito, alienação de bens, amortização de empréstimos concedidos, transferências de capital e outras receitas de capital.",
+        "pegadinha": "Muitos candidatos erram achando que 'amortização de empréstimos' é despesa (quando paga) ou receita corrente; recebida pelo ente que emprestou, é receita de capital. Já a cobrança da dívida ativa é receita corrente ('Outras Receitas Correntes').",
+        "resumo": "Derivada = poder de império (tributos). Capital = OPERA + ALI + AMOR + Transferências de capital."
+      }
+    },
+    {
+      "id": "afo-010",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Receita pública – Estágios",
+      "banca": "FCC",
+      "enunciado": "A respeito dos estágios da receita pública previstos na Lei nº 4.320/1964 e no Manual de Contabilidade Aplicada ao Setor Público (MCASP), assinale a alternativa correta.",
+      "alternativas": [
+        "O recolhimento precede a arrecadação, consistindo na entrega dos recursos pelos contribuintes aos agentes arrecadadores.",
+        "Toda e qualquer receita pública, inclusive doações e operações de crédito, passa obrigatoriamente pelo estágio do lançamento.",
+        "A arrecadação é o ato da repartição competente que verifica a procedência do crédito fiscal e a pessoa que lhe é devedora e inscreve o débito desta.",
+        "O princípio da unidade de tesouraria impede que os recursos arrecadados sejam transferidos à conta única do Tesouro, exigindo contas segregadas por tributo.",
+        "O recolhimento é a transferência dos valores arrecadados à conta específica do Tesouro, responsável pela administração e controle da arrecadação e pela programação financeira, observando-se o princípio da unidade de tesouraria."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Os estágios da receita seguem a sequência: previsão (planejamento) → lançamento → arrecadação (entrega pelos contribuintes aos agentes arrecadadores) → recolhimento (transferência dos valores arrecadados à conta específica do Tesouro, conforme o princípio da unidade de tesouraria — art. 56 da Lei 4.320/1964). Nem toda receita passa pelo lançamento (ex.: doações, vendas à vista).",
+        "pegadinha": "Trocar a ordem e o conceito de arrecadação (contribuinte → agente arrecadador) e recolhimento (agente arrecadador → Tesouro). O conceito citado na alternativa C é o de lançamento (art. 53 da Lei 4.320/1964).",
+        "resumo": "Estágios: Previsão → Lançamento (nem sempre) → Arrecadação → Recolhimento (Tesouro / unidade de caixa)."
+      }
+    },
+    {
+      "id": "afo-011",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Despesa pública – Classificação (Lei 4.320/1964)",
+      "banca": "FCC",
+      "enunciado": "De acordo com a classificação econômica da despesa pública prevista na Lei nº 4.320/1964, a aquisição pelo Estado da Bahia de um edifício já construído e em plena utilização para sediar uma unidade administrativa classifica-se como",
+      "alternativas": [
+        "despesa de capital, no grupo das inversões financeiras.",
+        "despesa de capital, no grupo dos investimentos.",
+        "despesa corrente, no grupo das despesas de custeio.",
+        "despesa corrente, no grupo das transferências correntes.",
+        "despesa de capital, no grupo das transferências de capital."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Segundo o art. 12, § 5º, I, da Lei nº 4.320/1964, classificam-se como Inversões Financeiras (despesa de capital) as dotações destinadas à aquisição de imóveis, ou de bens de capital já em utilização. Já o planejamento e a execução de obras e a aquisição de imóveis necessários à realização de obras classificam-se como Investimentos (art. 12, § 4º).",
+        "pegadinha": "Essa é uma das pegadinhas mais cobradas pela FCC em AFO: comprar imóvel JÁ EM UTILIZAÇÃO não gera acréscimo imediato ao PIB/estoque físico nacional, por isso é Inversão Financeira, e não Investimento.",
+        "resumo": "Imóvel pronto já em uso = Inversão Financeira (Despesa de Capital). Construir obra = Investimento."
+      }
+    },
+    {
+      "id": "afo-012",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Créditos adicionais – Espécies e vigência",
+      "banca": "FCC",
+      "enunciado": "Sobre os créditos adicionais disciplinados pela Constituição Federal e pela Lei nº 4.320/1964, é correto afirmar que",
+      "alternativas": [
+        "os créditos suplementares destinam-se a despesas para as quais não haja dotação orçamentária específica e podem ser reabertos no exercício seguinte se abertos nos últimos quatro meses do ano.",
+        "os créditos especiais destinam-se ao reforço de dotação orçamentária já existente e independem de autorização legislativa prévia.",
+        "os créditos extraordinários dependem de prévia autorização legislativa específica e de prévia indicação da fonte de recursos antes de sua abertura.",
+        "os créditos especiais e extraordinários têm vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que podem ser reabertos nos limites de seus saldos e incorporados ao orçamento do exercício subsequente.",
+        "todos os créditos adicionais, inclusive os suplementares, têm vigência plurianual coincidente com a vigência do Plano Plurianual."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Pelo art. 167, § 2º, da CF (e art. 45 da Lei 4.320/1964), os créditos especiais e extraordinários terão vigência no exercício em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses do exercício, podendo então ser reabertos nos limites de seus saldos e incorporados ao orçamento do exercício seguinte. Suplementares (reforço de dotação) nunca se reabrem.",
+        "pegadinha": "Inverter suplementar (reforço) com especial (sem dotação) e incluir o suplementar na regra de reabertura dos últimos 4 meses. Além disso, créditos extraordinários (guerra, comoção interna, calamidade) são abertos por medida provisória/decreto e dispensam indicação prévia de recursos.",
+        "resumo": "Reabertura nos últimos 4 meses: apenas Especiais e Extraordinários (nunca Suplementares)."
+      }
+    },
+    {
+      "id": "afo-013",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Créditos adicionais – Fontes de recursos (Art. 43)",
+      "banca": "FCC",
+      "enunciado": "Conforme o art. 43 da Lei nº 4.320/1964, a abertura dos créditos suplementares e especiais depende da existência de recursos disponíveis para ocorrer à despesa e será precedida de exposição justificativa. Consideram-se recursos disponíveis para esse fim, desde que não comprometidos,",
+      "alternativas": [
+        "exclusivamente o excesso de arrecadação e a anulação total de dotações de pessoal.",
+        "o superávit patrimonial apurado na Demonstração das Variações Patrimoniais e o produto de operações de crédito não autorizadas.",
+        "o superávit financeiro apurado em balanço patrimonial do exercício anterior, o excesso de arrecadação, a anulação parcial ou total de dotações orçamentárias ou de créditos adicionais e o produto de operações de crédito autorizadas.",
+        "o superávit orçamentário do exercício anterior, as receitas extraorçamentárias e os depósitos de terceiros em poder do Tesouro.",
+        "a diferença positiva entre o ativo permanente e o passivo permanente apurada no Balanço Patrimonial do exercício anterior."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O art. 43, § 1º, da Lei nº 4.320/1964 lista quatro fontes de recursos para créditos suplementares e especiais: I - superávit financeiro apurado em balanço patrimonial do exercício anterior (Ativo Financeiro − Passivo Financeiro, conjugados créditos adicionais transferidos e operações de crédito vinculadas); II - excesso de arrecadação; III - anulação parcial ou total de dotações orçamentárias ou de créditos adicionais; IV - produto de operações de crédito autorizadas.",
+        "pegadinha": "Não confundir superávit FINANCEIRO (Ativo Financeiro − Passivo Financeiro no BP anterior) com superávit patrimonial, orçamentário ou diferença entre ativo e passivo permanentes.",
+        "resumo": "Fontes art. 43: Superávit Financeiro, Excesso de Arrecadação, Anulação de dotações e Operações de Crédito."
+      }
+    },
+    {
+      "id": "afo-014",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "Empenho, Restos a Pagar e DEA (Lei 4.320/1964)",
+      "banca": "FCC",
+      "enunciado": "Em relação às modalidades de empenho, aos restos a pagar e às despesas de exercícios anteriores (DEA), conforme a Lei nº 4.320/1964, é correto afirmar:",
+      "alternativas": [
+        "O empenho global é utilizado para despesas cujo montante não se pode determinar previamente, como o consumo mensal de energia elétrica.",
+        "Consideram-se restos a pagar processados as despesas regularmente empenhadas até 31 de dezembro que ainda não passaram pelo estágio da liquidação.",
+        "As despesas de exercícios anteriores correspondem a despesas que não precisam de dotação orçamentária própria no orçamento vigente, sendo pagas à conta de restos a pagar.",
+        "O empenho por estimativa é aquele destinado a despesas de valor fixo e pagamento em parcela única.",
+        "Consideram-se restos a pagar as despesas empenhadas mas não pagas até o dia 31 de dezembro, distinguindo-se as processadas das não processadas; já os compromissos reconhecidos após o encerramento do exercício podem ser pagos à conta de dotação específica de Despesas de Exercícios Anteriores (DEA)."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Pelo art. 36 da Lei 4.320/1964, restos a pagar são despesas empenhadas e não pagas até 31/12, dividindo-se em processados (já liquidados) e não processados (não liquidados). Pelo art. 37, podem ser pagos como DEA: despesas de exercícios encerrados com crédito próprio suficiente que não se processaram na época própria, restos a pagar com prescrição interrompida e compromissos reconhecidos após o encerramento do exercício — sempre correndo à conta de dotação específica do orçamento vigente.",
+        "pegadinha": "Empenho ordinário = valor fixo, parcela única; estimativa = valor indeterminável (água/luz); global = contratual/parcelado (aluguel). Restos a pagar PROCESSADOS = já liquidados.",
+        "resumo": "RAP = empenhado e não pago até 31/12 (processado = liquidado). DEA = dotação própria no orçamento vigente (art. 37)."
+      }
+    },
+    {
+      "id": "afo-015",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "LRF – Renúncia de receita, art. 42 e regra de ouro",
+      "banca": "FCC",
+      "enunciado": "De acordo com a Lei de Responsabilidade Fiscal (LC nº 101/2000) e a Constituição Federal, assinale a alternativa correta sobre gestão fiscal responsável.",
+      "alternativas": [
+        "A concessão de benefício tributário de que decorra renúncia de receita dispensa estimativa do impacto orçamentário-financeiro se o benefício vigorar apenas no exercício em curso.",
+        "É vedado ao titular de Poder ou órgão, nos últimos dois quadrimestres do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito.",
+        "A chamada regra de ouro proíbe que as despesas de capital excedam o montante das operações de crédito em cada exercício financeiro.",
+        "A vedação de contrair obrigação de despesa sem disponibilidade de caixa aplica-se apenas nos últimos 90 dias do mandato do Chefe do Poder Executivo.",
+        "A renúncia de receita exige cumulativamente que a perda seja considerada na estimativa da LOA e que haja aumento de alíquota de tributos em valor dobrado."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O art. 42 da LRF proíbe o titular de Poder ou órgão (arts. 20 e 54), nos últimos dois quadrimestres do mandato (maio a dezembro do último ano), de contrair obrigação de despesa que não possa ser cumprida integralmente nele ou que tenha parcelas para o exercício seguinte sem suficiente disponibilidade de caixa.",
+        "pegadinha": "Atenção às inversões: (1) regra de ouro (art. 167, III, CF) veda que OPERAÇÕES DE CRÉDITO excedam DESPESAS DE CAPITAL (e não o contrário!); (2) art. 14 da LRF exige estimativa de impacto no exercício e nos 2 seguintes + LDO + UMA de duas condições (consideração na LOA sem afetar metas OU medidas de compensação).",
+        "resumo": "Art. 42 LRF: últimos 2 quadrimestres sem caixa = vedado. Regra de ouro: Op. Crédito ≤ Despesa de Capital."
+      }
+    },
+    {
+      "id": "afo-016",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "LRF – RREO/RGF e Controle Interno/Externo",
+      "banca": "FCC",
+      "enunciado": "No tocante aos relatórios de transparência da Lei de Responsabilidade Fiscal e ao sistema constitucional de controle dos orçamentos (arts. 70 a 74 da CF), é correto afirmar que",
+      "alternativas": [
+        "o Relatório Resumido da Execução Orçamentária (RREO) tem periodicidade bimestral, o Relatório de Gestão Fiscal (RGF) tem periodicidade quadrimestral, e o controle externo é exercido pelo Poder Legislativo com o auxílio do Tribunal de Contas, competindo a este apreciar mediante parecer prévio as contas anuais do Chefe do Executivo e julgar as contas dos administradores públicos.",
+        "o RREO é emitido quadrimestralmente por todos os Poderes, enquanto o RGF é publicado bimestralmente apenas pelo Poder Executivo.",
+        "compete ao Tribunal de Contas julgar definitivamente as contas prestadas anualmente pelo Governador do Estado, dispensada deliberação da Assembleia Legislativa.",
+        "os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, podem aguardar o encerramento do mandato para comunicá-la ao Tribunal de Contas, sem risco de responsabilidade solidária.",
+        "a fiscalização contábil, financeira e orçamentária limita-se aos aspectos de legalidade formal, não abrangendo legitimidade nem economicidade."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Pela LRF, o RREO (art. 52) é publicado pelo Executivo até 30 dias após cada bimestre, e o RGF (arts. 54-55) é emitido pelos titulares dos Poderes e órgãos ao final de cada quadrimestre. Pela CF, o controle externo cabe ao Legislativo com auxílio do Tribunal de Contas (art. 71), que aprecia mediante parecer prévio as contas do Chefe do Executivo (inciso I) e julga as contas dos administradores e demais responsáveis (inciso II). Pelo art. 74, § 1º, o controle interno deve dar ciência ao TC sob pena de responsabilidade solidária.",
+        "pegadinha": "Trocar bimestral (RREO) por quadrimestral (RGF), ou afirmar que o TC 'julga' as contas do Chefe do Executivo (ele emite parecer prévio; quem julga é o Legislativo). A fiscalização do art. 70 alcança legalidade, legitimidade e economicidade.",
+        "resumo": "RREO = bimestral; RGF = quadrimestral. TC: parecer prévio (Executivo) e julgamento (administradores)."
+      }
+    },
+    {
+      "id": "afo-017",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Conceito, objeto e campo de aplicação",
+      "banca": "FCC",
+      "enunciado": "Conforme a NBC TSP Estrutura Conceitual e o Manual de Contabilidade Aplicada ao Setor Público (MCASP), o objeto e o campo de aplicação da Contabilidade Aplicada ao Setor Público (CASP) caracterizam-se pelo seguinte:",
+      "alternativas": [
+        "Seu objeto é exclusivamente o orçamento público aprovado pela LOA, aplicando-se apenas aos órgãos da Administração direta.",
+        "Seu objeto é o fluxo de caixa do Tesouro, sendo obrigatória inclusive para todas as empresas estatais independentes.",
+        "Seu campo de aplicação exclui autarquias e fundações públicas, que seguem integralmente a contabilidade societária privada.",
+        "Seu objeto é apenas o resultado fiscal primário, não abrangendo bens de uso comum do povo nem passivos atuariais.",
+        "Seu objeto é o patrimônio público, e seu campo de aplicação abrange obrigatoriamente os órgãos da Administração direta, as autarquias, as fundações públicas, os fundos especiais e as empresas estatais dependentes."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A Contabilidade Aplicada ao Setor Público tem por objeto o patrimônio público, fornecendo informações úteis para prestação de contas (accountability) e tomada de decisão. Seu campo de aplicação obrigatório compreende os entes federativos (Administração direta), autarquias, fundações, fundos e empresas estatais dependentes (art. 2º, III, LRF), podendo ser aplicada facultativamente ou em aspectos específicos às estatais independentes.",
+        "pegadinha": "Atenção à distinção entre estatais DEPENDENTES (inclusas no campo obrigatório da CASP e no orçamento fiscal/seguridade) e INDEPENDENTES (não obrigadas integralmente à CASP).",
+        "resumo": "Objeto da CASP = patrimônio público. Campo = direta, autarquias, fundações, fundos e estatais dependentes."
+      }
+    },
+    {
+      "id": "afo-018",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Naturezas de informação e estrutura do PCASP",
+      "banca": "FCC",
+      "enunciado": "No Plano de Contas Aplicado ao Setor Público (PCASP), as contas contábeis estão estruturadas em oito classes, agrupadas segundo três naturezas de informação. Assinale a correspondência correta entre classes e naturezas de informação.",
+      "alternativas": [
+        "Classes 1 e 2: natureza orçamentária; Classes 3 e 4: natureza de controle; Classes 5, 6, 7 e 8: natureza patrimonial.",
+        "Classes 1, 2, 3 e 4: natureza de controle; Classes 5 e 6: natureza patrimonial; Classes 7 e 8: natureza orçamentária.",
+        "Classes 1, 2, 3 e 4 (Ativo, Passivo/PL, VPD e VPA): natureza patrimonial; Classes 5 e 6 (Aprovação e Execução do Planejamento e Orçamento): natureza orçamentária; Classes 7 e 8 (Controles Devedores e Credores): natureza de controle.",
+        "Classes 1, 2 e 3: natureza patrimonial; Classes 4, 5 e 6: natureza orçamentária; Classes 7 e 8: contas de resultado financeiro.",
+        "Classes 1 e 4: natureza devedora; Classes 2 e 3: natureza credora; Classes 5 e 6: natureza de controle."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O PCASP divide-se em 8 classes segundo 3 naturezas de informação: Patrimonial (Classe 1 – Ativo; Classe 2 – Passivo e Patrimônio Líquido; Classe 3 – Variações Patrimoniais Diminutivas; Classe 4 – Variações Patrimoniais Aumentativas); Orçamentária (Classe 5 – Controles da Aprovação do Planejamento e Orçamento; Classe 6 – Controles da Execução do Planejamento e Orçamento); e de Controle (Classe 7 – Controles Devedores; Classe 8 – Controles Credores).",
+        "pegadinha": "Cuidado também com a ordem das classes 3 e 4: Classe 3 é VPD (natureza devedora) e Classe 4 é VPA (natureza credora) — classes ímpares têm natureza devedora e classes pares têm natureza credora!",
+        "resumo": "PCASP: 1-4 Patrimonial | 5-6 Orçamentária | 7-8 Controle. Ímpares = devedoras; Pares = credoras."
+      }
+    },
+    {
+      "id": "afo-019",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Regras de lançamentos no PCASP",
+      "banca": "FCC",
+      "enunciado": "De acordo com a metodologia do Plano de Contas Aplicado ao Setor Público (PCASP), ao registrar contabilmente o pagamento de uma despesa orçamentária regularmente liquidada,",
+      "alternativas": [
+        "os lançamentos contábeis devem ocorrer exclusivamente entre contas pertencentes à mesma natureza de informação, efetuando-se lançamentos distintos nas naturezas patrimonial, orçamentária e, quando cabível, de controle.",
+        "é obrigatório efetuar lançamento único debitando uma conta da Classe 6 (orçamentária) e creditando diretamente uma conta da Classe 1 (caixa e equivalentes de caixa).",
+        "apenas contas da natureza orçamentária (Classes 5 e 6) são movimentadas, pois o pagamento de despesa não altera o patrimônio líquido nem o ativo financeiro.",
+        "admite-se debitar conta da Classe 7 (controle) em contrapartida a crédito na Classe 2 (passivo), visando simplificar a escrituração.",
+        "a segregação por natureza de informação só se aplica às receitas públicas, sendo dispensada nos registros de execução da despesa."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Regra fundamental do PCASP (MCASP): os lançamentos contábeis só podem debitar e creditar contas pertencentes à MESMA natureza de informação (patrimonial com patrimonial; orçamentária com orçamentária; controle com controle). Assim, um mesmo fato administrativo (como o pagamento de uma despesa) pode gerar lançamentos simultâneos e independentes em cada subsistema/natureza de informação.",
+        "pegadinha": "Misturar classes de naturezas diferentes em um mesmo lançamento (ex.: débito na Classe 6 e crédito na Classe 1) viola frontalmente a arquitetura do PCASP e desequilibra os balancetes por natureza de informação.",
+        "resumo": "Regra de ouro do PCASP: lançamento só cruza contas da MESMA natureza de informação (1-4 | 5-6 | 7-8)."
+      }
+    },
+    {
+      "id": "afo-020",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Patrimônio público (Ativo, Passivo e PL)",
+      "banca": "FCC",
+      "enunciado": "De acordo com a NBC TSP Estrutura Conceitual e o MCASP, no contexto do patrimônio público,",
+      "alternativas": [
+        "ativo é todo bem de propriedade formal exclusiva do ente público, não podendo ser reconhecido quando a entidade detiver apenas o controle sem titularidade jurídica.",
+        "passivo é qualquer desembolso futuro previsto na Lei Orçamentária Anual, independentemente da ocorrência de evento passado.",
+        "patrimônio líquido corresponde exclusivamente ao saldo positivo de disponibilidades financeiras em caixa e bancos.",
+        "ativo é um recurso controlado no presente pela entidade como resultado de evento passado, do qual se espera potencial de serviços ou geração de benefícios econômicos futuros, e patrimônio líquido é o valor residual dos ativos da entidade após deduzidos todos os seus passivos.",
+        "passivo circulante compreende apenas as obrigações que dependam de autorização legislativa para o seu pagamento."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Pela NBC TSP Estrutura Conceitual e MCASP, Ativo é um recurso controlado no presente pela entidade como resultado de evento passado (incorporando potencial de serviços ou capacidade de gerar benefícios econômicos). Passivo é obrigação presente derivada de evento passado cuja extinção resulte na saída de recursos. Patrimônio Líquido é o valor residual dos ativos após deduzidos todos os passivos.",
+        "pegadinha": "Na contabilidade pública convergente às normas internacionais (IPSAS/NBC TSP), prevalece a essência sobre a forma: o critério definidor do ativo é o CONTROLE (e potencial de serviços), não a mera propriedade jurídica. E mera previsão orçamentária não cria passivo.",
+        "resumo": "Ativo = recurso controlado (potencial de serviços/benefícios). Passivo = obrigação presente. PL = Ativo − Passivo."
+      }
+    },
+    {
+      "id": "afo-021",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Variações patrimoniais (VPA e VPD)",
+      "banca": "FCC",
+      "enunciado": "Considere dois fatos ocorridos em órgão público estadual durante o exercício financeiro: I. Compra à vista de equipamentos de informática para uso administrativo. II. Registro mensal da depreciação desses equipamentos. Sob o enfoque patrimonial do MCASP, os fatos I e II representam, respectivamente,",
+      "alternativas": [
+        "variação patrimonial diminutiva (VPD) e fato permutativo.",
+        "fato permutativo (qualitativo), sem alteração do patrimônio líquido, e variação patrimonial diminutiva (VPD), de natureza modificativa.",
+        "variação patrimonial aumentativa (VPA) e variação patrimonial diminutiva (VPD).",
+        "dois fatos permutativos que não alteram o saldo do patrimônio líquido.",
+        "duas variações patrimoniais diminutivas (VPD) que reduzem imediatamente o patrimônio líquido."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Na compra à vista de equipamento (fato I), ocorre troca entre ativos (aumenta Imobilizado e diminui Caixa/Bancos no mesmo valor): trata-se de fato permutativo/qualitativo, que não altera o Patrimônio Líquido (nem gera VPA/VPD). Já a depreciação (fato II) reduz o valor contábil do imobilizado sem redução de passivo ou entrada de outro ativo, constituindo Variação Patrimonial Diminutiva (VPD) — fato modificativo diminutivo.",
+        "pegadinha": "Na visão orçamentária, a compra de equipamento é despesa de capital; porém, sob o enfoque PATRIMONIAL, a simples aquisição à vista de um bem permanente não empobrece o ente (é permutativa). O consumo do bem ao longo do tempo (depreciação) é que gera VPD.",
+        "resumo": "Compra de bem permanente à vista = permutativo (PL intacto). Depreciação = VPD (reduz PL)."
+      }
+    },
+    {
+      "id": "afo-022",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Regime de adiantamento (Suprimento de fundos)",
+      "banca": "FCC",
+      "enunciado": "De acordo com os arts. 68 e 69 da Lei nº 4.320/1964, relativamente ao regime de adiantamento (suprimento de fundos), é correto afirmar que",
+      "alternativas": [
+        "dispensa o empenho prévio da despesa, que somente será emitido após a prestação de contas do servidor suprido.",
+        "pode ser concedido a servidor em alcance, desde que este apresente fiador idôneo e autorização do ordenador de despesa.",
+        "consiste na entrega de numerário a servidor, sempre precedida de empenho na dotação própria, para realização de despesas que não possam subordinar-se ao processo normal de aplicação, não se fazendo adiantamento a servidor em alcance nem a responsável por dois adiantamentos.",
+        "destina-se ordinariamente ao pagamento de contratos de obras públicas de grande vulto e à folha de pagamento de servidores efetivos.",
+        "permite a concessão simultânea de até cinco adiantamentos ao mesmo servidor, desde que referentes a dotações orçamentárias distintas."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O art. 68 da Lei nº 4.320/1964 define o regime de adiantamento como a entrega de numerário a servidor, sempre precedida de empenho na dotação própria, para o fim de realizar despesas que não possam subordinar-se ao processo normal de aplicação. O art. 69 estabelece expressamente que não se fará adiantamento a servidor em alcance nem a responsável por dois adiantamentos.",
+        "pegadinha": "Atenção redobrada: mesmo sendo excepcional, o suprimento de fundos SEMPRE exige empenho prévio! E o limite legal do art. 69 veda novo adiantamento a quem já responde por DOIS adiantamentos ou esteja em alcance (em atraso/irregularidade na prestação de contas).",
+        "resumo": "Suprimento de fundos: sempre precedido de empenho; vedado a servidor em alcance ou responsável por 2 adiantamentos."
+      }
+    },
+    {
+      "id": "afo-023",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Encerramento do exercício",
+      "banca": "FCC",
+      "enunciado": "Sobre os procedimentos contábeis de encerramento do exercício financeiro no setor público, conforme o MCASP e a Lei nº 4.320/1964,",
+      "alternativas": [
+        "os saldos das contas patrimoniais de Ativo e Passivo são zerados no encerramento do exercício, iniciando-se o exercício seguinte com saldos nulos.",
+        "as contas de Variações Patrimoniais Aumentativas (Classe 4) e Diminutivas (Classe 3) têm seus saldos transferidos integralmente para o exercício seguinte sem apuração de resultado.",
+        "as despesas empenhadas e não pagas até 31 de dezembro são automaticamente canceladas, sendo vedada sua inscrição em restos a pagar.",
+        "a apuração do resultado patrimonial do exercício ocorre mediante o confronto entre as receitas orçamentárias previstas e as despesas orçamentárias fixadas na LOA.",
+        "as contas de Variações Patrimoniais Aumentativas (VPA) e Diminutivas (VPD) são encerradas contra a conta de apuração do resultado patrimonial do exercício, cujo saldo é transferido ao Patrimônio Líquido, enquanto os saldos das contas de Ativo, Passivo e Patrimônio Líquido são transferidos para o exercício seguinte."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "No encerramento do exercício, as contas de resultado patrimonial — VPA (Classe 4) e VPD (Classe 3) — são encerradas mediante transferência de seus saldos para a conta de Apuração do Resultado do Exercício, incorporando-se o superávit ou déficit patrimonial ao Patrimônio Líquido (Resultados Acumulados). As contas patrimoniais (Classes 1 e 2) têm seus saldos transferidos para o exercício seguinte, e as despesas empenhadas e não pagas até 31/12 (atendidos os requisitos) são inscritas em Restos a Pagar.",
+        "pegadinha": "Contas temporárias/de resultado (VPA e VPD) encerram-se a cada exercício; contas permanentes/patrimoniais (Ativo, Passivo e PL) carregam seus saldos para o exercício seguinte.",
+        "resumo": "Encerramento: zera VPA e VPD → Resultado no PL; transfere Ativo, Passivo e PL; inscreve RAP."
+      }
+    },
+    {
+      "id": "afo-024",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Balanço Orçamentário",
+      "banca": "FCC",
+      "enunciado": "De acordo com o art. 102 da Lei nº 4.320/1964 e o MCASP, o Balanço Orçamentário",
+      "alternativas": [
+        "demonstra as receitas e despesas previstas em confronto com as realizadas, apurando o resultado orçamentário do exercício pelo confronto entre receitas realizadas e despesas empenhadas, além de evidenciar, em quadros anexos, a execução dos restos a pagar.",
+        "evidencia exclusivamente os ingressos e dispêndios extraorçamentários, os saldos em espécie do exercício anterior e os que se transferem para o exercício seguinte.",
+        "apresenta exclusivamente o saldo patrimonial decorrente do confronto entre o ativo total e o passivo total do ente público.",
+        "apura o resultado orçamentário confrontando exclusivamente a receita prevista na LOA com a despesa efetivamente paga no exercício.",
+        "exclui do seu demonstrativo principal os créditos adicionais abertos durante o exercício financeiro."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Conforme o art. 102 da Lei 4.320/1964 e o MCASP, o Balanço Orçamentário demonstra as receitas e despesas previstas em confronto com as realizadas (incluindo dotações atualizadas com créditos adicionais), evidenciando a despesa empenhada, liquidada e paga, apurando o resultado orçamentário (receitas realizadas − despesas empenhadas) e trazendo quadros anexos de execução de Restos a Pagar processados e não processados.",
+        "pegadinha": "Ingressos/dispêndios extraorçamentários e saldos em espécie pertencem ao Balanço Financeiro (não ao Orçamentário). E o resultado orçamentário compara receita REALIZADA com despesa EMPENHADA (em linha com o art. 35 da Lei 4.320).",
+        "resumo": "Balanço Orçamentário: previsto x realizado; resultado = Receita Realizada − Despesa Empenhada."
+      }
+    },
+    {
+      "id": "afo-025",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Balanço Financeiro",
+      "banca": "FCC",
+      "enunciado": "À luz do art. 103 da Lei nº 4.320/1964 e do MCASP, no Balanço Financeiro de determinado exercício, a inscrição de Restos a Pagar do próprio exercício e o pagamento de Restos a Pagar inscritos em exercícios anteriores devem ser evidenciados, respectivamente, como",
+      "alternativas": [
+        "receita orçamentária corrente e despesa orçamentária corrente.",
+        "dispêndio extraorçamentário e ingresso extraorçamentário.",
+        "variação patrimonial aumentativa e variação patrimonial diminutiva.",
+        "recebimento (ingresso) extraorçamentário e pagamento (dispêndio) extraorçamentário.",
+        "saldo em espécie do exercício anterior e saldo em espécie para o exercício seguinte."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O art. 103, parágrafo único, da Lei 4.320/1964 estabelece expressamente que os Restos a Pagar do exercício serão computados na receita extraorçamentária (recebimento/ingresso extraorçamentário) para compensar sua inclusão na despesa orçamentária empenhada (que ainda não saiu do caixa). Já quando pagos em exercício posterior, constituem pagamento (dispêndio) extraorçamentário.",
+        "pegadinha": "Essa é uma das questões mais clássicas da FCC em Contabilidade Pública: como o Balanço Financeiro evidencia o fluxo de caixa, a despesa empenhada e não paga precisa de uma contrapartida no lado dos ingressos (inscrição de RAP = recebimento extraorçamentário) para fechar o saldo de caixa.",
+        "resumo": "Balanço Financeiro: inscrição de RAP = ingresso extraorçamentário; pagamento de RAP = dispêndio extraorçamentário."
+      }
+    },
+    {
+      "id": "afo-026",
+      "disciplina": "AFO e Contabilidade Pública",
+      "topico": "CASP – Balanço Patrimonial e DVP",
+      "banca": "FCC",
+      "enunciado": "Considere os dados extraídos das demonstrações contábeis de um ente público estadual ao final do exercício (em R$ milhões): Ativo Financeiro = 120; Ativo Permanente = 380; Passivo Financeiro = 95; Passivo Permanente = 250; Variações Patrimoniais Aumentativas (VPA) = 410; Variações Patrimoniais Diminutivas (VPD) = 385. Com base na Lei nº 4.320/1964 e no MCASP, o superávit financeiro apurado no Balanço Patrimonial e o resultado patrimonial apurado na Demonstração das Variações Patrimoniais (DVP) são, respectivamente,",
+      "alternativas": [
+        "R$ 155 milhões e déficit patrimonial de R$ 25 milhões.",
+        "R$ 25 milhões e superávit patrimonial de R$ 25 milhões.",
+        "R$ 130 milhões e superávit patrimonial de R$ 25 milhões.",
+        "R$ 25 milhões e déficit patrimonial de R$ 25 milhões.",
+        "R$ 155 milhões e superávit patrimonial de R$ 155 milhões."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "No Balanço Patrimonial (art. 43, § 2º, e art. 105 da Lei 4.320/1964), o superávit financeiro corresponde à diferença positiva entre o Ativo Financeiro e o Passivo Financeiro: R$ 120 milhões − R$ 95 milhões = R$ 25 milhões. Na Demonstração das Variações Patrimoniais — DVP (art. 104), o resultado patrimonial resulta do confronto entre VPA e VPD: R$ 410 milhões − R$ 385 milhões = superávit patrimonial de R$ 25 milhões.",
+        "pegadinha": "Os distratores tentam induzir o candidato a calcular o Patrimônio Líquido total (Ativo Total 500 − Passivo Total 345 = 155) ou a diferença entre Ativo e Passivo Permanentes (380 − 250 = 130) no lugar do Superávit Financeiro (que usa apenas Ativo Financeiro − Passivo Financeiro).",
+        "resumo": "Superávit Financeiro (BP) = AF − PF (120 − 95 = 25). Resultado Patrimonial (DVP) = VPA − VPD (410 − 385 = +25)."
+      }
     }
   ]
 }

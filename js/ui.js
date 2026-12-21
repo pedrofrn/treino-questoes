@@ -97,13 +97,21 @@ function avisosCarga(edital) {
 
 /* ---------------- Aba Treinar ---------------- */
 
-export function renderTreinar({ edital, quantidade }) {
+export function renderTreinar({ edital, indice, quantidade }) {
   const st = statsEdital(edital);
   const prev = previaExpressa(edital, quantidade);
   const streak = calcularStreak();
   const hoje = getDia();
   const viagem = contarViagem(edital);
   const cardsRev = contarFlashcardsRevisao(edital);
+  const editais = (indice && indice.editais) || [];
+  const seletorEdital = editais.length > 1
+    ? `<div class="edital-pills" role="group" aria-label="Alternar concurso">
+        ${editais
+          .map((e) => `<button class="edital-pill" data-action="trocar-edital" data-id="${esc(e.id)}" aria-pressed="${e.id === edital.id}">${esc(e.nomeCurto || e.nome)}</button>`)
+          .join('')}
+      </div>`
+    : '';
 
   const pills = [];
   if (prev.vencidas) pills.push(`<span>${prev.vencidas} revisão${prev.vencidas > 1 ? 'ões' : ''} vencida${prev.vencidas > 1 ? 's' : ''}</span>`);
@@ -127,6 +135,7 @@ export function renderTreinar({ edital, quantidade }) {
   </header>
 
   ${avisosCarga(edital)}
+  ${seletorEdital}
 
   <div class="today" aria-label="Resumo de hoje">
     <span class="chip">Hoje: <b>${hoje.respondidas}</b> ${hoje.respondidas === 1 ? 'questão' : 'questões'}</span>
@@ -385,7 +394,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
         ${indice.editais.map((e) => `<option value="${esc(e.id)}" ${e.id === edital.id ? 'selected' : ''}>${esc(e.nome)}</option>`).join('')}
       </select>
     </div>
-    <p class="note">Banca ${esc(edital.banca)} · prova em ${dataBR(edital.dataProva)} · meta ${edital.notaCorte}%. Novos editais aparecem aqui ao serem adicionados em <code>editais/index.json</code>.</p>
+    <p class="note">Banca ${esc(edital.banca)} · ${edital.dataProva ? `prova em ${dataBR(edital.dataProva)}` : 'data da prova a definir'} · meta ${edital.notaCorte}%. Novos editais aparecem aqui ao serem adicionados em <code>editais/index.json</code>.</p>
   </section>
 
   <h2 class="section-title">Aparência</h2>
