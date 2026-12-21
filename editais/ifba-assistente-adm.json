@@ -1,0 +1,112 @@
+{
+  "id": "ifba-assistente-adm",
+  "nome": "IFBA — Assistente em Administração (TAE)",
+  "nomeCurto": "IFBA · Assistente Adm.",
+  "banca": "Instituto AOCP",
+  "dataProva": "",
+  "notaCorte": 70,
+  "grupos": [
+    "Conhecimentos Gerais",
+    "Conhecimentos Específicos"
+  ],
+  "modulos": [
+    {
+      "id": "ifba-portugues",
+      "nome": "Língua Portuguesa",
+      "nomeCurto": "Português",
+      "arquivo": "banco/especificos/ifba-portugues.json",
+      "grupo": "Conhecimentos Gerais",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "Interpretação e tipologia textual",
+        "Coesão, coerência e conectores",
+        "Ortografia e acentuação gráfica",
+        "Crase",
+        "Concordância verbal e nominal",
+        "Regência verbal e nominal",
+        "Colocação pronominal",
+        "Pontuação e sintaxe",
+        "Semântica e morfologia"
+      ]
+    },
+    {
+      "id": "ifba-legislacao-etica",
+      "nome": "Legislação e Ética na Administração Pública",
+      "nomeCurto": "Legislação e Ética",
+      "arquivo": "banco/especificos/ifba-legislacao-etica.json",
+      "grupo": "Conhecimentos Gerais",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "CF/88 — Princípios e Administração Pública",
+        "Lei 8.112/1990 (RJU)",
+        "Ética no Serviço Público (Decreto 1.171/1994)",
+        "Processo Administrativo (Lei 9.784/1999)",
+        "Rede Federal e PCCTAE (Leis 11.892/2008 e 11.091/2005)",
+        "Transparência e LGPD (Leis 12.527/2011 e 13.709/2018)"
+      ]
+    },
+    {
+      "id": "ifba-informatica",
+      "nome": "Noções de Informática Básica",
+      "nomeCurto": "Informática",
+      "arquivo": "banco/especificos/ifba-informatica.json",
+      "grupo": "Conhecimentos Gerais",
+      "prioridade": 2,
+      "modo": "celular",
+      "topicos": [
+        "Hardware, software e Windows",
+        "Segurança da informação e nuvem",
+        "LibreOffice Writer, Calc e Impress",
+        "Redes, internet e correio eletrônico"
+      ]
+    },
+    {
+      "id": "ifba-adm-geral-publica",
+      "nome": "Administração Geral, OSM e Gestão Pública",
+      "nomeCurto": "Adm. Geral e Pública",
+      "arquivo": "banco/especificos/ifba-adm-geral-publica.json",
+      "grupo": "Conhecimentos Específicos",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "Funções administrativas (PODC)",
+        "Estrutura organizacional e OSM",
+        "Gestão por processos e projetos",
+        "Governança, governabilidade e accountability",
+        "Gestão de pessoas e comportamento organizacional"
+      ]
+    },
+    {
+      "id": "ifba-materiais-compras-afo",
+      "nome": "Materiais, Compras Públicas e Orçamento",
+      "nomeCurto": "Materiais, Compras e AFO",
+      "arquivo": "banco/especificos/ifba-materiais-compras-afo.json",
+      "grupo": "Conhecimentos Específicos",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "Administração de materiais e estoques",
+        "Compras públicas (Lei 14.133/2021)",
+        "Planejamento e orçamento público (PPA, LDO, LOA)",
+        "Princípios orçamentários e despesa pública"
+      ]
+    },
+    {
+      "id": "ifba-arquivo-redacao-atendimento",
+      "nome": "Arquivologia, Redação Oficial e Atendimento",
+      "nomeCurto": "Arquivo, Redação e Atend.",
+      "arquivo": "banco/especificos/ifba-arquivo-redacao-atendimento.json",
+      "grupo": "Conhecimentos Específicos",
+      "prioridade": 1,
+      "modo": "celular",
+      "topicos": [
+        "Teoria das três idades e gestão documental",
+        "Métodos de arquivamento e protocolo",
+        "Redação Oficial (MRPR)",
+        "Atendimento ao público e comunicação"
+      ]
+    }
+  ]
+}

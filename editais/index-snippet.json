@@ -1,0 +1,10 @@
+{
+  "instrucao": "Adicione o objeto abaixo ao array 'editais' em editais/index.json (e, se quiser torná-lo o padrão, altere 'padrao' para 'ifba-assistente-adm').",
+  "entrada_edital": {
+    "id": "ifba-assistente-adm",
+    "nome": "IFBA – Assistente em Administração (TAE)",
+    "nomeCurto": "IFBA · Assistente Adm.",
+    "banca": "Instituto AOCP",
+    "arquivo": "editais/ifba-assistente-adm.json"
+  }
+}
