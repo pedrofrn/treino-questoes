@@ -1,10 +1,6 @@
 /**
- * engine.js — carregamento dos "cartuchos" (editais + bancos) e montagem de sessões.
- *
- * O motor não conhece nenhum concurso específico: tudo vem de
- *   ./editais/index.json  → lista de editais
- *   ./editais/<id>.json   → perfil do edital (módulos, prioridades, modo)
- *   ./banco/**.json       → questões de cada módulo
+ * engine.js — carregamento dos "cartuchos" (editais + bancos), estatísticas
+ * por módulo/tópico, montagem de sessões (incluindo Simulado) e Caderno Relâmpago.
  */
 
 import { getProgresso, hojeISO, isVencida, isDominada } from './storage.js';
@@ -12,7 +8,6 @@ import { getProgresso, hojeISO, isVencida, isDominada } from './storage.js';
 const cacheJSON = new Map();
 
 function resolver(caminho) {
-  // Caminhos sempre relativos à raiz do app (funciona em subdiretório do GitHub Pages).
   const limpo = String(caminho).replace(/^\.?\//, '');
   return new URL('./' + limpo, document.baseURI).href;
 }
@@ -49,7 +44,7 @@ function normalizarQuestao(q, modulo) {
   return {
     id: q.id,
     disciplina: q.disciplina || modulo.nome,
-    topico: q.topico || '',
+    topico: q.topico || modulo.nomeCurto,
     banca: q.banca || '',
     enunciado: q.enunciado,
     alternativas: q.alternativas.map(String),
@@ -74,10 +69,6 @@ export async function carregarIndice() {
   };
 }
 
-/**
- * Carrega o perfil do edital e todos os bancos de questões dos módulos.
- * Falhas em um módulo não derrubam o app: o módulo fica vazio e marcado com `erro`.
- */
 export async function carregarEdital(entrada) {
   const perfil = await getJSON(entrada.arquivo || `editais/${entrada.id}.json`);
   const vistos = new Set();
@@ -131,14 +122,10 @@ export async function carregarEdital(entrada) {
     banca: perfil.banca || '',
     dataProva: perfil.dataProva || null,
     notaCorte: Number(perfil.notaCorte) || 70,
-    grupos: perfil.grupos || unicos(modulos.map((m) => m.grupo)),
+    grupos: perfil.grupos || [...new Set(modulos.map((m) => m.grupo))],
     modulos,
     porId,
   };
-}
-
-function unicos(arr) {
-  return [...new Set(arr)];
 }
 
 /* ---------------- Estatísticas ---------------- */
@@ -152,16 +139,62 @@ export function statsModulo(modulo, hoje = hojeISO()) {
     s.tentativas += p.tentativas;
     s.acertos += p.acertos;
     if (isVencida(p, hoje)) s.vencidas += 1;
-    if (p.ultimoStatus === 'errou') s.erradas += 1;
+    if (p.ultimoStatus === 'errou' || p.chutou) s.erradas += 1;
     if (isDominada(p)) s.dominadas += 1;
   }
   s.taxa = s.tentativas ? Math.round((s.acertos / s.tentativas) * 100) : null;
   return s;
 }
 
+/** Raio-X por tópico dentro de um módulo. */
+export function statsTopicos(modulo, hoje = hojeISO()) {
+  const mapa = new Map();
+  for (const q of modulo.questoes) {
+    const chave = q.topico || modulo.nomeCurto;
+    if (!mapa.has(chave)) {
+      mapa.set(chave, { topico: chave, total: 0, respondidas: 0, tentativas: 0, acertos: 0, vencidas: 0, erradas: 0, taxa: null });
+    }
+    const t = mapa.get(chave);
+    t.total += 1;
+    const p = getProgresso(q.id);
+    if (!p || !p.tentativas) continue;
+    t.respondidas += 1;
+    t.tentativas += p.tentativas;
+    t.acertos += p.acertos;
+    if (isVencida(p, hoje)) t.vencidas += 1;
+    if (p.ultimoStatus === 'errou' || p.chutou) t.erradas += 1;
+  }
+  const lista = [...mapa.values()].map((t) => ({
+    ...t,
+    taxa: t.tentativas ? Math.round((t.acertos / t.tentativas) * 100) : null,
+  }));
+  // Ordena: tópicos com menor taxa primeiro, depois os ainda não iniciados
+  lista.sort((a, b) => {
+    const ta = a.taxa == null ? 999 : a.taxa;
+    const tb = b.taxa == null ? 999 : b.taxa;
+    return ta - tb || b.total - a.total;
+  });
+  return lista;
+}
+
 export function statsEdital(edital) {
   const hoje = hojeISO();
-  const t = { total: 0, respondidas: 0, tentativas: 0, acertos: 0, vencidas: 0, erradas: 0, dominadas: 0, favoritas: 0, novasP1: 0, taxa: null };
+  const t = {
+    total: 0,
+    respondidas: 0,
+    tentativas: 0,
+    acertos: 0,
+    vencidas: 0,
+    erradas: 0,
+    dominadas: 0,
+    favoritas: 0,
+    novasP1: 0,
+    notas: 0,
+    tempoTotalMs: 0,
+    tentComTempo: 0,
+    ritmoSeg: null,
+    taxa: null,
+  };
   for (const m of edital.modulos) {
     const s = statsModulo(m, hoje);
     t.total += s.total;
@@ -174,10 +207,16 @@ export function statsEdital(edital) {
     for (const q of m.questoes) {
       const p = getProgresso(q.id);
       if (p && p.favorita) t.favoritas += 1;
+      if (p && p.nota && p.nota.trim()) t.notas += 1;
+      if (p && p.tempoTotalMs > 0 && p.tentativas > 0) {
+        t.tempoTotalMs += p.tempoTotalMs;
+        t.tentComTempo += p.tentativas;
+      }
       if (m.prioridade === 1 && (!p || !p.tentativas)) t.novasP1 += 1;
     }
   }
   t.taxa = t.tentativas ? Math.round((t.acertos / t.tentativas) * 100) : null;
+  t.ritmoSeg = t.tentComTempo ? Math.round(t.tempoTotalMs / t.tentComTempo / 1000) : null;
   return t;
 }
 
@@ -192,7 +231,6 @@ function embaralhar(arr) {
   return a;
 }
 
-/** Intercala questões de vários módulos (round-robin) para variar a sessão. */
 function intercalar(itens) {
   const porModulo = new Map();
   for (const it of embaralhar(itens)) {
@@ -223,10 +261,6 @@ function minutosDesde(iso) {
   return (Date.now() - new Date(iso).getTime()) / 60000;
 }
 
-/**
- * Seleciona itens em camadas de prioridade, sem repetir, até `quantidade`.
- * @param {Array<Array>} camadas
- */
 function preencher(camadas, quantidade) {
   const usados = new Set();
   const out = [];
@@ -253,16 +287,11 @@ const porVencimento = (a, b) =>
 
 const porUltimaVez = (a, b) => (a.p.ultimaVez || '').localeCompare(b.p.ultimaVez || '');
 
-/**
- * Camadas padrão (Sessão Expressa):
- *  1) revisões vencidas  2) erradas anteriormente  3) novas de prioridade 1
- *  + preenchimento: novas de prioridade 2/3 → demais já vistas (mais próximas do vencimento).
- */
 function camadasPadrao(itens, { novasTodasPrioridades = false } = {}) {
   const hoje = hojeISO();
   const vencidas = itens.filter((it) => isVencida(it.p, hoje)).sort(porVencimento);
   const erradas = itens
-    .filter((it) => it.p && it.p.ultimoStatus === 'errou' && !isVencida(it.p, hoje) && minutosDesde(it.p.ultimaVez) > 20)
+    .filter((it) => it.p && (it.p.ultimoStatus === 'errou' || it.p.chutou) && !isVencida(it.p, hoje) && minutosDesde(it.p.ultimaVez) > 20)
     .sort(porUltimaVez);
   const novas = itens.filter((it) => nova(it.p));
   const novasP1 = intercalar(novas.filter((it) => it.m.prioridade === 1));
@@ -278,20 +307,19 @@ function camadasPadrao(itens, { novasTodasPrioridades = false } = {}) {
 }
 
 /**
- * Monta uma sessão.
- * @param {object} edital
- * @param {{tipo:'expressa'|'erros'|'viagem'|'modulo', quantidade:number, moduloId?:string}} opts
+ * Monta uma sessão de questões (normal ou simulado).
  */
-export function montarSessao(edital, { tipo, quantidade = 10, moduloId } = {}) {
+export function montarSessao(edital, { tipo, quantidade = 10, moduloId, topico } = {}) {
   let itens;
   let titulo;
   let camadas;
+  let modoSimulado = false;
 
   switch (tipo) {
     case 'erros': {
       itens = itensDe(edital.modulos);
       const hoje = hojeISO();
-      const erradas = itens.filter((it) => it.p && it.p.ultimoStatus === 'errou');
+      const erradas = itens.filter((it) => it.p && (it.p.ultimoStatus === 'errou' || it.p.chutou));
       const venc = erradas.filter((it) => isVencida(it.p, hoje)).sort(porVencimento);
       const resto = erradas.filter((it) => !isVencida(it.p, hoje)).sort(porUltimaVez);
       const favs = embaralhar(itens.filter((it) => it.p && it.p.favorita));
@@ -313,6 +341,21 @@ export function montarSessao(edital, { tipo, quantidade = 10, moduloId } = {}) {
       titulo = m ? m.nomeCurto : 'Módulo';
       break;
     }
+    case 'topico': {
+      const m = edital.modulos.find((x) => x.id === moduloId);
+      itens = m ? itensDe([m]).filter((it) => it.q.topico === topico) : [];
+      camadas = camadasPadrao(itens, { novasTodasPrioridades: true });
+      titulo = topico || (m ? m.nomeCurto : 'Tópico');
+      break;
+    }
+    case 'simulado': {
+      modoSimulado = true;
+      itens = itensDe(edital.modulos);
+      // Simulado mistura todas as disciplinas de forma equilibrada (como uma prova real)
+      camadas = [intercalar(itens)];
+      titulo = `Simulado (${quantidade}q)`;
+      break;
+    }
     case 'expressa':
     default: {
       itens = itensDe(edital.modulos);
@@ -328,17 +371,78 @@ export function montarSessao(edital, { tipo, quantidade = 10, moduloId } = {}) {
     tipo,
     titulo,
     moduloId: moduloId || null,
+    topico: topico || null,
+    modoSimulado,
     quantidade,
     itens: selecionados,
     idx: 0,
-    respostas: [], // { qid, escolhida, acertou } | { qid, pulada: true }
+    respostas: [],      // modo normal: { qid, escolhida, acertou, tempoMs, chuteAnterior? } | { qid, pulada: true }
+    marcacoes: [],      // modo simulado: índice escolhido (number | undefined)
+    temposMs: [],       // tempo gasto por índice de questão
+    riscadas: new Map(),// idx -> Set(altIdx)
     paraRevisao: new Set(),
     finalizada: false,
+    revisandoIdx: null, // no resumo do simulado, questão expandida
     inicio: Date.now(),
+    questaoInicio: Date.now(),
+    tempoTotalMs: 0,
   };
 }
 
-/** Prévia da fila da Sessão Expressa (para exibir no card principal). */
+/** Monta baralho do Caderno Relâmpago (Flashcards de Regras de Bolso). */
+export function montarFlashcards(edital) {
+  const hoje = hojeISO();
+  const todos = itensDe(edital.modulos).filter((it) => it.q.explicacao && (it.q.explicacao.resumo || it.q.explicacao.base));
+
+  const prioritarios = todos.filter(
+    (it) =>
+      it.p &&
+      (it.p.ultimoStatus === 'errou' ||
+        it.p.chutou ||
+        it.p.favorita ||
+        isVencida(it.p, hoje) ||
+        (it.p.nota && it.p.nota.trim()))
+  );
+
+  let origem = 'revisao';
+  let escolhidos = embaralhar(prioritarios);
+
+  if (escolhidos.length === 0) {
+    origem = 'geral';
+    const vistas = todos.filter((it) => it.p && it.p.tentativas > 0);
+    const base = vistas.length ? vistas : todos.filter((it) => it.m.prioridade === 1);
+    escolhidos = embaralhar(base.length ? base : todos).slice(0, 15);
+  } else {
+    escolhidos = escolhidos.slice(0, 20);
+  }
+
+  return {
+    tipo: 'flashcards',
+    titulo: 'Caderno Relâmpago',
+    origem,
+    cards: escolhidos.map(({ q, m }) => ({ q, m })),
+    idx: 0,
+    revelado: false,
+    lembrados: 0,
+    revisar: 0,
+    finalizada: false,
+  };
+}
+
+export function contarFlashcardsRevisao(edital) {
+  const hoje = hojeISO();
+  let c = 0;
+  for (const m of edital.modulos) {
+    for (const q of m.questoes) {
+      const p = getProgresso(q.id);
+      if (p && (p.ultimoStatus === 'errou' || p.chutou || p.favorita || isVencida(p, hoje) || (p.nota && p.nota.trim()))) {
+        c++;
+      }
+    }
+  }
+  return c;
+}
+
 export function previaExpressa(edital, quantidade) {
   const itens = itensDe(edital.modulos);
   const hoje = hojeISO();

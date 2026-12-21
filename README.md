@@ -4,12 +4,15 @@ Aplicativo web estático (**mobile-first** e **offline-first**) de treino de que
 
 ## Funcionalidades
 
-- **Sessão Expressa (1 toque):** prioriza automaticamente (1) revisões vencidas, (2) erros anteriores e (3) questões novas dos módulos de prioridade 1.
-- **Revisão Espaçada (localStorage):** errou → volta em 1 dia (zera sequência); acertou → 1, 3, 7, 15 e 30 dias.
+- **Sessão Expressa (1 toque):** prioriza automaticamente (1) revisões vencidas, (2) erros e chutes anteriores e (3) questões novas dos módulos de prioridade 1.
+- **Revisão Espaçada (localStorage):** errou (ou marcou **"Acertei no chute"**) → volta em 1 dia (zera sequência); acertou → 1, 3, 7, 15 e 30 dias.
+- **Reforço com IA + Fábrica de Questões:** ao responder (especialmente ao errar), copia em 1 toque um prompt pronto para ChatGPT/Gemini/Claude explicando o erro + 3 exercícios inéditos, ou um prompt que devolve **+3 questões no JSON exato do app** para abastecer o banco.
+- **Notas Pessoais + Review de Estudos para IA (.md):** anote seus macetes em qualquer questão e exporte um relatório Markdown completo (desempenho por tópico, simulados, erros e notas pessoais) em **Progresso → Mentoria & Review com IA** para colar ou anexar numa conversa com sua IA.
+- **Caderno Relâmpago (Flashcards):** revisão rápida das *Regras de bolso* das questões que você errou, marcou ou anotou.
+- **Modo Simulado:** cronômetro, eliminação de alternativas (riscar), correção só no final, ritmo médio (`s/questão`) e relatório por disciplina.
+- **Trilha com Raio-X por Tópico:** taxa de acerto por módulo e por tópico, treino focado no tópico e prompt **+10 JSON** por tema.
 - **Modo Viagem:** filtra apenas disciplinas marcadas como `modo: "celular"`.
-- **Trilha do Edital:** acompanha cobertura e taxa de acerto por módulo em relação à nota de corte.
-- **Backup JSON:** exporte e importe seu progresso em **Progresso → Seus dados**.
-- **Offline Real (PWA):** adicione à tela inicial do celular; o Service Worker atualiza os JSONs (*network-first*) quando há internet e mantém o app funcionando offline.
+- **Offline Real (PWA) + Backup JSON:** adicione à tela inicial do celular; o Service Worker atualiza os JSONs (*network-first*) quando há internet e mantém o app funcionando offline.
 
 ## Como abastecer com novas questões
 

@@ -1,10 +1,28 @@
 /**
- * ui.js — renderização das abas e telas (funções puras que retornam HTML).
- * A interação é tratada por delegação de eventos em app.js via atributos data-action.
+ * ui.js — renderização das abas, telas de questão, simulado, flashcards e review IA.
+ * A interação é tratada por delegação de eventos em app.js via data-action / data-change / data-input.
  */
 
-import { hojeISO, diasEntre, calcularStreak, getDia, historicoDias, isDominada, isVencida, getProgresso } from './storage.js';
-import { statsModulo, statsEdital, previaExpressa, contarViagem } from './engine.js';
+import {
+  hojeISO,
+  diasEntre,
+  calcularStreak,
+  getDia,
+  historicoDias,
+  isDominada,
+  isVencida,
+  getProgresso,
+  getNota,
+  getSimulados,
+} from './storage.js';
+import {
+  statsModulo,
+  statsTopicos,
+  statsEdital,
+  previaExpressa,
+  contarViagem,
+  contarFlashcardsRevisao,
+} from './engine.js';
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
 
@@ -21,8 +39,15 @@ export function esc(s) {
 
 function dataBR(iso) {
   if (!iso) return '';
-  const [y, m, d] = iso.split('-');
+  const [y, m, d] = iso.slice(0, 10).split('-');
   return `${d}/${m}/${y}`;
+}
+
+export function formatarTempo(ms) {
+  const seg = Math.max(0, Math.floor((ms || 0) / 1000));
+  const m = Math.floor(seg / 60);
+  const s = seg % 60;
+  return `${m}:${String(s).padStart(2, '0')}`;
 }
 
 function classeTaxa(taxa, meta) {
@@ -36,6 +61,8 @@ const ICON = {
   bolt: '<svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>',
   redo: '<svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
   bus: '<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M8 21v-3M16 21v-3"/><circle cx="8" cy="14.5" r=".6"/><circle cx="16" cy="14.5" r=".6"/></svg>',
+  cards: '<svg viewBox="0 0 24 24"><rect x="4" y="5" width="14" height="14" rx="2.5"/><path d="M8 3h10a2 2 0 0 1 2 2v10"/></svg>',
+  timer: '<svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>',
   chevron: '<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>',
   close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3z"/></svg>',
@@ -45,6 +72,10 @@ const ICON = {
   upload: '<svg viewBox="0 0 24 24"><path d="M12 20V9M7 14l5-5 5 5M5 4h14"/></svg>',
   trash: '<svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>',
   arrow: '<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  back: '<svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
+  copy: '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
+  spark: '<svg viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/></svg>',
+  strike: '<svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>',
 };
 
 function countdown(edital) {
@@ -72,6 +103,7 @@ export function renderTreinar({ edital, quantidade }) {
   const streak = calcularStreak();
   const hoje = getDia();
   const viagem = contarViagem(edital);
+  const cardsRev = contarFlashcardsRevisao(edital);
 
   const pills = [];
   if (prev.vencidas) pills.push(`<span>${prev.vencidas} revisão${prev.vencidas > 1 ? 'ões' : ''} vencida${prev.vencidas > 1 ? 's' : ''}</span>`);
@@ -119,11 +151,11 @@ export function renderTreinar({ edital, quantidade }) {
     </div>
   </div>
 
-  <h2 class="section-title">Atalhos rápidos</h2>
+  <h2 class="section-title">Modos de estudo</h2>
   <div class="shortcuts">
     <button class="shortcut" data-action="erros" ${st.erradas + st.favoritas ? '' : 'disabled'}>
       <span class="ico err">${ICON.redo}</span>
-      <span class="txt"><strong>Revisar meus erros</strong><small>${st.erradas ? 'Questões que você errou' : 'Nenhum erro registrado ainda'}${st.favoritas ? ' + marcadas para revisar' : ''}</small></span>
+      <span class="txt"><strong>Revisar meus erros</strong><small>${st.erradas ? 'Questões erradas e chutes' : 'Nenhum erro registrado ainda'}${st.favoritas ? ' + marcadas' : ''}</small></span>
       <span class="count">${st.erradas + st.favoritas}</span>
     </button>
     <button class="shortcut" data-action="viagem" ${viagem ? '' : 'disabled'}>
@@ -131,49 +163,96 @@ export function renderTreinar({ edital, quantidade }) {
       <span class="txt"><strong>Modo Viagem</strong><small>Só matérias de leitura rápida, ideais no celular</small></span>
       <span class="count">${viagem}</span>
     </button>
+    <button class="shortcut" data-action="flashcards" ${st.total ? '' : 'disabled'}>
+      <span class="ico warn">${ICON.cards}</span>
+      <span class="txt"><strong>Caderno Relâmpago</strong><small>${cardsRev ? 'Flashcards das regras de bolso que você errou ou marcou' : 'Flashcards rápidos com as regras de bolso do edital'}</small></span>
+      <span class="count">${cardsRev || Math.min(15, st.total)}</span>
+    </button>
+    <button class="shortcut" data-action="simulado" ${st.total ? '' : 'disabled'}>
+      <span class="ico">${ICON.timer}</span>
+      <span class="txt"><strong>Modo Simulado (${quantidade}q)</strong><small>Correção só no final, cronômetro e relatório por matéria</small></span>
+      <span class="count">${Math.min(quantidade, st.total)}</span>
+    </button>
   </div>
 
-  <p class="footer-note">${st.total} questões no banco · ${st.respondidas} já resolvidas</p>
+  <p class="footer-note">${st.total} questões no banco · ${st.respondidas} já resolvidas${st.ritmoSeg ? ` · ritmo ~${st.ritmoSeg}s/q` : ''}</p>
   `;
 }
 
-/* ---------------- Aba Trilha ---------------- */
+/* ---------------- Aba Trilha (com Raio-X por tópico e Fábrica de Lotes) ---------------- */
 
-function cardModulo(m, meta) {
+function drawerTopicos(m, meta) {
+  const tops = statsTopicos(m);
+  const linhas = tops
+    .map((t) => {
+      const cls = classeTaxa(t.taxa, meta);
+      return `
+      <div class="topic-item">
+        <div class="topic-info">
+          <span class="topic-name">${esc(t.topico)}</span>
+          <span class="topic-stat">${t.respondidas}/${t.total} · <b class="rate ${cls}">${t.taxa == null ? 'sem dados' : t.taxa + '%'}</b></span>
+        </div>
+        <div class="topic-actions">
+          <button class="btn-mini" data-action="treinar-topico" data-id="${esc(m.id)}" data-topico="${esc(t.topico)}">Treinar</button>
+          <button class="btn-mini ai" data-action="prompt-topico" data-id="${esc(m.id)}" data-topico="${esc(t.topico)}" title="Copiar prompt para gerar 10 questões em JSON deste tópico">🧩 +10 JSON</button>
+        </div>
+      </div>`;
+    })
+    .join('');
+
+  return `
+  <div class="topic-drawer">
+    ${linhas}
+    <button class="btn-mini ai full" data-action="prompt-modulo" data-id="${esc(m.id)}">🧩 Copiar prompt para criar +10 questões em JSON (${esc(m.nomeCurto)})</button>
+  </div>`;
+}
+
+function cardModulo(m, meta, aberto) {
   const s = statsModulo(m);
   const cls = classeTaxa(s.taxa, meta);
   const cobertura = s.total ? Math.round((s.respondidas / s.total) * 100) : 0;
   const vazio = !s.total;
+  const qtdTopicos = statsTopicos(m).length;
+
   return `
-  <button class="module" data-action="modulo" data-id="${esc(m.id)}" ${vazio ? 'disabled' : ''}
-    aria-label="Treinar ${esc(m.nome)}">
-    <div class="module-top">
-      <div>
-        <div class="module-name">${esc(m.nome)}</div>
-        <div class="module-meta">
-          ${m.modo === 'celular' ? '<span class="badge cel">📱 Ideal no celular</span>' : '<span class="badge mesa">📓 Mesa/Caderno</span>'}
-          <span class="badge ${m.prioridade === 1 ? 'p1' : ''}">Prioridade ${m.prioridade}</span>
-          ${s.vencidas ? `<span class="badge err">${s.vencidas} p/ revisar</span>` : ''}
-          ${m.erro ? '<span class="badge err">não carregado</span>' : ''}
+  <div class="module-wrap">
+    <button class="module" data-action="modulo" data-id="${esc(m.id)}" ${vazio ? 'disabled' : ''}
+      aria-label="Treinar ${esc(m.nome)}">
+      <div class="module-top">
+        <div>
+          <div class="module-name">${esc(m.nome)}</div>
+          <div class="module-meta">
+            ${m.modo === 'celular' ? '<span class="badge cel">📱 Ideal no celular</span>' : '<span class="badge mesa">📓 Mesa/Caderno</span>'}
+            <span class="badge ${m.prioridade === 1 ? 'p1' : ''}">Prioridade ${m.prioridade}</span>
+            ${s.vencidas ? `<span class="badge err">${s.vencidas} p/ revisar</span>` : ''}
+            ${m.erro ? '<span class="badge err">não carregado</span>' : ''}
+          </div>
         </div>
+        <span class="module-go" aria-hidden="true">${ICON.chevron}</span>
       </div>
-      <span class="module-go" aria-hidden="true">${ICON.chevron}</span>
-    </div>
-    <div class="meter">
-      <div class="meter-row">
-        <span><b>${s.respondidas}</b>/${s.total} respondidas</span>
-        <span class="rate ${cls}">${s.taxa == null ? 'sem dados' : `<b class="rate ${cls}">${s.taxa}%</b> de acerto`}</span>
+      <div class="meter">
+        <div class="meter-row">
+          <span><b>${s.respondidas}</b>/${s.total} respondidas</span>
+          <span class="rate ${cls}">${s.taxa == null ? 'sem dados' : `<b class="rate ${cls}">${s.taxa}%</b> de acerto`}</span>
+        </div>
+        <div class="bar" role="img" aria-label="Taxa de acerto ${s.taxa ?? 0}% — meta ${meta}%">
+          <i class="${cls}" style="width:${s.taxa ?? 0}%"></i>
+          <span class="goal" style="left:${meta}%"></span>
+        </div>
+        <div class="bar coverage" aria-hidden="true"><i style="width:${cobertura}%"></i></div>
       </div>
-      <div class="bar" role="img" aria-label="Taxa de acerto ${s.taxa ?? 0}% — meta ${meta}%">
-        <i class="${cls}" style="width:${s.taxa ?? 0}%"></i>
-        <span class="goal" style="left:${meta}%"></span>
-      </div>
-      <div class="bar coverage" aria-hidden="true"><i style="width:${cobertura}%"></i></div>
-    </div>
-  </button>`;
+    </button>
+    ${!vazio ? `
+      <button class="module-subbtn" data-action="toggle-modulo" data-id="${esc(m.id)}" aria-expanded="${aberto}">
+        <span>Raio-X por tópico (${qtdTopicos}) e gerar lote IA</span>
+        <span>${aberto ? '▴' : '▾'}</span>
+      </button>
+      ${aberto ? drawerTopicos(m, meta) : ''}
+    ` : ''}
+  </div>`;
 }
 
-export function renderTrilha({ edital }) {
+export function renderTrilha({ edital, modulosAbertos = new Set() }) {
   const meta = edital.notaCorte;
   const grupos = edital.grupos.length ? edital.grupos : ['Conhecimentos Gerais', 'Conhecimentos Específicos'];
   const blocos = grupos
@@ -183,7 +262,7 @@ export function renderTrilha({ edital }) {
       const total = mods.reduce((a, m) => a + m.questoes.length, 0);
       return `
       <div class="group-head"><h2 class="section-title">${esc(g)}</h2><small>${mods.length} módulos · ${total} questões</small></div>
-      ${mods.map((m) => cardModulo(m, meta)).join('')}`;
+      ${mods.map((m) => cardModulo(m, meta, modulosAbertos.has(m.id))).join('')}`;
     })
     .join('');
 
@@ -206,6 +285,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
   const st = statsEdital(edital);
   const streak = calcularStreak();
   const hoje = hojeISO();
+  const simulados = getSimulados(edital.id);
 
   let pendentes = 0, dominadas = 0, aprendendo = 0;
   for (const m of edital.modulos) {
@@ -223,6 +303,26 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
   const max = Math.max(1, ...hist.map((d) => d.respondidas));
   const cls = classeTaxa(st.taxa, edital.notaCorte);
 
+  const blocoSimulados = simulados.length
+    ? `<section class="card">
+        <h2 class="section-title" style="margin:0 0 10px">Últimos simulados</h2>
+        <div class="sim-list">
+          ${simulados
+            .slice(-5)
+            .reverse()
+            .map((sim) => {
+              const sCls = classeTaxa(sim.taxa, edital.notaCorte);
+              const ritmo = sim.total ? Math.max(1, Math.round((sim.tempoTotalMs || 0) / sim.total / 1000)) : 0;
+              return `<div class="sim-row">
+                <span><b>${dataBR(sim.data)}</b> · ${sim.acertos}/${sim.total} · ${ritmo}s/q</span>
+                <b class="rate ${sCls}">${sim.taxa}%</b>
+              </div>`;
+            })
+            .join('')}
+        </div>
+      </section>`
+    : '';
+
   return `
   <header class="page-head">
     <div>
@@ -232,7 +332,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
   </header>
 
   <div class="metrics">
-    <div class="metric"><div class="val">${st.respondidas}<small style="font-size:14px;color:var(--muted);font-weight:600"> /${st.total}</small></div><div class="lbl">questões resolvidas<br>${st.tentativas} respostas no total</div></div>
+    <div class="metric"><div class="val">${st.respondidas}<small style="font-size:14px;color:var(--muted);font-weight:600"> /${st.total}</small></div><div class="lbl">questões resolvidas<br>${st.tentativas} respostas${st.ritmoSeg ? ` · ~${st.ritmoSeg}s/q` : ''}</div></div>
     <div class="metric"><div class="val ${cls === 'ok' ? 'ok' : cls === 'low' ? 'low' : ''}">${st.taxa == null ? '—' : st.taxa + '%'}</div><div class="lbl">taxa média de acerto<br>meta: ${edital.notaCorte}%</div></div>
     <div class="metric"><div class="val">🔥 ${streak}</div><div class="lbl">${streak === 1 ? 'dia seguido' : 'dias seguidos'} de estudo</div></div>
     <div class="metric"><div class="val">${dominadas}<small style="font-size:14px;color:var(--muted);font-weight:600"> vs ${pendentes}</small></div><div class="lbl">dominadas vs pendentes de revisão</div></div>
@@ -254,6 +354,8 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
     <p class="note" style="margin-top:8px">Dominada = acertou 3+ vezes seguidas (próxima revisão em 7 dias ou mais).</p>
   </section>
 
+  ${blocoSimulados}
+
   <section class="card">
     <h2 class="section-title" style="margin:0">Últimos 14 dias</h2>
     <div class="activity" role="img" aria-label="Questões respondidas por dia nos últimos 14 dias">
@@ -263,6 +365,15 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
           return `<div title="${dataBR(d.iso)}: ${d.respondidas} questões"><i class="${d.respondidas ? '' : 'zero'}" style="height:${Math.max(h, 3)}px"></i><small>${d.iso.slice(8)}</small></div>`;
         })
         .join('')}
+    </div>
+  </section>
+
+  <h2 class="section-title">Mentoria & Review com IA</h2>
+  <section class="card stack ai-card">
+    <p class="note" style="color:var(--text)">Gera um relatório completo em Markdown com seu desempenho por tópico, erros recorrentes, simulados e <b>suas ${st.notas} anotações pessoais</b> — pronto para colar ou anexar no ChatGPT, Gemini ou Claude.</p>
+    <div class="row-2">
+      <button class="btn btn-primary" data-action="copiar-review">${ICON.copy} Copiar Review</button>
+      <button class="btn" data-action="baixar-review">${ICON.download} Baixar (.md)</button>
     </div>
   </section>
 
@@ -295,7 +406,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
       <button class="btn" data-action="exportar">${ICON.download} Exportar</button>
       <button class="btn" data-action="importar">${ICON.upload} Importar</button>
     </div>
-    <p class="note">O progresso fica salvo só neste aparelho. Exporte um backup (.json) de vez em quando e importe em outro celular para continuar de onde parou.</p>
+    <p class="note">Inclui progresso, revisões espaçadas, simulados e anotações pessoais. Exporte (.json) para levar para outro aparelho.</p>
     <button class="btn btn-danger btn-block" data-action="resetar">${ICON.trash} Resetar progresso</button>
   </section>
 
@@ -303,79 +414,197 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
   `;
 }
 
-/* ---------------- Sessão: questão ---------------- */
+/* ---------------- Blocos reutilizáveis de explicação, IA e nota ---------------- */
+
+function renderBlocoIA({ qIdx, aberto = true, acertou = false }) {
+  const botoes = `
+    <div class="ai-actions">
+      <button class="btn btn-sm" data-action="prompt-reforco" data-qidx="${qIdx}">${ICON.copy} Copiar prompt (+3 exerc.)</button>
+      <button class="btn btn-sm" data-action="abrir-chatgpt" data-qidx="${qIdx}">${ICON.spark} Abrir ChatGPT</button>
+    </div>
+    <button class="btn btn-sm btn-block ai-json-btn" data-action="prompt-json" data-qidx="${qIdx}">🧩 Copiar prompt JSON (+3 questões pro app)</button>`;
+
+  if (aberto) {
+    return `
+    <section class="ai-box" aria-label="Aprofundar com IA">
+      <div class="ai-head">
+        <h3>🤖 Consolidar com IA</h3>
+        <span>leva enunciado + sua resposta</span>
+      </div>
+      ${botoes}
+    </section>`;
+  }
+
+  return `
+  <details class="collapse ai-collapse">
+    <summary>🤖 ${acertou ? 'Aprofundar ou gerar +3 questões com IA' : 'Consolidar com IA'}</summary>
+    <div class="collapse-body">${botoes}</div>
+  </details>`;
+}
+
+function renderBlocoNota(qid) {
+  const nota = getNota(qid);
+  return `
+  <details class="collapse note-collapse" ${nota ? 'open' : ''}>
+    <summary>
+      <span>📝 Nota pessoal / mnemônico</span>
+      <span class="note-status" id="note-status">${nota ? 'salva ✓' : 'opcional'}</span>
+    </summary>
+    <div class="collapse-body">
+      <textarea class="note-input" data-input="nota" data-qid="${esc(qid)}" rows="2"
+        placeholder="Anote seu macete, resumo ou dúvida (entra no Review para IA)...">${esc(nota)}</textarea>
+    </div>
+  </details>`;
+}
+
+/* ---------------- Sessão: questão (Normal e Simulado) ---------------- */
 
 export function renderQuestao(sessao) {
   const total = sessao.itens.length;
   const { q, m } = sessao.itens[sessao.idx];
+  const sim = sessao.modoSimulado;
   const resp = sessao.respostas[sessao.idx];
-  const respondida = !!(resp && !resp.pulada);
+  const respondida = !sim && !!(resp && !resp.pulada);
+  const marcadaSim = sim ? sessao.marcacoes[sessao.idx] : undefined;
+  const riscadas = sessao.riscadas.get(sessao.idx) || new Set();
   const fav = !!(getProgresso(q.id) || {}).favorita;
-  const pctBar = ((sessao.idx + (respondida ? 1 : 0)) / total) * 100;
+  const pctBar = sim
+    ? (sessao.marcacoes.filter((x) => x !== undefined).length / total) * 100
+    : ((sessao.idx + (respondida ? 1 : 0)) / total) * 100;
   const ultima = sessao.idx === total - 1;
+  const decorrido = sim ? Date.now() - sessao.inicio : Date.now() - sessao.questaoInicio;
 
   const alts = q.alternativas
     .map((texto, i) => {
       let cls = '';
       let mark = '';
+      const elim = riscadas.has(i);
       if (respondida) {
         if (i === q.correta) { cls = 'correct'; mark = '<span class="mark" aria-label="correta">✓</span>'; }
         else if (i === resp.escolhida) { cls = 'wrong'; mark = '<span class="mark" aria-label="sua resposta">✗</span>'; }
         else cls = 'dim';
+      } else {
+        if (sim && marcadaSim === i) cls = 'selected';
+        if (elim) cls += ' eliminated';
       }
-      return `<li><button class="alt ${cls}" data-action="responder" data-i="${i}" ${respondida ? 'disabled' : ''}
-        aria-label="Alternativa ${LETRAS[i]}: ${esc(texto)}">
-        <span class="letter" aria-hidden="true">${LETRAS[i]}</span>
-        <span class="alt-text">${esc(texto)}</span>${mark}
-      </button></li>`;
+
+      const btnRiscar = !respondida
+        ? `<button class="alt-strike ${elim ? 'on' : ''}" data-action="riscar" data-i="${i}"
+            aria-pressed="${elim}" aria-label="${elim ? 'Restaurar' : 'Riscar'} alternativa ${LETRAS[i]}"
+            title="${elim ? 'Restaurar alternativa' : 'Riscar (eliminar) alternativa'}">${elim ? '↺' : ICON.strike}</button>`
+        : '';
+
+      return `<li class="alt-row">
+        <button class="alt ${cls.trim()}" data-action="${sim ? 'marcar-sim' : 'responder'}" data-i="${i}" ${respondida ? 'disabled' : ''}
+          aria-label="Alternativa ${LETRAS[i]}: ${esc(texto)}">
+          <span class="letter" aria-hidden="true">${LETRAS[i]}</span>
+          <span class="alt-text">${esc(texto)}</span>${mark}
+        </button>${btnRiscar}
+      </li>`;
     })
     .join('');
 
   let feedback = '';
   if (respondida) {
     const ex = q.explicacao;
+    const chutou = !!resp.chutou;
     feedback = `
     <div class="verdict ${resp.acertou ? 'ok' : 'err'}" id="verdict" role="status">
       ${resp.acertou ? ICON.check : ICON.x}
       <span>${resp.acertou ? 'Acertou!' : `Errou · gabarito: ${LETRAS[q.correta]}`}</span>
+      ${resp.tempoMs ? `<small class="verdict-time">${Math.max(1, Math.round(resp.tempoMs / 1000))}s</small>` : ''}
     </div>
+    ${resp.acertou ? `
+      <button class="chute-btn ${chutou ? 'on' : ''}" data-action="chute" aria-pressed="${chutou}">
+        🎲 ${chutou ? 'Marcado como chute · volta amanhã (toque p/ desfazer)' : 'Acertei no chute — revisar amanhã'}
+      </button>` : ''}
     <section class="explain" aria-label="Explicação">
       ${ex.base ? `<div class="xblock base"><h3>📘 Base da resposta</h3><p>${esc(ex.base)}</p></div>` : ''}
       ${ex.pegadinha ? `<div class="xblock trap"><h3>⚠️ Pegadinha da banca</h3><p>${esc(ex.pegadinha)}</p></div>` : ''}
       ${ex.resumo ? `<div class="xblock rule"><h3>💡 Regra de bolso</h3><p>${esc(ex.resumo)}</p></div>` : ''}
-    </section>`;
+    </section>
+    ${renderBlocoIA({ qIdx: sessao.idx, aberto: !resp.acertou || chutou, acertou: resp.acertou })}
+    ${renderBlocoNota(q.id)}`;
+  }
+
+  let rodape;
+  if (sim) {
+    const respondidasSim = sessao.marcacoes.filter((x) => x !== undefined).length;
+    rodape = `
+    <footer class="qfoot">
+      <div class="qfoot-inner">
+        ${sessao.idx > 0
+          ? `<button class="btn fav" data-action="anterior" aria-label="Questão anterior">${ICON.back}</button>`
+          : `<button class="btn fav" data-action="fav" aria-pressed="${fav}" aria-label="${fav ? 'Remover de Revisar' : 'Marcar para revisar'}">${ICON.star}</button>`}
+        <button class="btn ${ultima ? 'btn-primary' : ''} btn-lg next" data-action="${ultima ? 'finalizar-sim' : 'proxima'}">
+          ${ultima ? `Finalizar (${respondidasSim}/${total})` : 'Próxima'} ${ultima ? ICON.check : ICON.arrow}
+        </button>
+      </div>
+    </footer>`;
+  } else {
+    rodape = `
+    <footer class="qfoot">
+      <div class="qfoot-inner">
+        <button class="btn fav" data-action="fav" aria-pressed="${fav}" aria-label="${fav ? 'Remover de Revisar' : 'Marcar como Favorita/Revisar'}">
+          ${ICON.star}<span class="fav-lbl">Revisar</span>
+        </button>
+        ${respondida
+          ? `<button class="btn btn-primary btn-lg next" data-action="proxima">${ultima ? 'Ver resultado' : 'Próxima'} ${ICON.arrow}</button>`
+          : `<button class="btn btn-lg next" data-action="pular">Pular ${ICON.arrow}</button>`}
+      </div>
+    </footer>`;
   }
 
   return `
   <header class="qhead">
     <div class="qhead-row">
       <span class="qcount" aria-label="Questão ${sessao.idx + 1} de ${total}">${sessao.idx + 1}/${total}</span>
-      <span class="qdisc">${esc(m.nomeCurto)}</span>
+      <span class="qdisc">${sim ? 'Simulado · ' : ''}${esc(m.nomeCurto)}</span>
+      <span class="qtimer" id="qtimer" aria-label="Tempo">${formatarTempo(decorrido)}</span>
       <button class="icon-btn" data-action="sair" aria-label="Sair da sessão">${ICON.close}</button>
     </div>
     <div class="qprogress" aria-hidden="true"><i style="width:${pctBar}%"></i></div>
   </header>
 
   <article class="qbody">
-    <div class="qtopic">${q.banca ? `<span class="badge">${esc(q.banca)}</span>` : ''}<span>${esc(q.topico)}</span></div>
+    <div class="qtopic">
+      ${q.banca ? `<span class="badge">${esc(q.banca)}</span>` : ''}
+      <span>${esc(q.topico)}</span>
+    </div>
     <p class="qtext">${esc(q.enunciado)}</p>
+    ${!respondida ? '<p class="strike-hint">Dica: toque em <b>—</b> (ou pressione a alternativa) para riscar eliminadas.</p>' : ''}
     <ol class="alts" aria-label="Alternativas">${alts}</ol>
     ${feedback}
   </article>
 
-  <footer class="qfoot">
-    <div class="qfoot-inner">
-      <button class="btn fav" data-action="fav" aria-pressed="${fav}" aria-label="${fav ? 'Remover de Revisar' : 'Marcar como Favorita/Revisar'}">
-        ${ICON.star}<span class="fav-lbl">Revisar</span>
-      </button>
-      ${respondida
-        ? `<button class="btn btn-primary btn-lg next" data-action="proxima">${ultima ? 'Ver resultado' : 'Próxima'} ${ICON.arrow}</button>`
-        : `<button class="btn btn-lg next" data-action="pular">Pular ${ICON.arrow}</button>`}
-    </div>
-  </footer>`;
+  ${rodape}`;
 }
 
-/* ---------------- Sessão: resumo ---------------- */
+/* ---------------- Sessão: resumo (Normal e Simulado) ---------------- */
+
+function renderDetalheQuestaoSimulado(sessao, idx) {
+  const { q, m } = sessao.itens[idx];
+  const r = sessao.respostas[idx] || {};
+  const escolhida = r.pulada ? null : r.escolhida;
+  const acertou = !!(r && !r.pulada && r.acertou);
+
+  return `
+  <div class="card sim-detail">
+    <div class="qtopic"><span class="badge">Q${idx + 1}</span><span>${esc(m.nomeCurto)} · ${esc(q.topico)}</span></div>
+    <p class="sim-enunciado">${esc(q.enunciado)}</p>
+    <p class="sim-gabarito ${acertou ? 'ok' : 'err'}">
+      ${r.pulada ? 'Em branco' : acertou ? `✓ Você acertou (${LETRAS[q.correta]})` : `✗ Você marcou ${LETRAS[escolhida]} · Gabarito: ${LETRAS[q.correta]}`}
+    </p>
+    <p class="note" style="margin-top:6px;color:var(--text)"><b>Correta (${LETRAS[q.correta]}):</b> ${esc(q.alternativas[q.correta])}</p>
+    <section class="explain" style="margin-top:10px">
+      ${q.explicacao.base ? `<div class="xblock base"><h3>📘 Base da resposta</h3><p>${esc(q.explicacao.base)}</p></div>` : ''}
+      ${q.explicacao.pegadinha ? `<div class="xblock trap"><h3>⚠️ Pegadinha da banca</h3><p>${esc(q.explicacao.pegadinha)}</p></div>` : ''}
+      ${q.explicacao.resumo ? `<div class="xblock rule"><h3>💡 Regra de bolso</h3><p>${esc(q.explicacao.resumo)}</p></div>` : ''}
+    </section>
+    ${renderBlocoIA({ qIdx: idx, aberto: !acertou, acertou })}
+    ${renderBlocoNota(q.id)}
+  </div>`;
+}
 
 export function renderResumo(sessao, edital) {
   const respondidas = sessao.respostas.filter((r) => r && !r.pulada);
@@ -388,6 +617,50 @@ export function renderResumo(sessao, edital) {
   const titulo = !respondidas.length
     ? 'Sessão encerrada'
     : pct >= 90 ? 'Excelente! 🎯' : pct >= meta ? 'Acima da meta! 👏' : pct >= meta - 20 ? 'Quase lá! 💪' : 'Bora revisar! 📚';
+
+  const tempoSessao = sessao.tempoTotalMs || (Date.now() - sessao.inicio);
+  const segPorQ = respondidas.length ? Math.max(1, Math.round(tempoSessao / respondidas.length / 1000)) : null;
+
+  let blocoSimulado = '';
+  if (sessao.modoSimulado) {
+    // Quebra por disciplina
+    const porMod = new Map();
+    sessao.itens.forEach(({ m }, i) => {
+      if (!porMod.has(m.id)) porMod.set(m.id, { nome: m.nomeCurto, acertos: 0, total: 0 });
+      const b = porMod.get(m.id);
+      b.total += 1;
+      const r = sessao.respostas[i];
+      if (r && !r.pulada && r.acertou) b.acertos += 1;
+    });
+
+    const linhasMod = [...porMod.values()]
+      .map((b) => {
+        const p = Math.round((b.acertos / b.total) * 100);
+        const cls = classeTaxa(p, meta);
+        return `<div class="sim-row"><span>${esc(b.nome)} (${b.acertos}/${b.total})</span><b class="rate ${cls}">${p}%</b></div>`;
+      })
+      .join('');
+
+    const chips = sessao.itens
+      .map((_, i) => {
+        const r = sessao.respostas[i];
+        const cls = !r || r.pulada ? '' : r.acertou ? 'ok' : 'err';
+        const ativo = sessao.revisandoIdx === i ? 'active' : '';
+        return `<button class="qchip ${cls} ${ativo}" data-action="ver-q-sim" data-idx="${i}">${i + 1}</button>`;
+      })
+      .join('');
+
+    blocoSimulado = `
+    <section class="card" style="margin-top:16px;text-align:left">
+      <h2 class="section-title" style="margin:0 0 10px">Desempenho por disciplina</h2>
+      <div class="sim-list">${linhasMod}</div>
+    </section>
+    <section class="card" style="margin-top:12px;text-align:left">
+      <h2 class="section-title" style="margin:0 0 8px">Revisar gabarito (toque na questão)</h2>
+      <div class="qchips">${chips}</div>
+    </section>
+    ${sessao.revisandoIdx != null ? renderDetalheQuestaoSimulado(sessao, sessao.revisandoIdx) : ''}`;
+  }
 
   const dots = sessao.itens
     .map((_, i) => {
@@ -402,13 +675,15 @@ export function renderResumo(sessao, edital) {
       <div><strong>${respondidas.length ? pct + '%' : '—'}</strong><span>de acerto</span></div>
     </div>
     <h1>${titulo}</h1>
-    <p class="sub">${esc(sessao.titulo)} · meta ${meta}%</p>
-    <div class="dots" aria-hidden="true">${dots}</div>
+    <p class="sub">${esc(sessao.titulo)} · meta ${meta}%${segPorQ ? ` · ritmo ~${segPorQ}s/q` : ''}</p>
+    ${!sessao.modoSimulado ? `<div class="dots" aria-hidden="true">${dots}</div>` : ''}
 
     <div class="metrics">
-      <div class="metric"><div class="val">${acertos}/${respondidas.length}</div><div class="lbl">acertos${puladas ? ` · ${puladas} pulada${puladas > 1 ? 's' : ''}` : ''}</div></div>
-      <div class="metric"><div class="val">${revisao}</div><div class="lbl">${revisao === 1 ? 'entrou' : 'entraram'} para revisão</div></div>
+      <div class="metric"><div class="val">${acertos}/${respondidas.length}</div><div class="lbl">acertos${puladas ? ` · ${puladas} em branco` : ''}</div></div>
+      <div class="metric"><div class="val">${revisao}</div><div class="lbl">${revisao === 1 ? 'entrou' : 'entraram'} para revisão<br>tempo total: ${formatarTempo(tempoSessao)}</div></div>
     </div>
+
+    ${blocoSimulado}
 
     <div class="actions">
       <button class="btn btn-primary btn-lg btn-block" data-action="nova-sessao">${ICON.bolt} Nova sessão</button>
@@ -416,6 +691,74 @@ export function renderResumo(sessao, edital) {
       <button class="btn btn-ghost btn-block" data-action="inicio">Voltar ao início</button>
     </div>
   </section>`;
+}
+
+/* ---------------- Caderno Relâmpago (Flashcards de Regras de Bolso) ---------------- */
+
+export function renderFlashcards(fc) {
+  if (fc.finalizada) {
+    return `
+    <section class="summary">
+      <div class="ring" style="--p:${fc.cards.length ? Math.round((fc.lembrados / fc.cards.length) * 100) : 100};--c:var(--primary)">
+        <div><strong>${fc.lembrados}/${fc.cards.length}</strong><span>lembradas</span></div>
+      </div>
+      <h1>Revisão relâmpago concluída! ⚡</h1>
+      <p class="sub">${fc.revisar ? `${fc.revisar} marcada${fc.revisar > 1 ? 's' : ''} para continuar na fila de revisão.` : 'Todas as regras de bolso revisadas com sucesso.'}</p>
+      <div class="actions">
+        <button class="btn btn-primary btn-lg btn-block" data-action="flashcards">${ICON.cards} Revisar outro lote</button>
+        <button class="btn btn-ghost btn-block" data-action="inicio">Voltar ao início</button>
+      </div>
+    </section>`;
+  }
+
+  const total = fc.cards.length;
+  const { q, m } = fc.cards[fc.idx];
+  const nota = getNota(q.id);
+  const pct = ((fc.idx + (fc.revelado ? 1 : 0)) / total) * 100;
+
+  return `
+  <header class="qhead">
+    <div class="qhead-row">
+      <span class="qcount">${fc.idx + 1}/${total}</span>
+      <span class="qdisc">⚡ Caderno Relâmpago · ${esc(m.nomeCurto)}</span>
+      <button class="icon-btn" data-action="sair" aria-label="Sair">${ICON.close}</button>
+    </div>
+    <div class="qprogress" aria-hidden="true"><i style="width:${pct}%"></i></div>
+  </header>
+
+  <article class="qbody">
+    <div class="qtopic">
+      <span class="badge">${fc.origem === 'revisao' ? 'Seus erros / favoritos' : 'Regras do edital'}</span>
+      <span>${esc(q.topico)}</span>
+    </div>
+
+    <div class="flashcard ${fc.revelado ? 'open' : ''}">
+      <div class="fc-front">
+        <p class="fc-label">Qual é o gabarito / regra de bolso?</p>
+        <p class="qtext">${esc(q.enunciado)}</p>
+      </div>
+      ${fc.revelado ? `
+        <div class="fc-back">
+          <div class="xblock rule">
+            <h3>💡 Regra de bolso</h3>
+            <p>${esc(q.explicacao.resumo || q.explicacao.base)}</p>
+          </div>
+          ${q.explicacao.base ? `<div class="xblock base"><h3>📘 Base</h3><p>${esc(q.explicacao.base)}</p></div>` : ''}
+          ${nota ? `<div class="xblock trap"><h3>📝 Sua nota pessoal</h3><p>${esc(nota)}</p></div>` : ''}
+          <button class="btn btn-sm btn-block" style="margin-top:8px" data-action="fc-prompt">${ICON.copy} Copiar prompt IA sobre este ponto</button>
+        </div>` : `
+        <button class="fc-tap" data-action="fc-revelar">Toque para revelar a regra de bolso</button>`}
+    </div>
+  </article>
+
+  <footer class="qfoot">
+    <div class="qfoot-inner">
+      ${fc.revelado
+        ? `<button class="btn btn-lg next" data-action="fc-rever">↻ Rever depois</button>
+           <button class="btn btn-primary btn-lg next" data-action="fc-lembrei">${ICON.check} Lembrei</button>`
+        : `<button class="btn btn-primary btn-lg next" data-action="fc-revelar">Mostrar regra de bolso</button>`}
+    </div>
+  </footer>`;
 }
 
 /* ---------------- Erros ---------------- */

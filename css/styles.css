@@ -363,6 +363,7 @@ body.in-session .tabbar { display: none; }
 }
 .shortcut .ico.err { background: var(--err-bg); color: var(--err); }
 .shortcut .ico.info { background: var(--info-bg); color: var(--info); }
+.shortcut .ico.warn { background: var(--warn-bg); color: var(--warn); }
 .shortcut .ico svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .shortcut .txt { flex: 1; min-width: 0; }
 .shortcut .txt strong { display: block; font-size: 16px; }
@@ -755,6 +756,286 @@ body.in-session .tabbar { display: none; }
 body.in-session .toast { bottom: calc(var(--qfoot-h) + 16px + var(--safe-b)); }
 
 .noscript { padding: 24px; text-align: center; }
+
+/* ---------- Novos recursos: IA, Notas, Riscar, Simulado, Raio-X, Flashcards ---------- */
+.qtimer {
+  flex: none;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: var(--surface-2);
+}
+
+.strike-hint {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 10px 0 -6px;
+}
+
+.alt-row {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+}
+.alt-row .alt { flex: 1; min-width: 0; }
+.alt.selected {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+.alt.selected .letter {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.alt.eliminated { opacity: .48; }
+.alt.eliminated .alt-text { text-decoration: line-through; }
+
+.alt-strike {
+  flex: none;
+  width: 40px;
+  min-height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 16px;
+  font-weight: 700;
+  touch-action: manipulation;
+}
+.alt-strike svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.alt-strike:active { background: var(--surface-2); }
+.alt-strike.on { color: var(--primary); border-color: var(--primary); background: var(--primary-soft); }
+
+.verdict-time {
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 700;
+  opacity: .8;
+  font-variant-numeric: tabular-nums;
+}
+
+.chute-btn {
+  margin-top: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px dashed var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 13.5px;
+  font-weight: 700;
+  text-align: center;
+  touch-action: manipulation;
+}
+.chute-btn.on {
+  border-style: solid;
+  border-color: #f59e0b;
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+
+/* Bloco de IA pós-questão */
+.ai-box {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border));
+  display: grid;
+  gap: 8px;
+}
+.ai-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ai-head h3 {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--primary);
+}
+.ai-head span { font-size: 12px; color: var(--muted); }
+.ai-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.btn-sm {
+  min-height: 44px;
+  padding: 8px 10px;
+  font-size: 13.5px;
+  border-radius: 11px;
+}
+.btn-sm svg { width: 17px; height: 17px; }
+.ai-json-btn { background: var(--surface-2); border-style: dashed; }
+
+/* Colapsáveis (Aprofundar IA + Nota pessoal) */
+.collapse {
+  margin-top: 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.collapse summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 48px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  cursor: pointer;
+  user-select: none;
+}
+.collapse summary::-webkit-details-marker { display: none; }
+.collapse-body { padding: 0 14px 14px; display: grid; gap: 8px; }
+.note-status { font-size: 12px; font-weight: 600; color: var(--muted); }
+.note-input {
+  width: 100%;
+  min-height: 68px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.45;
+  resize: vertical;
+}
+.note-input:focus { outline: 2px solid var(--primary); border-color: var(--primary); }
+
+/* Raio-X por tópico na Trilha */
+.module-wrap + .module-wrap { margin-top: 12px; }
+.module-wrap .module { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.module-subbtn {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-top: 0;
+  border-radius: 0 0 var(--radius) var(--radius);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  touch-action: manipulation;
+}
+.module-subbtn[aria-expanded="true"] { border-radius: 0; color: var(--primary); }
+.topic-drawer {
+  padding: 10px 12px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 0;
+  border-radius: 0 0 var(--radius) var(--radius);
+  display: grid;
+  gap: 10px;
+}
+.topic-item {
+  display: grid;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.topic-item:last-of-type { border-bottom: 0; padding-bottom: 0; }
+.topic-info { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.topic-name { font-size: 14px; font-weight: 600; line-height: 1.35; min-width: 0; overflow-wrap: anywhere; }
+.topic-stat { flex: none; font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+.topic-actions { display: flex; gap: 8px; }
+.btn-mini {
+  flex: 1;
+  min-height: 40px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  touch-action: manipulation;
+}
+.btn-mini.ai { color: var(--primary); border-color: color-mix(in srgb, var(--primary) 35%, var(--border)); background: var(--primary-soft); }
+.btn-mini.full { flex: none; width: 100%; min-height: 44px; }
+
+/* Simulado (relatório e revisão) */
+.sim-list { display: grid; gap: 8px; }
+.sim-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+}
+.sim-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.qchips { display: flex; flex-wrap: wrap; gap: 8px; }
+.qchip {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 10px;
+  border: 2px solid var(--border);
+  background: var(--surface-2);
+  font-weight: 800;
+  font-size: 14px;
+}
+.qchip.ok { background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok); }
+.qchip.err { background: var(--err-bg); border-color: var(--err-border); color: var(--err); }
+.qchip.active { box-shadow: 0 0 0 3px var(--primary); }
+.sim-detail { margin-top: 12px; text-align: left; }
+.sim-enunciado { font-size: 15.5px; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+.sim-gabarito { margin-top: 8px; font-weight: 800; font-size: 14.5px; }
+.sim-gabarito.ok { color: var(--ok); }
+.sim-gabarito.err { color: var(--err); }
+
+/* Caderno Relâmpago (Flashcards) */
+.flashcard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 14px;
+}
+.fc-label {
+  font-size: 12.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+.fc-tap {
+  min-height: 56px;
+  border-radius: 12px;
+  border: 1px dashed var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px;
+}
+.fc-back { display: grid; gap: 10px; padding-top: 12px; border-top: 1px solid var(--border); }
+
+.ai-card { border-color: color-mix(in srgb, var(--primary) 35%, var(--border)); }
 
 /* ---------- Telas maiores ---------- */
 @media (min-width: 600px) {
