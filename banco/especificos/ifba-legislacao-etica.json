@@ -1,0 +1,307 @@
+{
+  "modulo": "ifba-legislacao-etica",
+  "disciplina": "Legislação e Ética na Administração Pública",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "ifba-leg-001",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "CF/88 — Princípios e Administração Pública",
+      "banca": "Instituto AOCP",
+      "enunciado": "Segundo o art. 37 da Constituição Federal de 1988, a publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deve ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal. Essa vedação concretiza diretamente o princípio da:",
+      "alternativas": [
+        "impessoalidade.",
+        "razoabilidade.",
+        "autotutela.",
+        "continuidade do serviço público.",
+        "eficiência."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Art. 37, § 1º, CF/88: a proibição de promoção pessoal de autoridades ou servidores na publicidade oficial é manifestação direta do princípio da impessoalidade.",
+        "pegadinha": "Marcar 'publicidade' por estar no enunciado, quando a regra específica que proíbe promoção pessoal decorre da impessoalidade.",
+        "resumo": "Vedação à promoção pessoal na publicidade oficial = princípio da impessoalidade."
+      }
+    },
+    {
+      "id": "ifba-leg-002",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Lei 8.112/1990 (RJU)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Conforme a Lei nº 8.112/1990, após a publicação do ato de provimento, os prazos para o candidato nomeado tomar posse e, em seguida, entrar em exercício são, respectivamente, de:",
+      "alternativas": [
+        "30 dias e 30 dias.",
+        "60 dias e 15 dias.",
+        "15 dias e 15 dias.",
+        "15 dias e 30 dias.",
+        "30 dias e 15 dias."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Art. 13, § 1º (posse em 30 dias da publicação do ato de provimento) e art. 15, § 1º (exercício em 15 dias da data da posse), ambos da Lei 8.112/1990.",
+        "pegadinha": "Inverter os prazos (15 para posse e 30 para exercício) ou achar que ambos são de 30 dias.",
+        "resumo": "Lei 8.112: Posse = 30 dias; Exercício = 15 dias (30-15)."
+      }
+    },
+    {
+      "id": "ifba-leg-003",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Lei 8.112/1990 (RJU)",
+      "banca": "Instituto AOCP",
+      "enunciado": "A reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens, denomina-se:",
+      "alternativas": [
+        "reversão.",
+        "aproveitamento.",
+        "reintegração.",
+        "recondução.",
+        "readaptação."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Art. 28 da Lei 8.112/1990: reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado quando invalidada sua demissão.",
+        "pegadinha": "Confundir com reversão (retorno do aposentado) ou recondução (retorno ao cargo anterior por inabilitação em estágio probatório ou reintegração do anterior ocupante).",
+        "resumo": "Reintegração = volta do demitido; Reversão = volta do aposentado (Velhinho)."
+      }
+    },
+    {
+      "id": "ifba-leg-004",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Lei 8.112/1990 (RJU)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Nos termos da Lei nº 8.112/1990, a ação disciplinar quanto às infrações puníveis com demissão, suspensão e advertência prescreve, respectivamente, em:",
+      "alternativas": [
+        "5 anos, 3 anos e 1 ano.",
+        "5 anos, 2 anos e 90 dias.",
+        "3 anos, 2 anos e 90 dias.",
+        "10 anos, 5 anos e 2 anos.",
+        "5 anos, 2 anos e 180 dias."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Art. 142 da Lei 8.112/1990: 5 anos para demissão/cassação/destituição; 2 anos para suspensão; 180 dias para advertência.",
+        "pegadinha": "Trocar 180 dias (advertência) por 90 dias (que é o prazo máximo da pena de suspensão).",
+        "resumo": "Prescrição 8.112: Demissão 5 anos | Suspensão 2 anos | Advertência 180 dias."
+      }
+    },
+    {
+      "id": "ifba-leg-005",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Ética no Serviço Público (Decreto 1.171/1994)",
+      "banca": "Instituto AOCP",
+      "enunciado": "De acordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994), a pena aplicável ao servidor público pela Comissão de Ética é exclusivamente a de:",
+      "alternativas": [
+        "demissão a bem do serviço público.",
+        "censura.",
+        "suspensão de até 30 dias.",
+        "multa proporcional ao vencimento.",
+        "advertência escrita."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Capítulo II, inciso XXII do Decreto nº 1.171/1994: a pena aplicável ao servidor público pela Comissão de Ética é a de censura, fundamentada em parecer assinado por todos os integrantes.",
+        "pegadinha": "Confundir 'censura' (Decreto 1.171/1994) com 'advertência' (penalidade disciplinar da Lei 8.112/1990).",
+        "resumo": "Comissão de Ética (Dec. 1.171/94) aplica apenas CENSURA."
+      }
+    },
+    {
+      "id": "ifba-leg-006",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Ética no Serviço Público (Decreto 1.171/1994)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Segundo o Decreto nº 1.171/1994, deixar o servidor público qualquer pessoa à espera de solução que compete ao setor em que exerça suas funções, permitindo a formação de longas filas ou outra espécie de atraso na prestação do serviço, caracteriza:",
+      "alternativas": [
+        "mera falha gerencial sem repercussão ética.",
+        "conduta tolerada em períodos de alta demanda administrativa.",
+        "infração punível imediatamente com demissão pela Comissão de Ética.",
+        "dano moral apenas se houver prejuízo financeiro comprovado.",
+        "atitude contra a ética e ato de desumanidade, além de grave dano moral aos usuários."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Seção I, inciso X do Decreto 1.171/1994: deixar alguém à espera de solução formando longas filas não caracteriza apenas atitude contra a ética ou ato de desumanidade, mas principalmente grave dano moral aos usuários.",
+        "pegadinha": "Achar que é apenas falha gerencial ou que depende de dano financeiro.",
+        "resumo": "Longas filas por atraso = contra a ética, desumanidade e grave dano moral."
+      }
+    },
+    {
+      "id": "ifba-leg-007",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Processo Administrativo (Lei 9.784/1999)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Conforme o art. 13 da Lei nº 9.784/1999, NÃO podem ser objeto de delegação administrativa:",
+      "alternativas": [
+        "atos vinculados, instrução probatória e intimação de interessados.",
+        "arquivamento de processos, abertura de vistas e pareceres técnicos.",
+        "atos de mero expediente, emissão de certidões e despachos ordinatórios.",
+        "assinatura de contratos, homologação de licitações e gestão de estoques.",
+        "edição de atos normativos, decisão de recursos administrativos e matérias de competência exclusiva."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Art. 13 da Lei 9.784/1999: não podem ser delegados (I) edição de atos de caráter normativo, (II) decisão de recursos administrativos e (III) matérias de competência exclusiva.",
+        "pegadinha": "Misturar competência privativa (delegável) com competência exclusiva (indelegável).",
+        "resumo": "Indelegáveis na 9.784 = CE-NO-RA (Competência Exclusiva, NOrmativos, Recursos Administrativos)."
+      }
+    },
+    {
+      "id": "ifba-leg-008",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Processo Administrativo (Lei 9.784/1999)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Pela Lei nº 9.784/1999, o direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em:",
+      "alternativas": [
+        "10 anos, independentemente de boa ou má-fé do beneficiário.",
+        "5 anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+        "3 anos, prorrogáveis por igual período.",
+        "2 anos, contados da ciência do interessado.",
+        "1 ano, quando se tratar de ato discricionário."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Art. 54 da Lei 9.784/1999: o direito de anular atos favoráveis decai em 5 anos da data em que foram praticados, salvo comprovada má-fé.",
+        "pegadinha": "Esquecer a ressalva 'salvo comprovada má-fé' ou confundir o prazo de 5 anos com 3 ou 10 anos.",
+        "resumo": "Anular ato favorável (Lei 9.784): decadência de 5 anos, salvo má-fé."
+      }
+    },
+    {
+      "id": "ifba-leg-009",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Processo Administrativo (Lei 9.784/1999)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na Lei nº 9.784/1999, a amizade íntima ou inimizade notória de autoridade com algum dos interessados no processo administrativo constitui hipótese de:",
+      "alternativas": [
+        "avocação obrigatória.",
+        "nulidade insanável automática.",
+        "suspeição.",
+        "incompetência territorial.",
+        "impedimento absoluto."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Art. 20 da Lei 9.784/1999: pode ser arguida a suspeição de autoridade ou servidor que tenha amizade íntima ou inimizade notória com algum dos interessados ou com os respectivos parentes até o terceiro grau.",
+        "pegadinha": "Trocar suspeição (critério subjetivo: amizade íntima/inimizade notória) por impedimento (critério objetivo: interesse direto, parentesco, atuação anterior como testemunha/perito).",
+        "resumo": "Amizade íntima ou inimizade notória = Suspeição (art. 20, Lei 9.784)."
+      }
+    },
+    {
+      "id": "ifba-leg-010",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Rede Federal e PCCTAE (Leis 11.892/2008 e 11.091/2005)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Nos termos da Lei nº 11.892/2008, que instituiu a Rede Federal de Educação Profissional, Científica e Tecnológica, os Institutos Federais possuem natureza jurídica de:",
+      "alternativas": [
+        "empresas públicas federais com autonomia financeira e patrimonial.",
+        "fundações públicas de direito privado vinculadas aos governos estaduais.",
+        "organizações sociais qualificadas para ensino técnico e tecnológico.",
+        "autarquias federais detentoras de autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar.",
+        "órgãos da Administração Direta subordinados hierarquicamente ao Ministério da Educação."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Art. 2º da Lei 11.892/2008: os Institutos Federais são instituições de educação superior, básica e profissional, com natureza jurídica de autarquia, detentoras de autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar.",
+        "pegadinha": "Achar que IF é órgão da Administração Direta ou fundação de direito privado.",
+        "resumo": "IFBA = autarquia federal com autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar."
+      }
+    },
+    {
+      "id": "ifba-leg-011",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Rede Federal e PCCTAE (Leis 11.892/2008 e 11.091/2005)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Segundo o art. 8º da Lei nº 11.892/2008, no desenvolvimento de sua ação acadêmica, o Instituto Federal deve garantir o mínimo de vagas para educação profissional técnica de nível médio e para cursos de licenciatura, respectivamente, de:",
+      "alternativas": [
+        "50% e 25%.",
+        "40% e 30%.",
+        "60% e 10%.",
+        "50% e 20%.",
+        "70% e 20%."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Art. 8º da Lei 11.892/2008: mínimo de 50% das vagas para educação profissional técnica de nível médio (prioritariamente integrados) e mínimo de 20% para licenciaturas e programas de formação pedagógica.",
+        "pegadinha": "Inverter os percentuais ou confundir 20% com 10% ou 30%.",
+        "resumo": "Lei 11.892 (IFs): mínimo 50% técnico de nível médio e 20% licenciaturas."
+      }
+    },
+    {
+      "id": "ifba-leg-012",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Rede Federal e PCCTAE (Leis 11.892/2008 e 11.091/2005)",
+      "banca": "Instituto AOCP",
+      "enunciado": "De acordo com a Lei nº 11.091/2005 (PCCTAE), o cargo de Assistente em Administração nas Instituições Federais de Ensino integra o Nível de Classificação:",
+      "alternativas": [
+        "D.",
+        "E.",
+        "B.",
+        "A.",
+        "C."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "No PCCTAE (Lei 11.091/2005), os cargos de nível médio/técnico, como Assistente em Administração, pertencem ao Nível de Classificação D (enquanto Nível E corresponde a cargos de nível superior).",
+        "pegadinha": "Confundir Assistente em Administração (Nível D) com Auxiliar em Administração (Nível C) ou Administrador (Nível E).",
+        "resumo": "PCCTAE: Auxiliar = C | Assistente em Administração = D | Administrador = E."
+      }
+    },
+    {
+      "id": "ifba-leg-013",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Transparência e LGPD (Leis 12.527/2011 e 13.709/2018)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Conforme a Lei de Acesso à Informação (Lei nº 12.527/2011), não sendo possível conceder acesso imediato à informação solicitada, o órgão público deverá responder em prazo não superior a:",
+      "alternativas": [
+        "15 dias, improrrogáveis.",
+        "10 dias, prorrogável por mais 5 dias.",
+        "5 dias úteis, prorrogáveis por mais 10 dias.",
+        "20 dias, prorrogável por mais 10 dias mediante justificativa expressa.",
+        "30 dias, prorrogável por mais 30 dias."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Art. 11, §§ 1º e 2º da Lei 12.527/2011: prazo de até 20 dias, prorrogável por mais 10 dias mediante justificativa expressa, com ciência ao requerente.",
+        "pegadinha": "Confundir com o prazo de decisão do processo administrativo da Lei 9.784 (30 + 30 dias).",
+        "resumo": "LAI: acesso imediato ou em até 20 dias (+10 dias com justificativa)."
+      }
+    },
+    {
+      "id": "ifba-leg-014",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "Transparência e LGPD (Leis 12.527/2011 e 13.709/2018)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), qual das opções contém exclusivamente dados pessoais SENSÍVEIS?",
+      "alternativas": [
+        "Remuneração bruta, lotação no campus e histórico de férias.",
+        "Nome completo, CPF e endereço residencial.",
+        "Número de telefone celular, estado civil e data de nascimento.",
+        "E-mail institucional, matrícula SIAPE e cargo ocupado.",
+        "Origem racial ou étnica, convicção religiosa, filiação sindical e dado referente à saúde."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Art. 5º, II, LGPD: dado pessoal sensível é o dado sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou organização religiosa/filosófica/política, saúde, vida sexual, genético ou biométrico.",
+        "pegadinha": "Achar que CPF, endereço ou salário são 'dados pessoais sensíveis' na definição estrita da LGPD (são dados pessoais comuns, não sensíveis).",
+        "resumo": "Dado sensível (LGPD): raça, religião, política, sindicato, saúde, vida sexual, genético/biométrico."
+      }
+    },
+    {
+      "id": "ifba-leg-015",
+      "disciplina": "Legislação e Ética na Administração Pública",
+      "topico": "CF/88 — Princípios e Administração Pública",
+      "banca": "Instituto AOCP",
+      "enunciado": "Segundo a Constituição Federal de 1988, a acumulação remunerada de cargos públicos é, em regra, vedada. Porém, havendo compatibilidade de horários, é PERMITIDA a acumulação de:",
+      "alternativas": [
+        "três cargos privativos de profissionais de saúde com profissões regulamentadas.",
+        "dois cargos administrativos de nível médio com carga total de até 60 horas.",
+        "um cargo de professor com outro técnico ou científico.",
+        "dois cargos de Assistente em Administração em autarquias federais distintas.",
+        "um cargo de técnico administrativo com um cargo de motorista oficial."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Art. 37, XVI, CF/88 permite, com compatibilidade de horários: a) dois de professor; b) um de professor com outro técnico ou científico; c) dois privativos de profissionais de saúde com profissões regulamentadas.",
+        "pegadinha": "Achar que Assistente em Administração pode acumular com outro cargo administrativo (não é cargo técnico/científico específico de formação especializada nem de saúde).",
+        "resumo": "Acumulação CF/88: 2 professores | 1 professor + 1 técnico/científico | 2 saúde."
+      }
+    }
+  ]
+}

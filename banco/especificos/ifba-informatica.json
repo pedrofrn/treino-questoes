@@ -1,0 +1,307 @@
+{
+  "modulo": "ifba-informatica",
+  "disciplina": "Noções de Informática Básica",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "ifba-inf-001",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "Hardware, software e Windows",
+      "banca": "Instituto AOCP",
+      "enunciado": "Em relação às memórias de um computador, a memória volátil de acesso aleatório utilizada pelo sistema operacional para carregar programas e dados em execução é a:",
+      "alternativas": [
+        "SSD NVMe.",
+        "ROM.",
+        "EEPROM.",
+        "RAM.",
+        "Blu-ray."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A memória RAM (Random Access Memory) é volátil (perde o conteúdo ao desligar a energia) e armazena temporariamente programas e dados em execução.",
+        "pegadinha": "Confundir RAM (volátil, principal) com ROM (não volátil, grava firmware/BIOS) ou SSD (armazenamento secundário não volátil).",
+        "resumo": "RAM = volátil, programas em execução; ROM/SSD = não voláteis."
+      }
+    },
+    {
+      "id": "ifba-inf-002",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "Hardware, software e Windows",
+      "banca": "Instituto AOCP",
+      "enunciado": "No Microsoft Windows (10/11), ao selecionar um arquivo em um disco rígido interno e pressionar as teclas Shift + Delete, o sistema:",
+      "alternativas": [
+        "bloqueia o arquivo contra exclusão acidental.",
+        "exclui o arquivo permanentemente, sem enviá-lo para a Lixeira.",
+        "compacta o arquivo no formato ZIP na mesma pasta.",
+        "renomeia o arquivo mantendo uma cópia de segurança oculta.",
+        "move o arquivo para a Lixeira, permitindo restauração imediata."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O atalho Shift + Delete solicita confirmação para excluir o item permanentemente, ignorando a Lixeira do Windows.",
+        "pegadinha": "Confundir Delete simples (envia à Lixeira em discos internos) com Shift + Delete (exclusão permanente).",
+        "resumo": "Delete = Lixeira; Shift + Delete = exclusão permanente sem Lixeira."
+      }
+    },
+    {
+      "id": "ifba-inf-003",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "Hardware, software e Windows",
+      "banca": "Instituto AOCP",
+      "enunciado": "No Explorador de Arquivos do Windows, qual caractere NÃO é permitido no nome de um arquivo ou pasta?",
+      "alternativas": [
+        "Ponto final (.).",
+        "Sublinhado (_).",
+        "Hífen (-).",
+        "Parênteses ().",
+        "Dois-pontos (:)."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O Windows proíbe nove caracteres em nomes de arquivos/pastas: \\ / : * ? \" < > |.",
+        "pegadinha": "Achar que ponto ou parênteses são proibidos; ambos são permitidos no Windows.",
+        "resumo": "Proibidos no Windows: \\ / : * ? \" < > |"
+      }
+    },
+    {
+      "id": "ifba-inf-004",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "Segurança da informação e nuvem",
+      "banca": "Instituto AOCP",
+      "enunciado": "Um código malicioso que sequestra os arquivos de uma estação de trabalho por meio de criptografia e exige pagamento de resgate para liberar a chave de decifração é classificado como:",
+      "alternativas": [
+        "Rootkit.",
+        "Keylogger.",
+        "Sniffer.",
+        "Ransomware.",
+        "Adware."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Ransomware criptografa ou bloqueia o acesso aos dados da vítima e exige resgate ('ransom') para restabelecer o acesso.",
+        "pegadinha": "Confundir com Keylogger (captura teclas digitadas) ou Rootkit (oculta a presença de invasor/malware no sistema).",
+        "resumo": "Ransomware = sequestro/criptografia de dados com pedido de resgate."
+      }
+    },
+    {
+      "id": "ifba-inf-005",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "Segurança da informação e nuvem",
+      "banca": "Instituto AOCP",
+      "enunciado": "Qual a principal diferença entre um vírus de computador e um worm (verme)?",
+      "alternativas": [
+        "O vírus não causa danos aos arquivos, enquanto o worm apenas exibe anúncios.",
+        "O worm propaga-se automaticamente pela rede explorando vulnerabilidades, sem precisar de um arquivo hospedeiro ou ação do usuário.",
+        "Não existe diferença técnica; ambos exigem a execução manual de um arquivo infectado.",
+        "O worm depende obrigatoriamente de macros do LibreOffice para se replicar.",
+        "O vírus atua apenas em Linux e o worm apenas em Windows."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O vírus precisa infectar um arquivo/programa hospedeiro e ser executado; o worm é autônomo e se propaga automaticamente pelas redes explorando falhas.",
+        "pegadinha": "Achar que o worm precisa de arquivo hospedeiro como o vírus.",
+        "resumo": "Vírus = precisa de hospedeiro; Worm = propaga-se sozinho pela rede."
+      }
+    },
+    {
+      "id": "ifba-inf-006",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "Segurança da informação e nuvem",
+      "banca": "Instituto AOCP",
+      "enunciado": "No contexto da Segurança da Informação, a técnica de engenharia social que usa e-mails ou sites falsos imitando instituições confiáveis para induzir o usuário a fornecer senhas ou dados bancários chama-se:",
+      "alternativas": [
+        "Phishing.",
+        "Firewall.",
+        "Spoofing físico.",
+        "Backup diferencial.",
+        "DDoS."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Phishing ('pescaria') é o golpe que utiliza mensagens ou páginas fraudulentas para enganar o usuário e capturar credenciais ou dados sensíveis.",
+        "pegadinha": "Confundir phishing com DDoS (ataque de negação de serviço que sobrecarrega servidores).",
+        "resumo": "Phishing = isca falsa (e-mail/site) para roubar senhas e dados."
+      }
+    },
+    {
+      "id": "ifba-inf-007",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "Segurança da informação e nuvem",
+      "banca": "Instituto AOCP",
+      "enunciado": "Qual princípio da Segurança da Informação garante que um documento eletrônico não foi alterado de forma indevida durante o armazenamento ou transmissão?",
+      "alternativas": [
+        "Integridade.",
+        "Elasticidade.",
+        "Escalabilidade.",
+        "Confidencialidade.",
+        "Disponibilidade."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Integridade assegura que a informação permaneça exata, completa e sem alterações não autorizadas. Confidencialidade trata do sigilo e Disponibilidade do acesso quando necessário.",
+        "pegadinha": "Trocar integridade (não alteração) por confidencialidade (sigilo/acesso restrito).",
+        "resumo": "CID: Confidencialidade = sigilo; Integridade = sem alteração; Disponibilidade = acessível."
+      }
+    },
+    {
+      "id": "ifba-inf-008",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "Segurança da informação e nuvem",
+      "banca": "Instituto AOCP",
+      "enunciado": "Qual é a função principal de um firewall em uma rede corporativa ou estação de trabalho?",
+      "alternativas": [
+        "Substituir integralmente o backup em nuvem em caso de falha elétrica.",
+        "Converter endereços HTTP em arquivos PDF criptografados.",
+        "Filtrar e controlar o tráfego de rede de entrada e saída com base em regras de segurança.",
+        "Desfragmentar o disco rígido para acelerar o acesso aos arquivos.",
+        "Remover automaticamente arquivos duplicados da pasta de downloads."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O firewall atua como barreira de proteção que monitora e filtra pacotes de rede (entrada e saída) segundo políticas de permissão ou bloqueio.",
+        "pegadinha": "Confundir firewall (filtro de tráfego de rede) com antivírus (detecção/remoção de malwares em arquivos).",
+        "resumo": "Firewall = filtra tráfego de rede por regras de entrada e saída."
+      }
+    },
+    {
+      "id": "ifba-inf-009",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "LibreOffice Writer, Calc e Impress",
+      "banca": "Instituto AOCP",
+      "enunciado": "Quais são, respectivamente, as extensões padrão (nativas) dos arquivos salvos no LibreOffice Writer, Calc e Impress?",
+      "alternativas": [
+        ".odt, .ods e .odp.",
+        ".rtf, .csv e .pps.",
+        ".docx, .xlsx e .pptx.",
+        ".txt, .odc e .odi.",
+        ".pdf, .ods e .odf."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O LibreOffice utiliza o padrão OpenDocument: .odt (Text/Writer), .ods (Spreadsheet/Calc) e .odp (Presentation/Impress).",
+        "pegadinha": "Confundir com as extensões do Microsoft Office (.docx, .xlsx, .pptx) ou trocar .ods por .odc.",
+        "resumo": "LibreOffice: Writer=.odt | Calc=.ods | Impress=.odp."
+      }
+    },
+    {
+      "id": "ifba-inf-010",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "LibreOffice Writer, Calc e Impress",
+      "banca": "Instituto AOCP",
+      "enunciado": "No LibreOffice Calc, considere as células A1=10, A2=20, A3=30 e B1=5. Qual será o resultado da fórmula =SOMA(A1:A3)/B1?",
+      "alternativas": [
+        "10.",
+        "12.",
+        "6.",
+        "15.",
+        "60."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A1:A3 representa o intervalo contínuo de A1 até A3 (10 + 20 + 30 = 60). Dividindo por B1 (5), temos 60 / 5 = 12.",
+        "pegadinha": "Confundir dois-pontos ':' (intervalo: até) com ponto e vírgula ';' (união: e), que somaria apenas A1 e A3 (40/5 = 8).",
+        "resumo": "Calc: ':' significa ATÉ (intervalo); ';' significa E (células isoladas)."
+      }
+    },
+    {
+      "id": "ifba-inf-011",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "LibreOffice Writer, Calc e Impress",
+      "banca": "Instituto AOCP",
+      "enunciado": "No LibreOffice Calc, ao copiar a fórmula =$A$1*B2 da célula C2 para a célula C3, a fórmula resultante em C3 será:",
+      "alternativas": [
+        "=$A$1*B2",
+        "=$A$2*B3",
+        "=$B$1*C3",
+        "=A2*B3",
+        "=$A$1*B3"
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O cifrão ($) fixa coluna e linha ($A$1 é referência absoluta e não muda ao copiar); B2 é relativa e avança uma linha para B3.",
+        "pegadinha": "Alterar $A$1 para $A$2 ou congelar também B2 por descuido.",
+        "resumo": "Cifrão ($) congela linha/coluna na cópia; sem cifrão, ajusta relativamente."
+      }
+    },
+    {
+      "id": "ifba-inf-012",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "LibreOffice Writer, Calc e Impress",
+      "banca": "Instituto AOCP",
+      "enunciado": "No LibreOffice Writer, qual recurso permite copiar apenas a formatação (fonte, cor, alinhamento) de um trecho de texto e aplicá-la rapidamente a outro trecho?",
+      "alternativas": [
+        "Mala Direta.",
+        "Clonar formatação (Pincel).",
+        "Controlar alterações.",
+        "Índice analítico.",
+        "Quebra de seção."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "No LibreOffice Writer, a ferramenta 'Clonar formatação' (equivalente ao Pincel de Formatação do Word) copia os atributos visuais de um trecho para outro.",
+        "pegadinha": "Confundir com Mala Direta (usada para gerar cartas/etiquetas personalizadas a partir de uma base de dados).",
+        "resumo": "Copiar só estilo no Writer = Clonar formatação."
+      }
+    },
+    {
+      "id": "ifba-inf-013",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "LibreOffice Writer, Calc e Impress",
+      "banca": "Instituto AOCP",
+      "enunciado": "No LibreOffice Impress, qual tecla de atalho inicia a apresentação de slides a partir do PRIMEIRO slide?",
+      "alternativas": [
+        "Shift + F5.",
+        "F2.",
+        "F1.",
+        "F5.",
+        "Ctrl + F4."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "No LibreOffice Impress (assim como no PowerPoint), F5 inicia a apresentação do primeiro slide, enquanto Shift + F5 inicia a partir do slide atual.",
+        "pegadinha": "Trocar F5 (do início) por Shift + F5 (do slide atual).",
+        "resumo": "Impress: F5 = início; Shift + F5 = slide atual."
+      }
+    },
+    {
+      "id": "ifba-inf-014",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "Redes, internet e correio eletrônico",
+      "banca": "Instituto AOCP",
+      "enunciado": "Ao enviar um e-mail institucional para vários destinatários sem que um visualize o endereço eletrônico dos demais, o servidor deve inserir os endereços no campo:",
+      "alternativas": [
+        "Para.",
+        "CC (Com Cópia).",
+        "Responder a.",
+        "CCO (Com Cópia Oculta).",
+        "Assunto."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O campo CCO (ou BCC, em inglês) oculta os endereços ali inseridos dos demais destinatários da mensagem, preservando privacidade e reduzindo exposição a spam.",
+        "pegadinha": "Confundir CC (todos veem os destinatários) com CCO (destinatários ocultos).",
+        "resumo": "CC = cópia visível; CCO/BCC = cópia oculta."
+      }
+    },
+    {
+      "id": "ifba-inf-015",
+      "disciplina": "Noções de Informática Básica",
+      "topico": "Redes, internet e correio eletrônico",
+      "banca": "Instituto AOCP",
+      "enunciado": "Em protocolos de internet e correio eletrônico, o protocolo responsável pelo ENVIO de mensagens de e-mail entre clientes e servidores é o:",
+      "alternativas": [
+        "IMAP.",
+        "DNS.",
+        "SMTP.",
+        "POP3.",
+        "FTP."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "SMTP (Simple Mail Transfer Protocol) é o protocolo de envio/transporte de e-mails. POP3 e IMAP são usados para recebimento/leitura.",
+        "pegadinha": "Confundir SMTP (envio) com POP3/IMAP (recebimento).",
+        "resumo": "SMTP = Sua Mensagem Tá Partindo (envio); POP3/IMAP = recebimento."
+      }
+    }
+  ]
+}

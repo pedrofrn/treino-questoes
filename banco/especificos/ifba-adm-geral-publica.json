@@ -1,0 +1,307 @@
+{
+  "modulo": "ifba-adm-geral-publica",
+  "disciplina": "Administração Geral, OSM e Gestão Pública",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "ifba-adm-001",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Funções administrativas (PODC)",
+      "banca": "Instituto AOCP",
+      "enunciado": "No processo administrativo (PODC), a função responsável por definir objetivos, estabelecer estratégias e traçar planos de ação para alcançá-los é o(a):",
+      "alternativas": [
+        "planejamento.",
+        "auditoria.",
+        "controle.",
+        "organização.",
+        "direção."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Planejamento define objetivos e os meios para atingi-los; Organização estrutura recursos; Direção lidera e motiva pessoas; Controle monitora e corrige desvios.",
+        "pegadinha": "Confundir planejamento (definir metas e caminhos) com organização (alocar recursos e estruturar cargos).",
+        "resumo": "PODC: Planejar=metas, Organizar=recursos, Dirigir=pessoas, Controlar=medir/corrigir."
+      }
+    },
+    {
+      "id": "ifba-adm-002",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Funções administrativas (PODC)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Quanto aos níveis de planejamento organizacional, aquele elaborado pela alta administração, de longo prazo, abrangente e voltado à relação da instituição com o ambiente externo é o planejamento:",
+      "alternativas": [
+        "tático.",
+        "rotineiro.",
+        "estratégico.",
+        "operacional.",
+        "setorial."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O planejamento estratégico é institucional, de longo prazo e focado na organização como um todo. O tático é departamental (médio prazo) e o operacional é voltado a tarefas específicas (curto prazo).",
+        "pegadinha": "Trocar tático (departamentos/médio prazo) por estratégico (instituição toda/longo prazo).",
+        "resumo": "Estratégico = longo/global; Tático = médio/departamentos; Operacional = curto/tarefas."
+      }
+    },
+    {
+      "id": "ifba-adm-003",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Funções administrativas (PODC)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na avaliação de desempenho na Administração Pública, a dimensão que mede a relação entre os recursos utilizados e os produtos gerados (fazer corretamente com menor custo ou tempo) é a:",
+      "alternativas": [
+        "efetividade.",
+        "economicidade social.",
+        "eficiência.",
+        "eficácia.",
+        "governabilidade."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Eficiência foca nos meios e recursos (fazer certo); Eficácia foca no atingimento de metas/resultados (fazer a coisa certa); Efetividade foca no impacto social duradouro.",
+        "pegadinha": "Confundir eficiência (meios/custos) com eficácia (alcance de metas) ou efetividade (impacto na sociedade).",
+        "resumo": "Eficiência = meios; Eficácia = metas; Efetividade = impacto social."
+      }
+    },
+    {
+      "id": "ifba-adm-004",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Estrutura organizacional e OSM",
+      "banca": "Instituto AOCP",
+      "enunciado": "A estrutura organizacional que combina departamentalização funcional com departamentalização por projetos, resultando em dupla subordinação dos colaboradores, é denominada estrutura:",
+      "alternativas": [
+        "burocrática simples.",
+        "funcional pura.",
+        "linear.",
+        "matricial.",
+        "linha-staff."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A estrutura matricial sobrepõe uma grade funcional a uma grade de projetos, quebrando o princípio clássico da unidade de comando ao criar dupla subordinação.",
+        "pegadinha": "Confundir matricial (dupla subordinação funcional + projeto) com linha-staff (órgãos de assessoria sem autoridade de comando sobre a linha).",
+        "resumo": "Estrutura matricial = funcional + projetos = dupla subordinação."
+      }
+    },
+    {
+      "id": "ifba-adm-005",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Estrutura organizacional e OSM",
+      "banca": "Instituto AOCP",
+      "enunciado": "Em Organização, Sistemas e Métodos (OSM), o gráfico que representa a estrutura formal da organização, evidenciando órgãos, níveis hierárquicos e linhas de autoridade, é o:",
+      "alternativas": [
+        "histograma.",
+        "cronograma.",
+        "fluxograma.",
+        "organograma.",
+        "diagrama de Ishikawa."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O organograma retrata estaticamente a estrutura formal (cargos, departamentos, hierarquia). Já o fluxograma representa dinamicamente a sequência de etapas de um processo.",
+        "pegadinha": "Confundir organograma (estrutura/hierarquia) com fluxograma (sequência de passos do processo).",
+        "resumo": "Organograma = estrutura/hierarquia; Fluxograma = passo a passo do processo."
+      }
+    },
+    {
+      "id": "ifba-adm-006",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Estrutura organizacional e OSM",
+      "banca": "Instituto AOCP",
+      "enunciado": "Em um fluxograma administrativo padrão, o símbolo de LOSANGO é utilizado para representar:",
+      "alternativas": [
+        "início ou término do processo.",
+        "operação ou etapa de processamento.",
+        "decisão ou verificação de condição (sim/não).",
+        "armazenamento definitivo em arquivo.",
+        "documento impresso gerado na etapa."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Na simbologia clássica de fluxogramas: oval/terminal = início/fim; retângulo = operação/atividade; losango = decisão (desvio condicional).",
+        "pegadinha": "Confundir losango (decisão) com retângulo (processo/operação).",
+        "resumo": "Fluxograma: Oval=início/fim | Retângulo=ação | Losango=decisão."
+      }
+    },
+    {
+      "id": "ifba-adm-007",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Estrutura organizacional e OSM",
+      "banca": "Instituto AOCP",
+      "enunciado": "No conceito de amplitude de controle (ou amplitude administrativa), uma organização com amplitude de controle ESTREITA tende a apresentar:",
+      "alternativas": [
+        "ausência de chefias intermediárias.",
+        "poucos níveis hierárquicos e estrutura achatada.",
+        "cada gestor supervisionando dezenas de subordinados diretamente.",
+        "menor custo com cargos de chefia.",
+        "muitos níveis hierárquicos e estrutura alta/verticalizada."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Amplitude estreita significa poucos subordinados por chefe, o que exige mais níveis hierárquicos (estrutura alta/vertical). Amplitude larga gera estrutura achatada (horizontal).",
+        "pegadinha": "Inverter a relação: achar que amplitude estreita gera poucos níveis.",
+        "resumo": "Amplitude estreita = poucos subordinados/chefe = estrutura ALTA (muitos níveis)."
+      }
+    },
+    {
+      "id": "ifba-adm-008",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Gestão por processos e projetos",
+      "banca": "Instituto AOCP",
+      "enunciado": "No ciclo PDCA de melhoria contínua aplicado à gestão por processos, a letra 'C' (Check) corresponde à etapa de:",
+      "alternativas": [
+        "padronizar o processo definitivamente sem novas revisões.",
+        "definir metas e métodos de trabalho.",
+        "executar as tarefas conforme o planejado e treinar a equipe.",
+        "verificar os resultados obtidos comparando-os com as metas planejadas.",
+        "contratar fornecedores externos para terceirização."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "PDCA: Plan (planejar), Do (executar), Check (verificar/medir resultados frente ao planejado) e Act (agir corretivamente ou padronizar).",
+        "pegadinha": "Confundir Check (verificar) com Act (corrigir/padronizar).",
+        "resumo": "PDCA: Plan=planejar, Do=fazer, Check=verificar, Act=corrigir/padronizar."
+      }
+    },
+    {
+      "id": "ifba-adm-009",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Gestão por processos e projetos",
+      "banca": "Instituto AOCP",
+      "enunciado": "De acordo com o PMBOK e a literatura de gestão pública, o que distingue essencialmente um PROJETO de uma operação rotineira (processo contínuo)?",
+      "alternativas": [
+        "O projeto é um esforço temporário empreendido para criar um produto, serviço ou resultado exclusivo.",
+        "O projeto não possui orçamento nem equipe definida.",
+        "Projetos existem apenas na iniciativa privada, não na gestão pública.",
+        "O projeto é permanente e repetitivo, sem data de encerramento.",
+        "A operação rotineira visa entregas inéditas e irrepetíveis."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Projeto tem duas marcas definidoras: temporalidade (início e fim definidos) e exclusividade/unicidade do resultado. Processos rotineiros são contínuos e repetitivos.",
+        "pegadinha": "Achar que 'temporário' significa 'de curta duração'; projetos podem durar anos, desde que tenham fim definido.",
+        "resumo": "Projeto = temporário (início e fim) + entrega exclusiva."
+      }
+    },
+    {
+      "id": "ifba-adm-010",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Gestão por processos e projetos",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na matriz SWOT (FOFA) aplicada ao planejamento institucional de um Instituto Federal, uma redução imprevista no orçamento federal destinado à educação caracteriza uma:",
+      "alternativas": [
+        "oportunidade (ambiente externo).",
+        "fraqueza (ambiente interno).",
+        "meta tática controlada pelo campus.",
+        "força (ambiente interno).",
+        "ameaça (ambiente externo)."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Na análise SWOT, fatores fora do controle da organização são externos: favoráveis = Oportunidades; desfavoráveis = Ameaças. Fatores internos são Forças e Fraquezas.",
+        "pegadinha": "Classificar corte orçamentário externo como 'fraqueza' (que é sempre interna e controlável pela instituição).",
+        "resumo": "SWOT: Interno = Forças/Fraquezas; Externo = Oportunidades/Ameaças."
+      }
+    },
+    {
+      "id": "ifba-adm-011",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Governança, governabilidade e accountability",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na gestão pública contemporânea, qual a distinção clássica entre governabilidade e governança?",
+      "alternativas": [
+        "Governabilidade diz respeito às condições políticas e legitimidade para governar; governança refere-se à capacidade financeira, técnica e gerencial de implementar políticas públicas.",
+        "Governança aplica-se apenas a empresas privadas; governabilidade apenas a municípios.",
+        "Governabilidade mede o superávit fiscal; governança mede o índice de aprovação eleitoral.",
+        "Governabilidade refere-se à capacidade gerencial e técnica; governança refere-se à legitimidade política.",
+        "Ambas são sinônimos exatos para o controle externo exercido pelo TCU."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Governabilidade = poder/legitimidade política (apoio, condições sistêmicas para governar). Governança = capacidade operacional, técnica, financeira e gerencial do Estado de entregar resultados.",
+        "pegadinha": "Inverter os dois conceitos (pegadinha clássica de bancas de concursos).",
+        "resumo": "Governabilidade = legitimidade política; Governança = capacidade técnica/gerencial."
+      }
+    },
+    {
+      "id": "ifba-adm-012",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Governança, governabilidade e accountability",
+      "banca": "Instituto AOCP",
+      "enunciado": "O controle exercido entre poderes e órgãos estatais de mesma hierarquia com poder de fiscalização mútua (como TCU, Ministério Público e Legislativo sobre o Executivo) representa a accountability:",
+      "alternativas": [
+        "informal.",
+        "social.",
+        "privada.",
+        "horizontal.",
+        "vertical."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Accountability horizontal = freios e contrapesos entre instituições estatais (TCU, MP, Legislativo, Judiciário). Vertical = cidadãos sobre governantes via voto. Societal/social = sociedade civil, mídia e conselhos.",
+        "pegadinha": "Confundir horizontal (órgãos estatais) com vertical (voto/eleições) ou societal (sociedade civil).",
+        "resumo": "Accountability: Vertical=voto | Horizontal=órgãos estatais | Social=sociedade civil."
+      }
+    },
+    {
+      "id": "ifba-adm-013",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Governança, governabilidade e accountability",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na evolução dos modelos de Administração Pública no Brasil, o modelo gerencial (Reforma de 1995) diferenciou-se do modelo burocrático weberiano principalmente por:",
+      "alternativas": [
+        "eliminar o concurso público e a profissionalização dos servidores.",
+        "proibir qualquer forma de descentralização ou contratualização de metas.",
+        "deslocar o foco do controle rígido de procedimentos (meios) para o controle de resultados e foco no cidadão.",
+        "substituir a legalidade pela vontade pessoal dos dirigentes.",
+        "restaurar a confusão entre patrimônio público e privado."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A administração gerencial mantém conquistas da burocracia (mérito, impessoalidade), mas muda o foco dos processos/meios (controle a priori) para resultados (controle a posteriori) e orientação ao cidadão.",
+        "pegadinha": "Achar que o modelo gerencial aboliu a burocracia por completo ou eliminou o concurso público.",
+        "resumo": "Patrimonialismo=confusão público/privado; Burocracia=meios; Gerencial=resultados/cidadão."
+      }
+    },
+    {
+      "id": "ifba-adm-014",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Gestão de pessoas e comportamento organizacional",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na Teoria dos Dois Fatores de Frederick Herzberg, salário, condições físicas de trabalho e políticas administrativas da instituição são classificados como fatores:",
+      "alternativas": [
+        "de autorrealização, localizados no topo da pirâmide de Maslow.",
+        "higiênicos (extrínsecos), cuja ausência causa insatisfação, mas cuja presença apenas evita a insatisfação.",
+        "de equidade procedimental, ligados ao conteúdo do cargo.",
+        "motivacionais (intrínsecos), que geram alta satisfação quando presentes.",
+        "transformacionais, dependentes exclusivamente do carisma do líder."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Para Herzberg, fatores higiênicos (contexto: salário, chefia, ambiente, políticas) apenas previnem a insatisfação; fatores motivacionais (conteúdo do cargo, reconhecimento, crescimento) geram motivação efetiva.",
+        "pegadinha": "Achar que salário é fator motivacional na teoria de Herzberg — ele é higiênico!",
+        "resumo": "Herzberg: Higiênicos (salário/ambiente) evitam insatisfação; Motivacionais (cargo) motivam."
+      }
+    },
+    {
+      "id": "ifba-adm-015",
+      "disciplina": "Administração Geral, OSM e Gestão Pública",
+      "topico": "Gestão de pessoas e comportamento organizacional",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na hierarquia das necessidades de Abraham Maslow, a estabilidade no cargo público e a previsibilidade financeira atendem prioritariamente às necessidades:",
+      "alternativas": [
+        "fisiológicas.",
+        "de estima.",
+        "de autorrealização.",
+        "de segurança.",
+        "sociais."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "A pirâmide de Maslow vai da base ao topo: Fisiológicas -> Segurança (estabilidade, proteção) -> Sociais (pertencimento) -> Estima (status, reconhecimento) -> Autorrealização.",
+        "pegadinha": "Confundir estabilidade (segurança) com status/reconhecimento (estima).",
+        "resumo": "Maslow (base->topo): Fisiológicas, Segurança, Sociais, Estima, Autorrealização."
+      }
+    }
+  ]
+}

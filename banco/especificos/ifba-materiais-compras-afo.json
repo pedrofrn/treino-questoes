@@ -1,0 +1,307 @@
+{
+  "modulo": "ifba-materiais-compras-afo",
+  "disciplina": "Materiais, Compras Públicas e Orçamento",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "ifba-mat-001",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Administração de materiais e estoques",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na gestão de estoques utilizando a Curva ABC (Princípio de Pareto), os itens classificados na Classe A caracterizam-se por representar:",
+      "alternativas": [
+        "pequena quantidade de itens que concentram a maior parcela do valor total do estoque.",
+        "grande quantidade de itens com baixo valor agregado.",
+        "itens de consumo imediato sem controle de inventário.",
+        "materiais críticos de segurança independentemente do custo.",
+        "itens obsoletos destinados ao desfazimento patrimonial."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Na Curva ABC, a Classe A reúne cerca de 20% dos itens que respondem por cerca de 80% do valor financeiro do estoque, exigindo controle rigoroso.",
+        "pegadinha": "Confundir Curva ABC (valor financeiro) com Classificação XYZ (grau de criticidade/imprescindibilidade operacional).",
+        "resumo": "Curva ABC = valor financeiro (A = poucos itens, alto valor); XYZ = criticidade."
+      }
+    },
+    {
+      "id": "ifba-mat-002",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Administração de materiais e estoques",
+      "banca": "Instituto AOCP",
+      "enunciado": "No almoxarifado de uma autarquia federal, o critério de movimentação de estoques conhecido como PEPS (ou FIFO) determina que:",
+      "alternativas": [
+        "as saídas sejam calculadas apenas pelo preço médio ponderado no fim do ano.",
+        "o primeiro material a entrar no estoque seja o primeiro a sair.",
+        "os itens mais caros sejam sempre expedidos antes dos mais baratos.",
+        "o último material a entrar no estoque seja o primeiro a sair.",
+        "todos os lotes sejam misturados sem controle de validade."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "PEPS (Primeiro que Entra, Primeiro que Sai) / FIFO (First In, First Out) reduz risco de vencimento e obsolescência no almoxarifado.",
+        "pegadinha": "Trocar PEPS (FIFO) por UEPS (LIFO — Último que Entra, Primeiro que Sai).",
+        "resumo": "PEPS/FIFO = primeiro a entrar é o primeiro a sair (evita vencimento)."
+      }
+    },
+    {
+      "id": "ifba-mat-003",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Administração de materiais e estoques",
+      "banca": "Instituto AOCP",
+      "enunciado": "Um campus consome 40 resmas de papel por mês, o tempo de reposição (lead time) é de 2 meses e o estoque de segurança definido é de 20 resmas. Qual é o Ponto de Pedido (PP)?",
+      "alternativas": [
+        "160 resmas.",
+        "100 resmas.",
+        "80 resmas.",
+        "120 resmas.",
+        "60 resmas."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Fórmula do Ponto de Pedido: PP = (Consumo médio × Tempo de reposição) + Estoque de segurança = (40 × 2) + 20 = 80 + 20 = 100 resmas.",
+        "pegadinha": "Esquecer de somar o estoque de segurança (marcando 80) ou somar sem multiplicar pelo tempo de reposição.",
+        "resumo": "Ponto de Pedido: PP = (C × TR) + Estoque de Segurança."
+      }
+    },
+    {
+      "id": "ifba-mat-004",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Administração de materiais e estoques",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na classificação de materiais quanto à criticidade (Classificação XYZ), os itens da Classe Z são aqueles:",
+      "alternativas": [
+        "cuja falta provoca paralisação imediata das atividades essenciais e sem substituto disponível.",
+        "de fácil substituição e baixa importância operacional.",
+        "adquiridos exclusivamente por dispensa de licitação.",
+        "classificados como bens imóveis incorporados ao patrimônio.",
+        "que possuem maior giro mensal no almoxarifado."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Na classificação XYZ: X = baixa criticidade (fácil substituição); Y = média criticidade; Z = máxima criticidade (imprescindíveis, cuja falta paralisa operações vitais).",
+        "pegadinha": "Inverter a escala achando que X é o mais crítico (como o A na curva ABC); na XYZ, Z é o mais crítico!",
+        "resumo": "Classificação XYZ: X = baixa criticidade; Z = máxima criticidade (imprescindível)."
+      }
+    },
+    {
+      "id": "ifba-mat-005",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Administração de materiais e estoques",
+      "banca": "Instituto AOCP",
+      "enunciado": "No recebimento de materiais no setor público, a etapa em que se verifica se o produto entregue atende às especificações técnicas de qualidade exigidas no edital é denominada:",
+      "alternativas": [
+        "empenho estimativo.",
+        "recebimento definitivo (inspeção qualitativa).",
+        "tombamento contábil prévio.",
+        "recebimento provisório.",
+        "baixa patrimonial."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O recebimento provisório confere entrega física/documental inicial; o recebimento definitivo envolve a verificação qualitativa e quantitativa de conformidade com o edital/contrato.",
+        "pegadinha": "Confundir recebimento provisório (simples conferência inicial na entrega) com definitivo (aceite técnico/qualitativo).",
+        "resumo": "Provisório = conferência inicial; Definitivo = aceite técnico e conformidade."
+      }
+    },
+    {
+      "id": "ifba-mat-006",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Compras públicas (Lei 14.133/2021)",
+      "banca": "Instituto AOCP",
+      "enunciado": "De acordo com o art. 28 da Lei nº 14.133/2021 (Nova Lei de Licitações e Contratos), são modalidades de licitação:",
+      "alternativas": [
+        "concorrência, tomada de preços, convite, concurso e leilão.",
+        "tomada de preços, pregão, concurso, leilão e registro de preços.",
+        "pregão, convite, leilão, credenciamento e diálogo competitivo.",
+        "concorrência, pregão, dispensa, inexigibilidade e leilão.",
+        "pregão, concorrência, concurso, leilão e diálogo competitivo."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Art. 28 da Lei 14.133/2021: pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite foram extintas; credenciamento e SRP são procedimentos auxiliares.",
+        "pegadinha": "Incluir 'tomada de preços' ou 'convite' (da antiga Lei 8.666/93) ou confundir procedimentos auxiliares (SRP/credenciamento) com modalidades.",
+        "resumo": "Modalidades Lei 14.133: Pregão, Concorrência, Concurso, Leilão, Diálogo Competitivo."
+      }
+    },
+    {
+      "id": "ifba-mat-007",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Compras públicas (Lei 14.133/2021)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Conforme a Lei nº 14.133/2021, a contratação direta de fornecedor exclusivo (quando há inviabilidade de competição) configura hipótese de:",
+      "alternativas": [
+        "pregão eletrônico sem fase de lances.",
+        "diálogo competitivo simplificado.",
+        "inexigibilidade de licitação, cujo rol legal é exemplificativo.",
+        "licitação dispensada por baixo valor.",
+        "dispensa de licitação, cujo rol legal é taxativo."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Art. 74 da Lei 14.133/2021: é inexigível a licitação quando inviável a competição (rol exemplificativo, incluindo fornecedor exclusivo). Já a dispensa (art. 75) ocorre quando a competição é viável, com rol taxativo.",
+        "pegadinha": "Inverter os conceitos de dispensa (rol taxativo, competição possível) e inexigibilidade (rol exemplificativo, competição inviável).",
+        "resumo": "Inexigibilidade = inviável competir (exemplificativo); Dispensa = viável competir (taxativo)."
+      }
+    },
+    {
+      "id": "ifba-mat-008",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Compras públicas (Lei 14.133/2021)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na Lei nº 14.133/2021, qual é a ordem REGRA (padrão) das fases do processo licitatório?",
+      "alternativas": [
+        "Preparatória, divulgação do edital, habilitação, propostas e lances, julgamento, recursal e homologação.",
+        "Preparatória, divulgação do edital, apresentação de propostas e lances, julgamento, habilitação, recursal e homologação.",
+        "Preparatória, apresentação de propostas, divulgação do edital, habilitação, recursal e julgamento.",
+        "Divulgação do edital, preparatória, julgamento, habilitação, homologação e recursal.",
+        "Habilitação, preparatória, divulgação do edital, propostas, julgamento e adjudicação."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Art. 17 da Lei 14.133/2021: preparatória -> divulgação do edital -> apresentação de propostas e lances -> julgamento -> habilitação -> recursal -> homologação.",
+        "pegadinha": "Colocar a habilitação antes do julgamento (que era a regra da antiga Lei 8.666/93; na 14.133/2021 isso é exceção motivada).",
+        "resumo": "Lei 14.133: Julgamento ANTES da Habilitação é a regra geral."
+      }
+    },
+    {
+      "id": "ifba-mat-009",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Compras públicas (Lei 14.133/2021)",
+      "banca": "Instituto AOCP",
+      "enunciado": "De acordo com o art. 84 da Lei nº 14.133/2021, o prazo de vigência da ata de registro de preços será de:",
+      "alternativas": [
+        "1 ano, vedada qualquer prorrogação.",
+        "2 anos, prorrogáveis por até 5 anos sucessivos.",
+        "5 anos, vinculados à vigência do Plano Plurianual.",
+        "6 meses, improrrogáveis.",
+        "1 ano, podendo ser prorrogado por igual período, desde que comprovado o preço vantajoso."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Art. 84 da Lei 14.133/2021: o prazo de vigência da ata de registro de preços é de 1 ano e pode ser prorrogado por igual período, desde que comprovado o preço vantajoso.",
+        "pegadinha": "Marcar 'vedada prorrogação' (regra antiga do Decreto 7.892/2013 sob a Lei 8.666/93).",
+        "resumo": "Ata SRP (Lei 14.133): 1 ano + 1 ano (se preço vantajoso)."
+      }
+    },
+    {
+      "id": "ifba-mat-010",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Compras públicas (Lei 14.133/2021)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na Lei nº 14.133/2021, a modalidade obrigatória para aquisição de bens e serviços comuns, cujo critério de julgamento poderá ser menor preço ou maior desconto, é o(a):",
+      "alternativas": [
+        "concurso.",
+        "leilão.",
+        "pregão.",
+        "diálogo competitivo.",
+        "concorrência."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Art. 6º, XLI e art. 29 da Lei 14.133/2021: o pregão é obrigatório para bens e serviços comuns, utilizando menor preço ou maior desconto.",
+        "pegadinha": "Confundir bens/serviços comuns (pregão) com bens/serviços especiais ou obras (concorrência).",
+        "resumo": "Bens e serviços comuns = Pregão (menor preço ou maior desconto)."
+      }
+    },
+    {
+      "id": "ifba-mat-011",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Planejamento e orçamento público (PPA, LDO, LOA)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Segundo a Constituição Federal de 1988 (art. 165), qual instrumento de planejamento orçamentário estabelece, de forma regionalizada, as diretrizes, objetivos e metas da Administração Pública Federal para as despesas de capital e programas de duração continuada?",
+      "alternativas": [
+        "Plano Plurianual (PPA).",
+        "Lei de Diretrizes Orçamentárias (LDO).",
+        "Relatório Resumido da Execução Orçamentária (RREO).",
+        "Lei Orçamentária Anual (LOA).",
+        "Lei de Responsabilidade Fiscal (LRF)."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Art. 165, § 1º, CF/88: o PPA (vigência de 4 anos) estabelece regionalizadamente as Diretrizes, Objetivos e Metas (DOM) para despesas de capital e programas de duração continuada.",
+        "pegadinha": "Confundir as 'diretrizes, objetivos e metas' do PPA com as 'metas e prioridades' da LDO.",
+        "resumo": "PPA = 4 anos, regionalizado, DOM (Diretrizes, Objetivos, Metas)."
+      }
+    },
+    {
+      "id": "ifba-mat-012",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Planejamento e orçamento público (PPA, LDO, LOA)",
+      "banca": "Instituto AOCP",
+      "enunciado": "A Lei Orçamentária Anual (LOA) compreende três orçamentos distintos, previstos expressamente no art. 165, § 5º da CF/88. São eles:",
+      "alternativas": [
+        "orçamento da União, orçamento dos Estados e orçamento dos Municípios.",
+        "orçamento participativo, orçamento impositivo e orçamento plurianual.",
+        "orçamento fiscal, orçamento de investimento das empresas estatais e orçamento da seguridade social.",
+        "orçamento de custeio, orçamento de capital e orçamento de restos a pagar.",
+        "orçamento fiscal, orçamento monetário e orçamento cambial."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Art. 165, § 5º, CF/88: a LOA compreende o Orçamento Fiscal, o Orçamento de Investimento das empresas em que a União detenha maioria do capital votante e o Orçamento da Seguridade Social (FIS).",
+        "pegadinha": "Trocar 'investimento das estatais' por 'orçamento monetário' ou 'custeio'.",
+        "resumo": "LOA = FIS (Fiscal, Investimento das estatais, Seguridade social)."
+      }
+    },
+    {
+      "id": "ifba-mat-013",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Princípios orçamentários e despesa pública",
+      "banca": "Instituto AOCP",
+      "enunciado": "O princípio orçamentário que determina que a Lei Orçamentária Anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa (ressalvados créditos suplementares e operações de crédito) é o princípio da:",
+      "alternativas": [
+        "exclusividade.",
+        "não afetação.",
+        "unidade.",
+        "universalidade.",
+        "anualidade."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Art. 165, § 8º, CF/88: o princípio da exclusividade impede as chamadas 'caudas orçamentárias' (matérias estranhas ao orçamento dentro da LOA).",
+        "pegadinha": "Confundir exclusividade (só matéria orçamentária na LOA) com unidade (um único orçamento por ente) ou universalidade (todas as receitas e despesas na LOA).",
+        "resumo": "Exclusividade = LOA só trata de receita e despesa (sem 'caudas')."
+      }
+    },
+    {
+      "id": "ifba-mat-014",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Princípios orçamentários e despesa pública",
+      "banca": "Instituto AOCP",
+      "enunciado": "Conforme a Lei nº 4.320/1964, os estágios da execução da despesa pública ocorrem na seguinte ordem obrigatória:",
+      "alternativas": [
+        "liquidação, empenho e pagamento.",
+        "fixação, pagamento e arrecadação.",
+        "previsão, lançamento e recolhimento.",
+        "empenho, pagamento e liquidação.",
+        "empenho, liquidação e pagamento."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Lei 4.320/1964 (arts. 58 a 65): a execução da despesa segue rigorosamente Empenho (reserva de dotação) -> Liquidação (verificação do direito do credor) -> Pagamento (entrega do recurso).",
+        "pegadinha": "Inverter liquidação e empenho ou confundir com os estágios da receita (previsão, lançamento, arrecadação e recolhimento).",
+        "resumo": "Execução da despesa = ELP (Empenho -> Liquidação -> Pagamento)."
+      }
+    },
+    {
+      "id": "ifba-mat-015",
+      "disciplina": "Materiais, Compras Públicas e Orçamento",
+      "topico": "Princípios orçamentários e despesa pública",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na execução orçamentária, o tipo de empenho utilizado para despesas cujo montante exato NÃO se pode determinar previamente (como contas de energia elétrica e água de um campus) é o empenho:",
+      "alternativas": [
+        "suplementar.",
+        "ordinário.",
+        "extraorçamentário.",
+        "por estimativa.",
+        "global."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Art. 60 da Lei 4.320/1964: Ordinário = valor exato e pagamento único; Estimativa = valor não determinável previamente (água/luz); Global = valor conhecido e pagamento parcelado (aluguel/contrato contínuo).",
+        "pegadinha": "Confundir empenho por estimativa (valor incerto) com empenho global (valor contratual conhecido pago em parcelas).",
+        "resumo": "Empenho: Ordinário=exato/único | Estimativa=incerto | Global=parcelado/definido."
+      }
+    }
+  ]
+}

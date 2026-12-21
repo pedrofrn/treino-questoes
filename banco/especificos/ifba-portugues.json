@@ -1,0 +1,307 @@
+{
+  "modulo": "ifba-portugues",
+  "disciplina": "Língua Portuguesa",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "ifba-port-001",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Coesão, coerência e conectores",
+      "banca": "Instituto AOCP",
+      "enunciado": "Em 'Conquanto os recursos fossem limitados, a equipe do campus entregou o relatório no prazo', a conjunção destacada estabelece relação de:",
+      "alternativas": [
+        "consequência, introduzindo o resultado direto da oração principal.",
+        "condição, equivalendo a 'contanto que' na construção do período.",
+        "proporção, indicando simultaneidade gradual entre os fatos narrados.",
+        "causa, podendo ser substituída por 'visto que' mantendo a mesma sintaxe.",
+        "concessão, podendo ser substituída por 'embora' sem prejuízo de sentido."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "'Conquanto' é conjunção subordinativa concessiva, equivalente a 'embora', 'ainda que' e 'posto que'.",
+        "pegadinha": "Confundir 'conquanto' (concessiva = embora) com 'contanto que' (condicional) ou 'porquanto' (causal/explicativa).",
+        "resumo": "Conquanto = embora (concessão); contanto que = condição; porquanto = porque."
+      }
+    },
+    {
+      "id": "ifba-port-002",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Crase",
+      "banca": "Instituto AOCP",
+      "enunciado": "Assinale a alternativa em que o emprego do acento indicativo de crase está integralmente de acordo com a norma padrão.",
+      "alternativas": [
+        "A comissão referiu-se às diretrizes publicadas em edital e submeteu o pedido à apreciação da diretoria.",
+        "O edital destinava-se à estudantes interessados em bolsas vinculadas à pesquisa aplicada.",
+        "O protocolo encaminhou o processo à coordenação e solicitou resposta à partir de segunda-feira.",
+        "Os servidores dirigiram-se à sala de reuniões para entregar o parecer à Vossa Senhoria.",
+        "O documento foi entregue à uma servidora que aguardava face à face com o diretor."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Quem se refere, refere-se 'a' algo (+ as diretrizes = às); quem submete, submete 'a' algo (+ a apreciação = à).",
+        "pegadinha": "Não há crase antes de verbo ('a partir'), pronome de tratamento ('a Vossa Senhoria'), plural com 'a' no singular ('a estudantes'), artigo indefinido ('a uma') ou palavras repetidas ('face a face').",
+        "resumo": "Sem crase antes de verbo, 'a' singular + plural, artigo indefinido e palavras repetidas."
+      }
+    },
+    {
+      "id": "ifba-port-003",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Concordância verbal e nominal",
+      "banca": "Instituto AOCP",
+      "enunciado": "Indique a frase em que a concordância verbal respeita rigorosamente a norma culta da Língua Portuguesa.",
+      "alternativas": [
+        "Existe diversas portarias tratando da jornada flexibilizada no instituto.",
+        "Precisa-se de técnicos especializados para a manutenção dos laboratórios.",
+        "Houveram muitos pedidos de revisão de matrícula após a divulgação do calendário.",
+        "Aluga-se salas administrativas próximas ao prédio da reitoria.",
+        "Fazem dois anos que o setor adotou o processo eletrônico integralmente."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Em 'Precisa-se de técnicos', o verbo é transitivo indireto com índice de indeterminação do sujeito ('se'), permanecendo obrigatoriamente na 3ª pessoa do singular.",
+        "pegadinha": "'Haver' (existir) e 'fazer' (tempo decorrido) são impessoais (singular); já 'alugam-se salas' (VTD + partícula apassivadora) e 'existem diversas portarias' exigem plural.",
+        "resumo": "VTI + se = sempre singular; VTD + se = concorda com o sujeito paciente."
+      }
+    },
+    {
+      "id": "ifba-port-004",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Regência verbal e nominal",
+      "banca": "Instituto AOCP",
+      "enunciado": "De acordo com a regência verbal da norma padrão, assinale a alternativa correta.",
+      "alternativas": [
+        "Os discentes preferem mais o atendimento presencial do que o atendimento remoto.",
+        "O candidato visava o cargo de assistente em administração desde o ano anterior.",
+        "A chefia implicou em alterações imediatas no cronograma de compras.",
+        "Os servidores assistiram o treinamento sobre a nova lei de licitações no auditório.",
+        "A diretoria procedeu à abertura dos envelopes conforme previsto no edital."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "'Proceder', no sentido de realizar ou dar início, é transitivo indireto e exige a preposição 'a' ('procedeu à abertura').",
+        "pegadinha": "'Assistir' (ver) e 'visar' (almejar) pedem preposição 'a'; 'implicar' (acarretar) é VTD (sem 'em'); 'preferir' rejeita 'mais... do que' (usa-se 'preferir X a Y').",
+        "resumo": "Proceder a, assistir a (ver), visar a (almejar), implicar (VTD) e preferir X a Y."
+      }
+    },
+    {
+      "id": "ifba-port-005",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Colocação pronominal",
+      "banca": "Instituto AOCP",
+      "enunciado": "Assinale a alternativa em que a colocação do pronome oblíquo átono segue a norma gramatical vigente.",
+      "alternativas": [
+        "Em se tratando de recursos públicos, exige-se máxima transparência.",
+        "Jamais omitiu-se diante das irregularidades apontadas pela auditoria.",
+        "Não entregaram-lhe a cópia autenticada do termo de posse.",
+        "Me informaram ontem que o processo de compras já foi homologado.",
+        "Os documentos que arquivaram-se na secretaria serão digitalizados."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "A construção 'em + pronome + gerúndio' ('Em se tratando') exige próclise obrigatória na norma culta.",
+        "pegadinha": "Não se inicia frase com pronome átono ('Me informaram'); palavras negativas ('não', 'jamais') e pronomes relativos ('que') são fatores obrigatórios de próclise.",
+        "resumo": "Em + se + gerúndio = próclise obrigatória; negativa e relativo atraem o pronome."
+      }
+    },
+    {
+      "id": "ifba-port-006",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Ortografia e acentuação gráfica",
+      "banca": "Instituto AOCP",
+      "enunciado": "Considerando o Novo Acordo Ortográfico, assinale a opção em que TODAS as palavras estão corretamente acentuadas.",
+      "alternativas": [
+        "micro-ondas, auto-escola, para-quedas, bem-vindo.",
+        "heroico, gratuito, rúbrica, item.",
+        "hífen, hifens, juízes, caráter.",
+        "idéia, herói, assembleia, ônibus.",
+        "pôde (passado), vôo, feiúra, órgão."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "'Hífen' (paroxítona em -n) leva acento; 'hifens' (paroxítona em -ens) não leva; 'juízes' (hiato tônico) e 'caráter' (paroxítona em -r) são acentuadas.",
+        "pegadinha": "Perderam acento: ideia, voo, feiura. 'Rubrica' é paroxítona (sem acento). 'Autoescola' e 'paraquedas' não têm hífen.",
+        "resumo": "Hífen tem acento; hifens não. Rubrica e gratuito não levam acento."
+      }
+    },
+    {
+      "id": "ifba-port-007",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Pontuação e sintaxe",
+      "banca": "Instituto AOCP",
+      "enunciado": "Em 'Os servidores, que concluíram a capacitação, receberam o certificado', a retirada das vírgulas provocaria:",
+      "alternativas": [
+        "transformação da oração adjetiva em oração subordinada substantiva objetiva direta.",
+        "erro gramatical por separar o sujeito do predicado.",
+        "manutenção exata do sentido original, pois as vírgulas são meramente enfáticas.",
+        "mudança de sentido, restringindo o recebimento apenas aos que concluíram a capacitação.",
+        "ambiguidade sintática por eliminar o aposto especificativo do período."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Com vírgulas, a oração adjetiva é explicativa (todos os servidores concluíram e receberam). Sem vírgulas, torna-se restritiva (apenas os que concluíram receberam).",
+        "pegadinha": "Achar que retirar as vírgulas gera erro gramatical; na verdade, ambas são corretas, mas alteram o sentido semântico.",
+        "resumo": "Adjetiva com vírgula = explicativa (todos); sem vírgula = restritiva (apenas parte)."
+      }
+    },
+    {
+      "id": "ifba-port-008",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Semântica e morfologia",
+      "banca": "Instituto AOCP",
+      "enunciado": "No trecho 'A comissão ratificou a decisão anterior, evitando que o processo fosse retificado sem justificativa', os verbos destacados significam, respectivamente:",
+      "alternativas": [
+        "confirmou / corrigido.",
+        "corrigiu / confirmado.",
+        "divulgou / substituído.",
+        "anulou / revisado.",
+        "suspendeu / arquivado."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "'Ratificar' significa confirmar ou validar; 'retificar' significa corrigir ou emendar. São parônimos frequentes em provas de concursos.",
+        "pegadinha": "Inverter os significados dos parônimos 'ratificar' e 'retificar' na leitura apressada.",
+        "resumo": "Ratificar = confirmar (rAtificar = Aceitar); Retificar = corrigir (rEtificar = Emendar)."
+      }
+    },
+    {
+      "id": "ifba-port-009",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Interpretação e tipologia textual",
+      "banca": "Instituto AOCP",
+      "enunciado": "Um manual interno do IFBA que lista passo a passo como protocolar um requerimento no sistema eletrônico, com predominância de verbos no imperativo, caracteriza a tipologia:",
+      "alternativas": [
+        "expositivo-poética, pois privilegia a função emotiva da linguagem.",
+        "injuntiva, pois instrui e orienta o leitor sobre procedimentos a executar.",
+        "dissertativo-argumentativa, pois defende tese sobre eficiência administrativa.",
+        "descritiva, pois retrata estaticamente as telas do sistema.",
+        "narrativa, pois relata fatos em sequência cronológica com personagens."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O tipo textual injuntivo (ou instrucional) tem o objetivo de orientar, instruir ou prescrever ações, usando frequentemente verbos no imperativo ou infinitivo.",
+        "pegadinha": "Confundir sequência de passos (injunção) com sucessão de acontecimentos de uma história (narração).",
+        "resumo": "Manual, receita e edital com comandos = tipologia injuntiva."
+      }
+    },
+    {
+      "id": "ifba-port-010",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Pontuação e sintaxe",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na oração 'O relatório financeiro foi auditado pela controladoria interna', a expressão 'pela controladoria interna' exerce a função sintática de:",
+      "alternativas": [
+        "predicativo do sujeito.",
+        "adjunto adverbial de meio.",
+        "complemento nominal.",
+        "objeto indireto.",
+        "agente da passiva."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "A frase está na voz passiva analítica ('foi auditado'). Quem pratica a ação verbal na voz passiva, introduzido por 'por/pela', é o agente da passiva.",
+        "pegadinha": "Confundir agente da passiva com adjunto adverbial ou objeto indireto por causa da preposição 'por'.",
+        "resumo": "Voz passiva + quem faz a ação (por/de) = agente da passiva."
+      }
+    },
+    {
+      "id": "ifba-port-011",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Coesão, coerência e conectores",
+      "banca": "Instituto AOCP",
+      "enunciado": "Em 'O diretor assinou a portaria na sexta-feira. Este ato garantiu a continuidade do projeto', o termo 'Este ato' realiza coesão referencial por:",
+      "alternativas": [
+        "zeusma, pois substitui um verbo já expresso na frase inicial.",
+        "elipse, pois omite um termo recuperável pelo contexto.",
+        "anáfora encapsuladora, pois retoma e sintetiza toda a oração anterior.",
+        "polissíndeto, pois repete conectivos para gerar ênfase.",
+        "catáfora, pois antecipa uma informação ainda não mencionada."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O sintagma 'Este ato' retoma o conteúdo proposicional da oração precedente ('O diretor assinou a portaria'), caracterizando anáfora encapsuladora (ou sumarizadora).",
+        "pegadinha": "Confundir anáfora (retoma o que já veio) com catáfora (aponta para o que ainda virá).",
+        "resumo": "Anáfora retoma (Atrás); catáfora anuncia (adiante)."
+      }
+    },
+    {
+      "id": "ifba-port-012",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Semântica e morfologia",
+      "banca": "Instituto AOCP",
+      "enunciado": "Assinale a alternativa em que a palavra 'onde' está empregada corretamente segundo a norma padrão.",
+      "alternativas": [
+        "A portaria onde constam as novas regras foi publicada hoje.",
+        "Vivemos um momento onde a transparência pública é indispensável.",
+        "O arquivo onde guardamos os processos físicos passou por dedetização.",
+        "O sistema onde você inseriu os dados apresentou instabilidade naquele dia.",
+        "A reunião onde discutimos o orçamento durou três horas."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "'Onde' deve retomar exclusivamente lugar físico/espacial (estático, com verbo que não exige 'a'). Em 'arquivo' (local físico), o uso é plenamente adequado.",
+        "pegadinha": "Usar 'onde' para tempo ('momento'), evento ('reunião') ou documento ('portaria') no lugar de 'em que' ou 'no qual'.",
+        "resumo": "'Onde' só para lugar físico fixo; para tempo, evento ou norma, use 'em que'."
+      }
+    },
+    {
+      "id": "ifba-port-013",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Concordância verbal e nominal",
+      "banca": "Instituto AOCP",
+      "enunciado": "Assinale a alternativa que apresenta concordância nominal correta segundo a norma culta.",
+      "alternativas": [
+        "É proibida entrada de pessoas não autorizadas no almoxarifado central.",
+        "Os servidores estavam quites com suas obrigações patrimoniais e declararam: muito obrigadas.",
+        "Havia menas solicitações de diárias neste trimestre do que no anterior.",
+        "As servidoras disseram que elas mesmas revisaram as planilhas anexas ao processo.",
+        "Seguem anexo as certidões negativas exigidas pelo setor de compras."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "'Mesmas' e 'anexas' concordam corretamente em gênero e número com 'elas' e 'planilhas'.",
+        "pegadinha": "'Anexo' concorda com o substantivo ('anexas'); 'é proibido entrada' (sem artigo = invariável); 'menas' não existe ('menos' é invariável); 'obrigado' concorda com quem fala ('os servidores' = obrigados).",
+        "resumo": "Anexo concorda; em anexo é invariável; é proibido sem artigo fica no masculino."
+      }
+    },
+    {
+      "id": "ifba-port-014",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Semântica e morfologia",
+      "banca": "Instituto AOCP",
+      "enunciado": "Assinale a alternativa em que o emprego do 'porquê' está integralmente correto.",
+      "alternativas": [
+        "O servidor não explicou o por quê de sua ausência na audiência.",
+        "Você sabe dizer por que o sistema de protocolo ficou fora do ar?",
+        "O parecer foi devolvido porquê faltava a assinatura do ordenador de despesas.",
+        "Não entendemos o por que da suspensão temporária do pregão.",
+        "Eis o motivo porque a comissão decidiu prorrogar o prazo de entrega."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "'Por que' (separado e sem acento) usa-se em perguntas diretas ou indiretas ('por qual motivo') e quando equivale a 'pelo qual'.",
+        "pegadinha": "Usar 'porquê' (substantivo) no lugar de 'porque' (conjunção explicativa) ou 'porque' no lugar de 'por que' (= pelo qual).",
+        "resumo": "Por que = pergunta/pelo qual; porque = resposta; por quê = fim; porquê = substantivo."
+      }
+    },
+    {
+      "id": "ifba-port-015",
+      "disciplina": "Língua Portuguesa",
+      "topico": "Interpretação e tipologia textual",
+      "banca": "Instituto AOCP",
+      "enunciado": "Quando um documento oficial utiliza linguagem impessoal, precisa e desprovida de figuras de linguagem subjetivas, predomina o sentido:",
+      "alternativas": [
+        "colloquial, aproximando o texto da oralidade regional.",
+        "conotativo, voltado à expressividade estilística do redator.",
+        "denotativo, assegurando clareza e objetividade na comunicação.",
+        "polissêmico, permitindo múltiplas interpretações jurídicas do ato.",
+        "metonímico, substituindo o órgão público pelo nome do gestor."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "O sentido denotativo é o sentido literal, próprio e objetivo das palavras, indispensável na redação técnica e oficial.",
+        "pegadinha": "Trocar denotação (D = Dicionário, literal) por conotação (C = Criativo, figurado).",
+        "resumo": "Denotação = sentido literal (Dicionário); Conotação = sentido figurado."
+      }
+    }
+  ]
+}

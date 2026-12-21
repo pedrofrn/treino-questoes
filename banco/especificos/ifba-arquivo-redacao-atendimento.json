@@ -1,0 +1,307 @@
+{
+  "modulo": "ifba-arquivo-redacao-atendimento",
+  "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "ifba-arq-001",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Teoria das três idades e gestão documental",
+      "banca": "Instituto AOCP",
+      "enunciado": "Segundo a Teoria das Três Idades na Arquivologia, os documentos que perderam a vigência administrativa imediata, são consultados raramente e aguardam destinação final (eliminação ou recolhimento) compõem o arquivo:",
+      "alternativas": [
+        "permanente (3ª idade).",
+        "corrente (1ª idade).",
+        "protocolar.",
+        "intermediário (2ª idade).",
+        "histórico definitivo."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Arquivo corrente (1ª idade): uso frequente, junto ao produtor. Intermediário (2ª idade): uso esporádico, aguarda destinação final. Permanente (3ª idade): valor histórico/probatório/informativo, guarda definitiva.",
+        "pegadinha": "Achar que o arquivo intermediário já possui valor secundário permanente; ele ainda guarda valor primário (administrativo/legal/fiscal).",
+        "resumo": "1ª Corrente (uso frequente) | 2ª Intermediário (aguarda destino) | 3ª Permanente (guarda definitiva)."
+      }
+    },
+    {
+      "id": "ifba-arq-002",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Teoria das três idades e gestão documental",
+      "banca": "Instituto AOCP",
+      "enunciado": "A passagem de documentos do arquivo corrente para o arquivo intermediário e a passagem para o arquivo permanente denominam-se, respectivamente:",
+      "alternativas": [
+        "autuação e expedição.",
+        "transferência e recolhimento.",
+        "recolhimento e transferência.",
+        "eliminação e descarte.",
+        "classificação e indexação."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Transferência = passagem do corrente para o intermediário. Recolhimento = passagem do corrente ou intermediário para o arquivo permanente.",
+        "pegadinha": "Inverter os termos (pegadinha clássica em quase todas as provas de Assistente em Administração).",
+        "resumo": "Corrente -> Intermediário = Transferência; -> Permanente = Recolhimento."
+      }
+    },
+    {
+      "id": "ifba-arq-003",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Teoria das três idades e gestão documental",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na Arquivologia, o instrumento de gestão documental que define os prazos de guarda dos documentos nos arquivos corrente e intermediário, bem como sua destinação final (eliminação ou guarda permanente), é o(a):",
+      "alternativas": [
+        "Inventário Topográfico.",
+        "Tabela de Temporalidade de Documentos (TTD).",
+        "Guia de Remessa.",
+        "Plano de Classificação de Documentos.",
+        "Termo de Recolhimento."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "A Tabela de Temporalidade (TTD) resulta da avaliação documental e fixa prazos de guarda e destinação final. O Plano de Classificação organiza os documentos por assuntos/funções.",
+        "pegadinha": "Confundir Plano de Classificação (organização/códigos) com Tabela de Temporalidade (prazos e destinação).",
+        "resumo": "Tabela de Temporalidade = prazos de guarda + destinação final (eliminar ou guardar)."
+      }
+    },
+    {
+      "id": "ifba-arq-004",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Teoria das três idades e gestão documental",
+      "banca": "Instituto AOCP",
+      "enunciado": "O princípio arquivístico fundamental segundo o qual os documentos produzidos por uma entidade ou pessoa não devem ser misturados aos de outra é o princípio da:",
+      "alternativas": [
+        "pertinência temática.",
+        "unicidade.",
+        "reversibilidade.",
+        "proveniência (respeito aos fundos).",
+        "cumulatividade."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O princípio da proveniência (ou respeito aos fundos) preserva a origem institucional dos documentos, proibindo mesclar acervos de produtores distintos.",
+        "pegadinha": "Confundir com princípio da pertinência (que reorganiza por assunto ignorando a origem — contrário à arquivologia moderna).",
+        "resumo": "Proveniência = respeito aos fundos (não misturar documentos de origens diferentes)."
+      }
+    },
+    {
+      "id": "ifba-arq-005",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Métodos de arquivamento e protocolo",
+      "banca": "Instituto AOCP",
+      "enunciado": "Nas regras de alfabetação do método alfabético de arquivamento, como deve ser arquivado o nome 'João da Silva Neto'?",
+      "alternativas": [
+        "SILVA, João da Neto.",
+        "DA SILVA NETO, João.",
+        "SILVA NETO, João da.",
+        "NETO, João da Silva.",
+        "JOÃO, da Silva Neto."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Graus de parentesco (Filho, Júnior, Neto, Sobrinho) integram o último sobrenome e não se separam dele. Partículas como 'da' ficam no final: SILVA NETO, João da.",
+        "pegadinha": "Colocar 'NETO' sozinho na frente ou manter 'DA' antes de 'SILVA'.",
+        "resumo": "Alfabetação: Filho/Júnior/Neto/Sobrinho acompanham o sobrenome (SILVA NETO, João da)."
+      }
+    },
+    {
+      "id": "ifba-arq-006",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Métodos de arquivamento e protocolo",
+      "banca": "Instituto AOCP",
+      "enunciado": "No setor de protocolo de uma instituição federal, qual atividade consiste em verificar o assunto do documento recebido, atribuir-lhe um código do plano de classificação e encaminhá-lo ao setor competente?",
+      "alternativas": [
+        "Microfilmagem e restauração.",
+        "Classificação e distribuição (encaminhamento).",
+        "Desfazimento e baixa.",
+        "Recolhimento permanente.",
+        "Autuação e eliminação."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "As rotinas clássicas de protocolo abrangem recebimento, registro, autuação, classificação, distribuição/movimentação e expedição.",
+        "pegadinha": "Confundir distribuição (encaminhamento interno entre setores) com expedição (envio de documentos para fora da instituição).",
+        "resumo": "Protocolo: Distribuição = interno; Expedição = externo."
+      }
+    },
+    {
+      "id": "ifba-arq-007",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Métodos de arquivamento e protocolo",
+      "banca": "Instituto AOCP",
+      "enunciado": "O método de arquivamento que organiza os documentos pela numeração lida da direita para a esquerda em grupos de dois dígitos, reduzindo erros de transposição em grandes arquivos, é o:",
+      "alternativas": [
+        "variadex.",
+        "numérico cronológico.",
+        "numérico simples.",
+        "geográfico.",
+        "dígito-terminal."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "No método dígito-terminal, os números são divididos em grupos de dois dígitos e lidos da direita para a esquerda (primário, secundário, terciário), agilizando grandes volumes.",
+        "pegadinha": "Confundir dígito-terminal com numérico simples (sequência direta da esquerda para a direita).",
+        "resumo": "Dígito-terminal = blocos de 2 dígitos lidos da direita para a esquerda."
+      }
+    },
+    {
+      "id": "ifba-arq-008",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Redação Oficial (MRPR)",
+      "banca": "Instituto AOCP",
+      "enunciado": "De acordo com a 3ª edição do Manual de Redação da Presidência da República (MRPR), os antigos expedientes 'ofício', 'aviso' e 'memorando' foram:",
+      "alternativas": [
+        "restritos apenas à comunicação com o Poder Judiciário.",
+        "extintos e substituídos integralmente por mensagens informais de e-mail.",
+        "unificados em uma única nomenclatura e estrutura denominada Padrão Ofício (Ofício).",
+        "substituídos por portarias normativas.",
+        "mantidos com formatos estruturais completamente distintos entre si."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "A 3ª edição do MRPR (2018) aboliu a distinção entre aviso, ofício e memorando, adotando exclusivamente o 'Ofício' sob o Padrão Ofício.",
+        "pegadinha": "Responder com base na 2ª edição antiga (em que memorando era interno e ofício era externo).",
+        "resumo": "MRPR 3ª ed.: Aviso + Ofício + Memorando = tudo agora é OFÍCIO."
+      }
+    },
+    {
+      "id": "ifba-arq-009",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Redação Oficial (MRPR)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Segundo o Manual de Redação da Presidência da República, quais são os únicos dois fechos oficialmente admitidos nas comunicações oficiais?",
+      "alternativas": [
+        "'Saudações institucionais,' e 'Atenciosamente,'.",
+        "'Com elevada estima,' e 'Respeitosamente,'.",
+        "'Cordialmente,' e 'Sem mais para o momento,'.",
+        "'Atenciosamente,' (para superiores) e 'Respeitosamente,' (para inferiores).",
+        "'Respeitosamente,' (para autoridades superiores) e 'Atenciosamente,' (para mesma hierarquia ou inferior)."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "MRPR: apenas dois fechos — 'Respeitosamente,' para autoridades de hierarquia superior (inclusive Presidente) e 'Atenciosamente,' para autoridades de mesma hierarquia ou inferior.",
+        "pegadinha": "Inverter os destinatários de 'Respeitosamente' e 'Atenciosamente' ou aceitar 'Cordialmente'.",
+        "resumo": "Fechos MRPR: Superior = Respeitosamente | Igual/Inferior = Atenciosamente."
+      }
+    },
+    {
+      "id": "ifba-arq-010",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Redação Oficial (MRPR)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Conforme o MRPR, ao redigir um ofício dirigido diretamente a um Ministro de Estado, a forma correta de empregar o pronome de tratamento e a concordância verbal é:",
+      "alternativas": [
+        "Sua Excelência nomeou os membros da comissão.",
+        "Excelentíssimo Senhor Ministro, Vossa Excelência foste notificado.",
+        "Vossa Senhoria nomeou os membros da comissão.",
+        "Vossa Excelência nomeastes os membros da comissão.",
+        "Vossa Excelência nomeou os membros da comissão."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Usa-se 'Vossa' ao falar diretamente com a autoridade ('Sua' é ao falar sobre ela), e a concordância verbal/pronominal faz-se sempre na 3ª pessoa ('nomeou').",
+        "pegadinha": "Usar verbo na 2ª pessoa do plural ('nomeastes') por causa do 'Vossa' ou usar 'Sua Excelência' falando diretamente com a autoridade.",
+        "resumo": "Vossa = falar COM; Sua = falar DE; verbo sempre na 3ª pessoa."
+      }
+    },
+    {
+      "id": "ifba-arq-011",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Redação Oficial (MRPR)",
+      "banca": "Instituto AOCP",
+      "enunciado": "Segundo a 3ª edição do MRPR, o vocativo 'Excelentíssimo Senhor' seguido do cargo deve ser empregado exclusivamente para:",
+      "alternativas": [
+        "Chefes de Poder (Presidente da República, Presidente do Congresso Nacional e Presidente do STF).",
+        "Ministros de Estado, Prefeitos e Vereadores.",
+        "Reitores de Institutos Federais e Universidades.",
+        "Juízes de Direito e Promotores de Justiça.",
+        "todos os servidores ocupantes de cargos em comissão."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Pelo MRPR, o vocativo 'Excelentíssimo Senhor' limita-se aos Chefes dos três Poderes (Presidente da República, do Congresso Nacional e do STF). Para demais autoridades usa-se 'Senhor' + cargo.",
+        "pegadinha": "Estender 'Excelentíssimo Senhor' a Ministros, Juízes ou Reitores.",
+        "resumo": "Vocativo 'Excelentíssimo Senhor' = só Chefes de Poder (República, Congresso, STF)."
+      }
+    },
+    {
+      "id": "ifba-arq-012",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Redação Oficial (MRPR)",
+      "banca": "Instituto AOCP",
+      "enunciado": "NÃO constitui atributo da Redação Oficial segundo o Manual de Redação da Presidência da República:",
+      "alternativas": [
+        "subjetividade e personalismo estilístico.",
+        "formalidade e padronização.",
+        "objetividade e concisão.",
+        "clareza e precisão.",
+        "impessoalidade."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Os atributos da redação oficial são clareza, precisão, objetividade, concisão, coesão, coerência, impessoalidade, formalidade, padronização e uso da norma padrão. Subjetividade fere a impessoalidade.",
+        "pegadinha": "Confundir concisão (dizer o máximo com menos palavras) com omissão de informações essenciais.",
+        "resumo": "Redação Oficial exige impessoalidade, clareza, concisão, precisão e formalidade."
+      }
+    },
+    {
+      "id": "ifba-arq-013",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Atendimento ao público e comunicação",
+      "banca": "Instituto AOCP",
+      "enunciado": "No atendimento ao público em uma instituição federal de ensino, quando um cidadão procura um setor equivocado para resolver sua demanda, a conduta adequada do Assistente em Administração é:",
+      "alternativas": [
+        "escutar com empatia, prestar orientação clara sobre o setor competente e, sempre que possível, encaminhá-lo adequadamente.",
+        "transferir o cidadão aleatoriamente para outro ramal.",
+        "exigir que o cidadão leia o regimento interno antes de retornar.",
+        "informar secamente que o setor não trata do assunto e encerrar o atendimento.",
+        "prometer resolver a demanda mesmo sem competência legal para evitar reclamações."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O atendimento de excelência exige escuta ativa, empatia, conhecimento da estrutura organizacional e encaminhamento resolutivo, evitando o 'jogo de empurra'.",
+        "pegadinha": "Achar que prometer resolver fora de sua competência é boa prática (fere a legalidade e gera frustração).",
+        "resumo": "Atendimento público: empatia + conhecer a estrutura + encaminhamento resolutivo."
+      }
+    },
+    {
+      "id": "ifba-arq-014",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Atendimento ao público e comunicação",
+      "banca": "Instituto AOCP",
+      "enunciado": "Na comunicação organizacional, o fluxo que ocorre entre chefias e subordinados (de cima para baixo) e o fluxo que ocorre entre setores do mesmo nível hierárquico denominam-se, respectivamente:",
+      "alternativas": [
+        "informal e ascendente.",
+        "descendente e horizontal (lateral).",
+        "horizontal e descendente.",
+        "transversal e vertical.",
+        "ascendente e diagonal."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Fluxo descendente = chefia -> subordinado (ordens, diretrizes); ascendente = subordinado -> chefia (relatórios, feedbacks); horizontal/lateral = mesmo nível hierárquico (coordenação entre setores).",
+        "pegadinha": "Trocar descendente (desce da chefia) por ascendente (sobe para a chefia).",
+        "resumo": "Comunicação: Descendente (desce), Ascendente (sobe), Horizontal (mesmo nível)."
+      }
+    },
+    {
+      "id": "ifba-arq-015",
+      "disciplina": "Arquivologia, Redação Oficial e Atendimento",
+      "topico": "Atendimento ao público e comunicação",
+      "banca": "Instituto AOCP",
+      "enunciado": "No processo de comunicação interpessoal, a distorção intencional de informações pelo emissor para que pareçam mais favoráveis ao receptor (por exemplo, omitir falhas em um relatório à chefia) é a barreira conhecida como:",
+      "alternativas": [
+        "feedback positivo.",
+        "percepção seletiva.",
+        "sobrecarga de informações.",
+        "filtragem.",
+        "ruído semântico."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Filtragem é a manipulação deliberada da informação pelo emissor para torná-la mais agradável ao receptor. Percepção seletiva ocorre do lado do receptor, que interpreta conforme seus interesses.",
+        "pegadinha": "Confundir filtragem (feita pelo emissor) com percepção seletiva (feita pelo receptor).",
+        "resumo": "Filtragem = emissor maquia a mensagem; Percepção seletiva = receptor filtra o que ouve."
+      }
+    }
+  ]
+}
