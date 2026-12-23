@@ -11,11 +11,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a Lei estadual nº 6.677/1994, a posse do candidato nomeado para cargo público deverá ocorrer no prazo de",
       "alternativas": [
-        "15 dias, contados da publicação do ato de nomeação, improrrogável.",
-        "30 dias, contados da publicação do ato de nomeação, improrrogável, sob pena de exoneração de ofício.",
-        "30 dias, contados da publicação do ato de nomeação, prorrogável por mais 30 dias a requerimento do interessado, tornando-se sem efeito a nomeação se a posse não ocorrer no prazo.",
-        "60 dias, contados da homologação do concurso, prorrogável uma única vez por igual período.",
-        "30 dias, contados da data da nomeação, prorrogável por mais 15 dias, a critério exclusivo da Administração."
+        "15 dias corridos, contados da publicação do ato de nomeação, em caráter improrrogável.",
+        "30 dias, contados da publicação da nomeação, improrrogável, sob pena de exoneração de ofício.",
+        "30 dias da publicação (prorrogável por +30 a pedido), senão a nomeação torna-se sem efeito.",
+        "60 dias, contados da homologação do concurso público, prorrogável uma vez por igual período.",
+        "30 dias, contados da data da nomeação, prorrogável por mais 15 dias a critério da Administração."
       ],
       "correta": 2,
       "explicacao": {
@@ -55,9 +55,9 @@
       "alternativas": [
         "24 meses, adquirindo o servidor estabilidade ao final do período, independentemente de avaliação.",
         "2 anos, após os quais o servidor adquire estabilidade se aprovado em avaliação de desempenho.",
-        "1 ano, prorrogável por igual período caso o servidor obtenha avaliação insuficiente.",
-        "5 anos, com avaliações anuais homologadas pelo chefe imediato.",
-        "3 anos, período em que sua aptidão e capacidade para o desempenho do cargo serão objeto de avaliação."
+        "1 ano, prorrogável por igual período caso o servidor obtenha avaliação inicial insuficiente.",
+        "5 anos, com avaliações periódicas anuais homologadas diretamente pelo chefe imediato.",
+        "3 anos, período em que se avaliam sua aptidão e capacidade para o desempenho do cargo."
       ],
       "correta": 4,
       "explicacao": {
@@ -95,11 +95,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a Lei estadual nº 6.677/1994, a ação disciplinar prescreverá",
       "alternativas": [
-        "em 5 anos quanto às infrações puníveis com suspensão, contado o prazo da data em que o fato foi praticado.",
-        "em 2 anos quanto às infrações puníveis com demissão, contado o prazo da data em que o fato se tornou conhecido.",
-        "em 1 ano quanto às infrações puníveis com advertência, contado o prazo da instauração do processo disciplinar.",
-        "em 180 dias quanto às infrações puníveis com advertência, começando o prazo a correr da data em que o fato se tornou conhecido.",
-        "em 5 anos quanto a qualquer infração, independentemente da penalidade cabível."
+        "em 5 anos quanto às infrações puníveis com suspensão, contados da data em que o fato foi praticado.",
+        "em 2 anos quanto às infrações puníveis com demissão, contados da data em que o fato ficou conhecido.",
+        "em 1 ano quanto às infrações puníveis com advertência, contados da instauração do processo disciplinar.",
+        "em 180 dias para advertência, contados da data em que o fato se tornou conhecido.",
+        "em 5 anos para qualquer infração, seja qual for a pena."
       ],
       "correta": 3,
       "explicacao": {
@@ -117,7 +117,7 @@
       "enunciado": "Considere, à luz da Lei estadual nº 6.677/1994: I. Ana ausentou-se intencionalmente do serviço por 35 dias consecutivos. II. Bruno faltou ao serviço, sem causa justificada, por 45 dias, interpoladamente, durante 12 meses. Configura(m) infração sujeita à pena de demissão",
       "alternativas": [
         "apenas a situação I, que caracteriza abandono de cargo.",
-        "apenas a situação II, que caracteriza inassiduidade habitual.",
+        "apenas II (inassiduidade habitual).",
         "ambas as situações, que caracterizam, respectivamente, abandono de cargo e inassiduidade habitual.",
         "nenhuma das situações, pois o abandono de cargo exige ausência superior a 60 dias consecutivos.",
         "ambas as situações, que caracterizam inassiduidade habitual punível com suspensão."
@@ -137,11 +137,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a Lei estadual nº 12.209/2011, que dispõe sobre o processo administrativo no âmbito da Administração Pública do Estado da Bahia, os atos administrativos ilegais de que decorram efeitos favoráveis ao administrado",
       "alternativas": [
-        "podem ser invalidados a qualquer tempo, pois atos nulos não se convalidam pelo decurso do tempo.",
-        "devem ser invalidados no prazo de 10 anos, contados da ciência da ilegalidade pela Administração.",
-        "devem ser invalidados no prazo de 5 anos, contados da data em que foram praticados, salvo comprovada má-fé, hipótese em que a invalidação pode ocorrer a qualquer tempo.",
-        "devem ser invalidados no prazo de 5 anos, contados da data em que foram praticados, inclusive na hipótese de comprovada má-fé do administrado.",
-        "somente podem ser invalidados pelo Poder Judiciário, mediante provocação da Administração, no prazo de 2 anos."
+        "podem ser invalidados a qualquer tempo, pois atos nulos jamais se convalidam pelo decurso do tempo.",
+        "devem ser invalidados no prazo de 10 anos, contados da ciência formal da ilegalidade pelo órgão.",
+        "em 5 anos da prática do ato, salvo comprovada má-fé (hipótese em que se invalida a qualquer tempo).",
+        "em 5 anos da prática do ato, inclusive na hipótese de comprovada má-fé do administrado beneficiado.",
+        "somente podem ser invalidados pelo Poder Judiciário, mediante provocação, no prazo de 2 anos."
       ],
       "correta": 2,
       "explicacao": {
@@ -158,11 +158,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos da Lei estadual nº 12.209/2011, os atos administrativos que apresentarem defeitos sanáveis",
       "alternativas": [
-        "deverão ser anulados, sendo vedada a convalidação no âmbito da Administração estadual.",
-        "poderão ser convalidados exclusivamente pelo Poder Judiciário.",
-        "deverão ser convalidados mesmo que acarretem prejuízo a terceiros, desde que preservado o interesse público.",
-        "poderão ser convalidados a qualquer tempo, inclusive quando sua legalidade já tiver sido impugnada perante a Administração.",
-        "deverão ser convalidados pela própria Administração, desde que não acarretem lesão ao interesse público, à moralidade administrativa ou prejuízo a terceiros."
+        "deverão ser anulados imediatamente, sendo vedada a convalidação na Administração estadual.",
+        "poderão ser convalidados exclusivamente mediante decisão proferida pelo Poder Judiciário.",
+        "deverão ser convalidados mesmo com prejuízo a terceiros, desde que preservado o erário.",
+        "poderão ser convalidados a qualquer tempo, inclusive após impugnação administrativa formal.",
+        "deverão ser convalidados pela Administração, sem lesão ao interesse público nem a terceiros."
       ],
       "correta": 4,
       "explicacao": {
@@ -201,10 +201,10 @@
       "enunciado": "À luz da Lei estadual nº 12.209/2011, a Administração Pública estadual",
       "alternativas": [
         "pode revogar seus atos eivados de vício de legalidade, respeitados os direitos adquiridos.",
-        "tem o dever de invalidar seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
-        "tem o dever de revogar seus atos inconvenientes, ainda que disso resulte ofensa a direitos adquiridos.",
-        "pode invalidar seus atos ilegais apenas mediante prévia autorização judicial.",
-        "deve anular seus atos por motivo de conveniência ou oportunidade, com efeitos apenas prospectivos."
+        "deve invalidar atos ilegais e pode revogar por mérito, respeitados direitos adquiridos.",
+        "tem o dever de revogar seus atos inconvenientes, ainda que ofenda direitos adquiridos.",
+        "pode invalidar seus próprios atos ilegais apenas mediante prévia autorização judicial.",
+        "deve anular seus atos por conveniência ou oportunidade, com efeitos apenas prospectivos."
       ],
       "correta": 1,
       "explicacao": {
@@ -221,11 +221,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a Lei estadual nº 6.677/1994, no que concerne às formas de provimento de cargo público e à readaptação do servidor estadual,",
       "alternativas": [
-        "a readaptação integra o rol taxativo das formas de provimento derivado, importando na investidura em novo cargo de atribuições afins.",
-        "a reversão consiste no retorno do servidor estável ao cargo anteriormente ocupado em decorrência de invalidação de sua demissão.",
-        "a recondução é o retorno à atividade do servidor aposentado por invalidez quando declarados insubsistentes os motivos da aposentadoria.",
-        "são formas de provimento a nomeação, a reversão, o aproveitamento, a reintegração e a recondução, enquanto a readaptação consiste no cometimento de novas atribuições compatíveis com a limitação física ou mental comprovada por junta médica oficial.",
-        "a readaptação da servidora gestante depende de aprovação em novo estágio probatório e implica redução proporcional de vantagens transitórias."
+        "a readaptação integra o rol taxativo do provimento derivado, gerando investidura em novo cargo afim.",
+        "a reversão consiste no retorno do servidor estável ao cargo após invalidação de sua demissão.",
+        "a recondução é o retorno do aposentado por invalidez quando cessados os motivos da aposentadoria.",
+        "provimentos: nomeação, reversão, aproveitamento, reintegração e recondução; readaptação muda atribuições.",
+        "a readaptação da gestante exige novo estágio probatório e reduz vantagens funcionais transitórias."
       ],
       "correta": 3,
       "explicacao": {
@@ -246,7 +246,7 @@
         "exoneração, demissão, aposentadoria e falecimento.",
         "exoneração, demissão, disponibilidade, aposentadoria e falecimento.",
         "exoneração, demissão, recondução, aposentadoria e falecimento.",
-        "demissão, aposentadoria, falecimento e abandono de cargo."
+        "demissão, aposentadoria, falecimento e abandono."
       ],
       "correta": 1,
       "explicacao": {
@@ -305,11 +305,11 @@
       "banca": "FCC",
       "enunciado": "À luz do Título V da Lei estadual nº 6.677/1994, que disciplina a sindicância, o processo administrativo disciplinar (PAD) e a revisão,",
       "alternativas": [
-        "o prazo de conclusão do processo administrativo disciplinar é de 30 dias úteis, improrrogáveis, e o afastamento cautelar do servidor suspende o pagamento de sua remuneração.",
-        "a revisão do processo disciplinar somente pode ser requerida no prazo decadencial de 5 anos e pode resultar no agravamento da penalidade originalmente aplicada.",
-        "o processo disciplinar deve ser concluído em prazo não excedente a 60 dias, admitida prorrogação por igual período em face de circunstâncias excepcionais, e da revisão do processo não poderá resultar agravamento da penalidade.",
-        "a comissão de sindicância será composta por cinco servidores, admitida a participação de ocupantes exclusivamente de cargos em comissão, e pode aplicar diretamente a pena de demissão.",
-        "a simples alegação de injustiça da penalidade aplicada constitui fundamento suficiente para a admissão do pedido de revisão, cabendo à Administração o ônus da prova."
+        "o PAD conclui-se em 30 dias úteis improrrogáveis, e o afastamento cautelar suspende a remuneração.",
+        "a revisão disciplinar só pode ser requerida em até 5 anos e pode agravar a penalidade aplicada.",
+        "o PAD conclui-se em até 60 dias (+60 excepcionais); da revisão não pode resultar agravamento da pena.",
+        "a comissão de sindicância tem 5 servidores (inclusive comissionados) e pode aplicar demissão direta.",
+        "a simples alegação de injustiça da pena basta para admitir revisão, com ônus da prova ao Estado."
       ],
       "correta": 2,
       "explicacao": {
@@ -326,11 +326,11 @@
       "banca": "FCC",
       "enunciado": "Conforme a Lei estadual nº 12.209/2011, relativamente à contagem dos prazos e aos atos de comunicação no processo administrativo estadual,",
       "alternativas": [
-        "os prazos expressos em dias contam-se apenas em dias úteis, suspendendo-se automaticamente nos finais de semana e feriados.",
-        "na contagem dos prazos, inclui-se o dia do começo e exclui-se o dia do vencimento.",
-        "notificação é o ato pelo qual se dá ciência de decisão punitiva, enquanto intimação é o ato inicial que convoca o interessado a integrar o processo.",
-        "a comunicação dos atos processuais será feita exclusivamente por via eletrônica, mesmo quando o processo envolver interesse de incapaz.",
-        "salvo disposição em contrário, computam-se os prazos excluindo o dia do começo e incluindo o do vencimento, contando-se de modo contínuo os prazos expressos em dias, com prorrogação até o primeiro dia útil seguinte se o vencimento cair em dia sem expediente."
+        "os prazos em dias contam-se só em dias úteis, suspendendo-se automaticamente em feriados e fins de semana.",
+        "na contagem dos prazos processuais, inclui-se o dia do começo e exclui-se o dia do vencimento final.",
+        "notificação dá ciência de decisão punitiva; intimação convoca inicialmente o interessado ao processo.",
+        "será só eletrônica, mesmo envolvendo interesse de incapaz.",
+        "exclui-se o início e inclui-se o fim; dias contínuos, prorrogados ao 1º dia útil sem expediente."
       ],
       "correta": 4,
       "explicacao": {
@@ -347,11 +347,11 @@
       "banca": "FCC",
       "enunciado": "À luz da Lei estadual nº 12.209/2011, quanto ao recurso hierárquico e ao pedido de reconsideração no processo administrativo do Estado da Bahia, é correto afirmar:",
       "alternativas": [
-        "O recurso hierárquico contra decisão definitiva deve ser interposto, em regra, no prazo de 10 dias, dirigido à autoridade que proferiu a decisão, a qual poderá reconsiderá-la em 10 dias ou, não o fazendo, encaminhá-lo à autoridade superior.",
-        "O pedido de reconsideração cabe contra qualquer decisão interlocutória e pode ser renovado uma única vez mediante apresentação de novas razões jurídicas.",
-        "O prazo geral para interposição de recurso hierárquico é de 15 dias úteis, tendo o recurso efeito suspensivo automático em todos os processos, inclusive nos de invalidação.",
-        "Das decisões de competência originária do Chefe do Poder Executivo estadual não cabe pedido de reconsideração, mas apenas recurso hierárquico dirigido à Assembleia Legislativa.",
-        "O recurso hierárquico é interposto diretamente perante a autoridade superior, sendo vedado à autoridade prolatora exercer juízo de retratação."
+        "recurso hierárquico em 10 dias à própria autoridade (reconsidera em 10 ou remete ao superior).",
+        "o pedido de reconsideração cabe contra qualquer interlocutória e pode ser renovado com novas razões.",
+        "o prazo geral do recurso é de 15 dias úteis, com efeito suspensivo automático em todos os processos.",
+        "de decisão originária do Governador não cabe reconsideração, só recurso à Assembleia Legislativa.",
+        "o recurso hierárquico vai direto à autoridade superior, vedado juízo de retratação da prolatora."
       ],
       "correta": 0,
       "explicacao": {
@@ -368,11 +368,11 @@
       "banca": "FCC",
       "enunciado": "Em processo administrativo instaurado no Estado da Bahia com três postulantes, um deles protocola manifestação escrita desistindo integralmente do pedido formulado. Conforme o art. 36 da Lei estadual nº 12.209/2011,",
       "alternativas": [
-        "a desistência acarreta a extinção imediata e obrigatória do processo em relação a todos os postulantes, vedada a sua continuação de ofício.",
-        "a desistência exige concordância expressa da autoridade julgadora para produzir efeitos, atingindo inclusive os demais postulantes litisconsortes.",
-        "a desistência pode ser manifestada verbalmente em audiência e impede a Administração de prosseguir na apuração, ainda que presente relevante interesse público.",
-        "a desistência atinge somente quem a tenha formulado e não prejudica o prosseguimento do processo caso a Administração Pública considere que o interesse público exige a sua continuação.",
-        "a renúncia a direitos indisponíveis é válida no âmbito do processo administrativo estadual, desde que formalizada por termo escrito nos autos."
+        "a desistência extingue imediata e obrigatoriamente o processo para todos os postulantes envolvidos.",
+        "a desistência exige concordância expressa da autoridade e atinge os demais postulantes litisconsortes.",
+        "a desistência pode ser verbal em audiência e impede prosseguimento mesmo com interesse público.",
+        "atinge só quem desistiu e não impede o prosseguimento se o interesse público exigir continuidade.",
+        "a renúncia a direitos indisponíveis é válida no processo estadual mediante simples termo escrito."
       ],
       "correta": 3,
       "explicacao": {
@@ -389,11 +389,11 @@
       "banca": "FCC",
       "enunciado": "Sobre o âmbito de aplicação da Lei estadual nº 14.634/2023, que disciplina licitações e contratos administrativos no Estado da Bahia, é correto afirmar que",
       "alternativas": [
-        "se aplica exclusivamente aos órgãos da Administração direta do Poder Executivo estadual, excluindo autarquias, fundações e demais Poderes.",
-        "abrange a Administração direta, autárquica e fundacional do Poder Executivo e os Poderes Legislativo e Judiciário, TCE, TCM, MPE e DPE no exercício de função administrativa, mas não abrange empresas públicas, sociedades de economia mista e suas subsidiárias.",
-        "abrange integralmente as empresas públicas e sociedades de economia mista estaduais, afastando no âmbito da Bahia o regime da Lei federal nº 13.303/2016.",
-        "revogou a aplicação direta da Lei federal nº 14.133/2021 no Estado da Bahia, instituindo regime licitatório estadual totalmente autônomo.",
-        "submete os consórcios públicos integrados pelo Estado da Bahia ao seu regime próprio, afastando a Lei federal nº 11.107/2005."
+        "aplica-se exclusivamente à Administração direta do Executivo, excluindo autarquias, fundações e Poderes.",
+        "abrange Adm. direta/indireta (Executivo) e demais Poderes/TCE/TCM/MP/DP; exclui EP, SEM e subsidiárias.",
+        "abrange integralmente empresas públicas e sociedades de economia mista, afastando a Lei nº 13.303/2016.",
+        "revogou a aplicação direta da Lei federal nº 14.133/2021 na Bahia, criando regime totalmente autônomo.",
+        "submete consórcios públicos integrados pela Bahia ao regime próprio, afastando a Lei nº 11.107/2005."
       ],
       "correta": 1,
       "explicacao": {
@@ -410,11 +410,11 @@
       "banca": "FCC",
       "enunciado": "O Decreto estadual nº 22.885/2024 regulamenta o art. 21 da Lei estadual nº 14.634/2023 no âmbito do Poder Executivo da Bahia. No tocante aos agentes públicos que atuam nas licitações e contratos,",
       "alternativas": [
-        "dispensa a designação formal de gestores e fiscais de contrato, atribuindo a fiscalização automaticamente ao agente de contratação que conduziu o certame.",
-        "veda que o agente de contratação atue como pregoeiro nas licitações processadas sob a modalidade pregão.",
-        "disciplina a atuação do agente de contratação — que atua como pregoeiro no pregão —, da comissão de contratação, bem como dos gestores e fiscais de contratos, exigindo designação formal e caráter preventivo, rotineiro e sistemático na fiscalização.",
-        "restringe sua aplicação às sociedades de economia mista estaduais, não alcançando a Administração direta, autárquica e fundacional.",
-        "permite que a equipe de apoio substitua integralmente o agente de contratação na tomada de decisões e no julgamento das propostas."
+        "dispensa designação formal de gestores e fiscais, atribuindo a fiscalização ao agente de contratação.",
+        "veda expressamente que o agente de contratação atue como pregoeiro nas licitações por pregão.",
+        "disciplina agente/pregoeiro, comissão, gestores e fiscais (designação formal e fiscalização preventiva).",
+        "restringe sua incidência às sociedades de economia mista, excluindo direta, autárquica e fundacional.",
+        "permite que a equipe de apoio substitua integralmente o agente de contratação ao julgar propostas."
       ],
       "correta": 2,
       "explicacao": {
@@ -431,11 +431,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos do Decreto estadual nº 22.886/2024, que regulamenta a pesquisa de preços para aquisição de bens e contratação de serviços em geral no Estado da Bahia,",
       "alternativas": [
-        "serão utilizados, como métodos para obtenção do preço estimado, a média, a mediana ou o menor dos valores obtidos na pesquisa de preços, desde que o cálculo incida sobre um conjunto de 3 ou mais preços, desconsiderados os valores inexequíveis, inconsistentes e os excessivamente elevados.",
-        "a pesquisa direta com fornecedores exige a obtenção de, no mínimo, 5 cotações, válidas por até 12 meses antes da divulgação do edital.",
-        "o único método admitido para definição do preço estimado é a média aritmética simples, sendo vedada a adoção da mediana ou do menor valor.",
-        "os valores excessivamente elevados devem ser obrigatoriamente mantidos na amostra estatística para evitar subestimação do orçamento da licitação.",
-        "é vedada a consulta a sistemas oficiais de governo, como o SIMPAS e o Comprasnet.BA, bem como à base de notas fiscais eletrônicas."
+        "adota média, mediana ou menor de ≥3 preços válidos, descartando inexequíveis, inconsistentes e altos.",
+        "a pesquisa direta exige no mínimo 5 cotações válidas por até 12 meses antes da divulgação do edital.",
+        "o único método admitido é a média aritmética simples, vedando adotar mediana ou menor valor obtido.",
+        "os valores excessivamente elevados permanecem na amostra para evitar subestimação do orçamento.",
+        "veda consultar sistemas oficiais (SIMPAS, Comprasnet.BA) e bases de notas fiscais eletrônicas."
       ],
       "correta": 0,
       "explicacao": {
@@ -452,11 +452,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a Lei estadual nº 12.618/2012, que regula o acesso a informações no âmbito do Poder Executivo do Estado da Bahia, se não for possível conceder o acesso imediato, o órgão ou entidade deverá responder ao pedido no prazo de",
       "alternativas": [
-        "10 dias corridos, prorrogáveis por mais 5 dias, cabendo recurso único ao Governador do Estado no prazo de 15 dias.",
-        "15 dias úteis, improrrogáveis, cabendo recurso exclusivamente ao Poder Judiciário em caso de negativa.",
-        "30 dias corridos, prorrogáveis por igual período, cabendo recurso em última instância administrativa à Secretaria da Fazenda.",
-        "20 dias corridos, prorrogáveis por mais 20 dias, cabendo recurso em 5 dias à autoridade superior, que decidirá em 10 dias.",
-        "20 dias corridos, prorrogáveis por mais 10 dias mediante justificativa expressa, cabendo, em caso de indeferimento, recurso em 10 dias à autoridade hierarquicamente superior e, persistindo a negativa, recurso em última instância administrativa ao Comitê Gestor de Acesso à Informação (CGAI)."
+        "10 dias corridos (+5), cabendo recurso único ao Governador do Estado no prazo de 15 dias.",
+        "15 dias úteis, improrrogáveis, cabendo recurso apenas ao Poder Judiciário diante de negativa.",
+        "30 dias corridos (+30), cabendo recurso em última instância administrativa à Secretaria da Fazenda.",
+        "20 dias corridos (+20), cabendo recurso em 5 dias à autoridade superior (decisão em 10 dias).",
+        "20 dias (+10 justificado); recurso em 10 dias ao superior e última instância ao CGAI."
       ],
       "correta": 4,
       "explicacao": {
@@ -494,11 +494,11 @@
       "banca": "FCC",
       "enunciado": "Sobre a organização do Regime Próprio de Previdência dos Servidores Públicos do Estado da Bahia (RPPS), disciplinada pela Lei estadual nº 11.357/2009, é correto afirmar que",
       "alternativas": [
-        "os servidores ocupantes exclusivamente de cargos em comissão, sem vínculo efetivo, são segurados obrigatórios do RPPS estadual.",
-        "o FUNPREV destina-se aos servidores ingressantes a partir de 1º de janeiro de 2008, enquanto o BAPREV abrange os servidores que ingressaram até 31 de dezembro de 2007.",
-        "tanto o FUNPREV quanto o BAPREV operam exclusivamente sob o regime financeiro de repartição simples, sendo geridos pelo Instituto Nacional do Seguro Social (INSS).",
-        "há segregação de massas entre o FUNPREV, fundo financeiro que abrange servidores ingressantes até 31 de dezembro de 2007, e o BAPREV, fundo previdenciário que abrange servidores ingressantes a partir de 1º de janeiro de 2008, sob gestão da SUPREV.",
-        "a Lei nº 11.357/2009 aplica-se apenas aos servidores civis do Poder Executivo, excluindo servidores dos Poderes Legislativo e Judiciário."
+        "servidores exclusivamente em comissão, sem vínculo efetivo, são segurados obrigatórios do RPPS estadual.",
+        "o FUNPREV abrange ingressantes desde 01/01/2008 e o BAPREV abrange quem ingressou até 31/12/2007.",
+        "FUNPREV e BAPREV operam só por repartição simples, sendo ambos geridos diretamente pelo INSS federal.",
+        "FUNPREV (até 31/12/2007) e BAPREV (a partir de 01/01/2008) segregam massas sob gestão da SUPREV.",
+        "a Lei nº 11.357/2009 aplica-se apenas ao Executivo, excluindo servidores do Legislativo e Judiciário."
       ],
       "correta": 3,
       "explicacao": {
@@ -515,11 +515,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos da Lei Complementar estadual nº 59/2025 (Lei Orgânica da Procuradoria Geral do Estado da Bahia), a Procuradoria Geral do Estado",
       "alternativas": [
-        "é órgão auxiliar do Poder Judiciário estadual, encarregado exclusivamente da cobrança judicial da dívida ativa tributária.",
-        "exerce a representação judicial apenas da Administração direta, não compreendendo a orientação jurídica de autarquias e fundações públicas.",
-        "é instituição essencial à justiça que tem por função constitucional exercer a representação judicial e extrajudicial, a consultoria e o assessoramento jurídico do Estado, bem como a orientação jurídica das autarquias e fundações públicas.",
-        "tem como órgão máximo colegiado o Conselho Superior, cuja presidência compete exclusivamente ao Procurador Corregedor.",
-        "não integra a Administração Superior o Centro de Estudos e Aperfeiçoamento, cujo Procurador-Chefe é impedido de compor o Conselho Superior."
+        "é órgão auxiliar do Poder Judiciário encarregado apenas da cobrança judicial da dívida ativa tributária.",
+        "exerce representação judicial só da Adm. direta, excluindo orientação jurídica a autarquias e fundações.",
+        "é essencial à justiça: representa e assessora o Estado e orienta autarquias e fundações públicas.",
+        "tem como órgão máximo o Conselho Superior, cuja presidência compete só ao Procurador Corregedor.",
+        "exclui da Administração Superior o CEA, cujo chefe é impedido legalmente de compor o Conselho Superior."
       ],
       "correta": 2,
       "explicacao": {
@@ -536,11 +536,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com o art. 59 da Lei Complementar estadual nº 59/2025 (Lei Orgânica da PGE-BA), entre as atribuições do Procurador Corregedor inclui-se",
       "alternativas": [
-        "instaurar apurações preliminares, correições e inspeções, encaminhar ao Conselho Superior relatório e parecer conclusivo sobre estágio probatório e promoção por merecimento dos Procuradores e propor à autoridade competente soluções consensuais alternativas ao PAD ou a instauração de sindicâncias e PADs.",
-        "julgar em última instância, de forma monocrática e irrecorrível, todos os processos administrativos disciplinares movidos contra Procuradores do Estado.",
-        "exercer com exclusividade a representação judicial do Estado da Bahia perante os Tribunais Superiores em Brasília.",
-        "elaborar a proposta orçamentária anual do Estado e encaminhá-la diretamente à Assembleia Legislativa, independentemente do Governador.",
-        "substituir automaticamente o Governador do Estado em seus impedimentos e licenças temporárias."
+        "instaurar correições/inspeções, opinar em estágio probatório/promoção e propor PAD ou solução consensual.",
+        "julgar em última instância, de forma monocrática e irrecorrível, todo PAD movido contra Procuradores.",
+        "exercer com exclusividade a representação judicial do Estado perante os Tribunais Superiores em Brasília.",
+        "elaborar a proposta orçamentária anual do Estado e encaminhá-la diretamente à Assembleia Legislativa.",
+        "substituir automaticamente o Governador do Estado em seus impedimentos e licenças temporárias oficiais."
       ],
       "correta": 0,
       "explicacao": {

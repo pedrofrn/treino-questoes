@@ -32,11 +32,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com o art. 37 da Constituição Federal, é correto afirmar:",
       "alternativas": [
-        "O prazo de validade do concurso público será de até 2 anos, prorrogável por duas vezes, por igual período.",
-        "As funções de confiança podem ser exercidas por qualquer pessoa, servidora ou não, e destinam-se às atribuições de direção, chefia e assessoramento.",
-        "Os cargos em comissão serão preenchidos exclusivamente por servidores ocupantes de cargo efetivo.",
-        "As funções de confiança serão exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento.",
-        "A investidura em cargo em comissão depende de aprovação prévia em concurso público de provas ou de provas e títulos."
+        "O prazo de validade do concurso público será de até 2 anos, prorrogável por até duas vezes consecutivas, por igual período legal.",
+        "As funções de confiança podem ser exercidas por qualquer pessoa, servidora ou não, para atribuições de direção, chefia e assessoramento.",
+        "Os cargos em comissão serão preenchidos exclusivamente por servidores ocupantes de cargo efetivo pertencentes às carreiras estatais.",
+        "Funções de confiança são exclusivas de efetivos; cargos em comissão têm mínimo legal de carreira (direção, chefia e assessoramento).",
+        "A investidura em cargo em comissão depende de aprovação prévia em concurso público específico de provas ou de provas e títulos."
       ],
       "correta": 3,
       "explicacao": {
@@ -53,11 +53,11 @@
       "banca": "FCC",
       "enunciado": "Segundo a Constituição Federal, compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre",
       "alternativas": [
-        "direito civil, comercial e processual.",
-        "direito tributário, financeiro, penitenciário, econômico e urbanístico, bem como sobre orçamento.",
-        "trânsito e transporte.",
-        "desapropriação e requisições civis e militares.",
-        "águas, energia, informática, telecomunicações e radiodifusão."
+        "direito civil, comercial, penal, processual e eleitoral em âmbito nacional.",
+        "direito tributário, financeiro, penitenciário, econômico, urbanístico e orçamento.",
+        "trânsito, transporte interestadual, diretrizes da política de transportes e navegação.",
+        "desapropriação urbana e rural, bem como requisições civis e militares em geral.",
+        "águas, energia, informática, telecomunicações e serviços de radiodifusão sonora."
       ],
       "correta": 1,
       "explicacao": {
@@ -74,11 +74,11 @@
       "banca": "FCC",
       "enunciado": "À luz dos arts. 1º, 3º e 4º da Constituição Federal, assinale a alternativa que apresenta, respectivamente, um fundamento da República Federativa do Brasil, um objetivo fundamental e um princípio que rege suas relações internacionais.",
       "alternativas": [
-        "Prevalência dos direitos humanos; soberania; erradicação da pobreza e da marginalização.",
-        "Garantir o desenvolvimento nacional; pluralismo político; defesa da paz.",
-        "Valores sociais do trabalho e da livre iniciativa; construir uma sociedade livre, justa e solidária; concessão de asilo político.",
-        "Dignidade da pessoa humana; solução pacífica dos conflitos; autodeterminação dos povos.",
-        "Cidadania; igualdade entre os Estados; repúdio ao terrorismo e ao racismo."
+        "Prevalência dos direitos humanos; soberania nacional; erradicação da pobreza e da marginalização social.",
+        "Garantir o desenvolvimento nacional; pluralismo político partidário; defesa da paz entre as nações.",
+        "Valores sociais do trabalho e livre iniciativa; sociedade livre, justa e solidária; asilo político.",
+        "Dignidade da pessoa humana; solução pacífica dos conflitos; autodeterminação dos povos soberanos.",
+        "Cidadania plena; igualdade entre os Estados; repúdio permanente ao terrorismo e ao racismo."
       ],
       "correta": 2,
       "explicacao": {
@@ -116,11 +116,11 @@
       "banca": "FCC",
       "enunciado": "Sobre os direitos constitucionais de reunião e de associação previstos no art. 5º da Constituição Federal, é correto afirmar:",
       "alternativas": [
-        "As associações só poderão ser compulsoriamente dissolvidas por decisão judicial transitada em julgado, exigindo-se decisão judicial também para a suspensão de suas atividades.",
-        "Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, desde que obtenham prévia autorização da autoridade competente.",
-        "A criação de associações e de cooperativas depende de autorização estatal, sendo vedada a interferência do Poder Público em seu funcionamento.",
-        "É plena a liberdade de associação para fins lícitos, admitida a de caráter paramilitar desde que devidamente registrada.",
-        "As entidades associativas têm legitimidade automática para representar seus filiados judicialmente, dispensada autorização expressa."
+        "Dissolução compulsória exige decisão judicial transitada em julgado; suspensão das atividades exige decisão judicial.",
+        "Reunião pacífica em local aberto exige prévia autorização estatal.",
+        "A criação de associações e de cooperativas depende de autorização estatal, vedada a interferência pública em seu funcionamento.",
+        "É plena a liberdade de associação para fins lícitos, admitida a de caráter paramilitar desde que registrada em cartório civil.",
+        "As entidades associativas têm legitimidade automática para representar seus filiados em juízo, dispensada autorização expressa."
       ],
       "correta": 0,
       "explicacao": {
@@ -138,10 +138,10 @@
       "enunciado": "De acordo com o art. 5º, LI e LII, da Constituição Federal, a respeito da extradição, é correto afirmar:",
       "alternativas": [
         "O brasileiro nato poderá ser extraditado em caso de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins.",
-        "O brasileiro naturalizado poderá ser extraditado pela prática de qualquer crime comum, mesmo após a naturalização.",
-        "O estrangeiro poderá ser extraditado por crime político, mas nunca por crime de opinião.",
-        "O brasileiro naturalizado poderá ser extraditado em caso de crime comum praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei.",
-        "Nenhum brasileiro, nato ou naturalizado, poderá ser extraditado em qualquer hipótese."
+        "O brasileiro naturalizado poderá ser extraditado pela prática de qualquer crime comum, ainda que ocorrido após a naturalização.",
+        "O estrangeiro poderá ser extraditado por crime político, mas jamais pela prática de crime de opinião em seu país de origem.",
+        "O naturalizado pode ser extraditado por crime comum anterior à naturalização ou comprovado tráfico de entorpecentes, na forma da lei.",
+        "Nenhum brasileiro, seja nato ou naturalizado, poderá ser extraditado em qualquer hipótese prevista na ordem constitucional."
       ],
       "correta": 3,
       "explicacao": {
@@ -158,11 +158,11 @@
       "banca": "FCC",
       "enunciado": "Segundo o art. 5º da Constituição Federal, no que tange aos crimes e às penas,",
       "alternativas": [
-        "a prática de tortura e o tráfico ilícito de entorpecentes constituem crimes inafiançáveis e imprescritíveis.",
-        "a prática do racismo e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático constituem crimes inafiançáveis e imprescritíveis.",
-        "não haverá penas de morte, em nenhuma hipótese, nem de caráter perpétuo, de trabalhos forçados, de banimento ou cruéis.",
-        "a obrigação de reparar o dano e a decretação do perdimento de bens não podem ser estendidas aos sucessores em nenhuma circunstância.",
-        "os crimes hediondos são inafiançáveis e imprescritíveis, admitindo-se, contudo, a concessão de anistia por lei federal."
+        "a prática de tortura e o tráfico ilícito de entorpecentes constituem crimes inafiançáveis e imprescritíveis segundo a Constituição.",
+        "racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático são inafiançáveis e imprescritíveis.",
+        "não há pena de morte, em nenhuma hipótese, nem perpétua ou cruel.",
+        "a obrigação de reparar o dano e o perdimento de bens não podem ser estendidos aos sucessores em nenhuma circunstância judicial.",
+        "os crimes hediondos são inafiançáveis e imprescritíveis, admitindo-se, contudo, a concessão de anistia mediante lei ordinária."
       ],
       "correta": 1,
       "explicacao": {
@@ -180,10 +180,10 @@
       "enunciado": "Conforme a Constituição Federal, sobre o habeas corpus e o mandado de segurança, é correto afirmar:",
       "alternativas": [
         "O mandado de segurança coletivo pode ser impetrado por qualquer partido político, ainda que sem representação no Congresso Nacional.",
-        "O habeas corpus depende do pagamento de custas judiciais, salvo comprovação de hipossuficiência pelo impetrante.",
-        "O mandado de segurança protege direito líquido e certo, inclusive quando amparado por habeas corpus ou habeas data.",
-        "A associação legalmente constituída pode impetrar mandado de segurança coletivo independentemente do tempo de funcionamento.",
-        "O mandado de segurança coletivo pode ser impetrado por partido político com representação no Congresso Nacional e por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados."
+        "O habeas corpus depende do pagamento prévio de custas judiciais, salvo comprovação documental de hipossuficiência pelo impetrante.",
+        "O mandado de segurança protege direito líquido e certo, inclusive quando amparado especificamente por habeas corpus ou habeas data.",
+        "Associação pode impetrar MS coletivo sem tempo mínimo de existência.",
+        "O MS coletivo cabe a partido com representação no Congresso e sindicato, entidade ou associação ativa há pelo menos um ano."
       ],
       "correta": 4,
       "explicacao": {
@@ -200,11 +200,11 @@
       "banca": "FCC",
       "enunciado": "Sobre o habeas data, o mandado de injunção e a ação popular na Constituição Federal (art. 5º, LXXI a LXXIII), assinale a alternativa correta.",
       "alternativas": [
-        "Qualquer pessoa física ou jurídica, nacional ou estrangeira, tem legitimidade ativa para propor ação popular.",
-        "O habeas data presta-se a obter informações de interesse particular ou coletivo relativas a terceiros em bancos de dados públicos.",
-        "Conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania.",
-        "Na ação popular, o autor ficará sempre isento de custas judiciais e do ônus da sucumbência, ainda que comprovada má-fé.",
-        "O habeas data somente é cabível para assegurar o conhecimento de informações em registros públicos, não se aplicando à retificação de dados."
+        "Qualquer pessoa física ou jurídica, nacional ou estrangeira residente, tem legitimidade ativa para propor ação popular.",
+        "O habeas data presta-se a obter informações de interesse particular ou coletivo relativas a terceiros em bancos públicos.",
+        "Cabe mandado de injunção se a falta de norma inviabilizar direitos constitucionais ou nacionalidade, soberania e cidadania.",
+        "Na ação popular, o autor ficará sempre isento de custas judiciais e sucumbência, ainda que comprovada má-fé processual.",
+        "O habeas data somente é cabível para assegurar conhecimento de dados em registros públicos, vedado o pedido de retificação."
       ],
       "correta": 2,
       "explicacao": {
@@ -221,11 +221,11 @@
       "banca": "FCC",
       "enunciado": "Acerca dos direitos sociais previstos nos arts. 7º e 8º da Constituição Federal, é correto afirmar:",
       "alternativas": [
-        "É proibido o trabalho noturno, perigoso ou insalubre a menores de dezoito anos e de qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos.",
-        "É obrigatória a filiação do trabalhador ao sindicato de sua categoria profissional para usufruir de convenções coletivas.",
-        "É permitida a criação de mais de uma organização sindical representativa da mesma categoria profissional na mesma base territorial, desde que autorizada pelo Estado.",
-        "O aposentado filiado a sindicato tem direito a votar, mas não pode ser votado nas organizações sindicais.",
-        "A duração do trabalho normal é de até 8 horas diárias e 40 semanais, vedada a compensação de horários por acordo coletivo."
+        "Proíbe-se trabalho noturno, perigoso ou insalubre a menores de 18 e qualquer trabalho a menores de 16, salvo aprendiz desde 14.",
+        "É obrigatória a filiação do trabalhador ao sindicato da sua categoria profissional para usufruir de convenções coletivas vigentes.",
+        "É permitida mais de uma organização sindical da mesma categoria na mesma base territorial, desde que autorizada pelo Estado.",
+        "O aposentado filiado a sindicato tem direito a votar nas assembleias, mas não pode ser votado nas organizações sindicais.",
+        "A duração normal do trabalho é de até 8 horas diárias e 40 semanais, vedada compensação de horários por acordo coletivo."
       ],
       "correta": 0,
       "explicacao": {
@@ -242,11 +242,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a Constituição Federal, quanto ao direito de greve e à associação sindical dos servidores públicos e militares,",
       "alternativas": [
-        "é vedada a associação sindical aos servidores públicos civis da Administração direta.",
+        "é vedada constitucionalmente a associação sindical aos servidores públicos civis ocupantes de cargo na Administração direta.",
         "o direito de greve do servidor público civil é assegurado em lei complementar de iniciativa privativa do Poder Judiciário.",
-        "aos militares são garantidos o direito de sindicalização e o direito de greve em serviços não essenciais.",
-        "é garantido ao servidor público civil o direito à livre associação sindical, e o direito de greve será exercido nos termos e nos limites definidos em lei específica; ao militar são proibidas a sindicalização e a greve.",
-        "o direito de greve no serviço público civil prescinde de qualquer regulamentação legal, equiparando-se integralmente ao da iniciativa privada."
+        "aos militares estaduais e federais são garantidos o direito de sindicalização e o direito de greve em serviços não essenciais.",
+        "o servidor civil tem livre associação sindical e greve conforme lei específica; ao militar vedam-se sindicalização e greve.",
+        "o direito de greve no serviço público civil prescinde de regulamentação legal, equiparando-se integralmente ao setor privado."
       ],
       "correta": 3,
       "explicacao": {
@@ -264,10 +264,10 @@
       "enunciado": "Nos termos do art. 12, § 3º, da Constituição Federal, são cargos privativos de brasileiro nato, entre outros,",
       "alternativas": [
         "Ministro do Superior Tribunal de Justiça, Senador da República e Ministro de Estado das Relações Exteriores.",
-        "Presidente da Câmara dos Deputados, Presidente do Senado Federal, Ministro do Supremo Tribunal Federal e Ministro de Estado da Defesa.",
-        "Governador de Estado, Deputado Federal, Procurador-Geral da República e oficial das Forças Armadas.",
-        "Presidente da República, Ministro de Estado da Justiça, membro da carreira diplomática e Ministro do Tribunal Superior Eleitoral.",
-        "Vice-Presidente da República, Presidente de Tribunal de Justiça, Senador da República e Ministro de Estado da Defesa."
+        "Presidentes da Câmara e do Senado, Ministro do STF e Ministro de Estado da Defesa.",
+        "Governador, Deputado Federal, PGR e oficial das Forças Armadas.",
+        "Presidente da República, Ministro de Estado da Justiça, diplomata e Ministro do Tribunal Superior Eleitoral.",
+        "Vice-Presidente da República, Presidente de Tribunal de Justiça, Senador e Ministro de Estado da Defesa."
       ],
       "correta": 1,
       "explicacao": {
@@ -285,10 +285,10 @@
       "enunciado": "Considerando a redação dada pela Emenda Constitucional nº 131/2023 ao art. 12, §§ 4º e 5º, da Constituição Federal, sobre a perda da nacionalidade brasileira, é correto afirmar:",
       "alternativas": [
         "A mera aquisição voluntária de outra nacionalidade acarreta, em regra, a perda automática da nacionalidade brasileira.",
-        "O pedido expresso de perda da nacionalidade brasileira será deferido ainda que acarrete situação de apatridia ao requerente.",
-        "Será declarada a perda da nacionalidade do brasileiro que tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático, ou que fizer pedido expresso de perda perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia.",
-        "A renúncia expressa à nacionalidade brasileira impede definitivamente o interessado de readquirir sua nacionalidade brasileira originária.",
-        "A naturalização pode ser cancelada por ato administrativo do Ministro da Justiça em caso de atividade nociva ao interesse nacional."
+        "O pedido expresso de perda da nacionalidade brasileira será deferido ainda que acarrete situação de apatridia ao autor.",
+        "Perde-se por cancelamento judicial (fraude/atentado à ordem) ou pedido expresso (vedada apatridia).",
+        "A renúncia expressa à nacionalidade brasileira impede definitivamente a reaquisição da nacionalidade brasileira originária.",
+        "A naturalização pode ser cancelada por ato do Ministro da Justiça."
       ],
       "correta": 2,
       "explicacao": {
@@ -305,11 +305,11 @@
       "banca": "FCC",
       "enunciado": "À luz dos arts. 22, 23 e 26 da Constituição Federal, sobre a repartição de competências e os bens dos Estados, é correto afirmar:",
       "alternativas": [
-        "Lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias de competência privativa da União, e incluem-se entre os bens dos Estados as terras devolutas não compreendidas entre as da União.",
-        "A competência comum da União, dos Estados, do Distrito Federal e dos Municípios possui natureza legislativa e permite que lei ordinária federal delegue matérias aos Estados.",
-        "Incluem-se entre os bens da União todas as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito, mesmo quando decorrentes de obras estaduais.",
-        "Todas as terras devolutas situadas no território brasileiro pertencem exclusivamente à União.",
-        "É vedado aos Estados legislar sobre questões específicas de matérias de competência privativa da União, mesmo mediante autorização em lei complementar."
+        "Lei complementar pode autorizar Estados a legislar sobre privativas da União; terras devolutas não federais são estaduais.",
+        "A competência comum entre os entes federativos tem natureza legislativa e admite delegação aos Estados por lei ordinária federal.",
+        "Incluem-se entre os bens da União todas as águas superficiais ou subterrâneas, mesmo quando decorrentes de obras estaduais.",
+        "Todas as terras devolutas situadas no território nacional pertencem exclusivamente à União por expressa previsão constitucional.",
+        "É vedado aos Estados legislar sobre questões específicas de competência privativa da União, mesmo mediante lei complementar."
       ],
       "correta": 0,
       "explicacao": {
@@ -326,11 +326,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos dos arts. 29 e 30 da Constituição Federal, no tocante aos Municípios, é correto afirmar:",
       "alternativas": [
-        "O Município reger-se-á por lei orgânica votada em turno único, aprovada por maioria absoluta da Câmara Municipal e sancionada pelo Prefeito.",
-        "A lei orgânica municipal exige votação em dois turnos, com interstício mínimo de 30 dias, e promulgação pelo Prefeito.",
-        "Compete aos Municípios legislar privativamente sobre direito civil e penal no âmbito de seu interesse local.",
+        "O Município rege-se por lei orgânica votada em turno único, aprovada por maioria absoluta da Câmara e sancionada pelo Prefeito.",
+        "A lei orgânica municipal exige votação em dois turnos, com interstício mínimo de 30 dias, e promulgação exclusiva pelo Prefeito.",
+        "Compete aos Municípios legislar privativamente sobre direito civil e penal no estrito âmbito de seu interesse local urbano.",
         "Os Municípios não possuem competência para suplementar a legislação federal, podendo suplementar apenas a legislação estadual.",
-        "O Município reger-se-á por lei orgânica votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, competindo-lhe legislar sobre assuntos de interesse local e suplementar a legislação federal e a estadual no que couber."
+        "Lei orgânica votada em 2 turnos (interstício 10 dias, 2/3, promulgada pela Câmara); legisla interesse local e suplementa."
       ],
       "correta": 4,
       "explicacao": {
@@ -347,8 +347,8 @@
       "banca": "FCC",
       "enunciado": "De acordo com o art. 37, XI, XVI e XVII, da Constituição Federal, sobre a acumulação de cargos públicos e o teto remuneratório nos Estados,",
       "alternativas": [
-        "é admitida a acumulação remunerada de dois cargos técnicos administrativos de nível superior, desde que haja compatibilidade de horários.",
-        "observada a compatibilidade de horários e o teto remuneratório, admite-se a acumulação remunerada de dois cargos de professor, de um cargo de professor com outro técnico ou científico, ou de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.",
+        "é admitida a acumulação remunerada de dois cargos técnicos administrativos de nível superior, desde que haja compatibilidade.",
+        "havendo compatibilidade e teto: 2 de professor, 1 professor + 1 técnico/científico, ou 2 privativos de saúde regulamentados.",
         "a proibição de acumular cargos não se estende a empregos e funções em empresas públicas e sociedades de economia mista.",
         "o teto remuneratório dos Procuradores dos Estados corresponde exclusivamente ao subsídio mensal do Governador do Estado.",
         "as parcelas de caráter indenizatório previstas em lei submetem-se integralmente ao limite do teto remuneratório constitucional."
@@ -368,11 +368,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos do art. 37, § 6º, da Constituição Federal, acerca da responsabilidade civil do Estado,",
       "alternativas": [
-        "as pessoas jurídicas de direito público respondem objetivamente, ao passo que as de direito privado prestadoras de serviços públicos respondem sempre subjetivamente.",
-        "o direito de regresso do Estado contra o agente público causador do dano independe da comprovação de dolo ou culpa.",
-        "a responsabilidade civil do Estado adota a teoria do risco integral como regra geral, vedando excludentes como culpa exclusiva da vítima.",
-        "as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.",
-        "as empresas públicas exploradoras de atividade econômica respondem com base na regra constitucional da responsabilidade civil objetiva prevista no art. 37, § 6º."
+        "as pessoas de direito público respondem objetivamente, mas as privadas prestadoras de serviços públicos respondem subjetivamente.",
+        "o direito de regresso do Estado contra o agente público causador do dano independe da comprovação judicial de dolo ou culpa.",
+        "a responsabilidade civil do Estado adota a teoria do risco integral como regra geral, vedando excludente por culpa da vítima.",
+        "direito público e privadas prestadoras de serviço respondem objetivamente, com regresso contra o agente só por dolo ou culpa.",
+        "as empresas públicas exploradoras de atividade econômica submetem-se sempre à regra objetiva constitucional do art. 37, § 6º."
       ],
       "correta": 3,
       "explicacao": {
@@ -410,11 +410,11 @@
       "banca": "FCC",
       "enunciado": "Sobre o sistema remuneratório e o subsídio previstos na Constituição Federal (arts. 37 e 39), assinale a alternativa correta.",
       "alternativas": [
-        "O subsídio é fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, observada a irredutibilidade ressalvadas as hipóteses constitucionais.",
-        "A remuneração dos servidores públicos e o subsídio podem ser alterados por decreto do Chefe do Poder Executivo, independentemente de lei específica.",
-        "A remuneração dos servidores públicos organizados em carreira não pode ser fixada sob a forma de subsídio.",
-        "É permitida a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público.",
-        "Os acréscimos pecuniários percebidos por servidor público serão computados e acumulados para fins de concessão de acréscimos ulteriores."
+        "O subsídio tem parcela única (vedados acréscimos remuneratórios) e observa a irredutibilidade, salvas exceções da CF.",
+        "A remuneração dos servidores públicos e o subsídio podem ser alterados por decreto do Chefe do Executivo, sem lei específica.",
+        "A remuneração dos servidores públicos organizados em carreira não pode ser fixada pela lei sob a forma de subsídio único.",
+        "É permitida a vinculação ou equiparação de espécies remuneratórias para o efeito de remuneração de pessoal no setor público.",
+        "Os acréscimos pecuniários percebidos por servidor público são computados e acumulados para concessão de acréscimos ulteriores."
       ],
       "correta": 0,
       "explicacao": {
@@ -432,10 +432,10 @@
       "enunciado": "Com base no art. 40 da Constituição Federal, na redação dada pela Emenda Constitucional nº 103/2019, acerca do regime próprio de previdência social dos servidores titulares de cargos efetivos, é correto afirmar:",
       "alternativas": [
         "A aposentadoria compulsória ocorre aos 70 anos de idade com proventos integrais, independentemente do tempo de contribuição.",
-        "A idade mínima para aposentadoria voluntária dos servidores estaduais é fixada por decreto do Governador do Estado.",
-        "É permitida a contagem de tempo de contribuição fictício para fins de concessão de aposentadoria no regime próprio.",
-        "Os servidores ocupantes exclusivamente de cargo em comissão declarado em lei de livre nomeação e exoneração vinculam-se obrigatoriamente ao regime próprio de previdência social.",
-        "A aposentadoria voluntária ocorrerá, no âmbito da União, aos 62 anos de idade, se mulher, e aos 65 anos, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e demais requisitos em lei complementar do respectivo ente."
+        "A idade mínima para aposentadoria voluntária dos servidores estaduais é fixada mediante decreto do Governador do Estado.",
+        "É permitida a contagem de tempo de contribuição fictício para fins de concessão de aposentadoria regular no regime próprio.",
+        "Os servidores exclusivamente em comissão de livre nomeação e exoneração vinculam-se obrigatoriamente ao regime próprio.",
+        "Na União: 62 anos (mulher) e 65 (homem); nos Estados/DF/Municípios, emenda local fixa a idade e LC define demais requisitos."
       ],
       "correta": 4,
       "explicacao": {
@@ -452,11 +452,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos do art. 132 da Constituição Federal, sobre os Procuradores dos Estados e do Distrito Federal, assinale a alternativa correta.",
       "alternativas": [
-        "O ingresso na carreira depende de concurso público de provas, dispensada a participação da Ordem dos Advogados do Brasil nas fases do certame.",
-        "Organizados em carreira com ingresso por concurso público de provas e títulos e participação da OAB em todas as suas fases, exercem a representação judicial e a consultoria jurídica das respectivas unidades federadas, sendo-lhes assegurada estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado das corregedorias.",
-        "Exercem exclusivamente a representação judicial do Estado, cabendo a consultoria jurídica a órgão vinculado ao Ministério Público Estadual.",
-        "Adquirem vitaliciedade após dois anos de efetivo exercício, em simetria com os membros da Magistratura e do Ministério Público.",
-        "A representação judicial na execução da dívida ativa de natureza tributária dos Estados compete privativamente à Advocacia-Geral da União."
+        "O ingresso na carreira depende de concurso público de provas, dispensada a participação da OAB nas fases do certame estadual.",
+        "Carreira via concurso de provas e títulos (com OAB), representação judicial/consultoria e estabilidade em 3 anos após avaliação.",
+        "Exercem exclusivamente a representação judicial do Estado, cabendo a consultoria jurídica a órgão do Ministério Público Estadual.",
+        "Adquirem vitaliciedade após dois anos de efetivo exercício, em simetria constitucional com membros da Magistratura e do MP.",
+        "A representação judicial na execução da dívida ativa tributária dos Estados compete privativamente à Advocacia-Geral da União."
       ],
       "correta": 1,
       "explicacao": {
@@ -473,11 +473,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a Constituição do Estado da Bahia (arts. 13 e 14, com a redação vigente), a respeito da Administração Pública estadual,",
       "alternativas": [
-        "os princípios constitucionais administrativos aplicam-se apenas à Administração direta estadual, excluídas as entidades da Administração indireta e os Municípios.",
-        "a investidura em cargo em comissão declarado em lei de livre nomeação e exoneração depende de aprovação prévia em concurso público de provas e títulos.",
-        "a política de governança pública é facultativa e restrita às empresas estatais exploradoras de atividade econômica.",
-        "a Administração Pública direta e indireta de qualquer dos Poderes do Estado e dos Municípios deverá pautar-se pela governança pública e obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência, dependendo a investidura em cargo ou emprego público de prévia aprovação em concurso público, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração.",
-        "o concurso público para investidura em cargo efetivo na Administração estadual será sempre apenas de provas, vedada a exigência de provas e títulos."
+        "os princípios constitucionais administrativos aplicam-se apenas à Administração direta, excluídas a indireta e os Municípios.",
+        "a investidura em cargo em comissão declarado em lei de livre nomeação e exoneração depende de prévio concurso público estadual.",
+        "a política de governança pública é facultativa e restrita às empresas estatais exploradoras de atividade econômica estadual.",
+        "direta e indireta (Estado e Municípios) seguem governança e LIMPE; cargo/emprego exige concurso, salvos os em comissão.",
+        "o concurso público para investidura em cargo efetivo na Administração estadual será sempre de provas, vedada prova de títulos."
       ],
       "correta": 3,
       "explicacao": {
@@ -494,7 +494,7 @@
       "banca": "FCC",
       "enunciado": "Nos termos do art. 140 da Constituição do Estado da Bahia, com a redação vigente, a representação judicial e extrajudicial, a consultoria e o assessoramento jurídico do Estado competem à Procuradoria Geral do Estado,",
       "alternativas": [
-        "órgão vinculado administrativamente à Secretaria da Fazenda do Estado.",
+        "órgão vinculado à Secretaria da Fazenda.",
         "órgão integrante da estrutura do Poder Judiciário estadual, com autonomia financeira equivalente à do Tribunal de Justiça.",
         "órgão diretamente subordinado ao Governador.",
         "órgão subordinado à Assembleia Legislativa, que fiscaliza sua atuação consultiva.",

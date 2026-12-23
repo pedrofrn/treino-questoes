@@ -53,11 +53,11 @@
       "banca": "FCC",
       "enunciado": "Acerca dos grandes modelos de linguagem (LLMs) empregados em ferramentas de IA generativa, é correto afirmar:",
       "alternativas": [
-        "Geram texto prevendo, de forma probabilística, sequências plausíveis de palavras (tokens), o que pode produzir respostas fluentes, porém factualmente incorretas — fenômeno conhecido como alucinação.",
-        "Por serem treinados com grandes volumes de texto, garantem a veracidade das informações produzidas, dispensando conferência humana.",
-        "Consultam, obrigatoriamente e em tempo real, bases oficiais de legislação e jurisprudência antes de responder.",
-        "Produzem sempre a mesma resposta para o mesmo comando, por serem sistemas determinísticos baseados em regras fixas.",
-        "Não apresentam vieses, pois operam por cálculos matemáticos, sem interferência humana."
+        "Preveem tokens probabilisticamente, podendo gerar respostas fluentes porém falsas (alucinação).",
+        "Garantem veracidade factual por usar grandes volumes de texto, dispensando conferência.",
+        "Consultam obrigatoriamente e em tempo real bases oficiais de legislação e jurisprudência antes de emitir qualquer resposta.",
+        "Produzem sempre a mesma resposta exata para o mesmo comando, por serem sistemas determinísticos guiados por regras fixas.",
+        "Não apresentam vieses sociais ou estatísticos, pois operam exclusivamente por cálculos matemáticos sem influência humana."
       ],
       "correta": 0,
       "explicacao": {
@@ -74,11 +74,11 @@
       "banca": "FCC",
       "enunciado": "Um servidor deseja que uma ferramenta de IA generativa resuma ofícios recebidos em formato padronizado. Segundo boas práticas de engenharia de prompts, tende a produzir melhor resultado o comando que",
       "alternativas": [
-        "seja o mais curto possível, como “resuma isto”, para não confundir o modelo.",
-        "omita a finalidade e o público-alvo, deixando o modelo escolher livremente o formato.",
-        "inclua os dados pessoais completos dos interessados, para tornar o resumo mais preciso.",
-        "defina um papel (ex.: “atue como analista administrativo”), forneça contexto e tarefa, especifique o formato de saída e traga exemplos do resultado esperado.",
-        "peça ao modelo que complete com informações inventadas os dados ausentes no ofício."
+        "seja o mais curto possível, como “resuma isto”, evitando qualquer contexto adicional que possa confundir o modelo generativo.",
+        "omita a finalidade e o público-alvo do documento, deixando o modelo escolher livremente a extensão e o formato da resposta.",
+        "inclua integralmente todos os dados pessoais sensíveis dos interessados para tornar o resumo administrativo mais preciso.",
+        "defina papel, contexto, tarefa, formato de saída e eventuais exemplos do resultado esperado.",
+        "peça ao modelo que complete com suposições os dados ausentes no ofício."
       ],
       "correta": 3,
       "explicacao": {
@@ -95,11 +95,11 @@
       "banca": "FCC",
       "enunciado": "Um órgão público passou a usar sistema de IA, treinado com decisões históricas, para priorizar requerimentos administrativos. Constatou-se que pedidos de determinadas regiões recebiam sistematicamente menor prioridade. Diante disso, é correto afirmar:",
       "alternativas": [
-        "Como a decisão é gerada pelo sistema, a responsabilidade pelos resultados é exclusivamente do fornecedor da ferramenta.",
-        "Não há viés possível em modelos treinados com dados reais, pois estes refletem a realidade de forma neutra.",
-        "Trata-se de viés algorítmico, que pode reproduzir desigualdades presentes nos dados de treinamento, impondo-se supervisão humana e auditoria do modelo, e o agente público permanece responsável pelos atos praticados com apoio da ferramenta.",
-        "Basta excluir o campo “região” da base para eliminar qualquer viés, pois variáveis correlacionadas não influenciam o resultado.",
-        "A supervisão humana deve ser dispensada, pois a intervenção humana reintroduz subjetividade no processo."
+        "Como a decisão é gerada pelo sistema, a responsabilidade administrativa pelos resultados recai só sobre o fornecedor do software.",
+        "Não há risco de viés em modelos treinados com dados históricos reais, pois eles sempre espelham a realidade de forma neutra.",
+        "Há viés algorítmico; exigem-se supervisão e auditoria, mantendo o agente público responsável pelo ato.",
+        "Basta excluir a coluna “região” da base de treino para eliminar todo viés, pois variáveis correlacionadas não afetam o modelo.",
+        "A supervisão humana deve ser dispensada para evitar subjetividade no processo."
       ],
       "correta": 2,
       "explicacao": {
@@ -116,11 +116,11 @@
       "banca": "FCC",
       "enunciado": "Considerando a Lei nº 13.709/2018 (LGPD), é correto afirmar:",
       "alternativas": [
-        "Dado referente à filiação sindical de um servidor é dado pessoal comum, não se enquadrando como sensível.",
-        "A administração pública pode tratar dados pessoais, sem consentimento do titular, quando necessários à execução de políticas públicas previstas em leis e regulamentos ou respaldadas em contratos, convênios ou instrumentos congêneres.",
-        "Dados anonimizados são sempre considerados dados pessoais, ainda que a anonimização seja irreversível.",
-        "O consentimento do titular é a única base legal que autoriza o tratamento de dados pessoais por órgãos públicos.",
-        "A inserção de dados pessoais de cidadãos em ferramentas externas de IA generativa é livre, pois a LGPD não se aplica a tecnologias de inteligência artificial."
+        "Dado referente à filiação sindical de um servidor é dado pessoal comum, não se enquadrando como dado pessoal sensível.",
+        "O poder público dispensa consentimento para políticas públicas previstas em lei ou respaldadas em contratos e convênios.",
+        "Dados anonimizados continuam sendo considerados dados pessoais pela lei, ainda que a anonimização seja irreversível.",
+        "O consentimento prévio e expresso do titular é a única base legal que autoriza o tratamento de dados por órgãos públicos.",
+        "O envio de dados pessoais de cidadãos a IAs generativas públicas é livre, pois a LGPD não alcança inteligência artificial."
       ],
       "correta": 1,
       "explicacao": {
@@ -137,11 +137,11 @@
       "banca": "FCC",
       "enunciado": "Em uma iniciativa de governança de dados de uma procuradoria, a equipe estruturou um inventário pesquisável que descreve tabelas, responsáveis e regras de negócio, além de mapear a origem, as transformações e o destino de cada indicador exibido nos painéis gerenciais. Esses recursos correspondem, respectivamente, a",
       "alternativas": [
-        "anonimização de dados e criptografia simétrica.",
-        "backup incremental e plano de contingência.",
+        "anonimização irreversível de dados e criptografia simétrica.",
+        "backup incremental automatizado e plano formal de contingência.",
         "mineração de dados e aprendizado por reforço.",
-        "catálogo de dados (baseado em metadados) e linhagem de dados (data lineage).",
-        "normalização relacional e particionamento de disco."
+        "catálogo de dados (metadados) e linhagem de dados.",
+        "normalização relacional e particionamento lógico de disco."
       ],
       "correta": 3,
       "explicacao": {
@@ -158,11 +158,11 @@
       "banca": "FCC",
       "enunciado": "Sobre os processos de organização e tratamento de dados para análise gerencial (ETL, ELT, limpeza e normalização), é correto afirmar:",
       "alternativas": [
-        "No ETL, os dados são extraídos, transformados (limpeza, padronização e integração) e depois carregados no repositório analítico; no ELT, os dados brutos são carregados primeiro no destino e transformados posteriormente usando o poder de processamento da própria plataforma.",
-        "A limpeza de dados deve ocorrer apenas após a publicação dos painéis gerenciais, pois valores duplicados e nulos não afetam médias nem totalizações.",
-        "ETL e ELT são processos idênticos que dispensam qualquer padronização de formatos de data, unidade monetária ou remoção de duplicidades.",
-        "A normalização de dados consiste em excluir todas as chaves primárias de um banco relacional para multiplicar intencionalmente a redundância.",
-        "O processo ELT impede a auditoria dos dados originais, pois descarta permanentemente os registros brutos antes da carga."
+        "O ETL transforma antes de carregar no destino; o ELT carrega bruto primeiro e transforma depois na própria plataforma.",
+        "A limpeza deve ocorrer após publicar painéis, pois nulos não afetam médias.",
+        "ETL e ELT são processos idênticos que dispensam padronização de datas, moedas ou remoção de registros cadastrais duplicados.",
+        "A normalização consiste em remover todas as chaves primárias de um banco relacional para ampliar intencionalmente a redundância.",
+        "O modelo ELT impede auditorias técnicas dos dados originais, pois descarta permanentemente os registros brutos antes da carga."
       ],
       "correta": 0,
       "explicacao": {
@@ -221,11 +221,11 @@
       "banca": "FCC",
       "enunciado": "Na construção de painéis gerenciais (dashboards) e na aplicação de storytelling com dados para subsidiar decisões de gestores públicos, constitui boa prática",
       "alternativas": [
-        "utilizar gráficos de pizza com mais de quinze fatias em efeito 3D para comparar pequenas variações percentuais entre unidades.",
-        "escolher o gráfico compatível com o objetivo analítico — como linhas para séries temporais e barras para comparação entre categorias —, destacar poucos KPIs alinhados à estratégia e evitar poluição visual que distorça escalas.",
-        "exibir simultaneamente todas as colunas brutas do banco de dados na tela inicial, para que o gestor faça os cálculos manualmente.",
-        "truncar arbitrariamente o eixo vertical de gráficos de barras sem aviso, a fim de exagerar visualmente diferenças irrelevantes.",
-        "dispensar rótulos, títulos explicativos e fontes dos dados, priorizando cores vibrantes e animações contínuas."
+        "utilizar gráficos de pizza com mais de quinze fatias em efeito 3D para comparar pequenas variações entre várias unidades.",
+        "escolher o gráfico adequado (linhas p/ tempo, barras p/ categorias), focar KPIs estratégicos e evitar distorção visual.",
+        "exibir simultaneamente todas as colunas brutas da base na tela inicial, para que o gestor execute os cálculos manualmente.",
+        "truncar arbitrariamente o eixo vertical de gráficos de barras sem aviso, ampliando visualmente diferenças pouco relevantes.",
+        "dispensar rótulos, títulos explicativos e fontes dos dados, priorizando cores vibrantes e animações contínuas na tela."
       ],
       "correta": 1,
       "explicacao": {
@@ -242,10 +242,10 @@
       "banca": "FCC",
       "enunciado": "Em uma planilha eletrônica (Excel ou Calc), um analista deseja multiplicar cada valor da coluna B (de B2 a B50) por uma taxa fixa armazenada na célula E1, arrastando a fórmula para baixo, e também consultar uma tabela de servidores retornando uma coluna situada à esquerda da coluna de pesquisa. Para isso, deve empregar, respectivamente,",
       "alternativas": [
-        "referência relativa =B2*E1 e a função PROCV com busca padrão.",
-        "referência absoluta =$B$2*$E$1 e a função CONT.SE.",
-        "referência mista =B$2*E1 e a função SOMASE.",
-        "referência com célula fixa =B2*$E$1 e a função PROCX (ou combinação ÍNDICE e CORRESP).",
+        "referência relativa =B2*E1 e a função PROCV com busca padrão aproximada.",
+        "referência absoluta =$B$2*$E$1 e a função condicional CONT.SE simples.",
+        "referência mista =B$2*E1 e a função condicional SOMASE com critério único.",
+        "referência =B2*$E$1 e a função PROCX (ou ÍNDICE + CORRESP).",
         "referência circular =B2*B2 e a função PROCH."
       ],
       "correta": 3,
@@ -284,11 +284,11 @@
       "banca": "FCC",
       "enunciado": "À luz da Lei nº 14.129/2021 (Lei do Governo Digital) e das diretrizes de transformação digital na Administração Pública, é correto afirmar:",
       "alternativas": [
-        "A transformação digital consiste apenas em digitalizar formulários em PDF para envio por e-mail, mantendo intactas todas as etapas burocráticas presenciais.",
-        "Os órgãos públicos devem exigir do cidadão, a cada novo requerimento, cópias autenticadas de certidões já constantes em bases oficiais do próprio poder público.",
-        "São diretrizes do Governo Digital a oferta de plataforma única de acesso a serviços públicos (balcão único), o incentivo ao autosserviço, a simplificação de processos e a interoperabilidade de sistemas para evitar solicitar novamente dados que a Administração já possui.",
-        "A prestação digital de serviços públicos elimina o dever de acessibilidade e exclui cidadãos sem acesso à internet do atendimento estatal.",
-        "A interoperabilidade impede o compartilhamento seguro de dados entre órgãos estaduais, exigindo que cada secretaria opere em sistemas isolados."
+        "A transformação digital resume-se a digitalizar formulários em PDF para envio por e-mail, mantendo todas as etapas presenciais.",
+        "Os órgãos públicos devem exigir a cada pedido cópias autenticadas de certidões já existentes em bases oficiais do próprio Estado.",
+        "São diretrizes o balcão único, autosserviço, simplificação e interoperabilidade (evitando reexigir dados já obtidos).",
+        "A oferta digital dispensa acessibilidade e exclui quem não tem internet.",
+        "A interoperabilidade impede o compartilhamento seguro de dados entre órgãos, forçando cada secretaria a operar de modo isolado."
       ],
       "correta": 2,
       "explicacao": {
@@ -305,11 +305,11 @@
       "banca": "FCC",
       "enunciado": "Uma procuradoria avalia implantar Automação Robótica de Processos (RPA) associada a fluxos digitais de trabalho. O cenário mais adequado para aplicação de RPA é",
       "alternativas": [
-        "a elaboração autônoma de pareceres jurídicos inéditos sobre temas constitucionais controvertidos, sem revisão de procuradores.",
-        "a mediação presencial de conflitos interpessoais complexos entre chefias de setores distintos.",
+        "a elaboração autônoma de pareceres jurídicos inéditos sobre temas constitucionais controvertidos, sem revisão humana.",
+        "a mediação presencial de conflitos interpessoais complexos entre chefias e equipes de diferentes unidades administrativas.",
         "a definição estratégica das prioridades orçamentárias anuais do órgão com base em julgamento político-institucional.",
-        "a execução de atividades raras, sem regras definidas e com documentos manuscritos totalmente despadronizados.",
-        "a execução de tarefas administrativas repetitivas, de alto volume e baseadas em regras bem definidas, como extrair dados estruturados de protocolos e lançá-los em sistemas legados."
+        "a execução de atividades raras, sem regras definidas e baseadas em documentos manuscritos totalmente despadronizados.",
+        "tarefas repetitivas, volumosas e baseadas em regras claras, como extrair dados de protocolos e lançá-los em sistemas."
       ],
       "correta": 4,
       "explicacao": {
@@ -326,11 +326,11 @@
       "banca": "FCC",
       "enunciado": "Nos fundamentos de aprendizado de máquina (machine learning), a distinção correta entre os paradigmas de treinamento estabelece que",
       "alternativas": [
-        "no aprendizado supervisionado o algoritmo opera sem nenhum exemplo rotulado, descobrindo agrupamentos espontâneos por tentativa e erro.",
-        "no aprendizado supervisionado o modelo aprende a partir de dados rotulados (como em tarefas de classificação e regressão); no não supervisionado identifica padrões ou agrupamentos em dados sem rótulos; e no aprendizado por reforço aprende por interação com o ambiente mediante recompensas e penalidades.",
-        "tarefas de classificação preveem valores numéricos contínuos (como o orçamento exato em reais), enquanto tarefas de regressão atribuem categorias discretas (como deferido ou indeferido).",
-        "o aprendizado por reforço é utilizado exclusivamente para preencher células vazias de planilhas estáticas sem nenhum ciclo de feedback.",
-        "todos os modelos de aprendizado de máquina dependem de programação manual de todas as regras condicionais (se-então) pelo desenvolvedor."
+        "no supervisionado o algoritmo opera sem nenhum rótulo, descobrindo agrupamentos espontâneos por tentativa e erro.",
+        "supervisionado usa rótulos (classificação/regressão); não supervisionado agrupa sem rótulo; reforço usa recompensas.",
+        "classificação prevê valores numéricos contínuos, enquanto regressão atribui categorias discretas como deferido ou indeferido.",
+        "o aprendizado por reforço serve exclusivamente para preencher células vazias de planilhas estáticas sem ciclo de feedback.",
+        "todos os modelos de aprendizado de máquina dependem da programação manual de todas as regras condicionais se-então."
       ],
       "correta": 1,
       "explicacao": {
@@ -347,10 +347,10 @@
       "banca": "FCC",
       "enunciado": "Um modelo de aprendizado de máquina treinado para classificar petições alcançou 99% de acerto nos dados históricos de treinamento, mas caiu para 54% de acerto ao ser testado em processos novos que nunca havia visto. Esse comportamento caracteriza",
       "alternativas": [
-        "sobreajuste (overfitting), pois o modelo memorizou padrões específicos e ruídos do conjunto de treino, perdendo capacidade de generalização.",
-        "subajuste (underfitting), pois o modelo foi excessivamente simples para capturar padrões até mesmo nos dados de treinamento.",
-        "desempenho ideal, já que a única métrica relevante para colocar um modelo em produção é a acurácia no conjunto de treinamento.",
-        "aprendizado não supervisionado perfeito, dispensando validação com dados de teste.",
+        "sobreajuste (overfitting): memorizou padrões e ruídos do treino, perdendo generalização.",
+        "subajuste (underfitting), pois o modelo foi simples demais para aprender até os dados de treinamento.",
+        "desempenho ideal, pois a única métrica relevante para produção é a acurácia no conjunto de treinamento.",
+        "aprendizado não supervisionado ótimo, dispensando qualquer validação com dados inéditos de teste.",
         "falha exclusiva de criptografia no banco de dados de origem."
       ],
       "correta": 0,
@@ -368,11 +368,11 @@
       "banca": "FCC",
       "enunciado": "Uma procuradoria pretende usar um grande modelo de linguagem (LLM) para responder dúvidas internas sobre portarias recentes publicadas após a data de treinamento do modelo, exigindo respostas mais previsíveis e fundamentadas nos documentos oficiais do órgão. A configuração mais adequada envolve",
       "alternativas": [
-        "aumentar a temperatura ao máximo para incentivar respostas mais criativas e dispensar a consulta a documentos externos.",
-        "desativar a janela de contexto para que o modelo ignore as instruções fornecidas no prompt.",
-        "confiar exclusivamente na memória interna de treinamento do modelo, pois LLMs atualizam automaticamente seus pesos a cada nova lei publicada.",
-        "adotar RAG (Retrieval-Augmented Generation), recuperando trechos das portarias atualizadas para compor o contexto da resposta, associado a temperatura baixa para reduzir aleatoriedade e alucinações.",
-        "dividir cada palavra em um único token fixo, o que garante acesso imediato a bancos de dados privados sem integração."
+        "aumentar a temperatura ao máximo para incentivar respostas criativas e dispensar consulta a documentos externos.",
+        "desativar a janela de contexto para que o modelo ignore completamente as instruções fornecidas no prompt.",
+        "confiar só na memória de treinamento do modelo, pois LLMs atualizam seus pesos a cada nova norma publicada.",
+        "adotar RAG com as portarias atualizadas aliado a temperatura baixa para reduzir aleatoriedade e alucinações.",
+        "dividir cada palavra em um único token fixo, garantindo acesso imediato a bancos privados sem integração."
       ],
       "correta": 3,
       "explicacao": {
@@ -389,11 +389,11 @@
       "banca": "FCC",
       "enunciado": "Ao estruturar instruções para um modelo de IA generativa auxiliar na conferência de requisitos de um processo administrativo complexo, um analista forneceu dois exemplos completos de entrada e saída esperada e pediu ao modelo que detalhasse o raciocínio etapa por etapa antes da conclusão final, além de instruir explicitamente: “caso algum dado não conste no texto, informe ‘não localizado’ em vez de supor”. Essas práticas combinam, respectivamente,",
       "alternativas": [
-        "zero-shot, redução de janela de contexto e overfitting.",
-        "aprendizado por reforço, mineração de texto e criptografia.",
-        "few-shot, cadeia de pensamento (chain-of-thought) e definição de restrições para conter alucinações.",
-        "zero-shot, aumento de temperatura e anonimização irreversível.",
-        "treinamento não supervisionado, normalização e RPA."
+        "zero-shot, redução de contexto e overfitting.",
+        "aprendizado por reforço, mineração de texto e criptografia assimétrica.",
+        "few-shot, chain-of-thought e restrições contra alucinações.",
+        "zero-shot, aumento de temperatura e anonimização irreversível de dados.",
+        "treinamento não supervisionado, normalização de banco e automação RPA."
       ],
       "correta": 2,
       "explicacao": {
@@ -410,11 +410,11 @@
       "banca": "FCC",
       "enunciado": "No apoio às rotinas de uma área administrativa de procuradoria — como triagem inicial de expedientes, síntese de autos volumosos e redação de minutas de ofícios —, o uso adequado de ferramentas de IA generativa pressupõe",
       "alternativas": [
-        "a expedição automática de ofícios e decisões administrativas diretamente pela IA, sem leitura prévia pelo servidor responsável.",
-        "o emprego da IA como ferramenta auxiliar de produtividade, com conferência obrigatória de fatos, citações normativas e adequação técnica por agente humano antes da validação e assinatura do ato.",
-        "a substituição integral da motivação dos atos administrativos por textos genéricos gerados sem vínculo com os autos do processo.",
-        "a proibição absoluta de utilizar a IA para resumir textos públicos ou revisar clareza redacional de rascunhos.",
-        "a validação da minuta apenas quando o servidor desconfiar da ortografia, pois referências a artigos de lei geradas pela IA são sempre exatas."
+        "a expedição automática de ofícios e decisões diretamente pela IA, sem leitura prévia pelo servidor responsável.",
+        "uso auxiliar de produtividade com conferência humana obrigatória de fatos e normas antes de assinar o ato.",
+        "a substituição integral da motivação dos atos por textos genéricos gerados sem vínculo com os autos do processo.",
+        "a proibição absoluta de empregar a IA para resumir textos públicos ou revisar clareza redacional de rascunhos.",
+        "a validação humana apenas quanto à ortografia, pois citações de artigos de lei geradas por IA são sempre exatas."
       ],
       "correta": 1,
       "explicacao": {
@@ -431,11 +431,11 @@
       "banca": "FCC",
       "enunciado": "Os princípios de governança e uso responsável da inteligência artificial no setor público exigem transparência, explicabilidade, mitigação de vieses e accountability. Acerca desses pilares, é correto afirmar:",
       "alternativas": [
-        "Explicabilidade significa manter em sigilo absoluto os critérios utilizados por sistemas decisórios públicos, para proteger segredos algorítmicos contra qualquer auditoria.",
-        "O princípio da accountability transfere a responsabilidade administrativa pelo ato público ao algoritmo, isentando gestores e órgãos de prestar contas.",
-        "Uma vez validado na implantação inicial, o sistema de IA não precisa de monitoramento contínuo, pois os padrões dos dados jamais mudam ao longo do tempo.",
-        "Transparência impede qualquer documentação sobre limitações do sistema, pois divulgar margens de erro reduz a confiança no órgão.",
-        "A explicabilidade busca tornar compreensíveis, na medida aplicável, como o sistema chega às recomendações; a transparência informa cidadãos e gestores sobre o uso e os limites da IA; e a accountability assegura responsabilização clara e prestação de contas do órgão e dos agentes públicos."
+        "Explicabilidade impõe manter em sigilo absoluto os critérios do sistema decisório, barrando auditorias externas.",
+        "A accountability transfere a responsabilidade administrativa ao algoritmo, isentando gestores de prestar contas.",
+        "Validado na implantação inicial, o sistema de IA dispensa monitoramento contínuo mesmo com mudança nos dados.",
+        "A transparência impede documentar limitações do sistema, pois divulgar erros reduz a confiança institucional.",
+        "Explicabilidade torna decisões compreensíveis; transparência informa uso e limites; accountability garante prestação de contas."
       ],
       "correta": 4,
       "explicacao": {
@@ -452,7 +452,7 @@
       "banca": "FCC",
       "enunciado": "Um sistema de processo eletrônico garante que: (I) peças sigilosas só sejam visualizadas por usuários autorizados; (II) nenhum documento seja alterado indevidamente sem detecção; (III) o sistema permaneça acessível aos usuários legítimos quando necessário; e (IV) um servidor que assinou digitalmente um despacho com certificado ICP-Brasil não possa negar posteriormente a autoria do ato. Esses requisitos correspondem, respectivamente, a",
       "alternativas": [
-        "confidencialidade, integridade, disponibilidade e não repúdio (irretratabilidade).",
+        "confidencialidade, integridade, disponibilidade e não repúdio.",
         "integridade, confidencialidade, autenticidade e disponibilidade.",
         "disponibilidade, autenticidade, confidencialidade e integridade.",
         "confidencialidade, disponibilidade, integridade e anonimização.",
@@ -473,11 +473,11 @@
       "banca": "FCC",
       "enunciado": "Como medidas preventivas contra ataques de phishing, vazamentos e indisponibilidade de dados institucionais, constitui conjunto coerente de boas práticas de segurança da informação",
       "alternativas": [
-        "conceder perfil de administrador a todos os servidores para agilizar o trabalho, desativar a autenticação multifator e guardar cópia única de backup no mesmo servidor de produção.",
-        "utilizar criptografia apenas na transmissão de arquivos pela internet, mantendo bases sensíveis em texto claro nos discos locais sem controle de acesso.",
-        "clicar imediatamente em links de e-mails urgentes que pedem recadastramento de senha institucional para testar a segurança do navegador.",
-        "aplicar o princípio do menor privilégio com autenticação multifator (MFA), adotar criptografia em trânsito e em repouso, capacitar equipes contra engenharia social e manter backup seguindo a regra 3-2-1.",
-        "compartilhar senhas setoriais entre servidores da mesma sala para simplificar a auditoria de logs de acesso."
+        "conceder perfil de administrador a todos para agilizar tarefas, desativar MFA e manter backup único no mesmo servidor.",
+        "usar criptografia apenas no trânsito pela rede, mantendo bases sensíveis em texto claro nos discos sem controle de acesso.",
+        "clicar em links de e-mails urgentes de senha para testar o navegador.",
+        "menor privilégio com MFA, criptografia em trânsito e repouso, treino anti-phishing e backup 3-2-1.",
+        "compartilhar senhas setoriais entre servidores da mesma sala para simplificar a auditoria periódica dos logs de acesso."
       ],
       "correta": 3,
       "explicacao": {
@@ -494,11 +494,11 @@
       "banca": "FCC",
       "enunciado": "Um servidor copiou integralmente um processo disciplinar contendo CPF, endereço residencial e laudos médicos de um cidadão e colou o texto em uma ferramenta pública gratuita de IA generativa, sem autorização institucional nem anonimização, para solicitar um resumo. À luz do art. 6º da LGPD (Lei nº 13.709/2018), essa conduta viola diretamente princípios como",
       "alternativas": [
-        "a livre comercialização de dados sensíveis e a presunção de consentimento tácito na internet.",
-        "apenas a estética da redação oficial, não havendo implicação jurídica por se tratar de ferramenta de inteligência artificial.",
-        "a finalidade, a adequação, a necessidade (minimização) e a segurança, expondo dados pessoais e sensíveis de saúde a tratamento indevido e risco de vazamento.",
-        "exclusivamente o princípio da economicidade, uma vez que a ferramenta utilizada era gratuita.",
-        "nenhum princípio legal, pois dados constantes em processos internos do órgão tornam-se automaticamente públicos e livres para envio a plataformas externas."
+        "a livre comercialização de dados pessoais sensíveis e a presunção legal de consentimento tácito na internet.",
+        "apenas a estética da redação oficial, sem implicação jurídica por se tratar de ferramenta gratuita de IA.",
+        "finalidade, adequação, necessidade e segurança, expondo dados sensíveis de saúde a risco de vazamento.",
+        "exclusivamente o princípio da economicidade, uma vez que a plataforma externa utilizada não cobra licença.",
+        "nenhum princípio legal, pois dados de processos internos tornam-se públicos e livres para envio externo."
       ],
       "correta": 2,
       "explicacao": {

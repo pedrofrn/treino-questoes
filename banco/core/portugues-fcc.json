@@ -11,11 +11,11 @@
       "banca": "FCC",
       "enunciado": "O sinal indicativo de crase está empregado corretamente em:",
       "alternativas": [
-        "O servidor começou à analisar os autos logo pela manhã.",
-        "O relatório final foi entregue à uma comissão especial.",
-        "O parecer foi encaminhado à Procuradoria-Geral do Estado no prazo legal.",
-        "A reunião com a chefia ficou marcada para às 14 horas.",
-        "O analista referiu-se à Vossa Excelência durante a sessão."
+        "O servidor começou à analisar os autos do processo logo pela manhã.",
+        "O relatório final foi entregue à uma comissão especial do órgão.",
+        "O parecer foi encaminhado à Procuradoria-Geral do Estado.",
+        "A reunião ficou marcada para às 14 horas.",
+        "O analista referiu-se à Vossa Excelência durante a sessão plenária."
       ],
       "correta": 2,
       "explicacao": {
@@ -32,7 +32,7 @@
       "banca": "FCC",
       "enunciado": "Está correta a concordância verbal em:",
       "alternativas": [
-        "Devem existir alternativas para reduzir o tempo de tramitação dos processos.",
+        "Devem existir alternativas para reduzir os prazos.",
         "Fazem dois anos que o setor adota o novo sistema de protocolo.",
         "Houveram muitas reclamações sobre o atendimento ao público.",
         "Aluga-se salas no edifício anexo à sede do órgão.",
@@ -53,10 +53,10 @@
       "banca": "FCC",
       "enunciado": "Está correta, segundo a norma-padrão, a regência verbal em:",
       "alternativas": [
-        "O analista preferia mais revisar os pareceres do que redigi-los.",
-        "Os servidores assistiram o seminário sobre gestão pública.",
-        "O técnico sempre aspirou o cargo de coordenador do setor.",
-        "A secretaria informou aos interessados que o prazo havia sido prorrogado.",
+        "O analista preferia mais revisar os pareceres antigos do que redigi-los.",
+        "Os servidores assistiram o seminário estadual sobre gestão pública.",
+        "O técnico sempre aspirou o cargo de coordenador daquele setor.",
+        "A secretaria informou aos interessados que o prazo foi prorrogado.",
         "É preciso que todos obedeçam o regimento interno da instituição."
       ],
       "correta": 3,
@@ -75,9 +75,9 @@
       "enunciado": "Está plenamente adequada a pontuação do seguinte período:",
       "alternativas": [
         "Os relatórios que foram entregues ontem, serão analisados pela equipe técnica.",
-        "A Procuradoria, que representa judicialmente o Estado, publicou novas orientações aos servidores.",
+        "A Procuradoria, que representa o Estado, publicou novas normas.",
         "Os servidores, deverão apresentar os documentos até sexta-feira.",
-        "Embora o prazo fosse curto a equipe, concluiu o trabalho.",
+        "Embora o prazo fosse curto a equipe, concluiu o trabalho com êxito.",
         "O diretor informou, que o sistema seria atualizado na próxima semana."
       ],
       "correta": 1,
@@ -96,8 +96,8 @@
       "enunciado": "Mantendo-se o sentido e a correção, o trecho “Embora o sistema tenha sido modernizado, os atrasos persistem” pode ser reescrito como:",
       "alternativas": [
         "Porque o sistema foi modernizado, os atrasos persistem.",
-        "Mesmo que o sistema foi modernizado, os atrasos persistem.",
-        "Caso o sistema tenha sido modernizado, os atrasos persistem.",
+        "Mesmo que o sistema foi modernizado, os atrasos ainda persistem.",
+        "Caso o sistema tenha sido modernizado, os atrasos ainda persistem.",
         "Os atrasos persistem, visto que o sistema foi modernizado.",
         "Apesar de o sistema ter sido modernizado, os atrasos persistem."
       ],
@@ -118,8 +118,8 @@
       "alternativas": [
         "Seguem anexo os documentos solicitados pela chefia do setor.",
         "É proibido a entrada de pessoas não autorizadas no arquivo.",
-        "As servidoras ficaram meias preocupadas com o novo prazo.",
-        "As próprias analistas revisaram os pareceres, cujas conclusões seguem anexas ao processo.",
+        "As servidoras ficaram meias preocupadas com o prazo.",
+        "As próprias analistas revisaram os textos anexos.",
         "Haviam menas pessoas na reunião do que o esperado pela coordenação."
       ],
       "correta": 3,
@@ -162,7 +162,7 @@
         "Os servidores lêem as portarias antes de iniciar o vôo institucional.",
         "O setor mantêm os arquivos atualizados, mas não pôde concluir a revisão.",
         "A equipe recebeu um bônus após revisar os ítens do contrato público.",
-        "Os técnicos têm autonomia para rever a proposta, que contém dados públicos."
+        "Os técnicos têm autonomia para rever o texto que contém dados públicos."
       ],
       "correta": 4,
       "explicacao": {
@@ -179,8 +179,8 @@
       "banca": "FCC",
       "enunciado": "Em relação ao emprego dos sinais de pontuação, está plenamente correta a frase:",
       "alternativas": [
-        "A comissão analisou três aspectos essenciais: a legalidade do ato, a adequação orçamentária e a eficiência do serviço.",
-        "Os pareceres foram arquivados; porém, a chefia, solicitou nova revisão.",
+        "A comissão analisou três itens: legalidade, orçamento e eficiência.",
+        "Os autos foram arquivados; porém, a chefia, pediu revisão.",
         "Durante a audiência o procurador apresentou, documentos, pareceres e ofícios.",
         "O prazo terminou ontem, portanto; os recursos enviados hoje são intempestivos.",
         "Os analistas que concluíram o curso; receberão certificado de capacitação."
@@ -202,7 +202,7 @@
       "alternativas": [
         "O analista passou à trabalhar no setor de contratos desde março.",
         "Os documentos foram entregues à pessoas responsáveis pela triagem.",
-        "À medida que os processos chegam, a equipe os distribui às unidades competentes.",
+        "À medida que os autos chegam, a equipe os distribui às unidades.",
         "O protocolo funciona de segunda à sexta-feira, das 8h às 18h.",
         "O relatório fazia referência àquele prazo, mas não à este despacho."
       ],
@@ -243,7 +243,7 @@
       "enunciado": "Está correta a flexão e a correlação dos tempos e modos verbais em:",
       "alternativas": [
         "Se o órgão intervisse no contrato, evitaria prejuízos ao erário.",
-        "Quando a equipe mantiver o cronograma atualizado, conseguirá cumprir todas as metas.",
+        "Quando a equipe mantiver o plano atualizado, cumprirá as metas.",
         "Caso os servidores verem alguma inconsistência, devem avisar a chefia.",
         "Se a comissão reavesse os documentos perdidos, retomava a análise ontem.",
         "Embora o analista propor novas soluções, a diretoria manteve o procedimento antigo."
@@ -305,11 +305,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a norma-padrão, a colocação do pronome oblíquo átono está correta em:",
       "alternativas": [
-        "Me informaram que o prazo do edital foi prorrogado.",
+        "Me informaram que o prazo foi prorrogado.",
         "Não entregaram-lhe os autos antes do encerramento do expediente.",
         "Os analistas tinham enviado-nos o relatório na segunda-feira.",
         "O parecer que enviaram-me ontem já foi protocolado.",
-        "Encaminhar-se-ão os documentos à diretoria assim que forem assinados."
+        "Encaminhar-se-ão os documentos à diretoria hoje."
       ],
       "correta": 4,
       "explicacao": {
@@ -327,9 +327,9 @@
       "enunciado": "O emprego do pronome relativo está inteiramente adequado à norma-padrão em:",
       "alternativas": [
         "O cargo que o candidato aspirava exige formação superior.",
-        "A norma cujo o texto foi alterado entra em vigor amanhã.",
+        "A norma cujo o texto mudou vale amanhã.",
         "O momento onde o prazo vence deve ser acompanhado no sistema.",
-        "A resolução a que o parecer faz referência foi publicada no Diário Oficial.",
+        "A resolução a que o parecer se refere foi publicada.",
         "O processo que o servidor se referiu já recebeu despacho favorável."
       ],
       "correta": 3,
@@ -391,7 +391,7 @@
       "alternativas": [
         "A nova medida implicará em aumento imediato das despesas administrativas.",
         "O projeto apresentado não é compatível à dotação orçamentária disponível.",
-        "A proposta visa ao aprimoramento do atendimento e é favorável aos cidadãos.",
+        "A proposta visa ao aprimoramento e é favorável aos cidadãos.",
         "Os técnicos chegaram no auditório antes do início da palestra.",
         "O relatório fazia alusão com as metas definidas no planejamento anual."
       ],
@@ -495,9 +495,9 @@
       "enunciado": "Com base no Manual de Redação da Presidência da República, assinale a afirmação correta sobre comunicações oficiais.",
       "alternativas": [
         "Ao dirigir-se a um destinatário por “Vossa Excelência”, devem-se usar verbos e pronomes possessivos na 2ª pessoa do plural.",
-        "O fecho “Atenciosamente,” deve ser empregado exclusivamente em comunicações dirigidas a autoridades superiores.",
+        "O fecho “Atenciosamente,” usa-se só para autoridades superiores.",
         "A impessoalidade na redação oficial exige linguagem subjetiva para valorizar o estilo pessoal da autoridade signatária.",
-        "Os pronomes de tratamento, como “Vossa Excelência” e “Vossa Senhoria”, levam o verbo e os possessivos à 3ª pessoa, e o fecho “Respeitosamente,” destina-se a autoridades superiores.",
+        "Com “Vossa Excelência”, usam-se 3ª pessoa e o fecho “Respeitosamente,” a superiores.",
         "Em “Vossa Excelência está satisfeito”, há erro de concordância, pois o adjetivo deve ficar sempre no feminino por causa da palavra “Excelência”."
       ],
       "correta": 3,

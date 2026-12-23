@@ -11,11 +11,11 @@
       "banca": "FCC",
       "enunciado": "Acerca dos elementos do ato administrativo e da possibilidade de convalidação, segundo a doutrina majoritária, admitem convalidação os vícios relativos",
       "alternativas": [
-        "à finalidade e ao motivo, desde que o ato ainda não tenha produzido efeitos.",
-        "ao objeto, quando ilícito, desde que o ato tenha sido praticado de boa-fé.",
-        "à competência, ainda que se trate de competência exclusiva.",
-        "ao motivo e à forma, independentemente de a forma ser essencial à validade do ato.",
-        "à competência, quando não se tratar de competência exclusiva, e à forma, quando esta não for essencial à validade do ato."
+        "à finalidade e ao motivo do ato administrativo, desde que o ato ainda não tenha produzido efeitos perante terceiros de boa-fé.",
+        "ao objeto ilícito e à finalidade desviada, desde que o ato administrativo tenha sido praticado de boa-fé por servidor estável.",
+        "à competência, ainda que exclusiva ou em razão da matéria.",
+        "ao motivo e à forma do ato administrativo, independentemente de a forma ser considerada essencial à validade do ato praticado.",
+        "à competência não exclusiva e à forma não essencial à validade do ato administrativo."
       ],
       "correta": 4,
       "explicacao": {
@@ -32,11 +32,11 @@
       "banca": "FCC",
       "enunciado": "No exercício do poder hierárquico, a autoridade pode delegar parte de sua competência. De acordo com a Lei federal nº 9.784/1999, NÃO podem ser objeto de delegação",
       "alternativas": [
-        "a prática de atos de mero expediente e a instrução de processos.",
-        "a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.",
-        "apenas a decisão de recursos administrativos, sendo admitida a delegação de atos normativos a órgãos subordinados.",
-        "quaisquer competências a órgãos que não sejam hierarquicamente subordinados ao delegante.",
-        "a assinatura de contratos e a aplicação de sanções a servidores."
+        "a prática de atos de mero expediente, a instrução de processos e o encaminhamento formal de ofícios entre unidades administrativas.",
+        "atos normativos, decisão de recursos administrativos e matérias de competência exclusiva.",
+        "apenas a decisão de recursos administrativos, sendo livremente admitida a delegação de atos normativos gerais a órgãos subordinados.",
+        "quaisquer competências executivas a órgãos ou titulares que não estejam hierarquicamente subordinados ao agente delegante originário.",
+        "a assinatura de contratos e a aplicação de sanções."
       ],
       "correta": 1,
       "explicacao": {
@@ -53,11 +53,11 @@
       "banca": "FCC",
       "enunciado": "Considerando as alterações promovidas pela Lei nº 14.230/2021 na Lei nº 8.429/1992 (Lei de Improbidade Administrativa), é correto afirmar:",
       "alternativas": [
-        "Os atos de improbidade que causam prejuízo ao erário podem ser praticados na modalidade culposa.",
-        "A ação para aplicação das sanções prescreve em 5 anos, contados do término do exercício do mandato, cargo em comissão ou função de confiança.",
-        "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, basta para a responsabilização por improbidade.",
-        "Consideram-se atos de improbidade as condutas dolosas tipificadas nos arts. 9º, 10 e 11 da Lei, ressalvados tipos previstos em leis especiais, e a ação prescreve em 8 anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
-        "A suspensão dos direitos políticos é aplicável a todas as modalidades de improbidade, inclusive aos atos que atentam contra os princípios da Administração."
+        "Atos que causam prejuízo ao erário admitem modalidade culposa se houver negligência.",
+        "A ação para aplicação das sanções prescreve em 5 anos, contados do término do exercício do mandato, do cargo em comissão ou da função pública.",
+        "O mero exercício da função pública, mesmo sem comprovação de ato doloso com fim ilícito, basta para a responsabilização do agente por improbidade.",
+        "Só há improbidade em condutas dolosas típicas (arts. 9º a 11 e leis especiais), prescrevendo a ação em 8 anos do fato ou cessação.",
+        "A suspensão dos direitos políticos aplica-se a todas as espécies de improbidade, inclusive aos atos que atentam contra princípios do art. 11."
       ],
       "correta": 3,
       "explicacao": {
@@ -74,11 +74,11 @@
       "banca": "FCC",
       "enunciado": "Sobre o regime jurídico-administrativo e os princípios da Administração Pública, é correto afirmar:",
       "alternativas": [
-        "Apoia-se na supremacia do interesse público sobre o privado, que confere prerrogativas à Administração, e na indisponibilidade do interesse público, que impõe sujeições e limites ao administrador, além de princípios implícitos como autotutela, razoabilidade, continuidade e segurança jurídica.",
-        "O princípio da indisponibilidade do interesse público autoriza o administrador a renunciar livremente a bens e direitos públicos sempre que conveniente à gestão.",
-        "O princípio da autotutela impede que a Administração reveja seus próprios atos, exigindo provocação prévia do Poder Judiciário.",
-        "A supremacia do interesse público aplica-se com prevalência absoluta sobre o interesse público secundário, permitindo ao Estado violar direitos fundamentais sem indenização.",
-        "A segurança jurídica autoriza a aplicação retroativa de nova interpretação da norma administrativa para prejudicar atos consolidados de administrados de boa-fé."
+        "Baseia-se na supremacia (prerrogativas) e indisponibilidade (sujeições) do interesse público, além de autotutela e segurança jurídica.",
+        "O princípio da indisponibilidade do interesse público autoriza o administrador a renunciar livremente a bens e direitos públicos conforme conveniência.",
+        "A autotutela impede a Administração de rever seus atos sem ordem judicial.",
+        "A supremacia do interesse público prevalece de forma absoluta sobre direitos fundamentais, dispensando indenização em qualquer intervenção estatal.",
+        "A segurança jurídica autoriza a aplicação retroativa de nova interpretação da norma para invalidar situações consolidadas de terceiros de boa-fé."
       ],
       "correta": 0,
       "explicacao": {
@@ -95,11 +95,11 @@
       "banca": "FCC",
       "enunciado": "No âmbito da organização administrativa, a diferença fundamental entre desconcentração e descentralização reside no fato de que",
       "alternativas": [
-        "na desconcentração criam-se novas pessoas jurídicas vinculadas à Administração indireta, sem vínculo hierárquico.",
-        "na descentralização há distribuição interna de competências dentro da mesma pessoa jurídica, preservando-se a subordinação hierárquica.",
-        "a desconcentração distribui competências internamente na mesma pessoa jurídica, criando órgãos públicos sob relação de hierarquia, enquanto a descentralização transfere atividades a outra pessoa jurídica, sem subordinação hierárquica, mas sujeita a controle finalístico ou tutela.",
-        "a descentralização por serviços ocorre mediante contrato administrativo, transferindo apenas a execução do serviço público a particulares.",
-        "tanto na desconcentração quanto na descentralização os órgãos criados passam a deter personalidade jurídica própria."
+        "na desconcentração criam-se novas pessoas jurídicas vinculadas à Administração indireta, sem vínculo hierárquico entre as entidades.",
+        "na descentralização há distribuição interna de competências dentro da mesma pessoa jurídica, mantendo-se a subordinação hierárquica.",
+        "a desconcentração cria órgãos na mesma pessoa jurídica (com hierarquia); a descentralização transfere a outra pessoa jurídica (com tutela).",
+        "a descentralização por serviços ocorre mediante contrato administrativo, transferindo apenas a execução material do serviço a particulares.",
+        "tanto na desconcentração quanto na descentralização os órgãos e entidades criados passam sempre a deter personalidade jurídica própria."
       ],
       "correta": 2,
       "explicacao": {
@@ -116,11 +116,11 @@
       "banca": "FCC",
       "enunciado": "A respeito das autarquias e fundações públicas integrantes da Administração Pública indireta, assinale a alternativa correta.",
       "alternativas": [
-        "As autarquias possuem personalidade jurídica de direito privado e têm sua criação autorizada por lei específica, dependendo de registro de seus atos constitutivos.",
-        "Os bens pertencentes às autarquias são privados e plenamente penhoráveis em execuções judiciais comuns.",
-        "As fundações públicas somente podem adotar personalidade jurídica de direito privado, sendo vedada a instituição de fundações públicas de direito público.",
-        "A criação de autarquias depende de decreto do Chefe do Executivo, dispensada lei específica em razão de sua autonomia administrativa.",
-        "As autarquias são pessoas jurídicas de direito público criadas diretamente por lei específica para o exercício de atividades típicas de Estado, ao passo que as fundações públicas podem ter personalidade de direito público ou de direito privado, cabendo a lei complementar definir as áreas de atuação das fundações."
+        "As autarquias possuem personalidade jurídica de direito privado e têm criação autorizada por lei específica, dependendo de registro civil próprio.",
+        "Os bens pertencentes às autarquias têm natureza estritamente privada e são plenamente penhoráveis em execuções judiciais comuns de dívidas.",
+        "As fundações públicas somente podem adotar personalidade de direito privado, sendo vedada a instituição de fundações públicas de direito público.",
+        "A criação de autarquias efetiva-se mediante decreto do Chefe do Executivo, dispensada lei específica em razão de sua autonomia administrativa.",
+        "Autarquias (direito público) são criadas por lei; fundações podem ser de direito público ou privado, com áreas definidas em lei complementar."
       ],
       "correta": 4,
       "explicacao": {
@@ -137,11 +137,11 @@
       "banca": "FCC",
       "enunciado": "Comparando-se as empresas públicas e as sociedades de economia mista federais, assinale a alternativa correta.",
       "alternativas": [
-        "Ambas devem adotar obrigatoriamente a forma societária de sociedade anônima e possuem foro exclusivo na Justiça Federal.",
-        "Ambas são pessoas jurídicas de direito privado com criação autorizada por lei específica e pessoal regido pela CLT mediante concurso público, mas a empresa pública possui capital integralmente público, admite qualquer forma societária e, se federal, tem foro na Justiça Federal, enquanto a sociedade de economia mista possui capital misto com controle estatal, forma obrigatória de sociedade anônima e, em regra, foro na Justiça Estadual.",
-        "Os empregados públicos de empresas públicas e sociedades de economia mista adquirem a estabilidade constitucional do art. 41 da CF após três anos de efetivo exercício.",
-        "A empresa pública pode contar com participação minoritária de capital privado em seu capital social, desde que a maioria das ações com direito a voto pertença ao Estado.",
-        "As sociedades de economia mista são pessoas jurídicas de direito público criadas diretamente por lei específica."
+        "Ambas exigem forma de S.A. e têm foro exclusivo na Justiça Federal.",
+        "Ambas são privadas/CLT/autorizadas por lei; EP (100% pública, qualquer forma, JF); SEM (mista, só S.A., em regra Justiça Estadual).",
+        "Os empregados públicos de empresas públicas e sociedades de economia mista adquirem a estabilidade constitucional do art. 41 após três anos.",
+        "A empresa pública admite participação minoritária de capital privado em seu capital social, desde que a maioria votante pertença ao Estado.",
+        "As sociedades de economia mista são pessoas jurídicas de direito público criadas diretamente por lei específica para atividades econômicas."
       ],
       "correta": 1,
       "explicacao": {
@@ -158,11 +158,11 @@
       "banca": "FCC",
       "enunciado": "No estudo dos poderes administrativos, quanto ao poder disciplinar e ao poder regulamentar, é correto afirmar:",
       "alternativas": [
-        "O poder disciplinar permite à Administração apurar infrações e aplicar penalidades tanto a servidores públicos quanto a particulares sujeitos a vínculo jurídico específico com a Administração, como contratados administrativos, enquanto o poder regulamentar compete ao Chefe do Executivo para editar decretos visando à fiel execução das leis.",
-        "O poder disciplinar aplica-se a qualquer particular que descumpra normas gerais de postura urbana, ainda que sem vínculo especial com a Administração.",
-        "O poder regulamentar autoriza o Chefe do Executivo a criar direitos e obrigações inéditos contra a lei mediante decreto de execução.",
-        "A aplicação de sanção disciplinar pela Administração prescinde de motivação quando o ato tiver natureza discricionária.",
-        "O poder disciplinar confunde-se com o poder de polícia, razão pela qual ambos incidem indistintamente sobre toda a coletividade."
+        "O poder disciplinar alcança servidores e particulares com vínculo específico; o regulamentar edita decretos para fiel execução da lei.",
+        "O poder disciplinar aplica-se a qualquer particular que descumpra normas gerais de postura urbana, mesmo sem vínculo especial com o Estado.",
+        "O poder regulamentar autoriza o Chefe do Executivo a criar direitos e obrigações inéditos contra a lei mediante simples decreto de execução.",
+        "A sanção disciplinar dispensa motivação se o ato for discricionário.",
+        "O poder disciplinar confunde-se com o poder de polícia, razão pela qual ambos incidem indistintamente sobre toda a coletividade administrada."
       ],
       "correta": 0,
       "explicacao": {
@@ -179,11 +179,11 @@
       "banca": "FCC",
       "enunciado": "Sobre o poder de polícia administrativa e o abuso de poder, assinale a alternativa correta.",
       "alternativas": [
-        "A autoexecutoriedade está presente em todos os atos decorrentes do poder de polícia, inclusive na cobrança forçada de multas administrativas.",
-        "O excesso de poder configura-se quando o agente atua dentro dos limites de sua competência legal, mas busca finalidade diversa do interesse público.",
-        "O desvio de poder caracteriza-se exclusivamente pela ausência de competência legal do agente para praticar o ato administrativo.",
-        "O poder de polícia tem como atributos a discricionariedade, a autoexecutoriedade e a coercibilidade, e o abuso de poder subdivide-se em excesso de poder (vício de competência) e desvio de poder ou de finalidade (vício de finalidade).",
-        "O poder de polícia administrativa incide diretamente sobre pessoas físicas para apurar infrações penais, sendo exercido exclusivamente pelas polícias judiciárias."
+        "A autoexecutoriedade está presente em todos os atos do poder de polícia, inclusive na cobrança forçada de multas pecuniárias administrativas.",
+        "O excesso de poder configura-se quando o agente atua dentro dos limites de sua competência legal, mas persegue fim diverso do interesse público.",
+        "O desvio de poder decorre exclusivamente da ausência de competência.",
+        "O poder de polícia reúne discricionariedade, autoexecutoriedade e coercibilidade; o abuso divide-se em excesso e desvio de poder.",
+        "O poder de polícia administrativa incide diretamente sobre pessoas físicas para apurar crimes, sendo exercido só pelas polícias judiciárias."
       ],
       "correta": 3,
       "explicacao": {
@@ -200,11 +200,11 @@
       "banca": "FCC",
       "enunciado": "Em relação aos atributos dos atos administrativos (presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade), é correto afirmar:",
       "alternativas": [
-        "A presunção de legitimidade e veracidade possui caráter absoluto, impedindo o administrado de produzir prova em sentido contrário.",
-        "A imperatividade está presente em todos os atos administrativos, inclusive nos atos enunciativos, como certidões e atestados.",
-        "A presunção de legitimidade é relativa (juris tantum) e transfere ao administrado o ônus de provar eventual ilegalidade, ao passo que a imperatividade não se faz presente nos atos enunciativos nem nos atos negociais.",
-        "A tipicidade aplica-se igualmente aos atos administrativos unilaterais e aos contratos administrativos bilaterais.",
-        "A autoexecutoriedade autoriza a Administração a executar diretamente qualquer ato administrativo, mesmo sem previsão legal nem situação de urgência."
+        "A presunção de legitimidade e veracidade possui caráter absoluto, impedindo o administrado de produzir prova em sentido contrário na via judicial.",
+        "A imperatividade está presente em todos os atos administrativos, inclusive nos atos enunciativos, tais como certidões, pareceres e atestados.",
+        "A presunção de legitimidade é relativa (inverte o ônus da prova) e a imperatividade inexiste nos atos enunciativos e nos negociais.",
+        "A tipicidade aplica-se igualmente aos atos administrativos unilaterais e aos contratos administrativos bilaterais firmados com particulares.",
+        "A autoexecutoriedade autoriza a Administração a executar diretamente qualquer ato administrativo, mesmo sem lei específica nem urgência."
       ],
       "correta": 2,
       "explicacao": {
@@ -221,11 +221,11 @@
       "banca": "FCC",
       "enunciado": "No que diz respeito às formas de extinção dos atos administrativos, assinale a alternativa correta.",
       "alternativas": [
-        "A revogação incide sobre atos ilegais, produz efeitos retroativos (ex tunc) e pode ser decretada tanto pela Administração quanto pelo Poder Judiciário.",
-        "A anulação incide sobre atos válidos e discricionários por razões de conveniência e oportunidade, produzindo efeitos prospectivos (ex nunc).",
-        "Os atos vinculados e os atos que já geraram direito adquirido podem ser livremente revogados pela Administração por motivo de interesse público superveniente.",
-        "A caducidade ocorre quando o beneficiário descumpre as condições inicialmente exigidas para a manutenção de um ato administrativo válido.",
-        "A anulação desfaz ato ilegal com efeitos em regra retroativos (ex tunc), a revogação extingue ato válido e discricionário por conveniência e oportunidade com efeitos prospectivos (ex nunc), a cassação decorre do descumprimento das condições pelo beneficiário e a caducidade advém de norma jurídica superveniente incompatível com o ato."
+        "A revogação incide sobre atos ilegais, produz efeitos retroativos (ex tunc) e pode ser decretada tanto pela Administração quanto pelo Judiciário.",
+        "A anulação incide sobre atos válidos e discricionários por mérito administrativo, produzindo sempre efeitos prospectivos (ex nunc).",
+        "Os atos vinculados e os atos que já geraram direito adquirido podem ser livremente revogados pela Administração por interesse público superveniente.",
+        "A caducidade ocorre quando o beneficiário descumpre culposamente as condições inicialmente exigidas para a manutenção de um ato válido.",
+        "Anulação desfaz ilegalidade (ex tunc); revogação, mérito (ex nunc); cassação, falta do beneficiário; caducidade, lei nova incompatível."
       ],
       "correta": 4,
       "explicacao": {
@@ -243,10 +243,10 @@
       "enunciado": "Autoridade estadual exonerou servidor ocupante de cargo em comissão (de livre nomeação e exoneração) indicando expressamente, no ato de exoneração, que o desligamento decorria de falta de verba orçamentária. Posteriormente, comprovou-se que havia dotação suficiente e que outro servidor foi nomeado no dia seguinte para o mesmo cargo com remuneração idêntica. À luz da teoria dos motivos determinantes,",
       "alternativas": [
         "o ato é válido, pois a exoneração de cargo em comissão dispensa motivação, tornando irrelevante a veracidade do motivo declarado.",
-        "o ato é nulo, pois, embora dispensasse motivação, uma vez declarados os motivos pela autoridade, a validade do ato fica vinculada à existência e veracidade dos fatos indicados.",
-        "o ato deve ser revogado pelo Poder Judiciário por vício de conveniência e oportunidade.",
+        "o ato é nulo: embora dispensasse motivação, uma vez declarados os motivos, a validade vincula-se à veracidade dos fatos.",
+        "o ato deve ser revogado pelo Poder Judiciário por vício de conveniência e oportunidade na escolha do servidor exonerado.",
         "a teoria dos motivos determinantes aplica-se exclusivamente aos atos vinculados, não incidindo sobre atos discricionários.",
-        "o vício é sanável por convalidação, bastando a autoridade substituir posteriormente a justificativa por motivo diverso."
+        "o vício é sanável por convalidação, bastando à autoridade substituir posteriormente a justificativa declarada por motivo diverso."
       ],
       "correta": 1,
       "explicacao": {
@@ -263,11 +263,11 @@
       "banca": "FCC",
       "enunciado": "Acerca da contratação temporária (art. 37, IX, da CF) e da independência das instâncias na responsabilização de servidores públicos, é correto afirmar:",
       "alternativas": [
-        "As esferas civil, penal e administrativa são independentes entre si, mas a absolvição criminal que reconheça a inexistência do fato ou a negativa de autoria afasta a responsabilização administrativa e civil pelo mesmo fato.",
-        "A absolvição criminal por insuficiência de provas vincula a esfera administrativa, impedindo a aplicação de demissão em processo administrativo disciplinar.",
-        "A contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público exige prévio concurso público de provas e títulos e gera estabilidade após três anos.",
-        "É vedada a cumulação de sanção administrativa com condenação penal pelos mesmos fatos, por configurar bis in idem.",
-        "O servidor público só responde civilmente perante a Administração se tiver agido com dolo direto, ficando isento em caso de culpa."
+        "As esferas são independentes, mas a absolvição penal por inexistência do fato ou negativa de autoria afasta a civil e a administrativa.",
+        "A absolvição criminal por insuficiência de provas vincula a esfera administrativa, impedindo a aplicação de demissão no processo disciplinar.",
+        "A contratação temporária por excepcional interesse público exige prévio concurso de provas e títulos e gera estabilidade após três anos.",
+        "É vedada a cumulação de sanção administrativa com condenação penal pelos mesmos fatos apurados, por configurar hipótese de bis in idem.",
+        "O servidor público só responde civilmente perante a Administração quando agir com dolo direto, ficando isento em casos de culpa simples."
       ],
       "correta": 0,
       "explicacao": {
@@ -284,11 +284,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos da Lei federal nº 8.987/1995 e da doutrina administrativista sobre serviços públicos,",
       "alternativas": [
-        "o princípio da continuidade impede, em qualquer hipótese, a interrupção do serviço público por inadimplemento do usuário.",
-        "a concessão de serviço público pode ser formalizada com pessoa física ou jurídica, mediante ato unilateral e precário.",
-        "não se caracteriza como descontinuidade do serviço a sua interrupção em situação de emergência ou após prévio aviso, quando motivada por razões de ordem técnica ou de segurança das instalações ou por inadimplemento do usuário, considerado o interesse da coletividade; além disso, a concessão é delegada por contrato a pessoa jurídica ou consórcio de empresas, enquanto a permissão pode ser delegada a pessoa física ou jurídica mediante contrato de adesão a título precário.",
+        "o princípio da continuidade impede, em qualquer hipótese, a interrupção do serviço público mesmo diante de inadimplemento do usuário.",
+        "a concessão de serviço público pode ser formalizada com pessoa física ou jurídica, mediante ato administrativo unilateral e precário.",
+        "interrupção em emergência ou após aviso (técnica/segurança/inadimplemento) é lícita; concessão = PJ/consórcio; permissão = PF/PJ precária.",
         "a autorização de serviço público exige licitação prévia obrigatória na modalidade concorrência e possui natureza contratual bilateral.",
-        "a permissão de serviço público dispensa licitação prévia, por se tratar de delegação a título precário."
+        "a permissão de serviço público dispensa licitação prévia em razão de sua natureza delegatória a título precário e por adesão formal."
       ],
       "correta": 2,
       "explicacao": {
@@ -305,11 +305,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com os arts. 28 e 33 da Lei federal nº 14.133/2021 (Nova Lei de Licitações e Contratos Administrativos), é correto afirmar:",
       "alternativas": [
-        "A tomada de preços e o convite permanecem vigentes como modalidades de licitação para contratações de pequeno e médio vulto.",
-        "O pregão pode adotar como critérios de julgamento o menor preço, o maior desconto ou a técnica e preço.",
-        "O critério de julgamento de maior lance é aplicável tanto ao leilão quanto à concorrência para concessão de obras.",
-        "São modalidades de licitação o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo, e figuram entre os critérios de julgamento o menor preço, o maior desconto, a melhor técnica ou conteúdo artístico, a técnica e preço, o maior lance e o maior retorno econômico.",
-        "O critério de maior retorno econômico aplica-se exclusivamente à modalidade concurso para escolha de trabalho artístico."
+        "A tomada de preços e o convite permanecem vigentes como modalidades licitatórias para contratações de pequeno e médio vulto.",
+        "O pregão pode adotar como critérios de julgamento o menor preço, o maior desconto ou a técnica e preço para serviços comuns.",
+        "O critério de julgamento de maior lance é aplicável tanto ao leilão quanto à concorrência destinada à concessão de obras públicas.",
+        "Modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo; critérios incluem menor preço, maior desconto e retorno.",
+        "O critério de maior retorno econômico aplica-se exclusivamente à modalidade concurso voltada à escolha de trabalho artístico."
       ],
       "correta": 3,
       "explicacao": {
@@ -326,10 +326,10 @@
       "banca": "FCC",
       "enunciado": "Sobre a contratação direta prevista nos arts. 74 e 75 da Lei federal nº 14.133/2021, assinale a alternativa correta.",
       "alternativas": [
-        "A inexigibilidade ocorre quando houver inviabilidade de competição e possui rol exemplificativo, abrangendo, entre outros casos, fornecedor exclusivo, artista consagrado, serviços técnicos especializados com notória especialização, credenciamento e aquisição ou locação de imóvel com características singulares; já a dispensa pressupõe competição viável e possui rol taxativo.",
-        "Tanto as hipóteses de inexigibilidade quanto as de dispensa de licitação formam róis meramente exemplificativos, ampliáveis por analogia pelo gestor.",
-        "A contratação de profissional do setor artístico consagrado pela crítica especializada ou pela opinião pública enquadra-se como hipótese de dispensa de licitação.",
-        "O credenciamento e a aquisição de imóvel cujas características de instalações e localização tornem necessária sua escolha são hipóteses de licitação dispensável previstas no art. 75.",
+        "Inexigibilidade (rol exemplificativo, competição inviável: exclusivo, artista, notório, credenciamento, imóvel singular); dispensa (taxativo).",
+        "Tanto as hipóteses de inexigibilidade quanto as de dispensa de licitação formam róis exemplificativos, ampliáveis por analogia pelo gestor.",
+        "A contratação de profissional do setor artístico consagrado pela crítica ou opinião pública enquadra-se como hipótese de dispensa de licitação.",
+        "O credenciamento e a aquisição de imóvel com localização necessária constituem hipóteses de licitação dispensável previstas no art. 75.",
         "Na dispensa de licitação, a competição é logicamente impossível, razão pela qual o gestor é proibido de realizar procedimento licitatório."
       ],
       "correta": 0,
@@ -347,11 +347,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos do art. 125 da Lei federal nº 14.133/2021, nas alterações unilaterais promovidas pela Administração Pública nos contratos administrativos, o contratado será obrigado a aceitar, nas mesmas condições contratuais,",
       "alternativas": [
-        "acréscimos ou supressões de até 50% do valor inicial atualizado do contrato para obras, serviços ou compras em geral.",
-        "acréscimos de até 25% e supressões de até 50% do valor inicial atualizado do contrato, inclusive em reformas de edifícios.",
-        "acréscimos ou supressões de até 10% do valor inicial do contrato, dependendo de acordo bilateral qualquer alteração acima desse percentual.",
-        "acréscimos de até 50% no caso de reforma de edifício ou de equipamento, bem como supressões unilaterais igualmente de até 50% nesses mesmos contratos.",
-        "acréscimos ou supressões de até 25% do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50%."
+        "acréscimos ou supressões unilaterais de até 50% do valor inicial atualizado do contrato para obras, serviços ou compras em geral.",
+        "acréscimos de até 25% e supressões de até 50% do valor inicial atualizado do contrato, inclusive nas reformas de edifícios públicos.",
+        "acréscimos ou supressões de até 10% do valor inicial do contrato, dependendo de acordo bilateral qualquer alteração acima desse teto.",
+        "acréscimos de até 50% em reforma de edifício ou equipamento, bem como supressões unilaterais igualmente de até 50% nesses contratos.",
+        "acréscimos ou supressões de até 25% em obras, serviços ou compras, e até 50% para acréscimos em reforma de edifício ou equipamento."
       ],
       "correta": 4,
       "explicacao": {
@@ -369,10 +369,10 @@
       "enunciado": "De acordo com o art. 156 da Lei federal nº 14.133/2021, no tocante às sanções administrativas aplicáveis aos licitantes e contratados,",
       "alternativas": [
         "o impedimento de licitar e contratar produz efeitos em todos os entes federativos pelo prazo mínimo de 3 anos e máximo de 6 anos.",
-        "o impedimento de licitar e contratar impede o responsável de licitar ou contratar no âmbito da Administração direta e indireta do ente federativo que tiver aplicado a sanção, pelo prazo máximo de 3 anos, enquanto a declaração de inidoneidade alcança todos os entes federativos pelo prazo mínimo de 3 anos e máximo de 6 anos.",
+        "o impedimento vale no ente sancionador (até 3 anos), e a declaração de inidoneidade alcança todos os entes federativos (de 3 a 6 anos).",
         "a multa administrativa não pode ser aplicada cumulativamente com as sanções de advertência, impedimento ou declaração de inidoneidade.",
-        "a declaração de inidoneidade restringe-se ao órgão ou entidade sancionadora, pelo prazo máximo de 2 anos.",
-        "a advertência aplica-se a qualquer infração contratual grave, inclusive fraude à licitação ou apresentação de declaração falsa."
+        "a declaração de inidoneidade restringe-se apenas ao órgão ou entidade sancionadora, observando o prazo máximo improrrogável de 2 anos.",
+        "a advertência aplica-se a qualquer infração contratual grave, inclusive fraude à licitação ou apresentação de declaração documental falsa."
       ],
       "correta": 1,
       "explicacao": {
@@ -389,11 +389,11 @@
       "banca": "FCC",
       "enunciado": "Sobre a classificação e o regime jurídico dos bens públicos (arts. 98 a 102 do Código Civil e doutrina administrativista), é correto afirmar:",
       "alternativas": [
-        "Os edifícios onde funcionam repartições públicas, como a sede da Procuradoria Geral do Estado, classificam-se como bens de uso comum do povo.",
-        "Os bens públicos dominicais, por estarem desafetados, podem ser adquiridos por particulares mediante usucapião extraordinária.",
-        "Os bens públicos de uso comum do povo e os de uso especial são inalienáveis enquanto conservarem essa qualificação, ao passo que os bens dominicais podem ser alienados observadas as exigências da lei, sendo todos os bens públicos imprescritíveis e impenhoráveis.",
+        "Os edifícios onde funcionam repartições públicas, como a sede da Procuradoria Geral do Estado, classificam-se como de uso comum do povo.",
+        "Os bens públicos dominicais, por estarem desafetados de destinação pública, podem ser adquiridos por particulares mediante usucapião.",
+        "Uso comum e especial são inalienáveis enquanto afetados; dominicais são alienáveis na forma da lei; todos são imprescritíveis e impenhoráveis.",
         "Os bens públicos são absolutamente inalienáveis, não podendo ser vendidos pela Administração mesmo após desafetação e autorização legal.",
-        "A impenhorabilidade aplica-se apenas aos bens de uso especial, podendo os bens dominicais ser penhorados livremente para quitação de débitos fazendários."
+        "A impenhorabilidade aplica-se apenas aos bens de uso especial, podendo os dominicais ser penhorados livremente para débitos fazendários."
       ],
       "correta": 2,
       "explicacao": {
@@ -410,11 +410,11 @@
       "banca": "FCC",
       "enunciado": "No que concerne ao controle da Administração Pública, especialmente aos limites do controle judicial sobre os atos administrativos,",
       "alternativas": [
-        "o Poder Judiciário pode controlar a legalidade e a legitimidade dos atos administrativos, inclusive dos atos discricionários quanto a competência, forma, finalidade, motivo, razoabilidade e proporcionalidade, sendo-lhe vedado substituir o administrador na análise do mérito administrativo (conveniência e oportunidade).",
-        "os atos administrativos discricionários são totalmente imunes ao controle do Poder Judiciário.",
-        "o controle judicial autoriza o magistrado a revogar ato administrativo válido quando o considerar inoportuno ao interesse público.",
-        "o controle interno exercido no âmbito de cada Poder dispensa a atuação do controle externo a cargo do Poder Legislativo com auxílio do Tribunal de Contas.",
-        "a Administração Pública não pode anular seus próprios atos ilegais quando estes já estiverem sendo questionados perante o Poder Judiciário."
+        "o Judiciário controla a legalidade e legitimidade (inclusive dos discricionários), vedado substituir o administrador no mérito.",
+        "os atos administrativos discricionários são totalmente imunes ao controle de legalidade exercido pelo Poder Judiciário em qualquer ação.",
+        "o controle judicial autoriza o magistrado a revogar ato administrativo válido quando o considerar inoportuno ao interesse público atual.",
+        "o controle interno exercido em cada Poder dispensa a atuação do controle externo a cargo do Legislativo com auxílio do Tribunal de Contas.",
+        "a Administração Pública não pode anular seus próprios atos ilegais quando estes já estiverem sendo questionados perante o Judiciário."
       ],
       "correta": 0,
       "explicacao": {
@@ -431,10 +431,10 @@
       "banca": "FCC",
       "enunciado": "Sobre os atos de improbidade administrativa que atentam contra os princípios da Administração Pública (art. 11 da Lei nº 8.429/1992, com a redação dada pela Lei nº 14.230/2021), assinale a alternativa correta.",
       "alternativas": [
-        "O art. 11 mantém rol meramente exemplificativo, permitindo enquadrar qualquer violação genérica à moralidade ou à legalidade administrativa.",
+        "O art. 11 mantém rol meramente exemplificativo, permitindo enquadrar qualquer violação genérica à moralidade ou legalidade administrativa.",
         "Os atos previstos no art. 11 exigem a comprovação concomitante de dano efetivo ao erário e de enriquecimento ilícito do agente público.",
-        "Admite-se a punição por ato previsto no art. 11 na modalidade culposa quando configurada negligência grave do gestor.",
-        "O art. 11 passou a adotar rol taxativo de condutas dolosas, exigindo lesividade relevante ao bem jurídico tutelado para sancionamento, e independe do reconhecimento da produção de danos ao erário ou de enriquecimento ilícito dos agentes públicos.",
+        "Admite-se a punição por ato previsto no art. 11 na modalidade culposa quando restar configurada negligência grave do gestor público.",
+        "O art. 11 traz rol taxativo de condutas dolosas com lesividade relevante, independendo de dano ao erário ou enriquecimento ilícito.",
         "As sanções para os atos do art. 11 incluem obrigatoriamente a perda da função pública e a suspensão dos direitos políticos por até 8 anos."
       ],
       "correta": 3,
@@ -452,11 +452,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos da Lei federal nº 12.527/2011 (Lei de Acesso à Informação), quanto aos prazos de resposta, à classificação de informações sigilosas e aos recursos, é correto afirmar:",
       "alternativas": [
-        "Não sendo possível conceder acesso imediato, o órgão terá prazo de até 30 dias, prorrogável por mais 15 dias, mediante justificativa.",
-        "Não sendo possível o acesso imediato, o órgão deverá responder em prazo não superior a 20 dias, prorrogável por mais 10 dias mediante justificativa expressa com ciência ao requerente; os prazos máximos de restrição de acesso são de 25 anos (ultrassecreta), 15 anos (secreta) e 5 anos (reservada), cabendo recurso no prazo de 10 dias em caso de negativa.",
-        "As informações classificadas como secretas têm prazo máximo de restrição de 25 anos, e as reservadas, de 10 anos.",
-        "As informações pessoais relativas à intimidade, vida privada, honra e imagem terão seu acesso restrito pelo prazo máximo de 50 anos a contar da data de sua produção.",
-        "O requerente deverá apresentar motivação detalhada justificando o interesse pessoal no pedido de informação pública, sob pena de indeferimento liminar."
+        "Não sendo possível conceder acesso imediato, o órgão terá prazo de até 30 dias, prorrogável por mais 15 dias, mediante justificativa formal.",
+        "Resposta em 20 dias (+10 justificado); sigilo: 25 (ultrassecreta), 15 (secreta) e 5 anos (reservada); recurso em 10 dias da negativa.",
+        "As informações classificadas como secretas têm prazo máximo de restrição de 25 anos, e as reservadas, prazo máximo legal de 10 anos.",
+        "As informações pessoais relativas à intimidade, vida privada, honra e imagem têm acesso restrito pelo máximo de 50 anos da produção.",
+        "O requerente deverá apresentar motivação detalhada justificando o interesse pessoal no pedido de acesso, sob pena de indeferimento liminar."
       ],
       "correta": 1,
       "explicacao": {
@@ -473,11 +473,11 @@
       "banca": "FCC",
       "enunciado": "Sobre o processo administrativo eletrônico na Administração Pública e os princípios que o regem, assinale a alternativa correta.",
       "alternativas": [
-        "A tramitação eletrônica de processos administrativos afasta a incidência dos princípios do contraditório, da ampla defesa e da motivação dos atos decisórios.",
-        "O formalismo rigoroso prevalece no processo administrativo eletrônico, determinando a nulidade imediata de qualquer peça com erro formal sanável.",
-        "Os documentos nato-digitais inseridos em processo administrativo eletrônico não possuem valor probatório, exigindo impressão e autenticação em cartório.",
-        "O acesso aos autos eletrônicos de processo administrativo é vedado às partes interessadas até o trânsito em julgado da decisão administrativa.",
-        "O processo administrativo eletrônico deve assegurar integridade, autenticidade, rastreabilidade e disponibilidade dos atos e documentos digitais, observando a publicidade (ressalvadas as hipóteses legais de sigilo), o contraditório, a ampla defesa, a eficiência e o formalismo moderado."
+        "A tramitação eletrônica de processos administrativos afasta a incidência do contraditório, da ampla defesa e da motivação das decisões.",
+        "O formalismo rigoroso prevalece no processo eletrônico, determinando a nulidade imediata de qualquer peça com erro formal sanável.",
+        "Os documentos nato-digitais inseridos em processo administrativo eletrônico não têm valor probatório, exigindo impressão e cartório.",
+        "O acesso aos autos eletrônicos de processo administrativo é vedado às partes interessadas até o trânsito em julgado da decisão final.",
+        "Assegura integridade, autenticidade e rastreabilidade, preservando publicidade (salvo sigilo), contraditório, ampla defesa e formalismo moderado."
       ],
       "correta": 4,
       "explicacao": {
@@ -495,10 +495,10 @@
       "enunciado": "De acordo com o Capítulo IV (arts. 23 a 30) da Lei federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD), acerca do tratamento de dados pessoais pelo Poder Público, é correto afirmar:",
       "alternativas": [
         "Os órgãos públicos são dispensados de indicar encarregado pelo tratamento de dados pessoais (DPO), por já contarem com ouvidorias internas.",
-        "O Poder Público pode transferir livremente a entidades privadas quaisquer dados pessoais constantes de suas bases, independentemente de previsão legal ou finalidade pública.",
-        "O tratamento de dados pessoais pelo Poder Público deve atender à finalidade pública, na persecução do interesse público, para execução de competências legais ou atribuições do serviço público, exigindo transparência das hipóteses de tratamento, indicação de encarregado, manutenção dos dados em formato interoperável e estruturado e observância das restrições legais ao compartilhamento com entidades privadas.",
-        "As empresas públicas e sociedades de economia mista que atuam em regime de concorrência submetem-se integralmente ao regime do Poder Público, mesmo quando não estiverem operacionalizando políticas públicas.",
-        "Os dados pessoais mantidos pelo Poder Público devem ser armazenados exclusivamente em formato fechado e não interoperável, para impedir o uso compartilhado entre órgãos públicos."
+        "O Poder Público pode transferir livremente a entidades privadas quaisquer dados pessoais de suas bases, sem previsão legal ou finalidade.",
+        "Atende à finalidade pública, exige transparência, encarregado, formato interoperável e limites legais ao compartilhamento com privadas.",
+        "As empresas públicas e SEM em regime de concorrência submetem-se sempre ao regime público, mesmo sem operacionalizar políticas públicas.",
+        "Os dados pessoais mantidos pelo Poder Público devem ser guardados só em formato fechado e não interoperável, impedindo uso compartilhado."
       ],
       "correta": 2,
       "explicacao": {

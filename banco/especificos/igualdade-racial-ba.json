@@ -11,11 +11,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos da Lei estadual nº 13.182/2014, o Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia destina-se a",
       "alternativas": [
-        "garantir exclusivamente aos povos e comunidades tradicionais de terreiro a defesa de direitos coletivos, cabendo a legislação específica o combate à discriminação racial.",
-        "assegurar a toda a população baiana, indistintamente, a defesa de direitos individuais, vedada a tutela de direitos coletivos e difusos.",
-        "garantir à população negra a efetivação da igualdade de oportunidades, a defesa de direitos individuais, coletivos e difusos e o combate à discriminação e demais formas de intolerância racial e religiosa.",
-        "garantir à população negra a igualdade de oportunidades apenas no acesso a cargos públicos estaduais, sem abranger a intolerância religiosa.",
-        "regulamentar, no âmbito estadual, os crimes de preconceito de raça ou de cor previstos na legislação federal."
+        "garantir exclusivamente aos povos e comunidades tradicionais de terreiro a defesa de direitos coletivos, cabendo a outra lei o combate à discriminação.",
+        "assegurar a toda a população baiana, indistintamente, apenas a defesa de direitos individuais, vedando tutela de direitos coletivos e difusos.",
+        "garantir à população negra igualdade de oportunidades, direitos individuais/coletivos/difusos e combate à intolerância.",
+        "garantir à população negra a igualdade de oportunidades apenas no acesso a cargos públicos estaduais, sem abranger intolerância religiosa.",
+        "regulamentar na Bahia os crimes de racismo previstos em lei federal."
       ],
       "correta": 2,
       "explicacao": {
@@ -32,11 +32,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a definição de intolerância religiosa adotada pela Lei estadual nº 13.182/2014, é correto afirmar que ela",
       "alternativas": [
-        "restringe-se às condutas praticadas por agentes públicos no exercício de suas funções.",
-        "somente se configura quando houver dano material comprovado aos templos ou aos adeptos.",
-        "abrange apenas manifestações coletivas ou institucionais, excluídas as condutas individuais.",
-        "exige, para sua caracterização, a prática de violência física contra os adeptos da religião.",
-        "abrange manifestações individuais, coletivas ou institucionais de conteúdo depreciativo, baseadas em religião ou culto, que provoquem danos morais, materiais ou imateriais ou atentem contra os símbolos e valores das religiões afro-brasileiras."
+        "restringe-se às condutas praticadas por agentes públicos estaduais no exercício de suas funções administrativas.",
+        "só se configura com dano material comprovado a templos ou adeptos.",
+        "abrange apenas manifestações coletivas ou institucionais, excluídas condutas individuais de caráter depreciativo.",
+        "exige, para sua caracterização legal, a prática de violência física direta contra os adeptos ou líderes da religião.",
+        "abrange manifestações individuais, coletivas ou institucionais depreciativas ligadas a religião ou culto."
       ],
       "correta": 4,
       "explicacao": {
@@ -158,11 +158,11 @@
       "banca": "FCC",
       "enunciado": "Após a Lei nº 14.532/2023, a conduta de injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional",
       "alternativas": [
-        "continua prevista no art. 140, § 3º, do Código Penal, com pena de reclusão de 1 a 3 anos e multa.",
-        "passou a constituir contravenção penal, punida com prisão simples e multa.",
-        "passou a ser tipificada no art. 2º-A da Lei nº 7.716/1989, com pena de reclusão de 2 a 5 anos e multa, aumentada de metade se cometida mediante concurso de duas ou mais pessoas.",
-        "passou a ser tipificada na Lei nº 7.716/1989, com pena de detenção de 1 a 3 anos, aumentada de um terço se cometida mediante concurso de pessoas.",
-        "deixou de ser crime autônomo, sendo absorvida pelo crime de praticar discriminação previsto no art. 20 da Lei nº 7.716/1989."
+        "continua prevista no art. 140, § 3º, do Código Penal, com pena de reclusão de 1 a 3 anos e multa pecuniária.",
+        "passou a constituir mera contravenção penal, punida exclusivamente com prisão simples e pagamento de multa.",
+        "foi ao art. 2º-A da Lei 7.716/1989 (reclusão de 2 a 5 anos e multa; +1/2 em concurso de 2+ pessoas).",
+        "foi à Lei 7.716/89 com detenção de 1 a 3 anos (+1/3 em concurso).",
+        "deixou de ser crime autônomo, sendo absorvida pelo crime geral de discriminação do art. 20 da Lei 7.716/1989."
       ],
       "correta": 2,
       "explicacao": {
@@ -179,11 +179,11 @@
       "banca": "FCC",
       "enunciado": "Um servidor público estadual, durante o atendimento ao público em sua repartição, ofende a dignidade de um cidadão em razão de sua cor. Nos termos da Lei nº 7.716/1989, com a redação dada pela Lei nº 14.532/2023, a conduta",
       "alternativas": [
-        "configura apenas infração disciplinar, pois praticada no exercício da função pública.",
-        "configura injúria simples do Código Penal, de ação penal privada.",
-        "configura injúria racial, sem qualquer causa de aumento, pois a condição de funcionário público é irrelevante.",
-        "configura injúria racial, com pena aumentada de metade, por ter sido praticada em local público.",
-        "configura injúria racial, com pena aumentada de um terço até a metade, por ter sido praticada por funcionário público no exercício de suas funções."
+        "configura apenas infração disciplinar administrativa, por ter ocorrido no exercício da função pública.",
+        "configura injúria simples do Código Penal, sujeita exclusivamente a ação penal privada do ofendido.",
+        "configura injúria racial sem causa de aumento, pois a condição funcional do agente público é irrelevante.",
+        "configura injúria racial com pena aumentada de metade, apenas por ter sido praticada em repartição pública.",
+        "configura injúria racial (+1/3 até metade) por ser funcionário público no exercício das funções."
       ],
       "correta": 4,
       "explicacao": {
@@ -221,11 +221,11 @@
       "banca": "FCC",
       "enunciado": "Sobre o crime de descumprimento de decisão judicial que defere medidas protetivas de urgência, previsto no art. 24-A da Lei nº 11.340/2006, incluído pela Lei nº 13.641/2018, é correto afirmar:",
       "alternativas": [
-        "A configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas e, em caso de prisão em flagrante, apenas a autoridade judicial poderá conceder fiança.",
-        "Na hipótese de prisão em flagrante, a fiança poderá ser arbitrada pelo delegado de polícia.",
-        "Somente se configura se as medidas protetivas tiverem sido deferidas por juízo criminal.",
-        "Trata-se, atualmente, de infração de menor potencial ofensivo, punida com detenção de 3 meses a 2 anos.",
-        "A aplicação da pena prevista no art. 24-A exclui a aplicação de outras sanções cabíveis."
+        "Independe da competência civil ou criminal do juiz; no flagrante, só o juiz concede fiança.",
+        "Na hipótese de prisão em flagrante, a fiança pode ser arbitrada diretamente pelo delegado de polícia.",
+        "Só ocorre quando as medidas vêm de juízo criminal.",
+        "Trata-se atualmente de infração de menor potencial ofensivo, punida com detenção de 3 meses a 2 anos.",
+        "A aplicação da pena prevista no art. 24-A exclui automaticamente a incidência de outras sanções cabíveis."
       ],
       "correta": 0,
       "explicacao": {
@@ -242,10 +242,10 @@
       "banca": "FCC",
       "enunciado": "Na literatura sobre relações raciais (por exemplo, Silvio Almeida), distinguem-se as concepções individualista, institucional e estrutural do racismo. Segundo a concepção estrutural, o racismo",
       "alternativas": [
-        "é um desvio ético ou patológico de indivíduos isolados, combatido essencialmente por meio de sanções penais.",
-        "decorre apenas do mau funcionamento pontual de determinadas instituições, corrigível por mudanças em seus regulamentos internos.",
-        "é decorrência da própria estrutura social, ou seja, do modo “normal” como se constituem as relações políticas, econômicas, jurídicas e até familiares.",
-        "só se manifesta por atos intencionais e explícitos de discriminação, dependendo sempre de prova do dolo do agente.",
+        "é desvio individual isolado, combatido só com sanção penal.",
+        "decorre apenas do mau funcionamento pontual de instituições específicas, corrigível por novos regulamentos internos.",
+        "decorre da própria estrutura social (modo “normal” das relações políticas, econômicas e jurídicas).",
+        "só se manifesta por atos intencionais e explícitos de discriminação, dependendo sempre de prova do dolo direto.",
         "foi superado no Brasil com a abolição da escravatura e com a criminalização do racismo pela Constituição de 1988."
       ],
       "correta": 2,
@@ -263,11 +263,11 @@
       "banca": "FCC",
       "enunciado": "À luz das disposições da Constituição Federal sobre igualdade racial e de gênero, é correto afirmar que",
       "alternativas": [
-        "o repúdio ao terrorismo e ao racismo está previsto expressamente como objetivo fundamental da República Federativa do Brasil no art. 3º.",
-        "a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei, e é proibida a diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil.",
-        "a promoção do bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação, é princípio específico das relações internacionais da República no art. 4º.",
-        "a prática do racismo constitui crime inafiançável, porém prescritível, sujeito à pena de detenção, nos termos do art. 5º, XLII.",
-        "a vedação constitucional de diferença de salários prevista no art. 7º, XXX, refere-se exclusivamente aos critérios de sexo e cor, não mencionando idade nem estado civil."
+        "o repúdio ao terrorismo e ao racismo está previsto expressamente como objetivo fundamental da República no art. 3º da CF.",
+        "o racismo é inafiançável e imprescritível (reclusão), e veda-se diferença salarial por sexo, idade, cor ou estado civil.",
+        "a promoção do bem de todos sem preconceitos é princípio específico das relações internacionais previsto no art. 4º da CF.",
+        "a prática do racismo constitui crime inafiançável, porém prescritível, sujeito à pena de detenção nos termos da lei.",
+        "a vedação constitucional de diferença salarial (art. 7º, XXX) refere-se só a sexo e cor, omitindo idade e estado civil."
       ],
       "correta": 1,
       "explicacao": {
@@ -305,11 +305,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos do Artigo 1º, parágrafo 4º, da Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial (Decreto nº 65.810/1969), as medidas especiais tomadas para assegurar progresso adequado de certos grupos raciais ou étnicos que necessitem de proteção para o igual gozo de direitos humanos",
       "alternativas": [
-        "não serão consideradas discriminação racial, desde que não conduzam à manutenção de direitos separados para diferentes grupos raciais e não prossigam após alcançados os seus objetivos.",
-        "constituem discriminação racial justificada, razão pela qual devem vigorar em caráter permanente, independentemente de atingirem seus objetivos.",
-        "somente serão admitidas se voltadas a indivíduos isolados, sendo vedada a adoção de medidas especiais destinadas a grupos raciais ou étnicos.",
-        "não serão consideradas discriminação racial apenas quando previstas na constituição interna de cada Estado-Parte, dispensada qualquer limitação temporal.",
-        "serão consideradas discriminação racial reversa se implicarem tratamento preferencial no acesso à educação ou ao mercado de trabalho."
+        "não são discriminação racial, desde que não mantenham direitos separados nem prossigam após atingido o objetivo.",
+        "constituem discriminação racial justificada, devendo vigorar em caráter permanente mesmo após atingidos os objetivos.",
+        "somente serão admitidas se voltadas a indivíduos isolados, vedada a adoção de medidas especiais para grupos raciais.",
+        "não serão discriminação apenas quando previstas na constituição interna, dispensando qualquer limitação temporal.",
+        "serão sempre consideradas discriminação racial reversa se gerarem preferência na educação ou no mercado de trabalho."
       ],
       "correta": 0,
       "explicacao": {
@@ -326,11 +326,11 @@
       "banca": "FCC",
       "enunciado": "A Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância, promulgada no Brasil pelo Decreto nº 10.932/2022,",
       "alternativas": [
-        "possui status normativo supralegal, abaixo da Constituição Federal, por não ter sido aprovada sob o rito qualificado do art. 5º, § 3º, da Constituição.",
-        "tem força de lei ordinária federal, restringindo-se a definir a discriminação racial direta praticada na esfera pública.",
-        "define discriminação múltipla ou agravada como aquela que ocorre apenas quando um mesmo agente pratica reiteradamente atos de racismo contra a mesma vítima.",
-        "admite a discriminação racial indireta sempre que o critério adotado seja formalmente neutro, ainda que desprovido de justificativa razoável e legítima.",
-        "foi incorporada com equivalência de emenda constitucional e define discriminação múltipla ou agravada como a preferência, distinção, exclusão ou restrição baseada, de modo concomitante, em dois ou mais fatores de discriminação."
+        "possui status normativo supralegal, abaixo da Constituição, por não ter sido aprovada pelo rito do art. 5º, § 3º.",
+        "tem força de lei ordinária federal, restringindo-se a definir a discriminação racial direta na esfera pública.",
+        "define discriminação múltipla como aquela que ocorre só quando um agente repete atos contra a mesma vítima.",
+        "admite a discriminação racial indireta sempre que o critério for neutro, ainda que sem justificativa legítima.",
+        "tem status de emenda constitucional e define discriminação múltipla (concomitância de dois ou mais fatores)."
       ],
       "correta": 4,
       "explicacao": {
@@ -347,11 +347,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher — CEDAW (Decreto nº 4.377/2002), é correto afirmar:",
       "alternativas": [
-        "O conceito de discriminação contra a mulher limita-se às restrições ocorridas nos campos político e econômico, excluído o âmbito civil e familiar.",
-        "As medidas especiais de proteção à maternidade são consideradas discriminatórias, devendo ser substituídas por regras neutras aplicáveis indistintamente a homens e mulheres.",
-        "A adoção de medidas especiais temporárias destinadas a acelerar a igualdade de fato entre o homem e a mulher, bem como de medidas especiais de proteção à maternidade, não será considerada discriminatória.",
-        "A definição de discriminação contra a mulher prevista no Artigo 1º depende do estado civil da mulher para produzir efeitos jurídicos.",
-        "As medidas especiais temporárias previstas no Artigo 4º não podem ser encerradas, mesmo após alcançados os objetivos de igualdade de oportunidade e de tratamento."
+        "O conceito de discriminação contra a mulher limita-se aos campos político e econômico, excluindo o âmbito civil e familiar.",
+        "As medidas especiais de proteção à maternidade são discriminatórias, devendo ser substituídas por regras neutras uniformes.",
+        "Medidas especiais temporárias pela igualdade de fato e proteção à maternidade não são discriminatórias.",
+        "A definição de discriminação contra a mulher do Artigo 1º depende do estado civil da mulher para produzir efeitos jurídicos.",
+        "As medidas temporárias do art. 4º nunca podem ser encerradas."
       ],
       "correta": 2,
       "explicacao": {
@@ -369,10 +369,10 @@
       "enunciado": "Nos termos dos Artigos 1º e 2º da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher — Convenção de Belém do Pará (Decreto nº 1.973/1996), a violência contra a mulher",
       "alternativas": [
         "compreende apenas os atos ocorridos no âmbito doméstico ou familiar, desde que o agressor coabite com a vítima.",
-        "abrange a violência física, sexual e psicológica ocorrida tanto na esfera privada quanto na esfera pública, inclusive a perpetrada ou tolerada pelo Estado e seus agentes, onde quer que ocorra.",
-        "restringe-se às condutas que resultem em lesão corporal ou morte, não incluindo o sofrimento psicológico.",
-        "exclui os atos praticados na comunidade por pessoas sem vínculo familiar com a vítima, por se tratarem de violência urbana comum.",
-        "não alcança condutas omissivas de agentes estatais, exigindo ação direta e comissiva para responsabilização."
+        "abrange violência física, sexual e psicológica na esfera privada ou pública, inclusive tolerada pelo Estado.",
+        "restringe-se às condutas que resultem em lesão corporal ou morte, não incluindo o dano ou sofrimento psicológico.",
+        "exclui os atos praticados na comunidade por pessoas sem vínculo familiar, por configurarem violência urbana comum.",
+        "não alcança condutas omissivas de agentes estatais, exigindo ação direta comissiva para gerar responsabilização."
       ],
       "correta": 1,
       "explicacao": {
@@ -389,11 +389,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com o art. 5º da Lei federal nº 14.611/2023 (Lei da Igualdade Salarial), as pessoas jurídicas de direito privado com 100 ou mais empregados devem publicar semestralmente relatórios de transparência salarial e de critérios remuneratórios. Sobre essa obrigação, é correto afirmar:",
       "alternativas": [
-        "Os relatórios devem divulgar nominalmente a remuneração individual de cada empregado, prevalecendo a transparência sobre a Lei Geral de Proteção de Dados Pessoais.",
-        "A obrigação alcança apenas empresas com mais de 500 empregados e tem periodicidade anual.",
-        "Verificada desigualdade salarial, a empresa fica dispensada de elaborar plano de ação caso recolha a multa administrativa correspondente.",
-        "Os dados devem ser anonimizados, observada a proteção de dados pessoais; o descumprimento da publicação sujeita o empregador a multa administrativa de até 3% da folha de salários, limitada a 100 salários mínimos.",
-        "O plano de ação para mitigação de desigualdade identificada no relatório será elaborado unilateralmente pela diretoria da empresa, vedada a participação de entidades sindicais."
+        "Os relatórios devem divulgar nominalmente o salário de cada empregado, prevalecendo a transparência sobre a LGPD.",
+        "A obrigação alcança apenas pessoas jurídicas com mais de 500 empregados e deve ser cumprida anualmente.",
+        "Verificada desigualdade salarial, a empresa fica dispensada de plano de ação caso pague a multa administrativa.",
+        "Dados anonimizados (LGPD); omissão na publicação gera multa de até 3% da folha, limitada a 100 salários mínimos.",
+        "O plano de ação corretivo será elaborado só pela diretoria da empresa, vedada participação de sindicatos."
       ],
       "correta": 3,
       "explicacao": {
@@ -410,11 +410,11 @@
       "banca": "FCC",
       "enunciado": "A Lei federal nº 14.540/2023 instituiu o Programa de Prevenção e Enfrentamento ao Assédio Sexual e demais Crimes contra a Dignidade Sexual e à Violência Sexual. Nos termos dessa lei, é correto afirmar que o Programa",
       "alternativas": [
-        "aplica-se à administração pública direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, bem como às instituições privadas prestadoras de serviços públicos por concessão, permissão, autorização ou outra forma de delegação.",
-        "aplica-se exclusivamente aos órgãos da administração pública federal direta, cabendo a cada Estado decidir discricionariamente pela sua adoção.",
+        "abrange a Adm. direta e indireta (União/Estados/DF/Municípios) e privadas delegatárias de serviços públicos.",
+        "aplica-se apenas aos órgãos da administração federal direta, ficando facultada sua adoção por cada Estado.",
         "faculta ao servidor público comunicar fatos de que tenha conhecimento, inexistindo dever legal de denúncia.",
-        "restringe a proteção contra retaliações exclusivamente à vítima, não contemplando testemunhas ou auxiliares em investigações.",
-        "não abrange a capacitação de agentes públicos, limitando-se à aplicação de sanções disciplinares após a ocorrência do ilícito."
+        "restringe a proteção contra retaliações exclusivamente à vítima, excluindo testemunhas e auxiliares internos.",
+        "não abrange a capacitação de agentes públicos, limitando-se a sanções disciplinares após a prática do ilícito."
       ],
       "correta": 0,
       "explicacao": {
@@ -431,11 +431,11 @@
       "banca": "FCC",
       "enunciado": "A respeito dos princípios da igualdade formal e material e da jurisprudência consolidada do Supremo Tribunal Federal sobre ações afirmativas (ADPF 186 e ADC 41), é correto afirmar:",
       "alternativas": [
-        "A igualdade prevista na Constituição Federal limita-se à dimensão formal, vedando qualquer tratamento diferenciado fundado em critério étnico-racial.",
-        "Na ADPF 186, o STF declarou inconstitucionais as cotas étnico-raciais em universidades públicas, admitindo apenas critérios exclusivamente socioeconômicos.",
-        "Na ADC 41, o STF considerou ilegítima a utilização de bancas de heteroidentificação em concursos públicos, admitindo apenas a autodeclaração pura do candidato.",
-        "As ações afirmativas possuem natureza definitiva e vitalícia, pois não guardam relação com a superação de desigualdades históricas.",
-        "O STF reconheceu a constitucionalidade das ações afirmativas de reserva de vagas em universidades (ADPF 186) e em concursos públicos (ADC 41) como instrumentos transitórios de efetivação da igualdade material, admitindo critérios subsidiários de heteroidentificação, respeitada a dignidade da pessoa humana e o contraditório."
+        "A igualdade prevista na Constituição limita-se à dimensão formal, vedando diferenciação por critério étnico-racial.",
+        "Na ADPF 186, o STF declarou inconstitucionais as cotas étnico-raciais universitárias, admitindo só renda familiar.",
+        "Na ADC 41, o STF considerou ilegítima a banca de heteroidentificação, admitindo apenas autodeclaração pura.",
+        "As ações afirmativas possuem natureza definitiva e vitalícia, sem relação com a superação de desigualdades.",
+        "STF validou cotas em universidades (ADPF 186) e concursos (ADC 41), inclusive heteroidentificação com contraditório."
       ],
       "correta": 4,
       "explicacao": {
@@ -452,11 +452,11 @@
       "banca": "FCC",
       "enunciado": "Uma empresa privada estabelece, em processo seletivo para vagas administrativas sem qualquer demanda física específica, exigência aparentemente neutra de altura mínima de 1,75 m, sem justificativa razoável e legítima. Na prática, o critério exclui desproporcionalmente candidatas mulheres. À luz do Direito Antidiscriminatório e dos tratados ratificados pelo Brasil, essa prática caracteriza",
       "alternativas": [
-        "discriminação direta, pois a norma menciona expressamente o sexo como fator de exclusão.",
-        "discriminação indireta, pois um critério aparentemente neutro acarreta desvantagem desproporcional a determinado grupo sem justificativa razoável e legítima.",
-        "exercício regular da autonomia privada, insuscetível de controle por não haver intenção discriminatória explícita.",
-        "ação afirmativa lícita voltada à padronização do quadro de pessoal.",
-        "discriminação estrutural irrelevante juridicamente, pois a ausência de dolo afasta qualquer ilicitude."
+        "discriminação direta, pois a norma menciona expressamente o sexo como critério de exclusão.",
+        "discriminação indireta: critério neutro gera desvantagem desproporcional sem justificativa legítima.",
+        "exercício regular da autonomia privada, insuscetível de controle por faltar intenção discriminatória.",
+        "ação afirmativa lícita voltada à padronização estética ou funcional do quadro administrativo.",
+        "discriminação estrutural irrelevante juridicamente, pois a ausência de dolo afasta a ilicitude."
       ],
       "correta": 1,
       "explicacao": {
@@ -473,11 +473,11 @@
       "banca": "FCC",
       "enunciado": "No julgamento conjunto da Ação Direta de Inconstitucionalidade por Omissão (ADO) 26 e do Mandado de Injunção (MI) 4.733, o Supremo Tribunal Federal decidiu que, até que sobrevenha lei específica editada pelo Congresso Nacional,",
       "alternativas": [
-        "as condutas homofóbicas e transfóbicas configuram apenas ilícito civil, não podendo ser punidas na esfera penal por força da reserva legal estrita.",
-        "a homotransfobia deve ser punida exclusivamente como contravenção penal, de ação penal privada.",
-        "as condutas homofóbicas e transfóbicas enquadram-se nos tipos penais definidos na Lei nº 7.716/1989, sob a concepção social de racismo, ressalvada a liberdade religiosa, desde que não configure discurso de ódio.",
-        "o exercício da liberdade religiosa em templos foi proibido de abordar temas relacionados à sexualidade, mesmo sem incitação à violência ou discriminação.",
-        "os crimes de homotransfobia tornaram-se afiançáveis e prescritíveis, com regime distinto do previsto no art. 5º, XLII, da Constituição Federal."
+        "homofobia e transfobia configuram apenas ilícito civil, vedada punição penal pela reserva legal estrita.",
+        "a homotransfobia deve ser punida exclusivamente como contravenção penal sujeita a ação penal privada.",
+        "homofobia e transfobia enquadram-se na Lei 7.716/1989 (ressalvada liberdade religiosa sem discurso de ódio).",
+        "o exercício da liberdade religiosa em templos foi proibido de abordar sexualidade, mesmo sem incitar ódio.",
+        "os crimes de homotransfobia tornaram-se afiançáveis e prescritíveis, fora do regime do art. 5º, XLII, CF."
       ],
       "correta": 2,
       "explicacao": {
@@ -494,11 +494,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos do Decreto federal nº 8.727/2016, que dispõe sobre o uso do nome social e o reconhecimento da identidade de gênero de pessoas travestis e transexuais no âmbito da administração pública federal direta, autárquica e fundacional, é correto afirmar:",
       "alternativas": [
-        "A inclusão do nome social nos registros de sistemas de informação e documentos oficiais somente pode ser requerida no ato do ingresso no serviço público ou do primeiro atendimento.",
-        "Nos sistemas de informação e cadastros, o nome civil deve aparecer em destaque principal, ficando o nome social restrito a anotações internas.",
-        "É facultado ao órgão público recusar o uso do nome social caso o interessado ainda não tenha obtido a retificação judicial do registro civil.",
-        "A pessoa travesti ou transexual pode requerer, a qualquer tempo, a inclusão de seu nome social, devendo os cadastros e sistemas exibir o campo “nome social” em destaque, acompanhado do nome civil apenas para fins administrativos internos.",
-        "O órgão público pode empregar livremente o nome civil em qualquer ato externo, independentemente de necessidade para o interesse público ou salvaguarda de direitos de terceiros."
+        "A inclusão do nome social só pode ser requerida no ingresso no serviço público ou no primeiro atendimento.",
+        "Nos sistemas e cadastros, o nome civil aparece em destaque principal, ficando o nome social restrito a notas.",
+        "É facultado ao órgão público recusar o nome social enquanto não houver retificação judicial do registro civil.",
+        "Requerimento a qualquer tempo; campo “nome social” em destaque e nome civil restrito a fins internos.",
+        "O órgão pode empregar livremente o nome civil em qualquer ato externo, mesmo sem interesse público estrito."
       ],
       "correta": 3,
       "explicacao": {

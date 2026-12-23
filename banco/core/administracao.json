@@ -33,10 +33,10 @@
       "enunciado": "Acerca dos modelos de administração pública, é correto afirmar:",
       "alternativas": [
         "O modelo burocrático caracteriza-se pela confusão entre o patrimônio público e o privado e pelo nepotismo.",
-        "O modelo gerencial enfatiza o controle de resultados, a eficiência e a orientação ao cidadão, sem abandonar totalmente princípios burocráticos como a profissionalização e o mérito.",
-        "O modelo patrimonialista tem como fundamentos a impessoalidade, o formalismo e a meritocracia.",
+        "O gerencial foca resultados e cidadão, mantendo mérito e profissionalização burocráticos.",
+        "O patrimonialista baseia-se em impessoalidade e mérito.",
         "O modelo burocrático surgiu para superar a rigidez do gerencialismo, priorizando flexibilidade e descentralização.",
-        "O modelo gerencial privilegia o controle rígido e prévio dos procedimentos como principal forma de assegurar a eficiência."
+        "O modelo gerencial privilegia o controle rígido e prévio dos procedimentos como principal forma de assegurar eficiência."
       ],
       "correta": 1,
       "explicacao": {
@@ -74,11 +74,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com o Referencial Básico de Governança do TCU e o Decreto federal nº 9.203/2017, a governança pública compreende um conjunto de mecanismos de liderança, estratégia e controle postos em prática para",
       "alternativas": [
-        "avaliar, direcionar e monitorar a gestão, com vistas à condução de políticas públicas e à prestação de serviços de interesse da sociedade.",
-        "planejar, executar e fiscalizar diretamente as rotinas operacionais de cada setor, substituindo a função da gestão administrativa.",
+        "avaliar, direcionar e monitorar a gestão em prol de políticas públicas e da sociedade.",
+        "planejar, executar e fiscalizar diretamente as rotinas operacionais de cada setor, substituindo a gestão administrativa.",
         "centralizar a tomada de decisão na alta cúpula, eliminando a necessidade de prestação de contas e de gestão de riscos.",
         "assegurar exclusivamente a conformidade contábil das despesas, sem considerar o valor público entregue ao cidadão.",
-        "substituir os controles internos por auditorias externas periódicas, concentrando os mecanismos em normas, sanções e hierarquia."
+        "substituir controles internos por auditorias externas periódicas."
       ],
       "correta": 0,
       "explicacao": {
@@ -116,11 +116,11 @@
       "banca": "FCC",
       "enunciado": "Sobre os níveis de planejamento e os critérios de departamentalização na estrutura organizacional, é correto afirmar:",
       "alternativas": [
-        "O planejamento operacional é elaborado pela alta cúpula, tem horizonte de longo prazo e abrange a organização como um todo.",
-        "A departamentalização funcional elimina o risco de visão fragmentada entre áreas, pois integra equipes multidisciplinares em torno de entregas temporárias.",
-        "O planejamento estratégico detalha tarefas rotineiras e procedimentos individuais de curto prazo para cada posto de trabalho.",
-        "A departamentalização por processos substitui completamente a hierarquia, extinguindo a necessidade de coordenação gerencial.",
-        "O planejamento tático atua no nível intermediário, traduzindo diretrizes estratégicas em planos departamentais de médio prazo, enquanto a estrutura matricial combina critérios funcional e por projetos, gerando dupla subordinação."
+        "O planejamento operacional é elaborado pela alta cúpula, tem horizonte de longo prazo e abrange a organização toda.",
+        "A departamentalização funcional elimina a visão fragmentada, integrando equipes em torno de entregas temporárias.",
+        "O planejamento estratégico detalha tarefas rotineiras e procedimentos individuais de curto prazo para cada cargo.",
+        "A departamentalização por processos substitui completamente a hierarquia, extinguindo a coordenação gerencial.",
+        "O tático é intermediário (médio prazo); a estrutura matricial une funcional e projetos (dupla subordinação)."
       ],
       "correta": 4,
       "explicacao": {
@@ -179,11 +179,11 @@
       "banca": "FCC",
       "enunciado": "Na execução de contratos administrativos sob a ótica da boa governança contratual e da Lei nº 14.133/2021, a segregação de funções entre gestor e fiscal do contrato estabelece que compete, tipicamente,",
       "alternativas": [
-        "ao fiscal acompanhar in loco a execução do objeto, anotar ocorrências em registro próprio e atestar entregas provisórias, enquanto ao gestor cabe coordenar o acompanhamento administrativo, instruir alterações, prorrogações e eventual apuração de sanções.",
-        "ao fiscal celebrar termos aditivos de valor e aplicar diretamente multas rescisórias à contratada, cabendo ao gestor apenas conferir a presença diária dos terceirizados.",
-        "ao gestor executar exclusivamente a conferência física dos bens entregues no almoxarifado, ficando vedado a ele acompanhar o cronograma financeiro do ajuste.",
-        "ao fiscal e ao gestor acumularem obrigatoriamente as funções de pregoeiro e ordenador de despesas no mesmo processo, para acelerar o fluxo de pagamentos.",
-        "ao fiscal dispensar registros formais de falhas contratuais quando a empresa contratada prometer verbalmente a regularização no mês seguinte."
+        "ao fiscal acompanhar a execução e atestar provisoriamente; ao gestor coordenar aditivos, prazos e sanções.",
+        "ao fiscal celebrar termos aditivos e aplicar multas rescisórias, cabendo ao gestor só conferir terceirizados.",
+        "ao gestor executar só a conferência física no almoxarifado, ficando vedado acompanhar o cronograma financeiro.",
+        "ao fiscal e ao gestor acumularem sempre as funções de pregoeiro e ordenador de despesas no mesmo processo.",
+        "ao fiscal dispensar registros formais de falhas quando a contratada prometer verbalmente regularizar no mês seguinte."
       ],
       "correta": 0,
       "explicacao": {
@@ -221,9 +221,9 @@
       "banca": "FCC",
       "enunciado": "Para reduzir o tempo de tramitação de processos, uma equipe aplicou o ciclo PDCA e utilizou duas ferramentas: a primeira organizou as possíveis causas raiz do atraso em categorias (método, mão de obra, máquina, material, medida e meio ambiente); a segunda priorizou os poucos tipos de falhas responsáveis por cerca de 80% das ocorrências. Essas ferramentas são, respectivamente,",
       "alternativas": [
-        "5W2H e fluxograma.",
+        "plano 5W2H e fluxograma de processos.",
         "gráfico de controle e folha de verificação.",
-        "diagrama de Pareto e histograma.",
+        "diagrama de Pareto e histograma estatístico.",
         "diagrama de Ishikawa e diagrama de Pareto.",
         "matriz GUT e diagrama de dispersão."
       ],
@@ -242,11 +242,11 @@
       "banca": "FCC",
       "enunciado": "À luz do modelo COSO e do modelo das três linhas (ou três linhas de defesa) na gestão de riscos e controles internos no setor público, é correto afirmar:",
       "alternativas": [
-        "A primeira linha corresponde à auditoria interna, que deve executar os controles diários das operações administrativas.",
-        "A primeira linha engloba os gestores operacionais responsáveis por gerenciar riscos e aplicar controles no dia a dia; a segunda linha apoia e monitora gestão de riscos e conformidade; e a terceira linha é a auditoria interna, que presta avaliação independente.",
-        "O apetite a risco representa a eliminação absoluta de toda incerteza organizacional, pois órgãos públicos não podem conviver com riscos residuais.",
-        "A mitigação de riscos consiste exclusivamente em transferir o risco a terceiros mediante contratação de seguro, sendo vedada a adoção de controles preventivos internos.",
-        "O controle interno é responsabilidade exclusiva da controladoria ou auditoria interna, dispensando a participação dos servidores das áreas finalísticas."
+        "A primeira linha é a auditoria interna nos controles diários.",
+        "1ª linha: gestores (controles diários); 2ª: riscos/conformidade; 3ª: auditoria interna independente.",
+        "O apetite a risco representa a eliminação absoluta de toda incerteza, vedando convivência com risco residual.",
+        "Mitigar riscos consiste só em transferir a terceiros via seguro, vedada a adoção de controles preventivos.",
+        "O controle interno cabe apenas à controladoria ou auditoria interna, dispensando as áreas finalísticas."
       ],
       "correta": 1,
       "explicacao": {
@@ -263,11 +263,11 @@
       "banca": "FCC",
       "enunciado": "O Balanced Scorecard (BSC) traduz a estratégia organizacional em objetivos e indicadores equilibrados sob quatro perspectivas clássicas. Acerca de sua estrutura e aplicação ao setor público, é correto afirmar:",
       "alternativas": [
-        "Suas quatro perspectivas são planejamento, organização, direção e controle, sendo os indicadores exclusivamente financeiros.",
-        "A perspectiva de aprendizado e crescimento trata da satisfação dos cidadãos e da imagem institucional perante a sociedade.",
-        "A perspectiva de processos internos concentra-se na lucratividade de curto prazo e no retorno sobre o capital investido.",
-        "O BSC dispensa relações de causa e efeito entre indicadores, pois cada perspectiva é avaliada de forma isolada e sem vínculo com o mapa estratégico.",
-        "Suas quatro perspectivas são financeira, clientes, processos internos e aprendizado e crescimento; no setor público, a perspectiva financeira costuma atuar como restrição orçamentária ou meio, colocando-se a missão institucional e o atendimento ao cidadão no topo."
+        "Suas quatro perspectivas são planejamento, organização, direção e controle, apenas com indicadores financeiros.",
+        "Aprendizado e crescimento mede satisfação dos cidadãos.",
+        "A perspectiva de processos internos concentra-se na lucratividade de curto prazo e no retorno sobre o capital.",
+        "O BSC dispensa relações de causa e efeito, pois cada perspectiva é avaliada de forma isolada do mapa estratégico.",
+        "Financeira, clientes, processos e aprendizado; no setor público, a missão/cidadão vai ao topo."
       ],
       "correta": 4,
       "explicacao": {
@@ -305,11 +305,11 @@
       "banca": "FCC",
       "enunciado": "A gestão por competências na Administração Pública orienta ações de recrutamento, capacitação e avaliação de desempenho com base no modelo CHA e no mapeamento de lacunas (gaps). Nesse contexto, é correto afirmar:",
       "alternativas": [
-        "Competência limita-se aos títulos acadêmicos e ao tempo de serviço do servidor, independentemente de sua entrega no trabalho.",
-        "No modelo CHA, a letra A representa a autoridade hierárquica conferida ao cargo ocupado pelo servidor.",
-        "A competência articula conhecimentos (saber), habilidades (saber fazer) e atitudes (querer fazer), e o mapeamento de lacunas compara as competências necessárias à estratégia do órgão com as já existentes na equipe para direcionar capacitações.",
-        "O mapeamento de lacunas deve ser realizado apenas após a realização dos cursos de treinamento, para justificar o orçamento já gasto.",
-        "Atitudes correspondem ao domínio teórico das normas legais, enquanto conhecimentos equivalem à predisposição comportamental do servidor."
+        "Competência limita-se aos títulos acadêmicos e ao tempo de serviço, independentemente da entrega no trabalho.",
+        "No CHA, a letra A indica autoridade hierárquica do cargo.",
+        "CHA une conhecimentos, habilidades e atitudes; o mapeamento de gaps orienta capacitações.",
+        "O mapeamento de lacunas ocorre apenas após os cursos de treinamento, para justificar o orçamento já gasto.",
+        "Atitudes correspondem ao domínio teórico das normas, enquanto conhecimentos equivalem à postura do servidor."
       ],
       "correta": 2,
       "explicacao": {
@@ -326,11 +326,11 @@
       "banca": "FCC",
       "enunciado": "Considerando as teorias motivacionais de Maslow, Herzberg e Vroom no comportamento organizacional, é correto afirmar:",
       "alternativas": [
-        "Para Herzberg, melhores salários e condições físicas adequadas são fatores motivacionais capazes de gerar, por si sós, alto nível de motivação duradoura.",
-        "Na teoria dos dois fatores de Herzberg, fatores higiênicos (extrínsecos, como salário e ambiente físico) evitam a insatisfação, enquanto fatores motivacionais (intrínsecos, como realização e reconhecimento) geram efetiva satisfação e motivação.",
-        "Na hierarquia de Maslow, as necessidades de autorrealização ocupam a base da pirâmide e devem ser atendidas antes das necessidades fisiológicas.",
-        "Na teoria da expectativa de Vroom, a motivação independe do valor atribuído pelo indivíduo à recompensa (valência), bastando que o chefe ordene a tarefa.",
-        "Segundo Herzberg, o oposto de satisfação no trabalho é a insatisfação, razão pela qual corrigir falhas salariais produz automaticamente motivação elevada."
+        "Para Herzberg, melhores salários e ambiente físico são motivacionais capazes de gerar motivação duradoura.",
+        "Em Herzberg, higiênicos evitam insatisfação; motivacionais (realização/reconhecimento) geram satisfação.",
+        "Na hierarquia de Maslow, a autorrealização ocupa a base da pirâmide e precede as necessidades fisiológicas.",
+        "Na teoria de Vroom, a motivação independe do valor dado à recompensa (valência), bastando ordem superior.",
+        "Segundo Herzberg, o oposto de satisfação é insatisfação, logo corrigir salários gera motivação elevada."
       ],
       "correta": 1,
       "explicacao": {
@@ -368,11 +368,11 @@
       "banca": "FCC",
       "enunciado": "No estudo do comportamento organizacional, a distinção correta entre cultura organizacional e clima organizacional estabelece que",
       "alternativas": [
-        "a cultura consiste no conjunto profundo e mais estável de valores, crenças e pressupostos compartilhados (manifestos inclusive em artefatos visíveis), enquanto o clima reflete a percepção compartilhada e mais transitória dos servidores sobre o ambiente de trabalho em dado momento.",
-        "o clima organizacional é imutável e independe do estilo de liderança, ao passo que a cultura se altera completamente a cada semana conforme o humor da equipe.",
-        "cultura e clima são sinônimos exatos, pois ambos medem exclusivamente o nível de remuneração praticado pelo órgão.",
-        "na classificação de Edgar Schein, os pressupostos básicos representam a camada mais superficial e facilmente visível da cultura, como o layout físico e os uniformes.",
-        "a pesquisa de clima organizacional serve para punir servidores insatisfeitos, não tendo relação com o diagnóstico do ambiente interno."
+        "cultura é mais profunda e estável (valores/pressupostos); clima é percepção mais transitória do ambiente.",
+        "o clima organizacional é imutável e independe da liderança, enquanto a cultura muda toda semana.",
+        "cultura e clima são sinônimos exatos, pois ambos medem só o nível de remuneração praticado no órgão.",
+        "em Edgar Schein, os pressupostos básicos são a camada mais superficial e visível (layout e uniformes).",
+        "a pesquisa de clima serve para punir servidores insatisfeitos, sem relação com diagnóstico interno."
       ],
       "correta": 0,
       "explicacao": {
@@ -410,11 +410,11 @@
       "banca": "FCC",
       "enunciado": "No modelo clássico de mudança organizacional proposto por Kurt Lewin, a sequência correta das etapas para conduzir uma transformação sustentável na rotina de um órgão público é",
       "alternativas": [
-        "planejar, executar e auditar, dispensando o engajamento das pessoas afetadas.",
+        "planejar, executar e auditar, dispensando o engajamento das pessoas afetadas pela mudança.",
         "recongelar, descongelar e movimentar, iniciando pela fixação de normas antes do diagnóstico.",
-        "descongelar (preparar e quebrar a inércia do status quo), mudar/movimentar (implementar novos comportamentos e processos) e recongelar (estabilizar e incorporar a mudança à cultura).",
-        "mudar, competir e substituir, priorizando a imposição coercitiva para eliminar resistências imediatamente.",
-        "descongelar, delegar e desmobilizar, mantendo a organização em estado permanente de ruptura sem consolidação."
+        "descongelar (quebrar status quo), mudar/movimentar (implementar) e recongelar (estabilizar).",
+        "mudar, competir e substituir, priorizando imposição coercitiva para eliminar resistências.",
+        "descongelar, delegar e desmobilizar, mantendo a organização em ruptura sem consolidação."
       ],
       "correta": 2,
       "explicacao": {
@@ -431,11 +431,11 @@
       "banca": "FCC",
       "enunciado": "A respeito da inovação na Administração Pública contemporânea, é correto afirmar:",
       "alternativas": [
-        "Inovar no setor público resume-se à compra de softwares avançados, não abrangendo redesenho de serviços, processos ou modelos de atendimento.",
-        "A inovação pode ser incremental (aprimoramentos contínuos em serviços existentes) ou radical/disruptiva, e ganha efetividade quando envolve prototipagem, laboratórios de inovação e coprodução com foco nas necessidades do cidadão.",
-        "Por força do princípio da legalidade, órgãos públicos são proibidos de testar soluções em ambiente controlado ou de adotar abordagens centradas no usuário, como o design thinking.",
-        "A inovação pública prescinde de tolerância controlada ao erro durante experimentos e protótipos, pois toda iniciativa deve nascer definitiva e sem ajustes.",
-        "A coprodução de serviços públicos significa transferir integralmente a responsabilidade estatal para empresas privadas, excluindo a participação social."
+        "Inovar no setor público resume-se a comprar softwares avançados, sem redesenho de serviços ou atendimento.",
+        "Pode ser incremental ou radical, usando prototipagem, laboratórios e coprodução focada no cidadão.",
+        "Pela legalidade, órgãos públicos não podem testar em ambiente controlado nem usar design thinking.",
+        "A inovação pública prescinde de tolerância controlada ao erro, pois tudo deve nascer definitivo.",
+        "A coprodução de serviços públicos significa transferir tudo à iniciativa privada sem participação social."
       ],
       "correta": 1,
       "explicacao": {
@@ -473,11 +473,11 @@
       "banca": "FCC",
       "enunciado": "Segundo a teoria arquivística das três idades e os instrumentos de gestão documental aplicados aos órgãos públicos, é correto afirmar:",
       "alternativas": [
-        "Os documentos percorrem as fases corrente (uso frequente junto ao setor produtor), intermediária (uso pouco frequente, aguardando destinação) e permanente (valor histórico, probatório ou informativo de guarda definitiva), sendo a tabela de temporalidade o instrumento que fixa prazos de guarda e destinação final.",
-        "Documentos do arquivo permanente podem ser eliminados a qualquer momento por decisão do setor de protocolo, desde que estejam digitalizados.",
-        "O arquivo intermediário reúne apenas documentos de valor histórico definitivo, sendo vedada a eliminação de documentos nessa fase.",
-        "A tabela de temporalidade aplica-se exclusivamente a documentos em papel, não alcançando processos eletrônicos.",
-        "O valor primário do documento surge somente na fase permanente, quando cessam seus efeitos administrativos e jurídicos."
+        "Fases corrente, intermediária e permanente; a tabela de temporalidade fixa prazos e destinação.",
+        "Documentos do arquivo permanente podem ser eliminados pelo protocolo sempre que forem digitalizados.",
+        "O arquivo intermediário reúne só documentos de valor histórico definitivo, vedada eliminação nele.",
+        "A tabela de temporalidade aplica-se exclusivamente a documentos em papel, excluindo os eletrônicos.",
+        "O valor primário do documento surge apenas na fase permanente, cessados seus efeitos administrativos."
       ],
       "correta": 0,
       "explicacao": {
@@ -494,11 +494,11 @@
       "banca": "FCC",
       "enunciado": "No modelo SECI de criação do conhecimento organizacional de Nonaka e Takeuchi, quando um analista experiente transforma sua prática acumulada em um manual padronizado de procedimentos e, posteriormente, um servidor recém-empossado estuda esse manual e o incorpora à sua rotina prática, ocorrem, respectivamente, os processos de",
       "alternativas": [
-        "socialização e combinação.",
-        "combinação e externalização.",
+        "socialização e combinação de registros.",
+        "combinação e externalização de práticas.",
         "externalização e internalização.",
-        "internalização e socialização.",
-        "externalização e combinação."
+        "internalização e socialização direta.",
+        "externalização e combinação documental."
       ],
       "correta": 2,
       "explicacao": {

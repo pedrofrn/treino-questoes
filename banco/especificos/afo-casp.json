@@ -53,11 +53,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com o Manual de Contabilidade Aplicada ao Setor Público (MCASP), sob o enfoque patrimonial, as variações patrimoniais aumentativas e diminutivas devem ser reconhecidas",
       "alternativas": [
-        "pelo regime de caixa, no momento do efetivo recebimento ou pagamento.",
-        "pelo regime misto: caixa para as receitas e competência para as despesas, conforme o art. 35 da Lei nº 4.320/1964.",
-        "pelo regime de competência, independentemente de recebimento ou pagamento, sem prejuízo de, no enfoque orçamentário, pertencerem ao exercício as receitas nele arrecadadas e as despesas nele legalmente empenhadas.",
-        "pelo regime de competência apenas quando houver prévio empenho da despesa ou lançamento da receita.",
-        "pelo regime de caixa para as variações aumentativas e pelo regime de competência para as diminutivas."
+        "pelo regime de caixa, exclusivamente no momento do efetivo recebimento ou pagamento financeiro.",
+        "pelo regime misto: caixa para as receitas e competência para as despesas, conforme o art. 35 da Lei 4.320/64.",
+        "pelo regime de competência (sem prejuízo do enfoque orçamentário: arrecadadas e empenhadas).",
+        "pelo regime de competência somente quando houver prévio empenho da despesa ou lançamento da receita.",
+        "pelo regime de caixa para variações aumentativas e pelo regime de competência para as diminutivas."
       ],
       "correta": 2,
       "explicacao": {
@@ -116,11 +116,11 @@
       "banca": "FCC",
       "enunciado": "Nos termos do art. 165 da Constituição Federal e da Lei de Responsabilidade Fiscal (LC nº 101/2000), a Lei de Diretrizes Orçamentárias (LDO)",
       "alternativas": [
-        "compreende as metas e prioridades da Administração Pública, orienta a elaboração da LOA, dispõe sobre alterações na legislação tributária e deve ser integrada pelos Anexos de Metas Fiscais e de Riscos Fiscais.",
-        "estabelece, de forma regionalizada, as diretrizes, objetivos e metas da Administração Pública para as despesas de capital e para as relativas aos programas de duração continuada, com vigência de quatro anos.",
-        "compreende o orçamento fiscal, o orçamento de investimento das empresas estatais e o orçamento da seguridade social.",
-        "tem vigência coincidente com o mandato do Chefe do Poder Executivo, entrando em vigor no primeiro dia de janeiro do primeiro ano de mandato.",
-        "dispensa o Anexo de Riscos Fiscais quando o ente federativo não possuir passivos contingentes inscritos em dívida ativa."
+        "compreende metas e prioridades, orienta a LOA, trata de alterações tributárias e traz Anexos de Metas e Riscos Fiscais.",
+        "estabelece de forma regionalizada diretrizes, objetivos e metas para despesas de capital e programas continuados (4 anos).",
+        "compreende os orçamentos fiscal, de investimento das estatais e da seguridade social para todo o exercício financeiro.",
+        "tem vigência coincidente com o mandato do Chefe do Executivo, iniciando em 1º de janeiro do primeiro ano de governo.",
+        "dispensa o Anexo de Riscos Fiscais sempre que o ente federativo não possuir passivos contingentes em dívida ativa."
       ],
       "correta": 0,
       "explicacao": {
@@ -137,11 +137,11 @@
       "banca": "FCC",
       "enunciado": "Segundo o art. 166, § 3º, da Constituição Federal, as emendas parlamentares ao projeto de lei do orçamento anual somente podem ser aprovadas caso",
       "alternativas": [
-        "indiquem como fonte de recursos a anulação de dotações destinadas a despesas com pessoal e seus encargos ou ao serviço da dívida.",
-        "sejam compatíveis apenas com a Lei de Diretrizes Orçamentárias, dispensada a compatibilidade com o Plano Plurianual.",
-        "sejam compatíveis com o PPA e a LDO e indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, excluídas as que incidam sobre dotações para pessoal e seus encargos, serviço da dívida e transferências tributárias constitucionais para Estados, Municípios e Distrito Federal.",
-        "aumentem a previsão da receita corrente líquida por mera estimativa política, independentemente de erro ou omissão de ordem técnica ou legal.",
-        "sejam apresentadas exclusivamente pelo Poder Executivo após a votação em plenário pelo Poder Legislativo."
+        "indiquem como fonte a anulação de dotações destinadas a despesas com pessoal e encargos ou ao serviço da dívida.",
+        "sejam compatíveis apenas com a Lei de Diretrizes Orçamentárias, dispensada compatibilidade com o Plano Plurianual.",
+        "sejam compatíveis com PPA/LDO e anulem despesas, exceto pessoal, serviço da dívida e transferências constitucionais.",
+        "aumentem a previsão da receita corrente líquida por estimativa política, mesmo sem erro ou omissão técnica ou legal.",
+        "sejam apresentadas exclusivamente pelo Poder Executivo após o encerramento da votação em plenário pelo Legislativo."
       ],
       "correta": 2,
       "explicacao": {
@@ -158,11 +158,11 @@
       "banca": "FCC",
       "enunciado": "Sobre os princípios orçamentários previstos na Constituição Federal e na Lei nº 4.320/1964, é correto afirmar que",
       "alternativas": [
-        "o princípio da exclusividade proíbe que a LOA contenha autorização para abertura de créditos suplementares e contratação de operações de crédito por antecipação de receita.",
-        "o princípio do orçamento bruto determina que as receitas tributárias sejam registradas na LOA já deduzidas as despesas com sua arrecadação e fiscalização.",
-        "o princípio da não afetação veda a vinculação de receita de taxas e contribuições de melhoria a órgão, fundo ou despesa específica.",
-        "o princípio da exclusividade determina que a LOA não conterá dispositivo estranho à previsão da receita e à fixação da despesa, ressalvadas a autorização para abertura de créditos suplementares e a contratação de operações de crédito, ainda que por antecipação de receita.",
-        "o princípio da universalidade exige que a LOA registre apenas as receitas correntes e as despesas de capital, deixando as demais em orçamento paralelo."
+        "a exclusividade proíbe que a LOA traga autorização para créditos suplementares e operações de crédito por ARO.",
+        "o orçamento bruto determina que receitas tributárias sejam registradas já deduzidas as despesas de arrecadação.",
+        "a não afetação veda vincular a receita de taxas e contribuições de melhoria a órgão, fundo ou despesa específica.",
+        "a exclusividade veda matéria estranha na LOA, salvo créditos suplementares e operações de crédito (inclusive ARO).",
+        "a universalidade exige que a LOA registre só receitas correntes e despesas de capital, isolando as demais fora."
       ],
       "correta": 3,
       "explicacao": {
@@ -179,11 +179,11 @@
       "banca": "FCC",
       "enunciado": "Segundo a Lei nº 4.320/1964 e a doutrina de Direito Financeiro, classificam-se como receita derivada e como receita orçamentária de capital, respectivamente,",
       "alternativas": [
-        "os aluguéis de imóveis públicos e a arrecadação de impostos.",
-        "a arrecadação de impostos e a receita proveniente de alienação de bens móveis inservíveis ou amortização de empréstimos concedidos.",
-        "os dividendos de empresas estatais e a receita de contribuições sociais.",
-        "a receita de taxas de poder de polícia e a receita patrimonial de juros de aplicações financeiras.",
-        "as operações de crédito e a cobrança da dívida ativa tributária."
+        "os aluguéis de imóveis públicos e a arrecadação tributária de impostos estaduais.",
+        "impostos e alienação de bens móveis inservíveis ou amortização de empréstimos.",
+        "os dividendos de empresas estatais e a receita ordinária de contribuições sociais.",
+        "taxas pelo poder de polícia e receita patrimonial de juros de aplicações financeiras.",
+        "as operações de crédito contratadas e a cobrança judicial da dívida ativa tributária."
       ],
       "correta": 1,
       "explicacao": {
@@ -200,11 +200,11 @@
       "banca": "FCC",
       "enunciado": "A respeito dos estágios da receita pública previstos na Lei nº 4.320/1964 e no Manual de Contabilidade Aplicada ao Setor Público (MCASP), assinale a alternativa correta.",
       "alternativas": [
-        "O recolhimento precede a arrecadação, consistindo na entrega dos recursos pelos contribuintes aos agentes arrecadadores.",
-        "Toda e qualquer receita pública, inclusive doações e operações de crédito, passa obrigatoriamente pelo estágio do lançamento.",
-        "A arrecadação é o ato da repartição competente que verifica a procedência do crédito fiscal e a pessoa que lhe é devedora e inscreve o débito desta.",
-        "O princípio da unidade de tesouraria impede que os recursos arrecadados sejam transferidos à conta única do Tesouro, exigindo contas segregadas por tributo.",
-        "O recolhimento é a transferência dos valores arrecadados à conta específica do Tesouro, responsável pela administração e controle da arrecadação e pela programação financeira, observando-se o princípio da unidade de tesouraria."
+        "O recolhimento precede a arrecadação, consistindo na entrega dos valores pelos contribuintes aos arrecadadores.",
+        "Toda receita pública, inclusive doações e operações de crédito, passa obrigatoriamente pelo estágio do lançamento.",
+        "A arrecadação é o ato da repartição que verifica a procedência do crédito fiscal e inscreve o débito do devedor.",
+        "A unidade de tesouraria impede transferir recursos à conta única, exigindo contas segregadas para cada tributo.",
+        "O recolhimento transfere os valores arrecadados à conta específica do Tesouro (unidade de tesouraria)."
       ],
       "correta": 4,
       "explicacao": {
@@ -242,11 +242,11 @@
       "banca": "FCC",
       "enunciado": "Sobre os créditos adicionais disciplinados pela Constituição Federal e pela Lei nº 4.320/1964, é correto afirmar que",
       "alternativas": [
-        "os créditos suplementares destinam-se a despesas para as quais não haja dotação orçamentária específica e podem ser reabertos no exercício seguinte se abertos nos últimos quatro meses do ano.",
-        "os créditos especiais destinam-se ao reforço de dotação orçamentária já existente e independem de autorização legislativa prévia.",
-        "os créditos extraordinários dependem de prévia autorização legislativa específica e de prévia indicação da fonte de recursos antes de sua abertura.",
-        "os créditos especiais e extraordinários têm vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que podem ser reabertos nos limites de seus saldos e incorporados ao orçamento do exercício subsequente.",
-        "todos os créditos adicionais, inclusive os suplementares, têm vigência plurianual coincidente com a vigência do Plano Plurianual."
+        "suplementares cobrem despesas sem dotação específica e podem ser reabertos se promulgados nos últimos 4 meses.",
+        "especiais destinam-se ao reforço de dotação orçamentária já existente e independem de autorização legislativa.",
+        "extraordinários dependem de prévia autorização legislativa específica e de prévia indicação de fonte de recursos.",
+        "especiais e extraordinários vigentes nos últimos 4 meses podem ser reabertos no saldo para o exercício seguinte.",
+        "todos os créditos adicionais, inclusive suplementares, têm vigência plurianual coincidente com o Plano Plurianual."
       ],
       "correta": 3,
       "explicacao": {
@@ -263,11 +263,11 @@
       "banca": "FCC",
       "enunciado": "Conforme o art. 43 da Lei nº 4.320/1964, a abertura dos créditos suplementares e especiais depende da existência de recursos disponíveis para ocorrer à despesa e será precedida de exposição justificativa. Consideram-se recursos disponíveis para esse fim, desde que não comprometidos,",
       "alternativas": [
-        "exclusivamente o excesso de arrecadação e a anulação total de dotações de pessoal.",
-        "o superávit patrimonial apurado na Demonstração das Variações Patrimoniais e o produto de operações de crédito não autorizadas.",
-        "o superávit financeiro apurado em balanço patrimonial do exercício anterior, o excesso de arrecadação, a anulação parcial ou total de dotações orçamentárias ou de créditos adicionais e o produto de operações de crédito autorizadas.",
-        "o superávit orçamentário do exercício anterior, as receitas extraorçamentárias e os depósitos de terceiros em poder do Tesouro.",
-        "a diferença positiva entre o ativo permanente e o passivo permanente apurada no Balanço Patrimonial do exercício anterior."
+        "exclusivamente o excesso de arrecadação e a anulação total de dotações destinadas a pessoal ativo.",
+        "o superávit patrimonial apurado na DVP e o produto de operações de crédito ainda não autorizadas em lei.",
+        "superávit financeiro anterior, excesso de arrecadação, anulação de dotações e operações de crédito autorizadas.",
+        "o superávit orçamentário do exercício anterior, receitas extraorçamentárias e depósitos de terceiros no Tesouro.",
+        "a diferença positiva entre ativo permanente e passivo permanente apurada no Balanço Patrimonial anterior."
       ],
       "correta": 2,
       "explicacao": {
@@ -284,11 +284,11 @@
       "banca": "FCC",
       "enunciado": "Em relação às modalidades de empenho, aos restos a pagar e às despesas de exercícios anteriores (DEA), conforme a Lei nº 4.320/1964, é correto afirmar:",
       "alternativas": [
-        "O empenho global é utilizado para despesas cujo montante não se pode determinar previamente, como o consumo mensal de energia elétrica.",
-        "Consideram-se restos a pagar processados as despesas regularmente empenhadas até 31 de dezembro que ainda não passaram pelo estágio da liquidação.",
-        "As despesas de exercícios anteriores correspondem a despesas que não precisam de dotação orçamentária própria no orçamento vigente, sendo pagas à conta de restos a pagar.",
-        "O empenho por estimativa é aquele destinado a despesas de valor fixo e pagamento em parcela única.",
-        "Consideram-se restos a pagar as despesas empenhadas mas não pagas até o dia 31 de dezembro, distinguindo-se as processadas das não processadas; já os compromissos reconhecidos após o encerramento do exercício podem ser pagos à conta de dotação específica de Despesas de Exercícios Anteriores (DEA)."
+        "O empenho global é usado para despesas cujo montante não se determina antes, como consumo mensal de energia.",
+        "Consideram-se restos a pagar processados as despesas empenhadas até 31/12 que ainda não passaram por liquidação.",
+        "Despesas de exercícios anteriores dispensam dotação orçamentária própria, sendo pagas à conta de restos a pagar.",
+        "O empenho por estimativa destina-se exclusivamente a despesas de valor fixo e pagamento em parcela única.",
+        "Restos a pagar são empenhadas e não pagas até 31/12; DEA paga compromissos encerrados em dotação específica."
       ],
       "correta": 4,
       "explicacao": {
@@ -305,11 +305,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a Lei de Responsabilidade Fiscal (LC nº 101/2000) e a Constituição Federal, assinale a alternativa correta sobre gestão fiscal responsável.",
       "alternativas": [
-        "A concessão de benefício tributário de que decorra renúncia de receita dispensa estimativa do impacto orçamentário-financeiro se o benefício vigorar apenas no exercício em curso.",
-        "É vedado ao titular de Poder ou órgão, nos últimos dois quadrimestres do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito.",
-        "A chamada regra de ouro proíbe que as despesas de capital excedam o montante das operações de crédito em cada exercício financeiro.",
-        "A vedação de contrair obrigação de despesa sem disponibilidade de caixa aplica-se apenas nos últimos 90 dias do mandato do Chefe do Poder Executivo.",
-        "A renúncia de receita exige cumulativamente que a perda seja considerada na estimativa da LOA e que haja aumento de alíquota de tributos em valor dobrado."
+        "A concessão de benefício tributário com renúncia de receita dispensa estimativa de impacto se valer só no exercício.",
+        "Nos últimos 2 quadrimestres do mandato, veda-se contrair obrigação sem caixa para cumpri-la ou cobrir parcelas futuras.",
+        "A regra de ouro proíbe que as despesas de capital excedam o montante das operações de crédito em cada exercício.",
+        "A vedação de contrair despesa sem disponibilidade de caixa aplica-se apenas nos últimos 90 dias do mandato.",
+        "A renúncia de receita exige considerá-la na LOA e elevar simultaneamente alíquotas de tributos em valor dobrado."
       ],
       "correta": 1,
       "explicacao": {
@@ -326,11 +326,11 @@
       "banca": "FCC",
       "enunciado": "No tocante aos relatórios de transparência da Lei de Responsabilidade Fiscal e ao sistema constitucional de controle dos orçamentos (arts. 70 a 74 da CF), é correto afirmar que",
       "alternativas": [
-        "o Relatório Resumido da Execução Orçamentária (RREO) tem periodicidade bimestral, o Relatório de Gestão Fiscal (RGF) tem periodicidade quadrimestral, e o controle externo é exercido pelo Poder Legislativo com o auxílio do Tribunal de Contas, competindo a este apreciar mediante parecer prévio as contas anuais do Chefe do Executivo e julgar as contas dos administradores públicos.",
-        "o RREO é emitido quadrimestralmente por todos os Poderes, enquanto o RGF é publicado bimestralmente apenas pelo Poder Executivo.",
-        "compete ao Tribunal de Contas julgar definitivamente as contas prestadas anualmente pelo Governador do Estado, dispensada deliberação da Assembleia Legislativa.",
-        "os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, podem aguardar o encerramento do mandato para comunicá-la ao Tribunal de Contas, sem risco de responsabilidade solidária.",
-        "a fiscalização contábil, financeira e orçamentária limita-se aos aspectos de legalidade formal, não abrangendo legitimidade nem economicidade."
+        "o RREO é bimestral, o RGF é quadrimestral, e o TC emite parecer prévio às contas do Executivo e julga administradores.",
+        "o RREO é emitido quadrimestralmente por todos os Poderes, enquanto o RGF é publicado bimestralmente pelo Executivo.",
+        "compete ao Tribunal de Contas julgar definitivamente as contas anuais do Governador, dispensando a Assembleia.",
+        "o controle interno pode aguardar o fim do mandato para comunicar ilegalidades ao TC, sem responsabilidade solidária.",
+        "a fiscalização contábil, financeira e orçamentária limita-se à legalidade formal, excluindo legitimidade e economicidade."
       ],
       "correta": 0,
       "explicacao": {
@@ -347,11 +347,11 @@
       "banca": "FCC",
       "enunciado": "Conforme a NBC TSP Estrutura Conceitual e o Manual de Contabilidade Aplicada ao Setor Público (MCASP), o objeto e o campo de aplicação da Contabilidade Aplicada ao Setor Público (CASP) caracterizam-se pelo seguinte:",
       "alternativas": [
-        "Seu objeto é exclusivamente o orçamento público aprovado pela LOA, aplicando-se apenas aos órgãos da Administração direta.",
-        "Seu objeto é o fluxo de caixa do Tesouro, sendo obrigatória inclusive para todas as empresas estatais independentes.",
-        "Seu campo de aplicação exclui autarquias e fundações públicas, que seguem integralmente a contabilidade societária privada.",
-        "Seu objeto é apenas o resultado fiscal primário, não abrangendo bens de uso comum do povo nem passivos atuariais.",
-        "Seu objeto é o patrimônio público, e seu campo de aplicação abrange obrigatoriamente os órgãos da Administração direta, as autarquias, as fundações públicas, os fundos especiais e as empresas estatais dependentes."
+        "Seu objeto é exclusivamente o orçamento aprovado pela LOA, aplicando-se apenas aos órgãos da Administração direta.",
+        "Seu objeto é o fluxo de caixa do Tesouro, sendo obrigatória inclusive para todas as estatais independentes.",
+        "Seu campo de aplicação exclui autarquias e fundações públicas, que seguem só a contabilidade societária privada.",
+        "Seu objeto é apenas o resultado fiscal primário, não abrangendo bens de uso comum nem passivos atuariais.",
+        "Seu objeto é o patrimônio público; abrange Adm. direta, autarquias, fundações, fundos e estatais dependentes."
       ],
       "correta": 4,
       "explicacao": {
@@ -368,10 +368,10 @@
       "banca": "FCC",
       "enunciado": "No Plano de Contas Aplicado ao Setor Público (PCASP), as contas contábeis estão estruturadas em oito classes, agrupadas segundo três naturezas de informação. Assinale a correspondência correta entre classes e naturezas de informação.",
       "alternativas": [
-        "Classes 1 e 2: natureza orçamentária; Classes 3 e 4: natureza de controle; Classes 5, 6, 7 e 8: natureza patrimonial.",
-        "Classes 1, 2, 3 e 4: natureza de controle; Classes 5 e 6: natureza patrimonial; Classes 7 e 8: natureza orçamentária.",
-        "Classes 1, 2, 3 e 4 (Ativo, Passivo/PL, VPD e VPA): natureza patrimonial; Classes 5 e 6 (Aprovação e Execução do Planejamento e Orçamento): natureza orçamentária; Classes 7 e 8 (Controles Devedores e Credores): natureza de controle.",
-        "Classes 1, 2 e 3: natureza patrimonial; Classes 4, 5 e 6: natureza orçamentária; Classes 7 e 8: contas de resultado financeiro.",
+        "Classes 1 e 2: natureza orçamentária; Classes 3 e 4: natureza de controle; Classes 5 a 8: natureza patrimonial.",
+        "Classes 1 a 4: natureza de controle; Classes 5 e 6: natureza patrimonial; Classes 7 e 8: natureza orçamentária.",
+        "Classes 1–4 (Ativo/Passivo/VPD/VPA): patrimonial; 5–6: orçamentária; 7–8 (Devedores/Credores): controle.",
+        "Classes 1, 2 e 3: natureza patrimonial; Classes 4, 5 e 6: orçamentária; Classes 7 e 8: resultado financeiro.",
         "Classes 1 e 4: natureza devedora; Classes 2 e 3: natureza credora; Classes 5 e 6: natureza de controle."
       ],
       "correta": 2,
@@ -389,11 +389,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a metodologia do Plano de Contas Aplicado ao Setor Público (PCASP), ao registrar contabilmente o pagamento de uma despesa orçamentária regularmente liquidada,",
       "alternativas": [
-        "os lançamentos contábeis devem ocorrer exclusivamente entre contas pertencentes à mesma natureza de informação, efetuando-se lançamentos distintos nas naturezas patrimonial, orçamentária e, quando cabível, de controle.",
-        "é obrigatório efetuar lançamento único debitando uma conta da Classe 6 (orçamentária) e creditando diretamente uma conta da Classe 1 (caixa e equivalentes de caixa).",
-        "apenas contas da natureza orçamentária (Classes 5 e 6) são movimentadas, pois o pagamento de despesa não altera o patrimônio líquido nem o ativo financeiro.",
-        "admite-se debitar conta da Classe 7 (controle) em contrapartida a crédito na Classe 2 (passivo), visando simplificar a escrituração.",
-        "a segregação por natureza de informação só se aplica às receitas públicas, sendo dispensada nos registros de execução da despesa."
+        "os lançamentos ocorrem só entre contas da mesma natureza (patrimonial, orçamentária ou de controle separadamente).",
+        "é obrigatório lançar debitando uma conta da Classe 6 (orçamentária) e creditando diretamente a Classe 1 (caixa).",
+        "apenas contas orçamentárias (Classes 5 e 6) são movimentadas, pois o pagamento não altera o patrimônio líquido.",
+        "admite-se debitar conta da Classe 7 (controle) em contrapartida a crédito na Classe 2 (passivo) para simplificar.",
+        "a segregação por natureza de informação vale só para receitas, dispensada nos registros de execução da despesa."
       ],
       "correta": 0,
       "explicacao": {
@@ -410,11 +410,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com a NBC TSP Estrutura Conceitual e o MCASP, no contexto do patrimônio público,",
       "alternativas": [
-        "ativo é todo bem de propriedade formal exclusiva do ente público, não podendo ser reconhecido quando a entidade detiver apenas o controle sem titularidade jurídica.",
-        "passivo é qualquer desembolso futuro previsto na Lei Orçamentária Anual, independentemente da ocorrência de evento passado.",
+        "ativo exige propriedade formal exclusiva do ente, não se reconhecendo bem controlado sem titularidade jurídica.",
+        "passivo é qualquer desembolso futuro previsto na LOA, independentemente da ocorrência prévia de evento passado.",
         "patrimônio líquido corresponde exclusivamente ao saldo positivo de disponibilidades financeiras em caixa e bancos.",
-        "ativo é um recurso controlado no presente pela entidade como resultado de evento passado, do qual se espera potencial de serviços ou geração de benefícios econômicos futuros, e patrimônio líquido é o valor residual dos ativos da entidade após deduzidos todos os seus passivos.",
-        "passivo circulante compreende apenas as obrigações que dependam de autorização legislativa para o seu pagamento."
+        "ativo é recurso controlado no presente (evento passado); patrimônio líquido é o residual dos ativos menos passivos.",
+        "passivo circulante compreende apenas as obrigações que dependam de nova autorização legislativa para pagamento."
       ],
       "correta": 3,
       "explicacao": {
@@ -431,11 +431,11 @@
       "banca": "FCC",
       "enunciado": "Considere dois fatos ocorridos em órgão público estadual durante o exercício financeiro: I. Compra à vista de equipamentos de informática para uso administrativo. II. Registro mensal da depreciação desses equipamentos. Sob o enfoque patrimonial do MCASP, os fatos I e II representam, respectivamente,",
       "alternativas": [
-        "variação patrimonial diminutiva (VPD) e fato permutativo.",
-        "fato permutativo (qualitativo), sem alteração do patrimônio líquido, e variação patrimonial diminutiva (VPD), de natureza modificativa.",
-        "variação patrimonial aumentativa (VPA) e variação patrimonial diminutiva (VPD).",
+        "variação patrimonial diminutiva (VPD) e fato permutativo qualitativo.",
+        "fato permutativo (qualitativo) e variação patrimonial diminutiva (VPD).",
+        "variação patrimonial aumentativa (VPA) e variação patrimonial diminutiva.",
         "dois fatos permutativos que não alteram o saldo do patrimônio líquido.",
-        "duas variações patrimoniais diminutivas (VPD) que reduzem imediatamente o patrimônio líquido."
+        "duas variações patrimoniais diminutivas que reduzem o patrimônio líquido."
       ],
       "correta": 1,
       "explicacao": {
@@ -452,11 +452,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com os arts. 68 e 69 da Lei nº 4.320/1964, relativamente ao regime de adiantamento (suprimento de fundos), é correto afirmar que",
       "alternativas": [
-        "dispensa o empenho prévio da despesa, que somente será emitido após a prestação de contas do servidor suprido.",
-        "pode ser concedido a servidor em alcance, desde que este apresente fiador idôneo e autorização do ordenador de despesa.",
-        "consiste na entrega de numerário a servidor, sempre precedida de empenho na dotação própria, para realização de despesas que não possam subordinar-se ao processo normal de aplicação, não se fazendo adiantamento a servidor em alcance nem a responsável por dois adiantamentos.",
-        "destina-se ordinariamente ao pagamento de contratos de obras públicas de grande vulto e à folha de pagamento de servidores efetivos.",
-        "permite a concessão simultânea de até cinco adiantamentos ao mesmo servidor, desde que referentes a dotações orçamentárias distintas."
+        "dispensa o empenho prévio da despesa, emitido apenas após a prestação de contas final do servidor suprido.",
+        "pode ser concedido a servidor em alcance, desde que apresente fiador idôneo e autorização do ordenador.",
+        "exige empenho prévio para despesas excepcionais; veda-se a servidor em alcance ou com dois adiantamentos.",
+        "destina-se ordinariamente ao pagamento de obras públicas de grande vulto e à folha de servidores efetivos.",
+        "permite conceder simultaneamente até cinco adiantamentos ao mesmo servidor em dotações orçamentárias distintas."
       ],
       "correta": 2,
       "explicacao": {
@@ -473,11 +473,11 @@
       "banca": "FCC",
       "enunciado": "Sobre os procedimentos contábeis de encerramento do exercício financeiro no setor público, conforme o MCASP e a Lei nº 4.320/1964,",
       "alternativas": [
-        "os saldos das contas patrimoniais de Ativo e Passivo são zerados no encerramento do exercício, iniciando-se o exercício seguinte com saldos nulos.",
-        "as contas de Variações Patrimoniais Aumentativas (Classe 4) e Diminutivas (Classe 3) têm seus saldos transferidos integralmente para o exercício seguinte sem apuração de resultado.",
-        "as despesas empenhadas e não pagas até 31 de dezembro são automaticamente canceladas, sendo vedada sua inscrição em restos a pagar.",
-        "a apuração do resultado patrimonial do exercício ocorre mediante o confronto entre as receitas orçamentárias previstas e as despesas orçamentárias fixadas na LOA.",
-        "as contas de Variações Patrimoniais Aumentativas (VPA) e Diminutivas (VPD) são encerradas contra a conta de apuração do resultado patrimonial do exercício, cujo saldo é transferido ao Patrimônio Líquido, enquanto os saldos das contas de Ativo, Passivo e Patrimônio Líquido são transferidos para o exercício seguinte."
+        "os saldos das contas patrimoniais de Ativo e Passivo são zerados no encerramento, iniciando o ano seguinte nulos.",
+        "as contas de VPA (Classe 4) e VPD (Classe 3) transferem saldos integralmente ao ano seguinte sem apurar resultado.",
+        "as despesas empenhadas e não pagas até 31 de dezembro são canceladas automaticamente, vedado inscrevê-las em RAP.",
+        "o resultado patrimonial do exercício resulta do confronto entre receitas previstas e despesas fixadas na LOA.",
+        "VPA e VPD encerram-se na apuração do resultado (vai ao PL); Ativo, Passivo e PL passam para o exercício seguinte."
       ],
       "correta": 4,
       "explicacao": {
@@ -494,11 +494,11 @@
       "banca": "FCC",
       "enunciado": "De acordo com o art. 102 da Lei nº 4.320/1964 e o MCASP, o Balanço Orçamentário",
       "alternativas": [
-        "demonstra as receitas e despesas previstas em confronto com as realizadas, apurando o resultado orçamentário do exercício pelo confronto entre receitas realizadas e despesas empenhadas, além de evidenciar, em quadros anexos, a execução dos restos a pagar.",
-        "evidencia exclusivamente os ingressos e dispêndios extraorçamentários, os saldos em espécie do exercício anterior e os que se transferem para o exercício seguinte.",
-        "apresenta exclusivamente o saldo patrimonial decorrente do confronto entre o ativo total e o passivo total do ente público.",
-        "apura o resultado orçamentário confrontando exclusivamente a receita prevista na LOA com a despesa efetivamente paga no exercício.",
-        "exclui do seu demonstrativo principal os créditos adicionais abertos durante o exercício financeiro."
+        "confronta previstas e realizadas (resultado = realizadas − empenhadas) e traz quadros anexos de restos a pagar.",
+        "evidencia apenas ingressos e dispêndios extraorçamentários, saldos anteriores e saldos para o próximo exercício.",
+        "apresenta exclusivamente o saldo patrimonial decorrente do confronto entre o ativo total e o passivo total.",
+        "apura o resultado orçamentário confrontando apenas a receita prevista na LOA com a despesa efetivamente paga.",
+        "exclui do seu demonstrativo principal os créditos adicionais abertos durante o exercício financeiro corrente."
       ],
       "correta": 0,
       "explicacao": {
