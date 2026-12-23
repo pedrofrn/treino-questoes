@@ -144,8 +144,19 @@ function atualizarRelogio() {
     if (ctx.sessao.modoSimulado && ctx.sessao.limiteMs > 0) {
       const decorrido = (ctx.sessao.tempoDecorridoBaseMs || 0) + (Date.now() - ctx.sessao.inicio);
       const restante = Math.max(0, ctx.sessao.limiteMs - decorrido);
+      const limWarn = Math.min(10 * 60 * 1000, Math.round(ctx.sessao.limiteMs * 0.2));
       el.textContent = formatarTempo(restante);
-      el.classList.toggle('warn', restante <= 10 * 60 * 1000);
+      el.classList.toggle('warn', restante <= limWarn);
+      if (restante <= 0 && !ctx.sessao.tempoEsgotadoAvisado) {
+        ctx.sessao.tempoEsgotadoAvisado = true;
+        const margem = ctx.edital && ctx.edital.simulado && ctx.edital.simulado.margemCartaoMin;
+        toast(
+          margem
+            ? `Tempo esgotado! Hora do cartão-resposta (${margem} min reservados)`
+            : 'Tempo do simulado esgotado!',
+          5000
+        );
+      }
     } else {
       el.textContent = formatarTempo(Date.now() - ctx.sessao.questaoInicio);
     }
@@ -392,10 +403,11 @@ function finalizarSimulado() {
     }
   });
 
-  const taxa = respondidas ? Math.round((acertos / respondidas) * 100) : 0;
+  const taxa = s.itens.length ? Math.round((acertos / s.itens.length) * 100) : 0;
   registrarSimulado({
     editalId: ctx.edital.id,
     total: s.itens.length,
+    respondidas,
     acertos,
     taxa,
     tempoTotalMs: s.tempoTotalMs,

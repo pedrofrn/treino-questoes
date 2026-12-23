@@ -7,6 +7,7 @@
       "id": "da-001",
       "disciplina": "Direito Administrativo",
       "topico": "Atos administrativos – Convalidação",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "enunciado": "Acerca dos elementos do ato administrativo e da possibilidade de convalidação, segundo a doutrina majoritária, admitem convalidação os vícios relativos",
       "alternativas": [
@@ -27,6 +28,7 @@
       "id": "da-002",
       "disciplina": "Direito Administrativo",
       "topico": "Poderes administrativos – Poder hierárquico e delegação",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "enunciado": "No exercício do poder hierárquico, a autoridade pode delegar parte de sua competência. De acordo com a Lei federal nº 9.784/1999, NÃO podem ser objeto de delegação",
       "alternativas": [
@@ -47,6 +49,7 @@
       "id": "da-003",
       "disciplina": "Direito Administrativo",
       "topico": "Improbidade administrativa (Lei 8.429/1992, com Lei 14.230/2021)",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "enunciado": "Considerando as alterações promovidas pela Lei nº 14.230/2021 na Lei nº 8.429/1992 (Lei de Improbidade Administrativa), é correto afirmar:",
       "alternativas": [
@@ -67,6 +70,7 @@
       "id": "da-004",
       "disciplina": "Direito Administrativo",
       "topico": "Regime jurídico-administrativo e princípios implícitos",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "enunciado": "Sobre o regime jurídico-administrativo e os princípios da Administração Pública, é correto afirmar:",
       "alternativas": [
@@ -87,6 +91,7 @@
       "id": "da-005",
       "disciplina": "Direito Administrativo",
       "topico": "Organização administrativa – Desconcentração e descentralização",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "enunciado": "No âmbito da organização administrativa, a diferença fundamental entre desconcentração e descentralização reside no fato de que",
       "alternativas": [
@@ -107,6 +112,7 @@
       "id": "da-006",
       "disciplina": "Direito Administrativo",
       "topico": "Organização administrativa – Autarquias e fundações públicas",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "enunciado": "A respeito das autarquias e fundações públicas integrantes da Administração Pública indireta, assinale a alternativa correta.",
       "alternativas": [
@@ -127,6 +133,7 @@
       "id": "da-007",
       "disciplina": "Direito Administrativo",
       "topico": "Organização administrativa – Empresas públicas e sociedades de economia mista",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "enunciado": "Comparando-se as empresas públicas e as sociedades de economia mista federais, assinale a alternativa correta.",
       "alternativas": [
@@ -147,6 +154,7 @@
       "id": "da-008",
       "disciplina": "Direito Administrativo",
       "topico": "Poderes administrativos – Poder disciplinar e poder regulamentar",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "enunciado": "No estudo dos poderes administrativos, quanto ao poder disciplinar e ao poder regulamentar, é correto afirmar:",
       "alternativas": [
@@ -167,6 +175,7 @@
       "id": "da-009",
       "disciplina": "Direito Administrativo",
       "topico": "Poderes administrativos – Poder de polícia e abuso de poder",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "enunciado": "Sobre o poder de polícia administrativa e o abuso de poder, assinale a alternativa correta.",
       "alternativas": [
@@ -187,6 +196,7 @@
       "id": "da-010",
       "disciplina": "Direito Administrativo",
       "topico": "Atos administrativos – Atributos (PATI)",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "enunciado": "Em relação aos atributos dos atos administrativos (presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade), é correto afirmar:",
       "alternativas": [
@@ -207,6 +217,7 @@
       "id": "da-011",
       "disciplina": "Direito Administrativo",
       "topico": "Atos administrativos – Extinção (anulação, revogação, cassação e caducidade)",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "enunciado": "No que diz respeito às formas de extinção dos atos administrativos, assinale a alternativa correta.",
       "alternativas": [
@@ -227,6 +238,7 @@
       "id": "da-012",
       "disciplina": "Direito Administrativo",
       "topico": "Atos administrativos – Motivação e Teoria dos Motivos Determinantes",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "enunciado": "Autoridade estadual exonerou servidor ocupante de cargo em comissão (de livre nomeação e exoneração) indicando expressamente, no ato de exoneração, que o desligamento decorria de falta de verba orçamentária. Posteriormente, comprovou-se que havia dotação suficiente e que outro servidor foi nomeado no dia seguinte para o mesmo cargo com remuneração idêntica. À luz da teoria dos motivos determinantes,",
       "alternativas": [
@@ -247,6 +259,7 @@
       "id": "da-013",
       "disciplina": "Direito Administrativo",
       "topico": "Agentes públicos – Contratação temporária e responsabilidade",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "enunciado": "Acerca da contratação temporária (art. 37, IX, da CF) e da independência das instâncias na responsabilização de servidores públicos, é correto afirmar:",
       "alternativas": [
@@ -267,6 +280,7 @@
       "id": "da-014",
       "disciplina": "Direito Administrativo",
       "topico": "Serviços públicos – Princípios e formas de delegação (Lei nº 8.987/1995)",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "enunciado": "Nos termos da Lei federal nº 8.987/1995 e da doutrina administrativista sobre serviços públicos,",
       "alternativas": [
@@ -287,6 +301,7 @@
       "id": "da-015",
       "disciplina": "Direito Administrativo",
       "topico": "Licitações (Lei nº 14.133/2021) – Modalidades e critérios de julgamento",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "enunciado": "De acordo com os arts. 28 e 33 da Lei federal nº 14.133/2021 (Nova Lei de Licitações e Contratos Administrativos), é correto afirmar:",
       "alternativas": [
@@ -307,6 +322,7 @@
       "id": "da-016",
       "disciplina": "Direito Administrativo",
       "topico": "Licitações (Lei nº 14.133/2021) – Dispensa e inexigibilidade",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "enunciado": "Sobre a contratação direta prevista nos arts. 74 e 75 da Lei federal nº 14.133/2021, assinale a alternativa correta.",
       "alternativas": [
@@ -327,6 +343,7 @@
       "id": "da-017",
       "disciplina": "Direito Administrativo",
       "topico": "Contratos administrativos (Lei nº 14.133/2021) – Alteração unilateral",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "enunciado": "Nos termos do art. 125 da Lei federal nº 14.133/2021, nas alterações unilaterais promovidas pela Administração Pública nos contratos administrativos, o contratado será obrigado a aceitar, nas mesmas condições contratuais,",
       "alternativas": [
@@ -347,6 +364,7 @@
       "id": "da-018",
       "disciplina": "Direito Administrativo",
       "topico": "Contratos administrativos (Lei nº 14.133/2021) – Sanções administrativas",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "enunciado": "De acordo com o art. 156 da Lei federal nº 14.133/2021, no tocante às sanções administrativas aplicáveis aos licitantes e contratados,",
       "alternativas": [
@@ -367,6 +385,7 @@
       "id": "da-019",
       "disciplina": "Direito Administrativo",
       "topico": "Bens públicos – Classificação e regime jurídico",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "enunciado": "Sobre a classificação e o regime jurídico dos bens públicos (arts. 98 a 102 do Código Civil e doutrina administrativista), é correto afirmar:",
       "alternativas": [
@@ -387,6 +406,7 @@
       "id": "da-020",
       "disciplina": "Direito Administrativo",
       "topico": "Controle da Administração Pública – Controle interno, externo e judicial",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "enunciado": "No que concerne ao controle da Administração Pública, especialmente aos limites do controle judicial sobre os atos administrativos,",
       "alternativas": [
@@ -407,6 +427,7 @@
       "id": "da-021",
       "disciplina": "Direito Administrativo",
       "topico": "Improbidade administrativa – Espécies e art. 11 (Lei nº 8.429/1992, com Lei nº 14.230/2021)",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "enunciado": "Sobre os atos de improbidade administrativa que atentam contra os princípios da Administração Pública (art. 11 da Lei nº 8.429/1992, com a redação dada pela Lei nº 14.230/2021), assinale a alternativa correta.",
       "alternativas": [
@@ -427,6 +448,7 @@
       "id": "da-022",
       "disciplina": "Direito Administrativo",
       "topico": "Lei de Acesso à Informação (Lei nº 12.527/2011)",
+      "eixo": "LAI (Lei 12.527/2011) e LGPD no Poder Público",
       "banca": "FCC",
       "enunciado": "Nos termos da Lei federal nº 12.527/2011 (Lei de Acesso à Informação), quanto aos prazos de resposta, à classificação de informações sigilosas e aos recursos, é correto afirmar:",
       "alternativas": [
@@ -447,6 +469,7 @@
       "id": "da-023",
       "disciplina": "Direito Administrativo",
       "topico": "Processo administrativo eletrônico",
+      "eixo": "LAI (Lei 12.527/2011) e LGPD no Poder Público",
       "banca": "FCC",
       "enunciado": "Sobre o processo administrativo eletrônico na Administração Pública e os princípios que o regem, assinale a alternativa correta.",
       "alternativas": [
@@ -467,6 +490,7 @@
       "id": "da-024",
       "disciplina": "Direito Administrativo",
       "topico": "Proteção de dados pessoais pelo Poder Público (LGPD – Lei nº 13.709/2018)",
+      "eixo": "LAI (Lei 12.527/2011) e LGPD no Poder Público",
       "banca": "FCC",
       "enunciado": "De acordo com o Capítulo IV (arts. 23 a 30) da Lei federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD), acerca do tratamento de dados pessoais pelo Poder Público, é correto afirmar:",
       "alternativas": [

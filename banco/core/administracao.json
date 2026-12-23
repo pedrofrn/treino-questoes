@@ -7,6 +7,7 @@
       "id": "adm-001",
       "disciplina": "Administração Geral e Pública",
       "topico": "Funções administrativas (PODC)",
+      "eixo": "Processo organizacional, processos, projetos e contratos",
       "banca": "FCC",
       "enunciado": "Ao medir o desempenho de uma unidade, comparar os resultados obtidos com os padrões previamente estabelecidos e adotar ações corretivas diante dos desvios, o gestor exerce a função administrativa de",
       "alternativas": [
@@ -27,6 +28,7 @@
       "id": "adm-002",
       "disciplina": "Administração Geral e Pública",
       "topico": "Modelos de administração pública",
+      "eixo": "Administração Pública, governança e 3Es",
       "banca": "FCC",
       "enunciado": "Acerca dos modelos de administração pública, é correto afirmar:",
       "alternativas": [
@@ -47,6 +49,7 @@
       "id": "adm-003",
       "disciplina": "Administração Geral e Pública",
       "topico": "Planejamento estratégico (SWOT)",
+      "eixo": "Qualidade, riscos, controles e planejamento estratégico",
       "banca": "FCC",
       "enunciado": "Na análise SWOT de um órgão público, a aprovação de lei que amplia recursos federais para modernização tecnológica e a existência de equipe interna com alta rotatividade e baixa capacitação em ferramentas digitais são classificadas, respectivamente, como",
       "alternativas": [
@@ -67,6 +70,7 @@
       "id": "adm-004",
       "disciplina": "Administração Geral e Pública",
       "topico": "Governança pública",
+      "eixo": "Administração Pública, governança e 3Es",
       "banca": "FCC",
       "enunciado": "De acordo com o Referencial Básico de Governança do TCU e o Decreto federal nº 9.203/2017, a governança pública compreende um conjunto de mecanismos de liderança, estratégia e controle postos em prática para",
       "alternativas": [
@@ -87,6 +91,7 @@
       "id": "adm-005",
       "disciplina": "Administração Geral e Pública",
       "topico": "Eficiência, eficácia e efetividade",
+      "eixo": "Administração Pública, governança e 3Es",
       "banca": "FCC",
       "enunciado": "Uma procuradoria implantou um programa de conciliação fiscal: reduziu o custo unitário por processo analisado, atingiu 100% da meta anual de acordos firmados e elevou de forma duradoura a arrecadação líquida revertida em serviços à população. Esses três resultados correspondem, respectivamente, a",
       "alternativas": [
@@ -107,6 +112,7 @@
       "id": "adm-006",
       "disciplina": "Administração Geral e Pública",
       "topico": "Processo organizacional: planejamento e departamentalização",
+      "eixo": "Processo organizacional, processos, projetos e contratos",
       "banca": "FCC",
       "enunciado": "Sobre os níveis de planejamento e os critérios de departamentalização na estrutura organizacional, é correto afirmar:",
       "alternativas": [
@@ -127,6 +133,7 @@
       "id": "adm-007",
       "disciplina": "Administração Geral e Pública",
       "topico": "Direção e comunicação organizacional",
+      "eixo": "Processo organizacional, processos, projetos e contratos",
       "banca": "FCC",
       "enunciado": "Em uma unidade administrativa, relatórios de dificuldades operacionais encaminhados pela equipe técnica à chefia sofrem sucessivos cortes de dados negativos pelos supervisores intermediários antes de chegarem à diretoria. Esse fenômeno ilustra um fluxo de comunicação e uma barreira denominados, respectivamente,",
       "alternativas": [
@@ -147,6 +154,7 @@
       "id": "adm-008",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gestão de processos (BPM)",
+      "eixo": "Processo organizacional, processos, projetos e contratos",
       "banca": "FCC",
       "enunciado": "No gerenciamento de processos de negócio (BPM) aplicado a um órgão público, o mapeamento da situação atual com seus gargalos e retrabalhos, o redesenho do fluxo futuro otimizado e o enquadramento das rotinas de folha de pagamento e compras internas correspondem, respectivamente, a",
       "alternativas": [
@@ -167,6 +175,7 @@
       "id": "adm-009",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gestão de contratos",
+      "eixo": "Processo organizacional, processos, projetos e contratos",
       "banca": "FCC",
       "enunciado": "Na execução de contratos administrativos sob a ótica da boa governança contratual e da Lei nº 14.133/2021, a segregação de funções entre gestor e fiscal do contrato estabelece que compete, tipicamente,",
       "alternativas": [
@@ -187,6 +196,7 @@
       "id": "adm-010",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gestão de projetos",
+      "eixo": "Processo organizacional, processos, projetos e contratos",
       "banca": "FCC",
       "enunciado": "Durante o planejamento de um projeto de implantação de sistema eletrônico em um órgão público, o gerente decompôs hierarquicamente todas as entregas do projeto e identificou a sequência de atividades cuja soma de durações define o menor prazo possível de conclusão, sem folga disponível. Esses dois conceitos correspondem, respectivamente, a",
       "alternativas": [
@@ -207,6 +217,7 @@
       "id": "adm-011",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gestão da qualidade e ferramentas",
+      "eixo": "Qualidade, riscos, controles e planejamento estratégico",
       "banca": "FCC",
       "enunciado": "Para reduzir o tempo de tramitação de processos, uma equipe aplicou o ciclo PDCA e utilizou duas ferramentas: a primeira organizou as possíveis causas raiz do atraso em categorias (método, mão de obra, máquina, material, medida e meio ambiente); a segunda priorizou os poucos tipos de falhas responsáveis por cerca de 80% das ocorrências. Essas ferramentas são, respectivamente,",
       "alternativas": [
@@ -227,6 +238,7 @@
       "id": "adm-012",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gestão de riscos e controles internos",
+      "eixo": "Qualidade, riscos, controles e planejamento estratégico",
       "banca": "FCC",
       "enunciado": "À luz do modelo COSO e do modelo das três linhas (ou três linhas de defesa) na gestão de riscos e controles internos no setor público, é correto afirmar:",
       "alternativas": [
@@ -247,6 +259,7 @@
       "id": "adm-013",
       "disciplina": "Administração Geral e Pública",
       "topico": "Planejamento estratégico: Balanced Scorecard (BSC)",
+      "eixo": "Qualidade, riscos, controles e planejamento estratégico",
       "banca": "FCC",
       "enunciado": "O Balanced Scorecard (BSC) traduz a estratégia organizacional em objetivos e indicadores equilibrados sob quatro perspectivas clássicas. Acerca de sua estrutura e aplicação ao setor público, é correto afirmar:",
       "alternativas": [
@@ -267,6 +280,7 @@
       "id": "adm-014",
       "disciplina": "Administração Geral e Pública",
       "topico": "Indicadores de desempenho",
+      "eixo": "Qualidade, riscos, controles e planejamento estratégico",
       "banca": "FCC",
       "enunciado": "Na avaliação de resultados da Administração Pública, dois indicadores são frequentemente utilizados para mensurar, respectivamente, a obtenção de insumos ao menor custo possível sem perda de padrão mínimo de qualidade e o grau de conformidade dos serviços prestados a padrões elevados de qualidade e satisfação do usuário. Trata-se das dimensões de",
       "alternativas": [
@@ -287,6 +301,7 @@
       "id": "adm-015",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gestão por competências",
+      "eixo": "Gestão de pessoas, competências e comportamento",
       "banca": "FCC",
       "enunciado": "A gestão por competências na Administração Pública orienta ações de recrutamento, capacitação e avaliação de desempenho com base no modelo CHA e no mapeamento de lacunas (gaps). Nesse contexto, é correto afirmar:",
       "alternativas": [
@@ -307,6 +322,7 @@
       "id": "adm-016",
       "disciplina": "Administração Geral e Pública",
       "topico": "Comportamento organizacional: motivação",
+      "eixo": "Gestão de pessoas, competências e comportamento",
       "banca": "FCC",
       "enunciado": "Considerando as teorias motivacionais de Maslow, Herzberg e Vroom no comportamento organizacional, é correto afirmar:",
       "alternativas": [
@@ -327,6 +343,7 @@
       "id": "adm-017",
       "disciplina": "Administração Geral e Pública",
       "topico": "Liderança",
+      "eixo": "Gestão de pessoas, competências e comportamento",
       "banca": "FCC",
       "enunciado": "Um coordenador administrativo inspira sua equipe com visão de propósito público, estimula o pensamento crítico para soluções criativas e acompanha o desenvolvimento individual de cada servidor, indo além da simples troca de cumprimento de metas por recompensas formais. Essa atuação caracteriza predominantemente a liderança",
       "alternativas": [
@@ -347,6 +364,7 @@
       "id": "adm-018",
       "disciplina": "Administração Geral e Pública",
       "topico": "Cultura e clima organizacional",
+      "eixo": "Gestão de pessoas, competências e comportamento",
       "banca": "FCC",
       "enunciado": "No estudo do comportamento organizacional, a distinção correta entre cultura organizacional e clima organizacional estabelece que",
       "alternativas": [
@@ -367,6 +385,7 @@
       "id": "adm-019",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gerenciamento de conflitos",
+      "eixo": "Gestão de pessoas, competências e comportamento",
       "banca": "FCC",
       "enunciado": "Diante de um impasse entre duas diretorias sobre a prioridade de recursos de TI, a gestora promoveu diálogo aberto para compreender integralmente as necessidades de ambas as áreas e construiu uma solução integrativa que atendeu plenamente aos objetivos das duas partes. Nos estilos de gestão de conflitos, essa estratégia corresponde à",
       "alternativas": [
@@ -387,6 +406,7 @@
       "id": "adm-020",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gestão da mudança organizacional",
+      "eixo": "Gestão de pessoas, competências e comportamento",
       "banca": "FCC",
       "enunciado": "No modelo clássico de mudança organizacional proposto por Kurt Lewin, a sequência correta das etapas para conduzir uma transformação sustentável na rotina de um órgão público é",
       "alternativas": [
@@ -407,6 +427,7 @@
       "id": "adm-021",
       "disciplina": "Administração Geral e Pública",
       "topico": "Inovação na Administração Pública",
+      "eixo": "Administração Pública, governança e 3Es",
       "banca": "FCC",
       "enunciado": "A respeito da inovação na Administração Pública contemporânea, é correto afirmar:",
       "alternativas": [
@@ -427,6 +448,7 @@
       "id": "adm-022",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gestão de recursos materiais e patrimoniais",
+      "eixo": "Materiais, patrimônio, gestão documental e conhecimento",
       "banca": "FCC",
       "enunciado": "Na gestão de materiais e patrimônio de um órgão público, o método de classificação de estoques que agrupa os itens segundo sua representatividade no valor total de consumo, o momento que dispara nova requisição de compra considerando consumo médio, tempo de reposição e estoque de segurança, e o registro formal que identifica individualmente um bem permanente correspondem, respectivamente, a",
       "alternativas": [
@@ -447,6 +469,7 @@
       "id": "adm-023",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gestão documental",
+      "eixo": "Materiais, patrimônio, gestão documental e conhecimento",
       "banca": "FCC",
       "enunciado": "Segundo a teoria arquivística das três idades e os instrumentos de gestão documental aplicados aos órgãos públicos, é correto afirmar:",
       "alternativas": [
@@ -467,6 +490,7 @@
       "id": "adm-024",
       "disciplina": "Administração Geral e Pública",
       "topico": "Gestão do conhecimento (modelo SECI)",
+      "eixo": "Materiais, patrimônio, gestão documental e conhecimento",
       "banca": "FCC",
       "enunciado": "No modelo SECI de criação do conhecimento organizacional de Nonaka e Takeuchi, quando um analista experiente transforma sua prática acumulada em um manual padronizado de procedimentos e, posteriormente, um servidor recém-empossado estuda esse manual e o incorpora à sua rotina prática, ocorrem, respectivamente, os processos de",
       "alternativas": [
@@ -481,6 +505,132 @@
         "base": "No modelo SECI: Socialização (tácito → tácito, ex.: observação/mentoria); Externalização (tácito → explícito, ex.: transformar experiência em manual); Combinação (explícito → explícito, ex.: consolidar relatórios/manuais); Internalização (explícito → tácito, ex.: aprender fazendo a partir de documentos).",
         "pegadinha": "Confundir externalização com combinação (combinação junta conhecimentos já explícitos) ou confundir internalização com socialização (socialização ocorre de pessoa para pessoa sem documentação formal).",
         "resumo": "SECI: Socialização (T→T), Externalização (T→E), Combinação (E→E), Internalização (E→T)."
+      }
+    },
+    {
+      "id": "adm-025",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão de recursos materiais e patrimoniais",
+      "eixo": "Materiais, patrimônio, gestão documental e conhecimento",
+      "banca": "FCC",
+      "enunciado": "Na administração de materiais, o gestor analisa um insumo que apresenta crescimento contínuo de consumo nos últimos cinco anos, com picos recorrentes todo mês de dezembro e uma queda pontual atípica causada por greve de transportadores. Em relação aos componentes dessa série de demanda e à classificação de materiais em estoque, é correto afirmar que",
+      "alternativas": [
+        "a queda causada pela greve representa a tendência estrutural, o pico recorrente de dezembro configura variação aleatória, e insumos incorporados ao produto final chamam-se produtos acabados.",
+        "os picos anuais de dezembro caracterizam a sazonalidade, o crescimento contínuo nos cinco anos indica tendência, e a queda pontual por greve corresponde a variação irregular ou aleatória.",
+        "o crescimento constante ao longo dos anos define sazonalidade, os picos recorrentes de dezembro configuram tendência secular, e itens ainda em fase de transformação são matérias-primas.",
+        "variações irregulares são eventos perfeitamente previsíveis por médias móveis simples, enquanto matérias-primas diferem de materiais em processamento apenas por possuírem maior valor unitário.",
+        "todo insumo adquirido para consumo administrativo regular classifica-se como produto acabado, não integrando a categoria de material de consumo nem o controle de previsão de demanda sazonal."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Na previsão de demanda (séries temporais): tendência é o movimento sustentado de longo prazo (alta, baixa ou estabilidade); sazonalidade é a oscilação periódica que se repete em intervalos regulares (ex.: dezembro, início de semestre); variação irregular/aleatória resulta de eventos atípicos e imprevisíveis (ex.: greves, desastres). Quanto ao estágio produtivo: matéria-prima ainda não entrou no processo; material em processamento está sendo transformado; produto acabado está pronto para entrega/uso.",
+        "pegadinha": "Não confunda tendência (direção de longo prazo) com sazonalidade (padrão cíclico repetitivo em datas/períodos conhecidos) nem com variação irregular (evento fora da curva).",
+        "resumo": "Demanda: longo prazo = tendência | ciclo regular = sazonalidade | atípico = irregular. Estágio: matéria-prima → em processamento → acabado."
+      }
+    },
+    {
+      "id": "adm-026",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão de recursos materiais e patrimoniais",
+      "eixo": "Materiais, patrimônio, gestão documental e conhecimento",
+      "banca": "FCC",
+      "enunciado": "Em um cenário econômico de inflação (preços crescentes de aquisição ao longo do período), comparando os métodos de avaliação de estoques PEPS (FIFO), UEPS (LIFO) e Custo Médio Ponderado à luz das práticas contábeis e fiscais adotadas no Brasil (CPC 16), é correto afirmar que",
+      "alternativas": [
+        "o UEPS reduz artificialmente o custo dos itens consumidos e maximiza o valor contábil do estoque final na inflação, motivo pelo qual é o método obrigatório exigido pelo Fisco brasileiro.",
+        "o PEPS valoriza as saídas de estoque pelo preço das entradas mais recentes e mantém o estoque final registrado pelos custos mais antigos, apresentando sempre o menor lucro operacional do período.",
+        "o Custo Médio Ponderado gera necessariamente valores de estoque final superiores aos apurados pelo PEPS em cenário inflacionário contínuo, sendo expressamente vedado pelo Pronunciamento CPC 16.",
+        "o PEPS apura maior valor de estoque final e menor custo das saídas na inflação, enquanto o UEPS não é aceito pela legislação fiscal e pelo CPC 16 para fins contábeis e tributários no Brasil.",
+        "o método PEPS obriga a empresa a descartar fisicamente os lotes mais antigos ainda que o produto seja não perecível, sendo incompatível com a gestão de almoxarifados de material de expediente."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Em períodos de alta de preços (inflação): PEPS (Primeiro que Entra, Primeiro que Sai) baixa as saídas pelos custos antigos (menores) e deixa o estoque final avaliado pelos custos mais recentes (maiores); gera menor CMV/consumo e maior lucro contábil. UEPS (Último que Entra, Primeiro que Sai) faz o inverso (maior custo das saídas, menor estoque final e menor lucro) — por isso NÃO é aceito pelo CPC 16 nem pela legislação tributária brasileira. O Custo Médio Ponderado produz resultado intermediário.",
+        "pegadinha": "Lembre que PEPS e UEPS são critérios de AVALIAÇÃO contábil/financeira (ainda que recomendem giro físico FIFO para perecíveis); no Brasil, admitem-se PEPS e Custo Médio, vedando-se UEPS.",
+        "resumo": "Inflação: PEPS = maior estoque final / menor custo baixa (aceito); Médio = intermediário (aceito); UEPS = menor estoque / maior custo baixa (VEDADO no BR)."
+      }
+    },
+    {
+      "id": "adm-027",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão de recursos materiais e patrimoniais",
+      "eixo": "Materiais, patrimônio, gestão documental e conhecimento",
+      "banca": "FCC",
+      "enunciado": "Durante o levantamento anual de bens permanentes de um órgão público, a comissão identificou três itens: (I) computador em perfeitas condições de uso, porém não aproveitado pela unidade; (II) impressora cujo custo de conserto representa 80% do valor de mercado de um equipamento novo; e (III) mobiliário destruído cuja reparação é economicamente inviável por perda de características. Esses bens classificam-se, respectivamente, como",
+      "alternativas": [
+        "ocioso, irrecuperável e antieconômico, cabendo efetuar imediatamente o tombamento de cada item antes de iniciar o inventário físico anual obrigatório da unidade administrativa.",
+        "recuperável, ocioso e irrecuperável, uma vez que todo bem que deixou de ser usado na repartição de origem perde automaticamente a possibilidade de reaproveitamento ou transferência interna.",
+        "ocioso, antieconômico e irrecuperável, lembrando que a retirada definitiva do bem do acervo patrimonial decorre da baixa patrimonial, enquanto o registro inicial individualizado é o tombamento.",
+        "antieconômico, recuperável e ocioso, considerando que a baixa patrimonial corresponde ao ato de fixar a plaqueta numérica de identificação no momento do recebimento definitivo do bem.",
+        "irrecuperável, antieconômico e recuperável, devendo os três equipamentos ser descartados sem instauração de processo de inventário nem registro prévio de baixa no sistema patrimonial."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Classificação de bens móveis inservíveis (referência clássica do Decreto nº 9.373/2018 e da doutrina de Administração Patrimonial): ocioso (em perfeitas condições, mas não aproveitado); recuperável (recuperação possível e economicamente viável, em regra até 50% do valor de mercado); antieconômico (manutenção onerosa ou rendimento precário por uso prolongado/desgaste/obsolescência); irrecuperável (não pode mais ser utilizado para o fim devido à perda de características ou inviabilidade econômica). Tombamento = registro/plaqueta inicial; inventário = conferência física × contábil; baixa = exclusão do acervo.",
+        "pegadinha": "Troca clássica de conceitos: tombamento é a ENTRADA/identificação do bem permanente (não a retirada); retirada é a BAIXA patrimonial. E 80% de custo de reparo ultrapassa a viabilidade econômica (típico acima de 50%).",
+        "resumo": "Ocioso (bom, sem uso) | Recuperável (reparo viável ≤50%) | Antieconômico (oneroso/obsoleto) | Irrecuperável (perda total/inviável). Tombamento ≠ Baixa."
+      }
+    },
+    {
+      "id": "adm-028",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão documental",
+      "eixo": "Materiais, patrimônio, gestão documental e conhecimento",
+      "banca": "FCC",
+      "enunciado": "Sobre as atividades típicas de protocolo e a valoração documental (valor primário e valor secundário) aplicadas aos arquivos da Administração Pública, é correto afirmar que",
+      "alternativas": [
+        "o protocolo abrange recebimento, registro, autuação, classificação, expedição, distribuição e tramitação; o valor primário liga-se ao uso administrativo, fiscal ou legal, e o secundário ao valor histórico.",
+        "as atividades de protocolo restringem-se à guarda definitiva de processos históricos já recolhidos ao arquivo permanente, não envolvendo o registro inicial nem o controle de tramitação corrente.",
+        "o valor secundário corresponde à utilidade imediata do documento para comprovar pagamentos ou embasar decisões correntes, enquanto o valor primário refere-se exclusivamente à pesquisa cultural futura.",
+        "documentos destituídos de valor primário devem ser imediatamente eliminados pelo setor de protocolo sem qualquer avaliação quanto à eventual existência de valor probatório ou histórico secundário.",
+        "a autuação consiste na destruição controlada de anexos duplicados, ao passo que a expedição corresponde ao ato de arquivar permanentemente processos findos em depósito intermediário externo."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "O setor de protocolo executa as rotinas de controle de tramitação dos documentos correntes: recebimento, registro, autuação (formação do processo), classificação, distribuição, expedição e controle de tramitação. Na teoria arquivística, o valor primário refere-se às razões originais de criação (uso administrativo, fiscal e legal); já o valor secundário (probatório ou informativo/histórico) justifica a guarda definitiva no arquivo permanente após esgotado o valor primário.",
+        "pegadinha": "Nunca elimine um documento apenas porque perdeu o valor primário: ele pode possuir valor secundário (histórico/probatório), exigindo avaliação conforme a Tabela de Temporalidade de Documentos (TTD).",
+        "resumo": "Protocolo = recebimento→registro→autuação→classificação→distribuição/expedição→tramitação. Primário = adm/fiscal/legal | Secundário = histórico/probatório."
+      }
+    },
+    {
+      "id": "adm-029",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão documental",
+      "eixo": "Materiais, patrimônio, gestão documental e conhecimento",
+      "banca": "FCC",
+      "enunciado": "Ao reorganizar acervos de diferentes secretarias em um repositório central, um servidor propõe misturar todos os documentos sobre licitações em uma única série, apagando a identificação do órgão de origem. Essa proposta contraria diretamente um princípio arquivístico fundamental; além disso, na movimentação entre as três idades documentais, é correto afirmar que",
+      "alternativas": [
+        "a proposta viola o princípio da pertinência temática; denomina-se recolhimento a passagem do arquivo corrente para o intermediário, e transferência a ida definitiva ao arquivo permanente.",
+        "a proposta respeita o princípio da organicidade, pois agrupar documentos por assunto facilita a consulta jurídica; denomina-se transferência qualquer envio direto de documento corrente ao descarte.",
+        "o princípio da proveniência recomenda exatamente fundir acervos de órgãos distintos que tratem do mesmo tema, permitindo manter separados apenas documentos sigilosos classificados como ultrassecretos.",
+        "o princípio da proveniência (respect des fonds) impede misturar arquivos de órgãos produtores distintos; a transferência leva ao arquivo intermediário, e o recolhimento destina ao permanente.",
+        "a organicidade aplica-se exclusivamente aos arquivos permanentes históricos, sendo que a passagem do arquivo intermediário para o permanente denomina-se tecnicamente redistribuição provisória."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "O princípio da proveniência (respect des fonds) determina que os arquivos produzidos por uma entidade/pessoa física ou jurídica não devem ser misturados aos de outra origem. O princípio da organicidade exige que a organização reflita a estrutura, as funções e as atividades do órgão produtor. Na movimentação entre idades: transferência = passagem do arquivo corrente para o intermediário (guarda temporária); recolhimento = passagem (do corrente ou do intermediário) para o arquivo permanente (guarda definitiva).",
+        "pegadinha": "Troca mais clássica de provas de arquivologia/administração: Transferência → Intermediário (temporário); Recolhimento → Permanente (definitivo). Não confunda proveniência com pertinência (assunto).",
+        "resumo": "Proveniência = não misturar fundos de origens distintas. Transferência = corrente → intermediário | Recolhimento = → permanente."
+      }
+    },
+    {
+      "id": "adm-030",
+      "disciplina": "Administração Geral e Pública",
+      "topico": "Gestão do conhecimento (modelo SECI)",
+      "eixo": "Materiais, patrimônio, gestão documental e conhecimento",
+      "banca": "FCC",
+      "enunciado": "Complementando o modelo SECI de Nonaka e Takeuchi, quando dois analistas veteranos compartilham experiências informais e truques de atendimento em uma sessão de mentoria presencial e, em outra frente, uma coordenadoria reúne diversos relatórios técnicos já publicados para consolidá-los em um painel integrado de indicadores, ocorrem, respectivamente, os modos de conversão denominados",
+      "alternativas": [
+        "internalização (explícito para tácito) e externalização (tácito para explícito), pois a mentoria depende de leitura silenciosa de manuais e o painel integrado exige observação prática informal.",
+        "externalização (tácito para explícito) e socialização (tácito para tácito), visto que reuniões presenciais sem registro escrito sempre transformam habilidades subjetivas em normas documentadas.",
+        "combinação (explícito para explícito) e internalização (explícito para tácito), já que o compartilhamento oral de práticas equivale à consolidação estatística de bases de dados já estruturadas.",
+        "internalização (tácito para tácito) e socialização (explícito para explícito), pois toda troca entre servidores experientes caracteriza absorção individual de conteúdo formal previamente codificado.",
+        "socialização (tácito para tácito) e combinação (explícito para explícito), completando com externalização e internalização a espiral contínua de criação do conhecimento organizacional."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "No modelo SECI de Nonaka e Takeuchi: (1) Socialização (tácito → tácito): troca direta de experiências, observação, imitação, mentoria e comunidades de prática; (2) Externalização (tácito → explícito): articulação de experiência em manuais, modelos, metáforas; (3) Combinação (explícito → explícito): sistematização/reorganização de diferentes registros explícitos em relatórios, painéis ou bases consolidadas; (4) Internalização (explícito → tácito): 'aprender fazendo', incorporando manuais à prática pessoal.",
+        "pegadinha": "Veja as pontas: mentoria/vivência direta sem formalizar = Socialização (T→T); juntar relatórios/bases que já estavam escritos em um novo relatório/painel = Combinação (E→E).",
+        "resumo": "SECI: Socialização (T→T) | Externalização (T→E) | Combinação (E→E) | Internalização (E→T)."
       }
     }
   ]

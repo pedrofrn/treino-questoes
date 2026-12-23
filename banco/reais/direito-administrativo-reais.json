@@ -8,6 +8,7 @@
       "id": "real-sefazba19-p1-q22",
       "disciplina": "Direito Administrativo",
       "topico": "Contratos Administrativos – Teoria da Imprevisão e Equilíbrio Econômico-Financeiro",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "SEFAZ-BA",
@@ -29,33 +30,10 @@
       }
     },
     {
-      "id": "real-sefazba19-p1-q24",
-      "disciplina": "Direito Administrativo",
-      "topico": "Organização Administrativa – Lei das Estatais (Lei nº 13.303/2016)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "SEFAZ-BA",
-      "ano": 2019,
-      "cargo": "Auditor Fiscal",
-      "enunciado": "A Lei nº 13.303/2016 estatui normas específicas de licitação aplicáveis às empresas públicas, às sociedades de economia mista e às suas subsidiárias que explorem atividade econômica de produção ou comercialização de bens ou de prestação de serviços. Nesse tocante, a citada lei",
-      "alternativas": [
-        "veda o uso do critério de melhor técnica no julgamento, admitindo apenas a combinação de técnica e preço, de modo a prestigiar o princípio da economicidade.",
-        "admite o uso do critério técnica e preço, porém, na avaliação das propostas técnicas e de preço, considerar-se-á o percentual de ponderação mais relevante, limitado a 80%.",
-        "admite o uso do melhor conteúdo artístico como critério de julgamento das licitações, condicionando-o ao emprego de parâmetros específicos, destinados a limitar a subjetividade do julgamento.",
-        "permite a utilização do maior desconto como critério de julgamento, tendo por referência o preço unitário fixado no instrumento convocatório, estendendo-se o desconto oferecido nas propostas ou lances vencedores a eventuais termos aditivos.",
-        "prevê o critério de maior retorno econômico, adotado exclusivamente para arrendamento de bens de capital das empresas estatais."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "Nos termos do art. 54, III e § 5º, da Lei nº 13.303/2016 (Lei das Estatais), admite-se o critério de julgamento de melhor conteúdo artístico, considerando exclusivamente as propostas técnicas ou artísticas, mediante parâmetros específicos definidos no instrumento convocatório para limitar a subjetividade. Erros: A — art. 54, III admite melhor técnica; B — a ponderação máxima em técnica e preço é de 70%, não 80% (art. 54, § 4º); D — o maior desconto tem por referência o preço GLOBAL (não unitário) fixado no edital (art. 54, § 2º); E — maior retorno econômico aplica-se exclusivamente para contratos de eficiência (art. 54, § 6º).",
-        "pegadinha": "Trocar \"preço global\" por \"preço unitário\" na D e \"70%\" por \"80%\" na B — pegadinhas clássicas de letra da lei na FCC.",
-        "resumo": "Lei 13.303/2016 (art. 54): admite melhor conteúdo artístico (com parâmetros objetivos); ponderação técnica/preço ≤ 70%; maior desconto sobre preço global."
-      }
-    },
-    {
       "id": "real-sefazba19-p1-q25",
       "disciplina": "Direito Administrativo",
       "topico": "Controle da Administração – Contas de Governo e Contas de Gestão",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "SEFAZ-BA",
@@ -80,6 +58,7 @@
       "id": "real-tjba23-q31",
       "disciplina": "Direito Administrativo",
       "topico": "Licitações — Lei nº 14.133/2021 (Recusa em Assinar o Contrato)",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -101,33 +80,10 @@
       }
     },
     {
-      "id": "real-tjba23-q32",
-      "disciplina": "Direito Administrativo",
-      "topico": "Organização Administrativa — Consórcios Públicos (Lei nº 11.107/2005)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TJ-BA",
-      "ano": 2023,
-      "cargo": "Téc. Jud. Escrevente",
-      "enunciado": "Suponha que determinado município tenha celebrado protocolo de intenções com outro ente da federação tendo por objetivo a constituição de consórcio público. De acordo com a disciplina estabelecida na Lei nº 11.107/2005, que rege a matéria, a constituição do consórcio",
-      "alternativas": [
-        "demandará a celebração de contrato de programa entre os consorciados, para divisão das receitas e despesas envolvidas em sua execução.",
-        "com personalidade de direito público redunda na integração do consórcio à Administração indireta dos entes federados consorciados.",
-        "condiciona-se à prévia celebração de contrato de gestão entre os consorciados, que devem necessariamente pertencer a diferentes esferas da federação.",
-        "somente será viável se os demais consorciados situarem-se na mesma região metropolitana ou se tratar de municípios limítrofes.",
-        "pressupõe a existência de prévia autorização legislativa em âmbito estadual, podendo ostentar natureza pública ou privada."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "Conforme o art. 6º, § 1º, da Lei nº 11.107/2005, o consórcio público com personalidade jurídica de direito público (associação pública) integra a Administração indireta de todos os entes da Federação consorciados.",
-        "pegadinha": "Confundir contrato de rateio (divisão de recursos financeiros) com contrato de programa (prestação de serviços públicos), como faz a alternativa A.",
-        "resumo": "Consórcio público de direito público integra a Administração indireta de todos os entes consorciados."
-      }
-    },
-    {
       "id": "real-tjba23-q33",
       "disciplina": "Direito Administrativo",
       "topico": "Organização Administrativa — Desconcentração e Órgãos Públicos",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -152,6 +108,7 @@
       "id": "real-tjba23-q34",
       "disciplina": "Direito Administrativo",
       "topico": "Atos Administrativos — Teoria dos Motivos Determinantes e Controle Judicial",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -176,6 +133,7 @@
       "id": "real-tjba23-q35",
       "disciplina": "Direito Administrativo",
       "topico": "Improbidade Administrativa — Lei nº 8.429/1992 (Alterações da Lei nº 14.230/2021)",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -197,33 +155,10 @@
       }
     },
     {
-      "id": "real-tjba23-q36",
-      "disciplina": "Direito Administrativo",
-      "topico": "Lei de Abuso de Autoridade — Lei nº 13.869/2019",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TJ-BA",
-      "ano": 2023,
-      "cargo": "Téc. Jud. Escrevente",
-      "enunciado": "Um agente público que tenha sido condenado por conduta configurada como abuso de autoridade, nos termos da Lei nº 13.869/2019, ficará",
-      "alternativas": [
-        "inelegível, pelo dobro do prazo correspondente à pena fixada em condenação transitada em julgado, se prazo maior não estiver previsto na legislação própria.",
-        "obrigado a participar de programa de reciclagem ou capacitação, adicionalmente ao pagamento de multa, não se sujeitando a pena restritiva de liberdade.",
-        "automaticamente inabilitado para o exercício de função pública pelo prazo de 10 anos, admitida a reabilitação, mediante procedimento administrativo, após 5 anos.",
-        "obrigado a reparar os danos causados pelo crime, em valores a serem liquidados em ação própria, vedado o estabelecimento de montante mínimo na sentença penal.",
-        "sujeito à perda do cargo, na hipótese de ser reincidente em crime de abuso de autoridade e desde que tal efeito seja atribuído de forma motivada na sentença condenatória."
-      ],
-      "correta": 4,
-      "explicacao": {
-        "base": "Conforme o art. 4º, III e parágrafo único, da Lei nº 13.869/2019, a perda do cargo, mandato ou função pública não é automática, exigindo reincidência em crime de abuso de autoridade e declaração motivada na sentença.",
-        "pegadinha": "A inabilitação para função pública é de 1 a 5 anos (não 10) e também não é automática; além disso, o juiz pode fixar valor mínimo de reparação na própria sentença.",
-        "resumo": "Abuso de autoridade: perda do cargo exige reincidência específica e declaração motivada."
-      }
-    },
-    {
       "id": "real-tjba23-q37",
       "disciplina": "Direito Administrativo",
       "topico": "Poderes Administrativos — Poder de Polícia",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -248,6 +183,7 @@
       "id": "real-tjba23-q38",
       "disciplina": "Direito Administrativo",
       "topico": "Administração Indireta — Autarquias e Empresas Públicas",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -272,6 +208,7 @@
       "id": "real-tjba23-q39",
       "disciplina": "Direito Administrativo",
       "topico": "Licitações — Lei nº 14.133/2021 (Revogação da Licitação)",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -296,6 +233,7 @@
       "id": "real-tjba23-q41",
       "disciplina": "Direito Administrativo",
       "topico": "Controle Administrativo — Poder de Tutela",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -320,6 +258,7 @@
       "id": "real-tjba23-q42",
       "disciplina": "Direito Administrativo",
       "topico": "Licitações — Lei nº 14.133/2021 (Procedimento de Manifestação de Interesse)",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -341,33 +280,10 @@
       }
     },
     {
-      "id": "real-tjba23-q43",
-      "disciplina": "Direito Administrativo",
-      "topico": "LINDB — Segurança Jurídica e Mudança de Orientação Geral (Art. 24)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TJ-BA",
-      "ano": 2023,
-      "cargo": "Téc. Jud. Escrevente",
-      "enunciado": "Considere que tenha sido alterada orientação administrativa de caráter geral, aplicada aos administrados para fins de concessão de benefícios. Tal alteração resultou da edição de parecer jurídico que modificou interpretação anterior acerca do cumprimento, in concreto, de requisitos fundados em conceitos indeterminados previstos na legislação instituidora dos benefícios em questão. De acordo com a disciplina estabelecida pela Lei de Introdução às Normas do Direito Brasileiro,",
-      "alternativas": [
-        "fica a critério da autoridade administrativa, com base na autotutela, anular as concessões anteriores, vedada a repetição de valores recebidos pelos beneficiários.",
-        "a Administração deverá rever os atos concessórios, para desconstituí-los com efeitos ex nunc, salvo comprovada má-fé dos beneficiários a demandar efeitos ex tunc.",
-        "todos os atos praticados com base na orientação alterada deverão ser objeto de processo de invalidação, assegurado contraditório e ampla defesa dos beneficiários.",
-        "é vedado declarar a invalidade de atos concessórios anteriores, plenamente constituídos sob a égide da orientação anterior, não obstante a revisão da orientação jurídica correspondente.",
-        "apenas na hipótese de constatado erro grosseiro da interpretação anterior é que as concessões deverão ser invalidadas, salvo se transcorrido o prazo decadencial de 10 anos."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "O art. 24 da LINDB (Decreto-Lei nº 4.657/1942) veda que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas conforme as orientações gerais vigentes à época da prática do ato.",
-        "pegadinha": "Misturar a autotutela clássica ou o conceito de 'erro grosseiro' (art. 28 da LINDB) com a regra de segurança jurídica do art. 24.",
-        "resumo": "Art. 24 da LINDB: nova orientação geral não invalida situações plenamente constituídas anteriormente."
-      }
-    },
-    {
       "id": "real-tjba23-q44",
       "disciplina": "Direito Administrativo",
       "topico": "Controle da Administração — Controle Interno e Tribunal de Contas (Art. 74 CF)",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -392,6 +308,7 @@
       "id": "real-tjba23-q45",
       "disciplina": "Direito Administrativo",
       "topico": "Licitações e Bens Públicos — Alienação de Imóveis (Lei nº 14.133/2021)",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -413,33 +330,10 @@
       }
     },
     {
-      "id": "real-trf4-25-cnt-q17",
-      "disciplina": "Direito Administrativo",
-      "topico": "Processo Administrativo Federal – Recurso (Lei nº 9.784/1999)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRF-4",
-      "ano": 2025,
-      "cargo": "Analista Contab.",
-      "enunciado": "Uma das hipóteses de não conhecimento do recurso administrativo, prevista na Lei nº 9.784/1999, se dá quando o recurso foi interposto perante órgão incompetente. Nesse caso, consoante dispõe a mencionada lei,",
-      "alternativas": [
-        "será indicada ao recorrente a autoridade competente, de modo a instruí-lo do correto trâmite procedimental, todavia, não haverá devolução de prazo para recurso.",
-        "poderá a Administração rever de ofício o ato ilegal, independentemente de ocorrida preclusão administrativa.",
-        "estará a Administração impedida de rever de ofício o ato ilegal, ainda que não ocorrida preclusão administrativa.",
-        "será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.",
-        "o não conhecimento do recurso inviabiliza nova interposição recursal, haja vista o equívoco cometido pelo recorrente, não cabendo à Administração indicar ao recorrente a autoridade competente na hipótese."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "Nos termos do art. 63, II e § 1º, da Lei nº 9.784/1999, o recurso não será conhecido quando interposto perante órgão incompetente, mas, nessa hipótese, será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.",
-        "pegadinha": "As alternativas B e C confundem o § 1º com o § 2º do art. 63 (o não conhecimento do recurso não impede a Administração de rever de ofício o ato ilegal, DESDE QUE não ocorrida preclusão administrativa). A alternativa A nega a devolução do prazo.",
-        "resumo": "Recurso perante órgão incompetente (art. 63, § 1º, Lei 9.784/1999): indica-se a autoridade competente e devolve-se o prazo recursal."
-      }
-    },
-    {
       "id": "real-trf4-25-cnt-q18",
       "disciplina": "Direito Administrativo",
       "topico": "Improbidade Administrativa – Sanções (Lei nº 8.429/1992)",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRF-4",
@@ -461,57 +355,10 @@
       }
     },
     {
-      "id": "real-trf4-25-cnt-q20",
-      "disciplina": "Direito Administrativo",
-      "topico": "Regime Disciplinar – Penalidade de Demissão (Lei nº 8.112/1990)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRF-4",
-      "ano": 2025,
-      "cargo": "Analista Contab.",
-      "enunciado": "Ares e Zeus são servidores públicos federais há dez anos. Em fevereiro de 2025, ambos praticaram condutas vedadas, conforme preceitua a Lei nº 8.112/1990. Ares revelou segredo do qual se apropriou em razão do cargo, e Zeus acumulou ilegalmente dois cargos públicos. Nos termos da mencionada Lei nº 8.112/1990,",
-      "alternativas": [
-        "a conduta de Ares está sujeita à penalidade de demissão e a de Zeus à penalidade de advertência.",
-        "a conduta de Ares está sujeita à penalidade de advertência e a de Zeus à penalidade de suspensão.",
-        "ambas as condutas estão sujeitas à penalidade de advertência.",
-        "a conduta de Ares está sujeita à penalidade de advertência e a de Zeus à penalidade de demissão.",
-        "ambas as condutas estão sujeitas à penalidade de demissão."
-      ],
-      "correta": 4,
-      "explicacao": {
-        "base": "Conforme o art. 132 da Lei nº 8.112/1990, a penalidade de demissão será aplicada tanto no caso de revelação de segredo do qual se apropriou em razão do cargo (inciso IX) quanto no de acumulação ilegal de cargos, empregos ou funções públicas (inciso XII).",
-        "pegadinha": "Candidatos costumam achar que acumulação ilegal gera apenas advertência ou suspensão; na verdade, constatada a má-fé ou não feita a opção, a pena prevista no art. 132, XII, é a demissão.",
-        "resumo": "Lei 8.112/1990, art. 132, IX e XII: revelação de segredo em razão do cargo e acumulação ilegal de cargos sujeitam-se à demissão."
-      }
-    },
-    {
-      "id": "real-trt5-22-ajaa-q16",
-      "disciplina": "Direito Administrativo",
-      "topico": "Lei 8.112/1990 – Provimento e Investidura",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Analista Adm.",
-      "enunciado": "Ao disciplinar o provimento de cargos públicos, a Lei nº 8.112/1990 estabelece que",
-      "alternativas": [
-        "devem ser reservadas às pessoas portadoras de deficiência até 15% (quinze por cento) das vagas oferecidas no concurso público.",
-        "a investidura em cargo público se perfaz com o ato de nomeação.",
-        "o provimento de cargo público de brasileiro naturalizado far-se-á exclusivamente mediante ato administrativo de competência privativa do chefe do Poder Executivo.",
-        "a investidura em cargo público exige a idade mínima de 18 (dezoito) anos.",
-        "a transferência é uma das formas de provimento do cargo público."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "Conforme o art. 5º, V, da Lei nº 8.112/1990, a idade mínima de 18 anos é requisito básico para investidura em cargo público. Erros: A — reserva de até 20% das vagas (art. 5º, §2º); B — investidura ocorre com a POSSE (art. 7º); C — provimento faz-se por ato da autoridade competente de cada Poder (art. 6º); E — transferência foi revogada pela Lei 9.527/97 (inconstitucional pelo STF).",
-        "pegadinha": "Confundir o momento da investidura (posse, não nomeação) ou o teto legal de reserva PcD na Lei 8.112/90 (até 20%).",
-        "resumo": "Lei 8.112/90: investidura ocorre na posse, exige 18 anos mínimos, reserva PcD é até 20%, transferência foi revogada."
-      }
-    },
-    {
       "id": "real-trt5-22-ajaa-q18",
       "disciplina": "Direito Administrativo",
       "topico": "Improbidade Administrativa (Lei 8.429/1992 – Reforma 14.230/2021)",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -536,6 +383,7 @@
       "id": "real-trt5-22-ajaa-q47",
       "disciplina": "Direito Administrativo",
       "topico": "Lei 14.133/2021 – Vedações aos Agentes Públicos e Equipe de Apoio",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -560,6 +408,7 @@
       "id": "real-trt5-22-ajaa-q49",
       "disciplina": "Direito Administrativo",
       "topico": "Organização Administrativa – Administração Indireta",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -584,6 +433,7 @@
       "id": "real-trt5-22-ajaa-q51",
       "disciplina": "Direito Administrativo",
       "topico": "Atos Administrativos – Anulação e Revogação",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -608,6 +458,7 @@
       "id": "real-trt5-22-ajaa-q52",
       "disciplina": "Direito Administrativo",
       "topico": "Lei 14.133/2021 – Diálogo Competitivo",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -629,57 +480,10 @@
       }
     },
     {
-      "id": "real-trt5-22-cnt-q16",
-      "disciplina": "Direito Administrativo",
-      "topico": "Lei 8.112/1990 – Vencimentos e Débito com o Erário",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Analista Contab.",
-      "enunciado": "Acerca dos vencimentos do servidor público, nos termos da Lei nº 8.112/1990,",
-      "alternativas": [
-        "o servidor em débito com o erário, que for demitido, exonerado ou que tiver sua aposentadoria ou disponibilidade cassada, terá o prazo de 60 (sessenta) dias para quitar o débito.",
-        "exclui-se do teto de remuneração do servidor a gratificação recebida por encargo de curso ou concurso.",
-        "o vencimento do cargo efetivo, acrescido das vantagens de caráter permanente, é irredutível, salvo na hipótese de pandemia.",
-        "o servidor perderá a parcela de remuneração diária, proporcional aos atrasos, ausências e saídas antecipadas, ressalvadas, entre outros, ausências, por até 5 dias, para alistamento ou recadastramento eleitoral.",
-        "o vencimento e a remuneração do servidor não serão objeto de arresto, sequestro ou penhora, exceto nos casos de proventos previdenciários e prestação de alimentos resultante de decisão judicial."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "Literalidade do art. 47 da Lei nº 8.112/1990 (prazo de 60 dias para quitar o débito com o erário, sob pena de inscrição em dívida ativa). Erros: B — a gratificação por encargo de curso ou concurso não está no rol de exclusões do art. 42/49 (apenas indenizações e parcelas de caráter indenizatório/adicionais previstos); C — não existe ressalva de \"pandemia\" no art. 41, §3º; D — alistamento ou recadastramento eleitoral é por até 2 dias (art. 97, II); E — a única exceção expressa no art. 48 é prestação de alimentos resultante de decisão judicial.",
-        "pegadinha": "Na alternativa D, trocar 2 dias (art. 97, II) por 5 dias; na E, acrescentar \"proventos previdenciários\" à exceção do art. 48.",
-        "resumo": "Art. 47, Lei 8.112/90: servidor demitido/exonerado/com aposentadoria cassada tem 60 dias para quitar débito com o erário."
-      }
-    },
-    {
-      "id": "real-trt5-22-cnt-q17",
-      "disciplina": "Direito Administrativo",
-      "topico": "Lei 9.784/1999 – Processo Administrativo Federal",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Analista Contab.",
-      "enunciado": "Nos termos da Lei nº 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública Federal,",
-      "alternativas": [
-        "a intimação do interessado deverá conter sua identificação, a finalidade da intimação e a indicação dos fatos, sendo desnecessária a indicação dos fundamentos legais pertinentes à infração cometida, uma vez que a ninguém é dado alegar ignorância da lei.",
-        "por razões de ordem técnica ou jurídica, a competência para edição de atos de caráter normativo é passível de delegação, para outros órgãos, ainda que não sejam hierarquicamente subordinados ao órgão administrativo a quem ela foi atribuída como própria.",
-        "na hipótese de o interessado postular a suspeição da autoridade processante, sendo indeferida essa alegação, caberá recurso, com efeito suspensivo, pois o curso do processo administrativo depende da solução definitiva desse incidente.",
-        "após a conclusão da instrução do processo administrativo, a Administração tem o prazo de até trinta dias para decidir, porém, conforme a complexidade do caso em julgamento, serão permitidas até mais 2 (duas) prorrogações por iguais períodos, expressamente motivadas.",
-        "o desatendimento a intimação para ciência de decisão ou efetivação de diligências, no curso do processo, não importará no reconhecimento da verdade dos fatos nela contidos, tampouco em renúncia a direito pelo administrado."
-      ],
-      "correta": 4,
-      "explicacao": {
-        "base": "Reprodução do art. 27 da Lei nº 9.784/1999 (não existe revelia com presunção de veracidade contra o administrado). Erros: A — art. 26, §1º, VI exige indicação dos fatos E fundamentos legais; B — edição de atos normativos é indelegável (art. 13, I); C — recurso contra indeferimento de suspeição NÃO tem efeito suspensivo (art. 21); D — prazo de 30 dias prorrogável por UMA única vez por igual período (art. 49).",
-        "pegadinha": "Na alternativa D, trocar \"salvo prorrogação por igual período\" (uma prorrogação) por \"até mais 2 prorrogações\".",
-        "resumo": "Art. 27, Lei 9.784/99: desatendimento da intimação não implica confissão/verdade dos fatos nem renúncia a direito."
-      }
-    },
-    {
       "id": "real-trt5-22-cnt-q18",
       "disciplina": "Direito Administrativo",
       "topico": "Lei 14.133/2021 – Modalidades de Licitação",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -704,6 +508,7 @@
       "id": "real-trt5-22-cnt-q45",
       "disciplina": "Direito Administrativo",
       "topico": "Organização Administrativa – Administração Direta e Indireta",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -728,6 +533,7 @@
       "id": "real-trt5-22-cnt-q46",
       "disciplina": "Direito Administrativo",
       "topico": "Princípios da Administração Pública – Nepotismo (SV 13)",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -752,6 +558,7 @@
       "id": "real-trt5-22-cnt-q47",
       "disciplina": "Direito Administrativo",
       "topico": "Poderes Administrativos – Poder Vinculado",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -776,6 +583,7 @@
       "id": "real-trt5-22-cnt-q48",
       "disciplina": "Direito Administrativo",
       "topico": "Controle Externo – Competência do TCU",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -800,6 +608,7 @@
       "id": "real-trt5-22-cnt-q49",
       "disciplina": "Direito Administrativo",
       "topico": "Organização Administrativa – Autarquias",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -824,6 +633,7 @@
       "id": "real-trt5-22-cnt-q50",
       "disciplina": "Direito Administrativo",
       "topico": "Atos Administrativos – Elementos / Requisitos",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -845,33 +655,10 @@
       }
     },
     {
-      "id": "real-trt5-22-cnt-q51",
-      "disciplina": "Direito Administrativo",
-      "topico": "Lei 9.784/1999 – Decadência Administrativa (Anulação)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Analista Contab.",
-      "enunciado": "O direito da Administração de anular os atos administrativos que praticar e dos quais decorram efeitos favoráveis para os destinatários",
-      "alternativas": [
-        "ainda que decaia, é compatível com outras medidas de impugnação de sua validade, mesmo inocorrente má-fé.",
-        "não decai nem prescreve, de acordo com a Constituição Federal.",
-        "decai em cento e vinte dias, contados da data em que foram praticados.",
-        "decai em dez anos, contados da data em que foram praticados.",
-        "decai em cinco anos, contados da data em que foram praticados."
-      ],
-      "correta": 4,
-      "explicacao": {
-        "base": "Nos termos do art. 54 da Lei nº 9.784/1999, o direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em CINCO ANOS, contados da data em que foram praticados, salvo comprovada má-fé.",
-        "pegadinha": "Trocar o prazo decadencial de 5 anos por 120 dias (prazo do Mandado de Segurança, alternativa C) ou 10 anos (prazo prescricional geral do Código Civil, alternativa D).",
-        "resumo": "Art. 54, Lei 9.784/99: decadência de 5 anos para anular atos favoráveis (salvo má-fé)."
-      }
-    },
-    {
       "id": "real-trt5-22-cnt-q52",
       "disciplina": "Direito Administrativo",
       "topico": "Improbidade Administrativa – Art. 11 após a Lei 14.230/2021",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -893,33 +680,10 @@
       }
     },
     {
-      "id": "real-trt5-22-tec-q16",
-      "disciplina": "Direito Administrativo",
-      "topico": "Lei 8.112/1990 – Vantagens do Servidor",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Nos termos da Lei nº 8.112/1990, relativamente à disciplina das vantagens do servidor público,",
-      "alternativas": [
-        "não será concedida ajuda de custo ao servidor que se afastar do cargo, ou reassumi-lo, em virtude de mandato eletivo.",
-        "as indenizações, as gratificações e os adicionais não se incorporam ao vencimento ou provento do servidor para qualquer efeito.",
-        "a diária é concedida ao servidor por dia de afastamento, sendo devida integralmente, ainda que o deslocamento não exija pernoite fora da sede.",
-        "o auxílio-moradia será concedido no prazo de 3 (três) meses, após o servidor comprovar a despesa efetuada com aluguel de moradia ou com meio de hospedagem administrado por empresa hoteleira.",
-        "não será concedida indenização de transporte ao servidor que realizar despesas com a utilização de meio próprio de locomoção para a execução de serviços externos."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "Conforme o art. 55 da Lei nº 8.112/1990, não será concedida ajuda de custo ao servidor que se afastar do cargo, ou reassumi-lo, em virtude de mandato eletivo. Erros das demais: B — gratificações e adicionais incorporam-se nos casos e condições indicados em lei (art. 49, §2º); C — sem pernoite, diária é devida pela metade (art. 58, §1º); D — prazo de 1 mês (art. 60-C); E — é devida indenização de transporte (art. 60).",
-        "pegadinha": "Na alternativa B, generalizar para gratificações e adicionais a regra de não incorporação que só vale de forma absoluta para as indenizações.",
-        "resumo": "Lei 8.112/90, art. 55: sem ajuda de custo no afastamento ou reassunção por mandato eletivo."
-      }
-    },
-    {
       "id": "real-trt5-22-tec-q18",
       "disciplina": "Direito Administrativo",
       "topico": "Lei 14.133/2021 – Âmbito de Aplicação",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -944,6 +708,7 @@
       "id": "real-trt5-22-tec-q31",
       "disciplina": "Direito Administrativo",
       "topico": "Lei 14.133/2021 – Alienação de Bens",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -968,6 +733,7 @@
       "id": "real-trt5-22-tec-q32",
       "disciplina": "Direito Administrativo",
       "topico": "Atos Administrativos – Controle Judicial e Discricionariedade",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -992,6 +758,7 @@
       "id": "real-trt5-22-tec-q33",
       "disciplina": "Direito Administrativo",
       "topico": "Organização Administrativa – Autarquias",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -1013,33 +780,10 @@
       }
     },
     {
-      "id": "real-trt5-22-tec-q34",
-      "disciplina": "Direito Administrativo",
-      "topico": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Téc. Adm.",
-      "enunciado": "As disposições introduzidas pela Lei nº 13.869, de 2019, relativas a sanções e penas pela prática de atos de abuso de autoridade,",
-      "alternativas": [
-        "embora alcancem os membros de todos os Poderes, somente podem ensejar a perda de cargo ou função pública em relação a membros do Poder Executivo.",
-        "não alcançam membros do Poder Judiciário, em face das prerrogativas inerentes à função, incidindo tão somente sobre condutas de membros do Poder Executivo.",
-        "aplicam-se a membros do Poder Judiciário e do Poder Executivo, porém não alcançam os detentores de mandato eletivo do Poder Legislativo.",
-        "aplicam-se também a membros do Poder Judiciário, podendo inclusive ensejar, de forma não automática, no caso de reincidência, a perda do cargo.",
-        "aplicam-se apenas a agentes políticos, podendo ensejar perda do mandato ou função pública e restrição temporária dos direitos políticos."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "A Lei nº 13.869/2019 aplica-se a qualquer agente público de todos os Poderes, incluindo membros do Poder Judiciário (art. 2º, III). A perda do cargo, mandato ou função pública é efeito NÃO automático da condenação, condicionado à reincidência em crime de abuso de autoridade e à declaração motivada na sentença (art. 4º, III e parágrafo único).",
-        "pegadinha": "Esquecer os dois requisitos cumulativos para perda do cargo no art. 4º, parágrafo único: reincidência específica + declaração motivada (não automática).",
-        "resumo": "Lei 13.869/19 abrange todos os Poderes (inclusive Judiciário); perda do cargo não é automática e exige reincidência."
-      }
-    },
-    {
       "id": "real-trt5-22-tec-q35",
       "disciplina": "Direito Administrativo",
       "topico": "Licitações e Contratos – Sanções Administrativas",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -1064,6 +808,7 @@
       "id": "real-trt5-22-tec-q36",
       "disciplina": "Direito Administrativo",
       "topico": "Improbidade Administrativa (Lei 8.429/1992 – Reforma 14.230/2021)",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -1085,33 +830,10 @@
       }
     },
     {
-      "id": "real-trt5-22-tec-q37",
-      "disciplina": "Direito Administrativo",
-      "topico": "Lei 8.112/1990 – Provimento (Readaptação)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Téc. Adm.",
-      "enunciado": "O instituto da readaptação, na forma prevista na Lei nº 8.112/1990, que dispõe sobre o regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais, consiste em",
-      "alternativas": [
-        "procedimento de natureza disciplinar aplicado ao servidor que tenha cometido faltas funcionais puníveis com pena de suspensão, como sucedâneo à aplicação da referida sanção.",
-        "modalidade de investidura em cargo de atribuições e responsabilidades compatíveis com limitação sofrida pelo servidor em sua capacidade física ou mental, verificada em inspeção médica.",
-        "modalidade de movimentação funcional passível de utilização apenas enquanto não concluído o estágio probatório, quando se verificar, mediante relatório circunstanciado, que o servidor poderá ter melhor aproveitamento em local de lotação diverso do original.",
-        "modalidade de retorno ao cargo de origem do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
-        "reinvestidura do servidor estável no cargo anteriormente ocupado, ou no cargo resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "Nos termos do art. 24 da Lei nº 8.112/1990, readaptação é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental verificada em inspeção médica. A alternativa D descreve reversão (art. 25) e a E descreve reintegração (art. 28).",
-        "pegadinha": "Confundir as formas de provimento derivado: readaptação (limitação física/mental), reversão (retorno do aposentado) e reintegração (invalidação da demissão).",
-        "resumo": "Readaptação (art. 24, Lei 8.112/90): investidura em cargo compatível com limitação física ou mental."
-      }
-    },
-    {
       "id": "real-trt5-22-tec-q38",
       "disciplina": "Direito Administrativo",
       "topico": "Controle Externo – Tribunal de Contas",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -1136,6 +858,7 @@
       "id": "real-trt5-22-tec-q39",
       "disciplina": "Direito Administrativo",
       "topico": "Organização da Administração Direta e Indireta",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -1160,6 +883,7 @@
       "id": "real-trt5-22-tec-q40",
       "disciplina": "Direito Administrativo",
       "topico": "Lei 14.133/2021 – Seleção de Leiloeiro Oficial",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -1181,81 +905,10 @@
       }
     },
     {
-      "id": "real-trt6-25-ajaa-q16",
-      "disciplina": "Direito Administrativo",
-      "topico": "Agentes Públicos — Investidura (Lei 8.112/1990)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Analista Adm.",
-      "enunciado": "Antônio é brasileiro, tem 25 anos de idade, não está em gozo dos direitos políticos, possui deficiência visual bilateral e deseja prestar concurso público cujas atribuições são compatíveis com a deficiência que possui. Nessa situação, com base apenas nas informações fornecidas, de acordo com a Lei nº 8.112/1990, Antônio",
-      "alternativas": [
-        "poderá ser investido em cargo público, sendo que, de acordo com a referida lei, devem ser reservadas até 20% das vagas oferecidas no concurso para as pessoas com deficiência.",
-        "poderá ser investido em cargo público, pois tem assegurado o direito de se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a deficiência que possui.",
-        "não poderá ser investido em cargo público.",
-        "poderá ser investido em cargo público, desde que possua o nível de escolaridade exigido para o exercício do cargo.",
-        "poderá ser investido em cargo público, sendo que, de acordo com a referida lei, devem ser reservadas até 30% das vagas oferecidas no concurso para as pessoas com deficiência."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "Nos termos do art. 5º, II, da Lei nº 8.112/1990, o gozo dos direitos políticos é requisito básico obrigatório para investidura em cargo público. Como Antônio não está em gozo dos direitos políticos, não poderá ser investido.",
-        "pegadinha": "O enunciado traz informações verdadeiras sobre reserva de até 20% das vagas para PcD (art. 5º, §2º) para distrair o candidato do impedimento central: ausência de gozo dos direitos políticos.",
-        "resumo": "Sem gozo dos direitos políticos, não há investidura em cargo público (art. 5º, II, Lei 8.112/90)."
-      }
-    },
-    {
-      "id": "real-trt6-25-ajaa-q17",
-      "disciplina": "Direito Administrativo",
-      "topico": "Agentes Públicos — Licenças (Lei 8.112/1990)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Analista Adm.",
-      "enunciado": "De acordo com a Lei nº 8.112/1990, a licença por trinta dias, por motivo de doença de dependente de servidor público, que viva a suas expensas e conste do seu assentamento funcional,",
-      "alternativas": [
-        "é possível, independentemente de comprovação por perícia médica oficial, se a assistência direta do servidor for indispensável e não puder ser prestada simultaneamente com o exercício do cargo ou mediante compensação de horário, na forma da lei.",
-        "é possível, mediante comprovação por perícia médica oficial, se a assistência direta do servidor for indispensável, ainda que possa ser prestada simultaneamente com o exercício do cargo, se assim for o desejo do servidor.",
-        "somente será possível se esse dependente for filho menor de 18 anos do servidor, pois é vedada a concessão de licença por motivo de doença em outras pessoas, ainda que familiares.",
-        "não é possível, pois ao servidor somente pode ser concedida licença por motivo de afastamento do cônjuge ou companheiro, para o serviço militar ou para atividade política.",
-        "é possível, mediante comprovação por perícia médica oficial, se a assistência direta do servidor for indispensável e não puder ser prestada simultaneamente com o exercício do cargo ou mediante compensação de horário, na forma da lei."
-      ],
-      "correta": 4,
-      "explicacao": {
-        "base": "Art. 83, caput e §1º, da Lei nº 8.112/1990: a licença por motivo de doença em pessoa da família (inclusive dependente que viva às expensas do servidor e conste do assentamento funcional) exige comprovação por perícia médica oficial e só será deferida se a assistência direta for indispensável e não puder ser prestada simultaneamente com o exercício do cargo ou mediante compensação de horário.",
-        "pegadinha": "As letras (A) e (B) alteram apenas uma condição legal cada ('independentemente de perícia' e 'ainda que possa ser prestada simultaneamente').",
-        "resumo": "Licença por doença em pessoa da família = perícia oficial + assistência direta indispensável + impossibilidade de conciliação ou compensação."
-      }
-    },
-    {
-      "id": "real-trt6-25-ajaa-q37",
-      "disciplina": "Direito Administrativo",
-      "topico": "Parcerias Público-Privadas (Lei 11.079/2004)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Analista Adm.",
-      "enunciado": "Os contratos de parceria público-privada, regidos pela Lei nº 11.079/2004, nas modalidades concessão administrativa e patrocinada, apresentam, entre as características estabelecidas no correspondente regime legal,",
-      "alternativas": [
-        "possibilidade de aporte de recursos do parceiro público, adicionalmente ao pagamento de contraprestação pecuniária, os quais, contudo, destinam-se apenas à aplicação em obras e bens reversíveis.",
-        "vedação à remuneração do parceiro privado mediante tarifa paga pelos usuários, devendo a integralidade da remuneração do concessionário advir da contraprestação pecuniária.",
-        "exigência de garantia do parceiro público e do parceiro privado, em proporções equivalentes, para assegurar o equilíbrio econômico-financeiro do contrato.",
-        "vedação de combinação de serviços e obras em seu objeto, sendo a concessão patrocinada destinada à concessão de serviços, e a administrativa à concessão de equipamentos públicos.",
-        "prazo máximo de 5 anos para a duração do contrato, prorrogáveis por mais 2 períodos iguais e sucessivos, desde que necessário para a integral amortização dos investimentos privados."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "Art. 6º, §2º, da Lei nº 11.079/2004: o contrato poderá prever o aporte de recursos em favor do parceiro privado para a realização de obras e aquisição de bens reversíveis.",
-        "pegadinha": "(B) na concessão patrocinada há tarifa dos usuários + contraprestação pública; (D) é justamente vedado contrato que tenha como objeto ÚNICO fornecimento de mão de obra, equipamento ou execução de obra pública (exige combinação com serviço); (E) o prazo é de no mínimo 5 e no máximo 35 anos (incluindo prorrogação).",
-        "resumo": "PPP (Lei 11.079/04): prazo 5 a 35 anos; aporte de recursos públicos permitido exclusivamente para obras e bens reversíveis."
-      }
-    },
-    {
       "id": "real-trt6-25-ajaa-q38",
       "disciplina": "Direito Administrativo",
       "topico": "Atos Administrativos — Discricionariedade e Controle Judicial",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1280,6 +933,7 @@
       "id": "real-trt6-25-ajaa-q39",
       "disciplina": "Direito Administrativo",
       "topico": "Contratos Administrativos — Contrato por Escopo (Lei 14.133/2021)",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1304,6 +958,7 @@
       "id": "real-trt6-25-ajaa-q40",
       "disciplina": "Direito Administrativo",
       "topico": "Improbidade Administrativa (Lei 8.429/1992 c/ Lei 14.230/2021)",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1325,33 +980,10 @@
       }
     },
     {
-      "id": "real-trt6-25-ajaa-q41",
-      "disciplina": "Direito Administrativo",
-      "topico": "LINDB — Segurança Jurídica na Esfera Administrativa (Art. 24)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Analista Adm.",
-      "enunciado": "De acordo com o disposto na Lei de Introdução às normas do Direito Brasileiro, a revisão, na esfera administrativa, quanto à validade de ato cuja produção já se houver completado",
-      "alternativas": [
-        "é obrigatória sempre que se verificar alteração de jurisprudência administrativa ou de orientação vinculante do órgão jurídico, vedada a manutenção de situações concretas que discrepem da orientação vigente no momento da revisão.",
-        "deve levar em conta as orientações gerais da época da edição do ato, sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas.",
-        "é facultativa, devendo o administrador considerar a existência de vantajosidade para a Administração Pública como condição necessária para a revisão de orientação jurídica de caráter geral.",
-        "somente é admissível se comprovada fraude, ou evidenciada má-fé dos envolvidos, prestigiando-se os atos que já tenham produzido efeitos quando apresentem vícios de outra natureza.",
-        "deve ocorrer sempre que entendimento mais benéfico à Administração Pública possa ser alcançado a partir da jurisprudência dos Tribunais Superiores ou a partir de entendimento do órgão de consultoria e assessoria jurídica do ente."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "Art. 24, caput, da LINDB (DL 4.657/1942, incluído pela Lei 13.655/2018): a revisão, nas esferas administrativa, controladora ou judicial, quanto à validade de ato, contrato, ajuste, processo ou norma administrativa cuja produção já se houver completado levará em conta as orientações gerais da época, sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas.",
-        "pegadinha": "As alternativas (A) e (E) propõem justamente o oposto do art. 24 — a aplicação retroativa de mudança de entendimento administrativo.",
-        "resumo": "LINDB, art. 24: segurança jurídica impede anular situação plenamente constituída com base em mudança posterior de orientação geral."
-      }
-    },
-    {
       "id": "real-trt6-25-ajaa-q42",
       "disciplina": "Direito Administrativo",
       "topico": "Poderes da Administração — Poder Disciplinar",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1373,57 +1005,10 @@
       }
     },
     {
-      "id": "real-trt6-25-tec-q17",
-      "disciplina": "Direito Administrativo",
-      "topico": "Agentes Públicos — Concurso PcD e Cargo em Comissão Interino (Lei 8.112/1990)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Carmem, pessoa com deficiência, preenchendo todos os requisitos, deseja se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a sua deficiência. Valéria, servidora ocupante de cargo em comissão, será nomeada para ter exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições do que ocupa atualmente. Nessas situações, em conformidade com a Lei nº 8.112/1990, para Carmem e outras pessoas com deficiência nas mesmas circunstâncias serão reservadas até",
-      "alternativas": [
-        "20% das vagas oferecidas no concurso e Valéria deverá optar pela remuneração de um dos dois cargos durante o período da interinidade.",
-        "5% das vagas oferecidas no concurso e Valéria receberá obrigatoriamente apenas a remuneração do cargo de confiança que ocupará durante o período da interinidade.",
-        "5% das vagas oferecidas no concurso e Valéria receberá a remuneração de ambos os cargos durante o período da interinidade.",
-        "20% das vagas oferecidas no concurso e Valéria receberá a remuneração de ambos os cargos durante o período da interinidade.",
-        "5% das vagas oferecidas no concurso e Valéria deverá optar pela remuneração de um dos dois cargos durante o período da interinidade."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "Lei nº 8.112/1990: art. 5º, §2º — às pessoas com deficiência serão reservadas ATÉ 20% das vagas oferecidas no concurso; art. 9º, parágrafo único — o servidor ocupante de cargo em comissão poderá ser nomeado para ter exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições do que atualmente ocupa, hipótese em que deverá OPTAR pela remuneração de um deles durante o período da interinidade.",
-        "pegadinha": "Misturar o limite máximo de 20% da Lei 8.112/90 com o mínimo de 5% previsto no Decreto 9.508/2018, ou supor acumulação remunerada dos dois cargos em comissão.",
-        "resumo": "Lei 8.112/90: PcD = até 20% das vagas (art. 5º, §2º); interinidade em outro cargo em comissão = opção pela remuneração de um deles (art. 9º, p.u.)."
-      }
-    },
-    {
-      "id": "real-trt6-25-tec-q18",
-      "disciplina": "Direito Administrativo",
-      "topico": "Agentes Públicos — Férias com Raios X (Lei 8.112/1990)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Leandro, servidor público federal, opera direta e permanentemente com Raios X. Em conformidade com a Lei nº 8.112/1990, Leandro gozará",
-      "alternativas": [
-        "trinta dias consecutivos de férias, por ano de atividade profissional, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço.",
-        "trinta dias consecutivos de férias, por ano de atividade profissional, proibida em qualquer hipótese a acumulação.",
-        "vinte dias consecutivos de férias, por semestre de atividade profissional, proibida em qualquer hipótese a acumulação.",
-        "vinte dias consecutivos de férias, por ano de atividade profissional, proibida em qualquer hipótese a acumulação.",
-        "vinte dias consecutivos de férias, por semestre de atividade profissional, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "Art. 79 da Lei nº 8.112/1990: o servidor que opera direta e permanentemente com Raios X ou substâncias radioativas gozará 20 (vinte) dias consecutivos de férias, por semestre de atividade profissional, proibida em qualquer hipótese a acumulação.",
-        "pegadinha": "Trocar 'semestre' por 'ano' (D) ou aplicar a regra geral de acumulação de até 2 períodos por necessidade do serviço do art. 77 (E).",
-        "resumo": "Raios X / radioativos (art. 79, Lei 8.112/90): 20 dias consecutivos por semestre, PROIBIDA acumulação em qualquer hipótese."
-      }
-    },
-    {
       "id": "real-trt6-25-tec-q37",
       "disciplina": "Direito Administrativo",
       "topico": "Improbidade Administrativa — Dolo Específico (Lei 8.429/1992)",
+      "eixo": "Bens públicos, controle e Improbidade (Lei 8.429/1992)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1448,6 +1033,7 @@
       "id": "real-trt6-25-tec-q38",
       "disciplina": "Direito Administrativo",
       "topico": "Poderes da Administração — Poder Regulamentar",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1472,6 +1058,7 @@
       "id": "real-trt6-25-tec-q39",
       "disciplina": "Direito Administrativo",
       "topico": "Licitações — Recursos Administrativos (Lei 14.133/2021)",
+      "eixo": "Licitações e Contratos (Lei 14.133/2021)",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1496,6 +1083,7 @@
       "id": "real-trt6-25-tec-q40",
       "disciplina": "Direito Administrativo",
       "topico": "Regime Jurídico Administrativo — Princípios Implícitos",
+      "eixo": "Princípios, organização administrativa e poderes",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1520,6 +1108,7 @@
       "id": "real-trt6-25-tec-q41",
       "disciplina": "Direito Administrativo",
       "topico": "Atos Administrativos — Vício de Motivo e Anulação",
+      "eixo": "Atos administrativos, agentes e serviços públicos",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1538,30 +1127,6 @@
         "base": "O motivo (pressuposto de fato que embasou o deferimento — a existência do curso) é inexistente/falso. Trata-se de vício insanável no elemento motivo (teoria dos motivos determinantes), que impõe a ANULAÇÃO do ato pela própria Administração (autotutela, Súmula 473 STF), não sendo passível de convalidação (somente vícios de competência não exclusiva e forma não essencial admitem convalidação).",
         "pegadinha": "(A) troca anulação por revogação diante de vício de legalidade; (E) confunde motivo (o fato em si, insanável) com motivação (a exposição escrita) e sugere convalidação indevida.",
         "resumo": "Fato inexistente = vício de MOTIVO (insanável) -> ANULAÇÃO obrigatória pela própria Administração."
-      }
-    },
-    {
-      "id": "real-trt6-25-tec-q42",
-      "disciplina": "Direito Administrativo",
-      "topico": "Processo Administrativo Federal — Impedimento (Lei 9.784/1999)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Dentre as previsões da Lei nº 9.784/1999 disciplinando impedimento para servidor ou autoridade atuar em processo administrativo, evidencia-se a",
-      "alternativas": [
-        "situação em que aquele agente público tenha atuado como perito ou expert no processo em questão.",
-        "hipótese de qualquer parente do agente público, independentemente do grau, figurar como interessado no processo.",
-        "hipótese em que houver interesse direto e pessoal na matéria objeto da discussão, inexistindo vedação para outras situações de interesse, indireto ou correlato.",
-        "hipótese da existência de litigância do agente público responsável com o interessado no pleito, não se estendendo o impedimento quando se trate de terceiros que mantenham qualquer vínculo de parentesco com o requerente.",
-        "situação em que o exercício de suas atribuições se dê na mesma Comarca indicada como domicílio do interessado."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "Art. 18 da Lei nº 9.784/1999: é impedido de atuar em processo administrativo o servidor ou autoridade que: I - tenha interesse direto ou indireto na matéria; II - tenha participado ou venha a participar como PERITO, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parentes e afins até o terceiro grau; III - esteja litigando judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro.",
-        "pegadinha": "(B) o parentesco para impedimento vai até o 3º grau, não 'independentemente do grau'; (C) exclui o interesse indireto (que também gera impedimento); (D) restringe indevidamente a litigância com cônjuge ou companheiro do interessado.",
-        "resumo": "Impedimento (art. 18, Lei 9.784/99): interesse direto/indireto; perito/testemunha/representante (até 3º grau); litígio com interessado ou cônjuge/companheiro."
       }
     }
   ]

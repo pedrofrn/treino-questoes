@@ -7,6 +7,7 @@
       "id": "dc-001",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos e garantias fundamentais (art. 5º)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "Nos termos do art. 5º, XI, da Constituição Federal, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo",
       "alternativas": [
@@ -27,6 +28,7 @@
       "id": "dc-002",
       "disciplina": "Direito Constitucional",
       "topico": "Administração Pública (art. 37)",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "enunciado": "De acordo com o art. 37 da Constituição Federal, é correto afirmar:",
       "alternativas": [
@@ -47,6 +49,7 @@
       "id": "dc-003",
       "disciplina": "Direito Constitucional",
       "topico": "Organização do Estado – Competências legislativas",
+      "eixo": "Organização político-administrativa do Estado",
       "banca": "FCC",
       "enunciado": "Segundo a Constituição Federal, compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre",
       "alternativas": [
@@ -67,6 +70,7 @@
       "id": "dc-004",
       "disciplina": "Direito Constitucional",
       "topico": "Princípios fundamentais (arts. 1º a 4º)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "À luz dos arts. 1º, 3º e 4º da Constituição Federal, assinale a alternativa que apresenta, respectivamente, um fundamento da República Federativa do Brasil, um objetivo fundamental e um princípio que rege suas relações internacionais.",
       "alternativas": [
@@ -87,6 +91,7 @@
       "id": "dc-005",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos e garantias fundamentais – Sigilo das comunicações (art. 5º, XII)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "Nos termos do art. 5º, XII, da Constituição Federal, é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso,",
       "alternativas": [
@@ -107,6 +112,7 @@
       "id": "dc-006",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos e garantias fundamentais – Reunião e associação (art. 5º)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "Sobre os direitos constitucionais de reunião e de associação previstos no art. 5º da Constituição Federal, é correto afirmar:",
       "alternativas": [
@@ -127,6 +133,7 @@
       "id": "dc-007",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos e garantias fundamentais – Extradição (art. 5º, LI e LII)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "De acordo com o art. 5º, LI e LII, da Constituição Federal, a respeito da extradição, é correto afirmar:",
       "alternativas": [
@@ -147,6 +154,7 @@
       "id": "dc-008",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos e garantias fundamentais – Crimes e penas (art. 5º)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "Segundo o art. 5º da Constituição Federal, no que tange aos crimes e às penas,",
       "alternativas": [
@@ -167,6 +175,7 @@
       "id": "dc-009",
       "disciplina": "Direito Constitucional",
       "topico": "Remédios constitucionais – Habeas corpus e Mandado de segurança",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "Conforme a Constituição Federal, sobre o habeas corpus e o mandado de segurança, é correto afirmar:",
       "alternativas": [
@@ -187,6 +196,7 @@
       "id": "dc-010",
       "disciplina": "Direito Constitucional",
       "topico": "Remédios constitucionais – Habeas data, Mandado de injunção e Ação popular",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "Sobre o habeas data, o mandado de injunção e a ação popular na Constituição Federal (art. 5º, LXXI a LXXIII), assinale a alternativa correta.",
       "alternativas": [
@@ -207,6 +217,7 @@
       "id": "dc-011",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos sociais (arts. 6º a 8º)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "Acerca dos direitos sociais previstos nos arts. 7º e 8º da Constituição Federal, é correto afirmar:",
       "alternativas": [
@@ -227,6 +238,7 @@
       "id": "dc-012",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos sociais e serviço público – Direito de greve",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "enunciado": "De acordo com a Constituição Federal, quanto ao direito de greve e à associação sindical dos servidores públicos e militares,",
       "alternativas": [
@@ -247,6 +259,7 @@
       "id": "dc-013",
       "disciplina": "Direito Constitucional",
       "topico": "Nacionalidade – Natos, naturalizados e cargos privativos (art. 12)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "Nos termos do art. 12, § 3º, da Constituição Federal, são cargos privativos de brasileiro nato, entre outros,",
       "alternativas": [
@@ -267,6 +280,7 @@
       "id": "dc-014",
       "disciplina": "Direito Constitucional",
       "topico": "Nacionalidade – Perda e reaquisição (art. 12, §§ 4º e 5º, com EC nº 131/2023)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "enunciado": "Considerando a redação dada pela Emenda Constitucional nº 131/2023 ao art. 12, §§ 4º e 5º, da Constituição Federal, sobre a perda da nacionalidade brasileira, é correto afirmar:",
       "alternativas": [
@@ -287,6 +301,7 @@
       "id": "dc-015",
       "disciplina": "Direito Constitucional",
       "topico": "Organização político-administrativa – Competências e bens dos Estados",
+      "eixo": "Organização político-administrativa do Estado",
       "banca": "FCC",
       "enunciado": "À luz dos arts. 22, 23 e 26 da Constituição Federal, sobre a repartição de competências e os bens dos Estados, é correto afirmar:",
       "alternativas": [
@@ -307,6 +322,7 @@
       "id": "dc-016",
       "disciplina": "Direito Constitucional",
       "topico": "Organização político-administrativa – Municípios (arts. 29 e 30)",
+      "eixo": "Organização político-administrativa do Estado",
       "banca": "FCC",
       "enunciado": "Nos termos dos arts. 29 e 30 da Constituição Federal, no tocante aos Municípios, é correto afirmar:",
       "alternativas": [
@@ -327,6 +343,7 @@
       "id": "dc-017",
       "disciplina": "Direito Constitucional",
       "topico": "Administração Pública – Acumulação de cargos e teto remuneratório (art. 37)",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "enunciado": "De acordo com o art. 37, XI, XVI e XVII, da Constituição Federal, sobre a acumulação de cargos públicos e o teto remuneratório nos Estados,",
       "alternativas": [
@@ -347,6 +364,7 @@
       "id": "dc-018",
       "disciplina": "Direito Constitucional",
       "topico": "Administração Pública – Responsabilidade civil do Estado (art. 37, § 6º)",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "enunciado": "Nos termos do art. 37, § 6º, da Constituição Federal, acerca da responsabilidade civil do Estado,",
       "alternativas": [
@@ -367,6 +385,7 @@
       "id": "dc-019",
       "disciplina": "Direito Constitucional",
       "topico": "Servidores Públicos – Estabilidade, perda do cargo e disponibilidade (art. 41)",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "enunciado": "Conforme o art. 41 da Constituição Federal, acerca da estabilidade, perda do cargo e disponibilidade do servidor público efetivo, é correto afirmar:",
       "alternativas": [
@@ -387,6 +406,7 @@
       "id": "dc-020",
       "disciplina": "Direito Constitucional",
       "topico": "Servidores Públicos – Sistema remuneratório e subsídio (arts. 37 e 39)",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "enunciado": "Sobre o sistema remuneratório e o subsídio previstos na Constituição Federal (arts. 37 e 39), assinale a alternativa correta.",
       "alternativas": [
@@ -407,6 +427,7 @@
       "id": "dc-021",
       "disciplina": "Direito Constitucional",
       "topico": "Servidores Públicos – Regime previdenciário (art. 40, com EC nº 103/2019)",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "enunciado": "Com base no art. 40 da Constituição Federal, na redação dada pela Emenda Constitucional nº 103/2019, acerca do regime próprio de previdência social dos servidores titulares de cargos efetivos, é correto afirmar:",
       "alternativas": [
@@ -427,6 +448,7 @@
       "id": "dc-022",
       "disciplina": "Direito Constitucional",
       "topico": "Funções Essenciais à Justiça – Advocacia Pública (arts. 131 e 132)",
+      "eixo": "Advocacia Pública (arts. 131–132 CF)",
       "banca": "FCC",
       "enunciado": "Nos termos do art. 132 da Constituição Federal, sobre os Procuradores dos Estados e do Distrito Federal, assinale a alternativa correta.",
       "alternativas": [
@@ -447,6 +469,7 @@
       "id": "dc-023",
       "disciplina": "Direito Constitucional",
       "topico": "Constituição do Estado da Bahia – Administração Pública e Servidores Públicos",
+      "eixo": "Constituição do Estado da Bahia (Adm. Pública e PGE-BA)",
       "banca": "FCC",
       "enunciado": "De acordo com a Constituição do Estado da Bahia (arts. 13 e 14, com a redação vigente), a respeito da Administração Pública estadual,",
       "alternativas": [
@@ -467,6 +490,7 @@
       "id": "dc-024",
       "disciplina": "Direito Constitucional",
       "topico": "Constituição do Estado da Bahia – Procuradoria Geral do Estado",
+      "eixo": "Constituição do Estado da Bahia (Adm. Pública e PGE-BA)",
       "banca": "FCC",
       "enunciado": "Nos termos do art. 140 da Constituição do Estado da Bahia, com a redação vigente, a representação judicial e extrajudicial, a consultoria e o assessoramento jurídico do Estado competem à Procuradoria Geral do Estado,",
       "alternativas": [

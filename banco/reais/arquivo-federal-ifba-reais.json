@@ -1,0 +1,345 @@
+{
+  "modulo": "reserva-federal-ifba",
+  "disciplina": "Legislação e Ética Federal (Reserva IFBA/Federais)",
+  "origem": "reais",
+  "nota": "Questões reais FCC de normas federais (Lei 8.112/1990, Lei 9.784/1999 e Decreto 1.171/1994) removidas do perfil PGE-BA B02 para evitar conflito com as leis estaduais da Bahia, preservadas para reaproveitamento futuro em editais federais (IFBA/IF Baiano).",
+  "versao": 1,
+  "questoes": [
+    {
+      "id": "real-trf4-25-cnt-q20",
+      "disciplina": "Direito Administrativo",
+      "topico": "Regime Disciplinar – Penalidade de Demissão (Lei nº 8.112/1990)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Ares e Zeus são servidores públicos federais há dez anos. Em fevereiro de 2025, ambos praticaram condutas vedadas, conforme preceitua a Lei nº 8.112/1990. Ares revelou segredo do qual se apropriou em razão do cargo, e Zeus acumulou ilegalmente dois cargos públicos. Nos termos da mencionada Lei nº 8.112/1990,",
+      "alternativas": [
+        "a conduta de Ares está sujeita à penalidade de demissão e a de Zeus à penalidade de advertência.",
+        "a conduta de Ares está sujeita à penalidade de advertência e a de Zeus à penalidade de suspensão.",
+        "ambas as condutas estão sujeitas à penalidade de advertência.",
+        "a conduta de Ares está sujeita à penalidade de advertência e a de Zeus à penalidade de demissão.",
+        "ambas as condutas estão sujeitas à penalidade de demissão."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Conforme o art. 132 da Lei nº 8.112/1990, a penalidade de demissão será aplicada tanto no caso de revelação de segredo do qual se apropriou em razão do cargo (inciso IX) quanto no de acumulação ilegal de cargos, empregos ou funções públicas (inciso XII).",
+        "pegadinha": "Candidatos costumam achar que acumulação ilegal gera apenas advertência ou suspensão; na verdade, constatada a má-fé ou não feita a opção, a pena prevista no art. 132, XII, é a demissão.",
+        "resumo": "Lei 8.112/1990, art. 132, IX e XII: revelação de segredo em razão do cargo e acumulação ilegal de cargos sujeitam-se à demissão."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q16",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 8.112/1990 – Provimento e Investidura",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Ao disciplinar o provimento de cargos públicos, a Lei nº 8.112/1990 estabelece que",
+      "alternativas": [
+        "devem ser reservadas às pessoas portadoras de deficiência até 15% (quinze por cento) das vagas oferecidas no concurso público.",
+        "a investidura em cargo público se perfaz com o ato de nomeação.",
+        "o provimento de cargo público de brasileiro naturalizado far-se-á exclusivamente mediante ato administrativo de competência privativa do chefe do Poder Executivo.",
+        "a investidura em cargo público exige a idade mínima de 18 (dezoito) anos.",
+        "a transferência é uma das formas de provimento do cargo público."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Conforme o art. 5º, V, da Lei nº 8.112/1990, a idade mínima de 18 anos é requisito básico para investidura em cargo público. Erros: A — reserva de até 20% das vagas (art. 5º, §2º); B — investidura ocorre com a POSSE (art. 7º); C — provimento faz-se por ato da autoridade competente de cada Poder (art. 6º); E — transferência foi revogada pela Lei 9.527/97 (inconstitucional pelo STF).",
+        "pegadinha": "Confundir o momento da investidura (posse, não nomeação) ou o teto legal de reserva PcD na Lei 8.112/90 (até 20%).",
+        "resumo": "Lei 8.112/90: investidura ocorre na posse, exige 18 anos mínimos, reserva PcD é até 20%, transferência foi revogada."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q16",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 8.112/1990 – Vencimentos e Débito com o Erário",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Acerca dos vencimentos do servidor público, nos termos da Lei nº 8.112/1990,",
+      "alternativas": [
+        "o servidor em débito com o erário, que for demitido, exonerado ou que tiver sua aposentadoria ou disponibilidade cassada, terá o prazo de 60 (sessenta) dias para quitar o débito.",
+        "exclui-se do teto de remuneração do servidor a gratificação recebida por encargo de curso ou concurso.",
+        "o vencimento do cargo efetivo, acrescido das vantagens de caráter permanente, é irredutível, salvo na hipótese de pandemia.",
+        "o servidor perderá a parcela de remuneração diária, proporcional aos atrasos, ausências e saídas antecipadas, ressalvadas, entre outros, ausências, por até 5 dias, para alistamento ou recadastramento eleitoral.",
+        "o vencimento e a remuneração do servidor não serão objeto de arresto, sequestro ou penhora, exceto nos casos de proventos previdenciários e prestação de alimentos resultante de decisão judicial."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Literalidade do art. 47 da Lei nº 8.112/1990 (prazo de 60 dias para quitar o débito com o erário, sob pena de inscrição em dívida ativa). Erros: B — a gratificação por encargo de curso ou concurso não está no rol de exclusões do art. 42/49 (apenas indenizações e parcelas de caráter indenizatório/adicionais previstos); C — não existe ressalva de \"pandemia\" no art. 41, §3º; D — alistamento ou recadastramento eleitoral é por até 2 dias (art. 97, II); E — a única exceção expressa no art. 48 é prestação de alimentos resultante de decisão judicial.",
+        "pegadinha": "Na alternativa D, trocar 2 dias (art. 97, II) por 5 dias; na E, acrescentar \"proventos previdenciários\" à exceção do art. 48.",
+        "resumo": "Art. 47, Lei 8.112/90: servidor demitido/exonerado/com aposentadoria cassada tem 60 dias para quitar débito com o erário."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q16",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 8.112/1990 – Vantagens do Servidor",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Nos termos da Lei nº 8.112/1990, relativamente à disciplina das vantagens do servidor público,",
+      "alternativas": [
+        "não será concedida ajuda de custo ao servidor que se afastar do cargo, ou reassumi-lo, em virtude de mandato eletivo.",
+        "as indenizações, as gratificações e os adicionais não se incorporam ao vencimento ou provento do servidor para qualquer efeito.",
+        "a diária é concedida ao servidor por dia de afastamento, sendo devida integralmente, ainda que o deslocamento não exija pernoite fora da sede.",
+        "o auxílio-moradia será concedido no prazo de 3 (três) meses, após o servidor comprovar a despesa efetuada com aluguel de moradia ou com meio de hospedagem administrado por empresa hoteleira.",
+        "não será concedida indenização de transporte ao servidor que realizar despesas com a utilização de meio próprio de locomoção para a execução de serviços externos."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Conforme o art. 55 da Lei nº 8.112/1990, não será concedida ajuda de custo ao servidor que se afastar do cargo, ou reassumi-lo, em virtude de mandato eletivo. Erros das demais: B — gratificações e adicionais incorporam-se nos casos e condições indicados em lei (art. 49, §2º); C — sem pernoite, diária é devida pela metade (art. 58, §1º); D — prazo de 1 mês (art. 60-C); E — é devida indenização de transporte (art. 60).",
+        "pegadinha": "Na alternativa B, generalizar para gratificações e adicionais a regra de não incorporação que só vale de forma absoluta para as indenizações.",
+        "resumo": "Lei 8.112/90, art. 55: sem ajuda de custo no afastamento ou reassunção por mandato eletivo."
+      }
+    },
+    {
+      "id": "real-trt5-22-tec-q37",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 8.112/1990 – Provimento (Readaptação)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Téc. Adm.",
+      "enunciado": "O instituto da readaptação, na forma prevista na Lei nº 8.112/1990, que dispõe sobre o regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais, consiste em",
+      "alternativas": [
+        "procedimento de natureza disciplinar aplicado ao servidor que tenha cometido faltas funcionais puníveis com pena de suspensão, como sucedâneo à aplicação da referida sanção.",
+        "modalidade de investidura em cargo de atribuições e responsabilidades compatíveis com limitação sofrida pelo servidor em sua capacidade física ou mental, verificada em inspeção médica.",
+        "modalidade de movimentação funcional passível de utilização apenas enquanto não concluído o estágio probatório, quando se verificar, mediante relatório circunstanciado, que o servidor poderá ter melhor aproveitamento em local de lotação diverso do original.",
+        "modalidade de retorno ao cargo de origem do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+        "reinvestidura do servidor estável no cargo anteriormente ocupado, ou no cargo resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Nos termos do art. 24 da Lei nº 8.112/1990, readaptação é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental verificada em inspeção médica. A alternativa D descreve reversão (art. 25) e a E descreve reintegração (art. 28).",
+        "pegadinha": "Confundir as formas de provimento derivado: readaptação (limitação física/mental), reversão (retorno do aposentado) e reintegração (invalidação da demissão).",
+        "resumo": "Readaptação (art. 24, Lei 8.112/90): investidura em cargo compatível com limitação física ou mental."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q16",
+      "disciplina": "Direito Administrativo",
+      "topico": "Agentes Públicos — Investidura (Lei 8.112/1990)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "Antônio é brasileiro, tem 25 anos de idade, não está em gozo dos direitos políticos, possui deficiência visual bilateral e deseja prestar concurso público cujas atribuições são compatíveis com a deficiência que possui. Nessa situação, com base apenas nas informações fornecidas, de acordo com a Lei nº 8.112/1990, Antônio",
+      "alternativas": [
+        "poderá ser investido em cargo público, sendo que, de acordo com a referida lei, devem ser reservadas até 20% das vagas oferecidas no concurso para as pessoas com deficiência.",
+        "poderá ser investido em cargo público, pois tem assegurado o direito de se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a deficiência que possui.",
+        "não poderá ser investido em cargo público.",
+        "poderá ser investido em cargo público, desde que possua o nível de escolaridade exigido para o exercício do cargo.",
+        "poderá ser investido em cargo público, sendo que, de acordo com a referida lei, devem ser reservadas até 30% das vagas oferecidas no concurso para as pessoas com deficiência."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Nos termos do art. 5º, II, da Lei nº 8.112/1990, o gozo dos direitos políticos é requisito básico obrigatório para investidura em cargo público. Como Antônio não está em gozo dos direitos políticos, não poderá ser investido.",
+        "pegadinha": "O enunciado traz informações verdadeiras sobre reserva de até 20% das vagas para PcD (art. 5º, §2º) para distrair o candidato do impedimento central: ausência de gozo dos direitos políticos.",
+        "resumo": "Sem gozo dos direitos políticos, não há investidura em cargo público (art. 5º, II, Lei 8.112/90)."
+      }
+    },
+    {
+      "id": "real-trt6-25-ajaa-q17",
+      "disciplina": "Direito Administrativo",
+      "topico": "Agentes Públicos — Licenças (Lei 8.112/1990)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Analista Adm.",
+      "enunciado": "De acordo com a Lei nº 8.112/1990, a licença por trinta dias, por motivo de doença de dependente de servidor público, que viva a suas expensas e conste do seu assentamento funcional,",
+      "alternativas": [
+        "é possível, independentemente de comprovação por perícia médica oficial, se a assistência direta do servidor for indispensável e não puder ser prestada simultaneamente com o exercício do cargo ou mediante compensação de horário, na forma da lei.",
+        "é possível, mediante comprovação por perícia médica oficial, se a assistência direta do servidor for indispensável, ainda que possa ser prestada simultaneamente com o exercício do cargo, se assim for o desejo do servidor.",
+        "somente será possível se esse dependente for filho menor de 18 anos do servidor, pois é vedada a concessão de licença por motivo de doença em outras pessoas, ainda que familiares.",
+        "não é possível, pois ao servidor somente pode ser concedida licença por motivo de afastamento do cônjuge ou companheiro, para o serviço militar ou para atividade política.",
+        "é possível, mediante comprovação por perícia médica oficial, se a assistência direta do servidor for indispensável e não puder ser prestada simultaneamente com o exercício do cargo ou mediante compensação de horário, na forma da lei."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Art. 83, caput e §1º, da Lei nº 8.112/1990: a licença por motivo de doença em pessoa da família (inclusive dependente que viva às expensas do servidor e conste do assentamento funcional) exige comprovação por perícia médica oficial e só será deferida se a assistência direta for indispensável e não puder ser prestada simultaneamente com o exercício do cargo ou mediante compensação de horário.",
+        "pegadinha": "As letras (A) e (B) alteram apenas uma condição legal cada ('independentemente de perícia' e 'ainda que possa ser prestada simultaneamente').",
+        "resumo": "Licença por doença em pessoa da família = perícia oficial + assistência direta indispensável + impossibilidade de conciliação ou compensação."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q17",
+      "disciplina": "Direito Administrativo",
+      "topico": "Agentes Públicos — Concurso PcD e Cargo em Comissão Interino (Lei 8.112/1990)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Carmem, pessoa com deficiência, preenchendo todos os requisitos, deseja se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a sua deficiência. Valéria, servidora ocupante de cargo em comissão, será nomeada para ter exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições do que ocupa atualmente. Nessas situações, em conformidade com a Lei nº 8.112/1990, para Carmem e outras pessoas com deficiência nas mesmas circunstâncias serão reservadas até",
+      "alternativas": [
+        "20% das vagas oferecidas no concurso e Valéria deverá optar pela remuneração de um dos dois cargos durante o período da interinidade.",
+        "5% das vagas oferecidas no concurso e Valéria receberá obrigatoriamente apenas a remuneração do cargo de confiança que ocupará durante o período da interinidade.",
+        "5% das vagas oferecidas no concurso e Valéria receberá a remuneração de ambos os cargos durante o período da interinidade.",
+        "20% das vagas oferecidas no concurso e Valéria receberá a remuneração de ambos os cargos durante o período da interinidade.",
+        "5% das vagas oferecidas no concurso e Valéria deverá optar pela remuneração de um dos dois cargos durante o período da interinidade."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Lei nº 8.112/1990: art. 5º, §2º — às pessoas com deficiência serão reservadas ATÉ 20% das vagas oferecidas no concurso; art. 9º, parágrafo único — o servidor ocupante de cargo em comissão poderá ser nomeado para ter exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições do que atualmente ocupa, hipótese em que deverá OPTAR pela remuneração de um deles durante o período da interinidade.",
+        "pegadinha": "Misturar o limite máximo de 20% da Lei 8.112/90 com o mínimo de 5% previsto no Decreto 9.508/2018, ou supor acumulação remunerada dos dois cargos em comissão.",
+        "resumo": "Lei 8.112/90: PcD = até 20% das vagas (art. 5º, §2º); interinidade em outro cargo em comissão = opção pela remuneração de um deles (art. 9º, p.u.)."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q18",
+      "disciplina": "Direito Administrativo",
+      "topico": "Agentes Públicos — Férias com Raios X (Lei 8.112/1990)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Leandro, servidor público federal, opera direta e permanentemente com Raios X. Em conformidade com a Lei nº 8.112/1990, Leandro gozará",
+      "alternativas": [
+        "trinta dias consecutivos de férias, por ano de atividade profissional, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço.",
+        "trinta dias consecutivos de férias, por ano de atividade profissional, proibida em qualquer hipótese a acumulação.",
+        "vinte dias consecutivos de férias, por semestre de atividade profissional, proibida em qualquer hipótese a acumulação.",
+        "vinte dias consecutivos de férias, por ano de atividade profissional, proibida em qualquer hipótese a acumulação.",
+        "vinte dias consecutivos de férias, por semestre de atividade profissional, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Art. 79 da Lei nº 8.112/1990: o servidor que opera direta e permanentemente com Raios X ou substâncias radioativas gozará 20 (vinte) dias consecutivos de férias, por semestre de atividade profissional, proibida em qualquer hipótese a acumulação.",
+        "pegadinha": "Trocar 'semestre' por 'ano' (D) ou aplicar a regra geral de acumulação de até 2 períodos por necessidade do serviço do art. 77 (E).",
+        "resumo": "Raios X / radioativos (art. 79, Lei 8.112/90): 20 dias consecutivos por semestre, PROIBIDA acumulação em qualquer hipótese."
+      }
+    },
+    {
+      "id": "real-trf4-25-cnt-q17",
+      "disciplina": "Direito Administrativo",
+      "topico": "Processo Administrativo Federal – Recurso (Lei nº 9.784/1999)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRF-4",
+      "ano": 2025,
+      "cargo": "Analista Contab.",
+      "enunciado": "Uma das hipóteses de não conhecimento do recurso administrativo, prevista na Lei nº 9.784/1999, se dá quando o recurso foi interposto perante órgão incompetente. Nesse caso, consoante dispõe a mencionada lei,",
+      "alternativas": [
+        "será indicada ao recorrente a autoridade competente, de modo a instruí-lo do correto trâmite procedimental, todavia, não haverá devolução de prazo para recurso.",
+        "poderá a Administração rever de ofício o ato ilegal, independentemente de ocorrida preclusão administrativa.",
+        "estará a Administração impedida de rever de ofício o ato ilegal, ainda que não ocorrida preclusão administrativa.",
+        "será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.",
+        "o não conhecimento do recurso inviabiliza nova interposição recursal, haja vista o equívoco cometido pelo recorrente, não cabendo à Administração indicar ao recorrente a autoridade competente na hipótese."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Nos termos do art. 63, II e § 1º, da Lei nº 9.784/1999, o recurso não será conhecido quando interposto perante órgão incompetente, mas, nessa hipótese, será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.",
+        "pegadinha": "As alternativas B e C confundem o § 1º com o § 2º do art. 63 (o não conhecimento do recurso não impede a Administração de rever de ofício o ato ilegal, DESDE QUE não ocorrida preclusão administrativa). A alternativa A nega a devolução do prazo.",
+        "resumo": "Recurso perante órgão incompetente (art. 63, § 1º, Lei 9.784/1999): indica-se a autoridade competente e devolve-se o prazo recursal."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q17",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 9.784/1999 – Processo Administrativo Federal",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "Nos termos da Lei nº 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública Federal,",
+      "alternativas": [
+        "a intimação do interessado deverá conter sua identificação, a finalidade da intimação e a indicação dos fatos, sendo desnecessária a indicação dos fundamentos legais pertinentes à infração cometida, uma vez que a ninguém é dado alegar ignorância da lei.",
+        "por razões de ordem técnica ou jurídica, a competência para edição de atos de caráter normativo é passível de delegação, para outros órgãos, ainda que não sejam hierarquicamente subordinados ao órgão administrativo a quem ela foi atribuída como própria.",
+        "na hipótese de o interessado postular a suspeição da autoridade processante, sendo indeferida essa alegação, caberá recurso, com efeito suspensivo, pois o curso do processo administrativo depende da solução definitiva desse incidente.",
+        "após a conclusão da instrução do processo administrativo, a Administração tem o prazo de até trinta dias para decidir, porém, conforme a complexidade do caso em julgamento, serão permitidas até mais 2 (duas) prorrogações por iguais períodos, expressamente motivadas.",
+        "o desatendimento a intimação para ciência de decisão ou efetivação de diligências, no curso do processo, não importará no reconhecimento da verdade dos fatos nela contidos, tampouco em renúncia a direito pelo administrado."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Reprodução do art. 27 da Lei nº 9.784/1999 (não existe revelia com presunção de veracidade contra o administrado). Erros: A — art. 26, §1º, VI exige indicação dos fatos E fundamentos legais; B — edição de atos normativos é indelegável (art. 13, I); C — recurso contra indeferimento de suspeição NÃO tem efeito suspensivo (art. 21); D — prazo de 30 dias prorrogável por UMA única vez por igual período (art. 49).",
+        "pegadinha": "Na alternativa D, trocar \"salvo prorrogação por igual período\" (uma prorrogação) por \"até mais 2 prorrogações\".",
+        "resumo": "Art. 27, Lei 9.784/99: desatendimento da intimação não implica confissão/verdade dos fatos nem renúncia a direito."
+      }
+    },
+    {
+      "id": "real-trt5-22-cnt-q51",
+      "disciplina": "Direito Administrativo",
+      "topico": "Lei 9.784/1999 – Decadência Administrativa (Anulação)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Contab.",
+      "enunciado": "O direito da Administração de anular os atos administrativos que praticar e dos quais decorram efeitos favoráveis para os destinatários",
+      "alternativas": [
+        "ainda que decaia, é compatível com outras medidas de impugnação de sua validade, mesmo inocorrente má-fé.",
+        "não decai nem prescreve, de acordo com a Constituição Federal.",
+        "decai em cento e vinte dias, contados da data em que foram praticados.",
+        "decai em dez anos, contados da data em que foram praticados.",
+        "decai em cinco anos, contados da data em que foram praticados."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Nos termos do art. 54 da Lei nº 9.784/1999, o direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em CINCO ANOS, contados da data em que foram praticados, salvo comprovada má-fé.",
+        "pegadinha": "Trocar o prazo decadencial de 5 anos por 120 dias (prazo do Mandado de Segurança, alternativa C) ou 10 anos (prazo prescricional geral do Código Civil, alternativa D).",
+        "resumo": "Art. 54, Lei 9.784/99: decadência de 5 anos para anular atos favoráveis (salvo má-fé)."
+      }
+    },
+    {
+      "id": "real-trt6-25-tec-q42",
+      "disciplina": "Direito Administrativo",
+      "topico": "Processo Administrativo Federal — Impedimento (Lei 9.784/1999)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-6",
+      "ano": 2025,
+      "cargo": "Téc. Adm.",
+      "enunciado": "Dentre as previsões da Lei nº 9.784/1999 disciplinando impedimento para servidor ou autoridade atuar em processo administrativo, evidencia-se a",
+      "alternativas": [
+        "situação em que aquele agente público tenha atuado como perito ou expert no processo em questão.",
+        "hipótese de qualquer parente do agente público, independentemente do grau, figurar como interessado no processo.",
+        "hipótese em que houver interesse direto e pessoal na matéria objeto da discussão, inexistindo vedação para outras situações de interesse, indireto ou correlato.",
+        "hipótese da existência de litigância do agente público responsável com o interessado no pleito, não se estendendo o impedimento quando se trate de terceiros que mantenham qualquer vínculo de parentesco com o requerente.",
+        "situação em que o exercício de suas atribuições se dê na mesma Comarca indicada como domicílio do interessado."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "Art. 18 da Lei nº 9.784/1999: é impedido de atuar em processo administrativo o servidor ou autoridade que: I - tenha interesse direto ou indireto na matéria; II - tenha participado ou venha a participar como PERITO, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parentes e afins até o terceiro grau; III - esteja litigando judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro.",
+        "pegadinha": "(B) o parentesco para impedimento vai até o 3º grau, não 'independentemente do grau'; (C) exclui o interesse indireto (que também gera impedimento); (D) restringe indevidamente a litigância com cônjuge ou companheiro do interessado.",
+        "resumo": "Impedimento (art. 18, Lei 9.784/99): interesse direto/indireto; perito/testemunha/representante (até 3º grau); litígio com interessado ou cônjuge/companheiro."
+      }
+    },
+    {
+      "id": "real-trt5-22-ajaa-q27",
+      "disciplina": "Administração Pública",
+      "topico": "Ética no Serviço Público (Decreto 1.171/1994)",
+      "banca": "FCC",
+      "origem": "real",
+      "orgao": "TRT-5",
+      "ano": 2022,
+      "cargo": "Analista Adm.",
+      "enunciado": "Nos termos do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, a moralidade da Administração Pública",
+      "alternativas": [
+        "se limita à distinção entre o bem e o mal, independentemente do que é considerado bem comum.",
+        "não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum.",
+        "encontra esteio na lei, repelindo a ideia de equilíbrio entre legalidade e finalidade na conduta do servidor público.",
+        "pode ser flexibilizada, presentes imperativos de segurança nacional.",
+        "não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o interesse da administração pública."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Literalidade da Seção I, inciso III, do Decreto nº 1.171/1994: \"A moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum. O equilíbrio entre a legalidade e a finalidade, na conduta do servidor público, é que poderá consolidar a moralidade do ato administrativo.\"",
+        "pegadinha": "Na alternativa E, trocar a expressão exata \"bem comum\" por \"interesse da administração pública\".",
+        "resumo": "Decreto 1.171/94: moralidade vai além de bem vs. mal → o fim é sempre o BEM COMUM (equilíbrio legalidade + finalidade)."
+      }
+    }
+  ]
+}

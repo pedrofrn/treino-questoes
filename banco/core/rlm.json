@@ -7,6 +7,7 @@
       "id": "rlm-001",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Negação de proposições",
+      "eixo": "Lógica proposicional, negações e equivalências",
       "banca": "FCC",
       "enunciado": "Uma negação lógica da proposição “Se o servidor concluiu o relatório, então ele entregou o processo no prazo” é:",
       "alternativas": [
@@ -27,6 +28,7 @@
       "id": "rlm-002",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Porcentagem",
+      "eixo": "Razão, proporção, regra de três e porcentagem",
       "banca": "FCC",
       "enunciado": "Um setor tinha 1.500 processos digitais. Esse número aumentou 20% em um ano e, no ano seguinte, diminuiu 15%. Ao final dos dois anos, o setor tinha",
       "alternativas": [
@@ -44,29 +46,10 @@
       }
     },
     {
-      "id": "rlm-003",
-      "disciplina": "Raciocínio Lógico-Matemático",
-      "topico": "Análise combinatória",
-      "banca": "FCC",
-      "enunciado": "Uma comissão de 3 membros será formada a partir de um grupo de 5 analistas e 4 técnicos, devendo conter exatamente 2 analistas. O número de comissões distintas que podem ser formadas é",
-      "alternativas": [
-        "40.",
-        "60.",
-        "80.",
-        "84.",
-        "20."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "A ordem não importa (combinação): escolhem-se 2 dos 5 analistas, C(5,2) = 10, e 1 dos 4 técnicos, C(4,1) = 4. Pelo princípio multiplicativo: 10 × 4 = 40.",
-        "pegadinha": "Usar arranjo (5 × 4 × 4 = 80), que conta a mesma comissão duas vezes, ou C(9,3) = 84, que ignora a exigência de exatamente 2 analistas.",
-        "resumo": "Comissão não tem ordem: combinação de cada grupo, depois multiplique."
-      }
-    },
-    {
       "id": "rlm-004",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Equivalências lógicas",
+      "eixo": "Lógica proposicional, negações e equivalências",
       "banca": "FCC",
       "enunciado": "Uma proposição logicamente equivalente a “Se o processo é urgente, então ele tem prioridade na fila” é:",
       "alternativas": [
@@ -87,6 +70,7 @@
       "id": "rlm-005",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Equivalências lógicas",
+      "eixo": "Lógica proposicional, negações e equivalências",
       "banca": "FCC",
       "enunciado": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a “Se chove em Salvador, então o trânsito fica lento”.",
       "alternativas": [
@@ -107,6 +91,7 @@
       "id": "rlm-006",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Negação de proposições",
+      "eixo": "Lógica proposicional, negações e equivalências",
       "banca": "FCC",
       "enunciado": "A negação lógica da proposição “O edital foi publicado e o prazo de inscrição está aberto” é:",
       "alternativas": [
@@ -127,6 +112,7 @@
       "id": "rlm-007",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Tabela-verdade",
+      "eixo": "Lógica proposicional, negações e equivalências",
       "banca": "FCC",
       "enunciado": "Considere falsa a proposição composta: “Se Ana revisa o parecer, então Bruno arquiva os autos ou Carla protocola o ofício”. Com base nisso, é necessariamente verdade que:",
       "alternativas": [
@@ -147,6 +133,7 @@
       "id": "rlm-008",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Quantificadores lógicos",
+      "eixo": "Lógica proposicional, negações e equivalências",
       "banca": "FCC",
       "enunciado": "A negação lógica da afirmação “Todos os contratos deste setor foram digitalizados” é:",
       "alternativas": [
@@ -167,6 +154,7 @@
       "id": "rlm-009",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Dedução lógica",
+      "eixo": "Relações arbitrárias, sequências e orientação",
       "banca": "FCC",
       "enunciado": "Três servidores — Lucas, Mariana e Pedro — atuam em setores distintos: Protocolo, Contratos e Finanças, não necessariamente nessa ordem. Sabe-se que: I) Lucas não atua em Contratos nem em Finanças; II) Mariana não atua em Finanças. Logo, é correto afirmar que:",
       "alternativas": [
@@ -187,6 +175,7 @@
       "id": "rlm-010",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Raciocínio sequencial",
+      "eixo": "Relações arbitrárias, sequências e orientação",
       "banca": "FCC",
       "enunciado": "As letras da sigla PGEBA são repetidas indefinidamente, formando a sequência: P, G, E, B, A, P, G, E, B, A, ... Qual letra ocupa a 138ª posição dessa sequência?",
       "alternativas": [
@@ -207,6 +196,7 @@
       "id": "rlm-011",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Orientação temporal",
+      "eixo": "Relações arbitrárias, sequências e orientação",
       "banca": "FCC",
       "enunciado": "Uma reunião ocorreu em uma quarta-feira. Exatamente 100 dias depois dessa data, ocorrerá uma nova reunião. Em qual dia da semana será essa nova reunião?",
       "alternativas": [
@@ -227,6 +217,7 @@
       "id": "rlm-012",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Teoria dos conjuntos",
+      "eixo": "Conjuntos, frações e múltiplos/divisores",
       "banca": "FCC",
       "enunciado": "Em um órgão público com 120 servidores, 75 participaram de um curso de Direito Administrativo, 60 participaram de um curso de Planilhas e 15 não participaram de nenhum dos dois cursos. Quantos servidores participaram de ambos os cursos?",
       "alternativas": [
@@ -247,6 +238,7 @@
       "id": "rlm-013",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Frações e operações",
+      "eixo": "Conjuntos, frações e múltiplos/divisores",
       "banca": "FCC",
       "enunciado": "Um analista precisava revisar um lote de processos. Na segunda-feira, revisou 2/5 do total; na terça-feira, revisou 1/3 do restante; na quarta-feira, revisou os últimos 48 processos, concluindo o lote. Quantos processos havia inicialmente no lote?",
       "alternativas": [
@@ -267,6 +259,7 @@
       "id": "rlm-014",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Múltiplos e divisores",
+      "eixo": "Conjuntos, frações e múltiplos/divisores",
       "banca": "FCC",
       "enunciado": "Em um sistema de monitoramento da Procuradoria, o backup automático do banco de dados ocorre a cada 12 horas, e a auditoria de logs ocorre a cada 18 horas. Se ambos os procedimentos foram executados juntos às 8h de segunda-feira, em qual dia e horário ocorrerão novamente juntos pela primeira vez?",
       "alternativas": [
@@ -287,6 +280,7 @@
       "id": "rlm-015",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Razões e proporções",
+      "eixo": "Razão, proporção, regra de três e porcentagem",
       "banca": "FCC",
       "enunciado": "Uma verba de R$ 45.000,00 será dividida entre três coordenações em partes diretamente proporcionais ao número de servidores de cada uma: 4, 5 e 6 servidores. Quanto receberá a coordenação com mais servidores?",
       "alternativas": [
@@ -307,6 +301,7 @@
       "id": "rlm-016",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Regra de três simples",
+      "eixo": "Razão, proporção, regra de três e porcentagem",
       "banca": "FCC",
       "enunciado": "Com o mesmo ritmo de trabalho, 6 analistas concluem a digitalização de um acervo em 20 dias. Mantendo-se o mesmo ritmo individual, em quantos dias 8 analistas concluiriam esse mesmo serviço?",
       "alternativas": [
@@ -327,6 +322,7 @@
       "id": "rlm-017",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Porcentagem",
+      "eixo": "Razão, proporção, regra de três e porcentagem",
       "banca": "FCC",
       "enunciado": "Na compra de equipamentos de informática, um órgão obteve 15% de desconto sobre o preço de tabela e pagou R$ 6.800,00. Qual era o preço de tabela antes do desconto?",
       "alternativas": [
@@ -347,6 +343,7 @@
       "id": "rlm-018",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Estatística",
+      "eixo": "Estatística básica e tabelas",
       "banca": "FCC",
       "enunciado": "Em uma seleção interna, o candidato obteve nota 7,0 na prova objetiva (peso 3) e nota 9,0 na prova prática (peso 2). Qual foi sua média aritmética ponderada?",
       "alternativas": [
@@ -367,6 +364,7 @@
       "id": "rlm-019",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Estatística",
+      "eixo": "Estatística básica e tabelas",
       "banca": "FCC",
       "enunciado": "A quantidade de atendimentos realizados por um guichê durante 6 dias úteis foi: 18, 12, 22, 14, 18 e 16. A mediana, a moda e a amplitude desse conjunto de dados são, respectivamente:",
       "alternativas": [
@@ -387,6 +385,7 @@
       "id": "rlm-020",
       "disciplina": "Raciocínio Lógico-Matemático",
       "topico": "Interpretação de tabelas",
+      "eixo": "Estatística básica e tabelas",
       "banca": "FCC",
       "enunciado": "A tabela indica o número de processos protocolados em um setor no 1º quadrimestre: Jan: 160 | Fev: 200 | Mar: 180 | Abr: 260. Considerando esses quatro meses, qual foi a média mensal de processos e o aumento percentual de janeiro para fevereiro, respectivamente?",
       "alternativas": [

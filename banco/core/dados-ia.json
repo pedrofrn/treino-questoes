@@ -7,6 +7,7 @@
       "id": "dia-001",
       "disciplina": "Governança de Dados e IA",
       "topico": "Governança de dados: papéis",
+      "eixo": "Governança, tratamento, qualidade e análise de dados",
       "banca": "FCC",
       "enunciado": "Em um programa de governança de dados, o profissional que, no dia a dia, zela pela qualidade, pelas definições e pelos metadados de um conjunto de dados, atuando como elo entre as áreas de negócio e de TI, sem ser o responsável final (accountable) pelos dados nem pela infraestrutura que os armazena, é o",
       "alternativas": [
@@ -27,6 +28,7 @@
       "id": "dia-002",
       "disciplina": "Governança de Dados e IA",
       "topico": "Qualidade de dados",
+      "eixo": "Governança, tratamento, qualidade e análise de dados",
       "banca": "FCC",
       "enunciado": "Em um órgão público, o mesmo CNPJ de um fornecedor aparece com razões sociais diferentes no sistema de contratos e no sistema financeiro. Essa situação evidencia problema, principalmente, na dimensão de qualidade de dados denominada",
       "alternativas": [
@@ -47,6 +49,7 @@
       "id": "dia-003",
       "disciplina": "Governança de Dados e IA",
       "topico": "IA generativa e LLMs",
+      "eixo": "IA, aprendizado de máquina, IA generativa e prompts",
       "banca": "FCC",
       "enunciado": "Acerca dos grandes modelos de linguagem (LLMs) empregados em ferramentas de IA generativa, é correto afirmar:",
       "alternativas": [
@@ -67,6 +70,7 @@
       "id": "dia-004",
       "disciplina": "Governança de Dados e IA",
       "topico": "Engenharia de prompts",
+      "eixo": "IA, aprendizado de máquina, IA generativa e prompts",
       "banca": "FCC",
       "enunciado": "Um servidor deseja que uma ferramenta de IA generativa resuma ofícios recebidos em formato padronizado. Segundo boas práticas de engenharia de prompts, tende a produzir melhor resultado o comando que",
       "alternativas": [
@@ -87,6 +91,7 @@
       "id": "dia-005",
       "disciplina": "Governança de Dados e IA",
       "topico": "Vieses algorítmicos e supervisão humana",
+      "eixo": "Uso responsável de IA, segurança da informação e LGPD",
       "banca": "FCC",
       "enunciado": "Um órgão público passou a usar sistema de IA, treinado com decisões históricas, para priorizar requerimentos administrativos. Constatou-se que pedidos de determinadas regiões recebiam sistematicamente menor prioridade. Diante disso, é correto afirmar:",
       "alternativas": [
@@ -107,6 +112,7 @@
       "id": "dia-006",
       "disciplina": "Governança de Dados e IA",
       "topico": "LGPD",
+      "eixo": "Uso responsável de IA, segurança da informação e LGPD",
       "banca": "FCC",
       "enunciado": "Considerando a Lei nº 13.709/2018 (LGPD), é correto afirmar:",
       "alternativas": [
@@ -127,6 +133,7 @@
       "id": "dia-007",
       "disciplina": "Governança de Dados e IA",
       "topico": "Governança de dados: metadados, catálogo e linhagem",
+      "eixo": "Governança, tratamento, qualidade e análise de dados",
       "banca": "FCC",
       "enunciado": "Em uma iniciativa de governança de dados de uma procuradoria, a equipe estruturou um inventário pesquisável que descreve tabelas, responsáveis e regras de negócio, além de mapear a origem, as transformações e o destino de cada indicador exibido nos painéis gerenciais. Esses recursos correspondem, respectivamente, a",
       "alternativas": [
@@ -147,6 +154,7 @@
       "id": "dia-008",
       "disciplina": "Governança de Dados e IA",
       "topico": "Organização e tratamento de dados (ETL/ELT)",
+      "eixo": "Governança, tratamento, qualidade e análise de dados",
       "banca": "FCC",
       "enunciado": "Sobre os processos de organização e tratamento de dados para análise gerencial (ETL, ELT, limpeza e normalização), é correto afirmar:",
       "alternativas": [
@@ -167,6 +175,7 @@
       "id": "dia-009",
       "disciplina": "Governança de Dados e IA",
       "topico": "Qualidade de dados: dimensões",
+      "eixo": "Governança, tratamento, qualidade e análise de dados",
       "banca": "FCC",
       "enunciado": "Na auditoria de uma base cadastral de processos administrativos, identificaram-se três falhas distintas: (I) 18% dos registros não tinham o campo “data de autuação” preenchido; (II) o mesmo processo aparecia cadastrado duas vezes com números internos diferentes; e (III) o valor registrado da causa divergia do valor real constante na petição inicial. Essas falhas violam, respectivamente, as dimensões de",
       "alternativas": [
@@ -187,6 +196,7 @@
       "id": "dia-010",
       "disciplina": "Governança de Dados e IA",
       "topico": "Tipos de análise de dados",
+      "eixo": "Governança, tratamento, qualidade e análise de dados",
       "banca": "FCC",
       "enunciado": "Uma unidade de gestão utiliza quatro painéis de análise de dados: o primeiro mostra quantos processos foram arquivados no trimestre; o segundo investiga as causas do aumento de atrasos em determinada regional; o terceiro estima a probabilidade de crescimento da demanda no próximo semestre; e o quarto sugere a realocação ideal de analistas para reduzir gargalos. Esses quatro tipos de análise são, respectivamente,",
       "alternativas": [
@@ -207,6 +217,7 @@
       "id": "dia-011",
       "disciplina": "Governança de Dados e IA",
       "topico": "Visualização de dados e painéis gerenciais",
+      "eixo": "Visualização, KPIs e planilhas eletrônicas",
       "banca": "FCC",
       "enunciado": "Na construção de painéis gerenciais (dashboards) e na aplicação de storytelling com dados para subsidiar decisões de gestores públicos, constitui boa prática",
       "alternativas": [
@@ -227,6 +238,7 @@
       "id": "dia-012",
       "disciplina": "Governança de Dados e IA",
       "topico": "Planilhas eletrônicas: referências e busca",
+      "eixo": "Visualização, KPIs e planilhas eletrônicas",
       "banca": "FCC",
       "enunciado": "Em uma planilha eletrônica (Excel ou Calc), um analista deseja multiplicar cada valor da coluna B (de B2 a B50) por uma taxa fixa armazenada na célula E1, arrastando a fórmula para baixo, e também consultar uma tabela de servidores retornando uma coluna situada à esquerda da coluna de pesquisa. Para isso, deve empregar, respectivamente,",
       "alternativas": [
@@ -247,6 +259,7 @@
       "id": "dia-013",
       "disciplina": "Governança de Dados e IA",
       "topico": "Planilhas eletrônicas: funções condicionais e Tabela Dinâmica",
+      "eixo": "Visualização, KPIs e planilhas eletrônicas",
       "banca": "FCC",
       "enunciado": "Um analista possui uma planilha com 15.000 linhas de despesas contratuais (colunas: Unidade, Natureza, Situação e Valor) e precisa somar rapidamente os valores apenas da unidade “Salvador”, contar quantos registros têm situação “Pendente” e cruzar totais por Unidade e Natureza sem alterar a base original. Os recursos mais adequados são, respectivamente,",
       "alternativas": [
@@ -267,6 +280,7 @@
       "id": "dia-014",
       "disciplina": "Governança de Dados e IA",
       "topico": "Transformação digital e Governo Digital (Lei nº 14.129/2021)",
+      "eixo": "Transformação digital e automação",
       "banca": "FCC",
       "enunciado": "À luz da Lei nº 14.129/2021 (Lei do Governo Digital) e das diretrizes de transformação digital na Administração Pública, é correto afirmar:",
       "alternativas": [
@@ -287,6 +301,7 @@
       "id": "dia-015",
       "disciplina": "Governança de Dados e IA",
       "topico": "Automação de processos (RPA e fluxos digitais)",
+      "eixo": "Transformação digital e automação",
       "banca": "FCC",
       "enunciado": "Uma procuradoria avalia implantar Automação Robótica de Processos (RPA) associada a fluxos digitais de trabalho. O cenário mais adequado para aplicação de RPA é",
       "alternativas": [
@@ -307,6 +322,7 @@
       "id": "dia-016",
       "disciplina": "Governança de Dados e IA",
       "topico": "Fundamentos de Aprendizado de Máquina (Machine Learning)",
+      "eixo": "IA, aprendizado de máquina, IA generativa e prompts",
       "banca": "FCC",
       "enunciado": "Nos fundamentos de aprendizado de máquina (machine learning), a distinção correta entre os paradigmas de treinamento estabelece que",
       "alternativas": [
@@ -327,6 +343,7 @@
       "id": "dia-017",
       "disciplina": "Governança de Dados e IA",
       "topico": "Avaliação de modelos: overfitting e underfitting",
+      "eixo": "IA, aprendizado de máquina, IA generativa e prompts",
       "banca": "FCC",
       "enunciado": "Um modelo de aprendizado de máquina treinado para classificar petições alcançou 99% de acerto nos dados históricos de treinamento, mas caiu para 54% de acerto ao ser testado em processos novos que nunca havia visto. Esse comportamento caracteriza",
       "alternativas": [
@@ -347,6 +364,7 @@
       "id": "dia-018",
       "disciplina": "Governança de Dados e IA",
       "topico": "IA generativa: temperatura, janela de contexto e RAG",
+      "eixo": "IA, aprendizado de máquina, IA generativa e prompts",
       "banca": "FCC",
       "enunciado": "Uma procuradoria pretende usar um grande modelo de linguagem (LLM) para responder dúvidas internas sobre portarias recentes publicadas após a data de treinamento do modelo, exigindo respostas mais previsíveis e fundamentadas nos documentos oficiais do órgão. A configuração mais adequada envolve",
       "alternativas": [
@@ -367,6 +385,7 @@
       "id": "dia-019",
       "disciplina": "Governança de Dados e IA",
       "topico": "Engenharia de prompts: técnicas",
+      "eixo": "IA, aprendizado de máquina, IA generativa e prompts",
       "banca": "FCC",
       "enunciado": "Ao estruturar instruções para um modelo de IA generativa auxiliar na conferência de requisitos de um processo administrativo complexo, um analista forneceu dois exemplos completos de entrada e saída esperada e pediu ao modelo que detalhasse o raciocínio etapa por etapa antes da conclusão final, além de instruir explicitamente: “caso algum dado não conste no texto, informe ‘não localizado’ em vez de supor”. Essas práticas combinam, respectivamente,",
       "alternativas": [
@@ -387,6 +406,7 @@
       "id": "dia-020",
       "disciplina": "Governança de Dados e IA",
       "topico": "Aplicação da IA às atividades administrativas",
+      "eixo": "IA, aprendizado de máquina, IA generativa e prompts",
       "banca": "FCC",
       "enunciado": "No apoio às rotinas de uma área administrativa de procuradoria — como triagem inicial de expedientes, síntese de autos volumosos e redação de minutas de ofícios —, o uso adequado de ferramentas de IA generativa pressupõe",
       "alternativas": [
@@ -407,6 +427,7 @@
       "id": "dia-021",
       "disciplina": "Governança de Dados e IA",
       "topico": "Governança e uso responsável de IA",
+      "eixo": "Uso responsável de IA, segurança da informação e LGPD",
       "banca": "FCC",
       "enunciado": "Os princípios de governança e uso responsável da inteligência artificial no setor público exigem transparência, explicabilidade, mitigação de vieses e accountability. Acerca desses pilares, é correto afirmar:",
       "alternativas": [
@@ -427,6 +448,7 @@
       "id": "dia-022",
       "disciplina": "Governança de Dados e IA",
       "topico": "Segurança da informação: princípios (CID)",
+      "eixo": "Uso responsável de IA, segurança da informação e LGPD",
       "banca": "FCC",
       "enunciado": "Um sistema de processo eletrônico garante que: (I) peças sigilosas só sejam visualizadas por usuários autorizados; (II) nenhum documento seja alterado indevidamente sem detecção; (III) o sistema permaneça acessível aos usuários legítimos quando necessário; e (IV) um servidor que assinou digitalmente um despacho com certificado ICP-Brasil não possa negar posteriormente a autoria do ato. Esses requisitos correspondem, respectivamente, a",
       "alternativas": [
@@ -447,6 +469,7 @@
       "id": "dia-023",
       "disciplina": "Governança de Dados e IA",
       "topico": "Segurança da informação: controles, ameaças e backup",
+      "eixo": "Uso responsável de IA, segurança da informação e LGPD",
       "banca": "FCC",
       "enunciado": "Como medidas preventivas contra ataques de phishing, vazamentos e indisponibilidade de dados institucionais, constitui conjunto coerente de boas práticas de segurança da informação",
       "alternativas": [
@@ -467,6 +490,7 @@
       "id": "dia-024",
       "disciplina": "Governança de Dados e IA",
       "topico": "LGPD no ambiente digital e uso de IA",
+      "eixo": "Uso responsável de IA, segurança da informação e LGPD",
       "banca": "FCC",
       "enunciado": "Um servidor copiou integralmente um processo disciplinar contendo CPF, endereço residencial e laudos médicos de um cidadão e colou o texto em uma ferramenta pública gratuita de IA generativa, sem autorização institucional nem anonimização, para solicitar um resumo. À luz do art. 6º da LGPD (Lei nº 13.709/2018), essa conduta viola diretamente princípios como",
       "alternativas": [
@@ -481,6 +505,342 @@
         "base": "Pelo art. 6º da LGPD, o tratamento deve observar finalidade (propósito legítimo e específico), adequação (compatibilidade com a finalidade), necessidade (limitação ao mínimo indispensável) e segurança (medidas contra acessos não autorizados e vazamentos). Laudos médicos são dados pessoais sensíveis (art. 5º, II) e enviá-los a plataformas públicas de IA sem salvaguardas ou anonimização configura grave exposição indevida.",
         "pegadinha": "Supor que a gratuidade da ferramenta afasta riscos (muitos planos públicos reutilizam prompts para treinamento) ou que dados internos do órgão são automaticamente públicos.",
         "resumo": "Nunca cole dados pessoais/sensíveis em IA pública: fere finalidade, adequação, necessidade e segurança (art. 6º LGPD)."
+      }
+    },
+    {
+      "id": "dia-025",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Planilhas eletrônicas: funções de busca",
+      "eixo": "Visualização, KPIs e planilhas eletrônicas",
+      "banca": "FCC",
+      "enunciado": "Um analista da área administrativa utiliza uma planilha moderna com o código do processo na coluna D e o nome do interessado na coluna B. Comparando as funções PROCX e PROCV para retornar o nome do interessado a partir do código do processo, é correto afirmar que",
+      "alternativas": [
+        "a função PROCV realiza nativamente a busca em colunas situadas à esquerda da chave pesquisada, desde que o quarto argumento seja preenchido com FALSO para correspondência exata.",
+        "a função PROCX exige que a tabela esteja previamente classificada em ordem alfabética crescente na coluna de pesquisa, sob pena de retornar erro #N/D em buscas exatas.",
+        "a função PROCX permite buscar valores à esquerda da coluna-chave, oferece argumento nativo para mensagem caso não encontre o registro e adota correspondência exata por padrão.",
+        "a função PROCV possui argumento nativo dedicado para substituir o erro #N/D por texto personalizado, dispensando o aninhamento com a função SEERRO em relatórios gerenciais.",
+        "tanto PROCX quanto PROCV impedem a alteração da ordem das colunas da tabela de origem porque referenciam os campos exclusivamente pelo número fixo do índice da coluna de retorno."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "No Excel (e em planilhas modernas compatíveis), a função PROCX (XLOOKUP) supera as principais limitações da PROCV: permite pesquisar em qualquer direção (inclusive à esquerda da coluna-chave), utiliza correspondência exata por padrão (0), aceita argumento nativo [se_não_encontrada] para tratar ausências sem depender de SEERRO e referencia diretamente o vetor de retorno, tolerando inserção de colunas intermediárias.",
+        "pegadinha": "PROCV só busca à direita da primeira coluna da matriz, exige o índice numérico da coluna e adota correspondência aproximada (VERDADEIRO) como padrão quando o 4º argumento é omitido.",
+        "resumo": "PROCX vs PROCV: PROCX busca à esquerda, tem correspondência exata por padrão, trata 'não encontrado' nativamente e resiste a inserção de colunas."
+      }
+    },
+    {
+      "id": "dia-026",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Planilhas eletrônicas: funções condicionais e tratamento de erros",
+      "eixo": "Visualização, KPIs e planilhas eletrônicas",
+      "banca": "FCC",
+      "enunciado": "Para apurar, em uma base de contratos administrativos, a quantidade de ajustes vigentes na unidade 'DADM', o valor médio dos pagamentos do exercício de 2026 com status 'Pago' e evitar a exibição de '#DIV/0!' quando não houver registros correspondentes, o analista deve combinar corretamente as funções",
+      "alternativas": [
+        "CONT.SE (com um único critério), MÉDIA (sem filtro condicional) e ARRUMAR, uma vez que a função ARRUMAR converte automaticamente erros de divisão por zero em texto vazio.",
+        "CONT.SES, MÉDIASES e SEERRO, pois as duas primeiras aplicam múltiplos critérios simultâneos e a terceira permite exibir um valor alternativo quando o cálculo resultar em erro.",
+        "CONT.NUM, MÉDIASES e PROCV, já que a função CONT.NUM contabiliza células de texto não vazias e PROCV intercepta falhas matemáticas de divisão por zero antes da exibição na célula.",
+        "CONT.SES, SOMA e ÉERROS, sendo que ÉERROS substitui automaticamente o resultado numérico por zero ou por mensagem personalizada sem exigir o uso conjunto de função condicional SE.",
+        "SOMASE, MÉDIASE e SE, porque a função MÉDIASE aceita simultaneamente cinco pares distintos de intervalos e critérios, dispensando o uso da variante plural em análises multicritério."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "No Excel/Calc (funções equivalentes em português), CONT.SES e MÉDIASES suportam múltiplos pares de intervalo/critério simultâneos. A função SEERRO(valor; valor_se_erro) intercepta erros como #DIV/0!, #N/D ou #VALOR! e exibe um retorno alternativo (como 0 ou 'Sem registros').",
+        "pegadinha": "CONT.SE/SOMASE/MÉDIASE aceitam apenas UM critério; para múltiplos critérios usam-se as variantes no plural (.SES / SES). E ÉERROS retorna apenas VERDADEIRO ou FALSO, não substituindo o valor por si só.",
+        "resumo": "Múltiplos critérios = CONT.SES / SOMASES / MÉDIASES; mascarar erro (#DIV/0!, #N/D) = SEERRO(expressão; alternativa)."
+      }
+    },
+    {
+      "id": "dia-027",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Planilhas eletrônicas: texto e datas",
+      "eixo": "Visualização, KPIs e planilhas eletrônicas",
+      "banca": "FCC",
+      "enunciado": "Na higienização de uma planilha de controle de prazos processuais que contém nomes digitados com espaços duplos excessivos, fragmentos de código de processo em posição fixa e cálculo de dias úteis entre protocolo e despacho (excluindo fins de semana e feriados listados), o conjunto adequado de funções é",
+      "alternativas": [
+        "ARRUMAR para remover espaços excedentes entre palavras, EXT.TEXTO para extrair trechos a partir de posição definida e DIATRABALHOTOTAL para contar dias úteis descontando feriados.",
+        "PRI.MAIÚSCULA para eliminar espaços duplicados internos, UNIRTEXTO para fatiar cadeias numéricas por posição e AGORA para calcular automaticamente o saldo de dias úteis sem fins de semana.",
+        "LIMPAR para padronizar datas regionais em texto, DIREITA para extrair caracteres localizados no meio de códigos alfanuméricos e subtração simples entre datas para descontar feriados locais.",
+        "ARRUMAR para formatar datas por extenso, SUBSTITUIR para calcular o número de dias úteis descontando sábados e domingos e DIAS para excluir automaticamente os feriados cadastrados em intervalo.",
+        "EXT.TEXTO para concatenar colunas com separador configurável, ARRUMAR para somar intervalos numéricos filtrados e DIATRABALHO para retornar exclusivamente a diferença total de dias corridos."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "ARRUMAR remove espaços à esquerda, à direita e espaços duplicados internos (deixando apenas um espaço simples entre palavras). EXT.TEXTO(texto; núm_inicial; núm_caracteres) extrai uma substring a partir de uma posição fixa. DIATRABALHOTOTAL(data_inicial; data_final; [feriados]) calcula a quantidade de dias úteis entre duas datas, descontando fins de semana e a lista opcional de feriados.",
+        "pegadinha": "Não confunda DIATRABALHOTOTAL (retorna NÚMERO de dias úteis entre duas datas) com DIATRABALHO (retorna uma DATA futura somada em N dias úteis) nem com subtração simples (que retorna dias corridos).",
+        "resumo": "Texto/datas em planilhas: ARRUMAR (espaços), EXT.TEXTO (substring), UNIRTEXTO (concatenar com delimitador), DIATRABALHOTOTAL (contar dias úteis)."
+      }
+    },
+    {
+      "id": "dia-028",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Planilhas eletrônicas: validação e organização de dados",
+      "eixo": "Visualização, KPIs e planilhas eletrônicas",
+      "banca": "FCC",
+      "enunciado": "Para impedir que servidores digitem grafias inconsistentes na coluna 'Situação' de uma planilha compartilhada (como 'concluido', 'Concl.' ou 'Finalizado'), destacando em vermelho as linhas atrasadas e mantendo o cabeçalho visível durante a rolagem, utilizam-se, respectivamente,",
+      "alternativas": [
+        "formatação condicional para bloquear entradas fora do padrão, validação de dados para alterar cores de células atrasadas e quebra de página para manter o cabeçalho fixo durante a edição.",
+        "filtro automático para impedir a digitação de termos inválidos, tabela dinâmica para colorir prazos vencidos diretamente na base original e ocultação de colunas para fixar os títulos.",
+        "proteção de planilha sem lista permitida para forçar preenchimento automático, estilos de célula manuais para atualizar alertas dinâmicos e mesclagem de células para fixar o cabeçalho.",
+        "validação de dados com lista suspensa, formatação condicional baseada em regra e congelamento de painéis para manter a linha de títulos permanentemente visível na tela de rolagem.",
+        "congelamento de painéis para restringir valores permitidos na coluna, validação de dados para destacar prazos vencidos em vermelho e formatação condicional para fixar o cabeçalho no topo."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "São três recursos complementares e distintos: (1) Validação de dados (ex.: Lista) restringe previamente o que pode ser inserido na célula, evitando erros de digitação e inconsistência cadastral; (2) Formatação condicional altera dinamicamente a aparência visual (cores, ícones, fontes) conforme regras lógicas ou valores; (3) Congelar painéis mantém linhas e/ou colunas de cabeçalho visíveis enquanto o usuário rola a planilha.",
+        "pegadinha": "Formatação condicional NÃO bloqueia entrada inválida — ela apenas reage visualmente ao valor já inserido. Quem restringe a entrada é a validação de dados.",
+        "resumo": "Restringir entrada = Validação de dados; destacar por regra = Formatação condicional; fixar cabeçalho na rolagem = Congelar painéis."
+      }
+    },
+    {
+      "id": "dia-029",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Dados estruturados, semiestruturados e não estruturados",
+      "eixo": "Governança, tratamento, qualidade e análise de dados",
+      "banca": "FCC",
+      "enunciado": "Uma procuradoria armazena: (I) registros de contratos em tabelas relacionais de colunas fixas; (II) trocas de informações em arquivos JSON e XML com marcadores hierárquicos; e (III) peças em PDF digitalizado, áudios de audiências e e-mails. Em relação à classificação desses dados e às arquiteturas de armazenamento correspondentes, é correto afirmar que",
+      "alternativas": [
+        "I, II e III são, respectivamente, semiestruturados, estruturados e não estruturados, sendo o Data Warehouse projetado para guardar dados brutos sem esquema prévio e em qualquer formato nativo.",
+        "I, II e III representam, respectivamente, dados estruturados, semiestruturados e não estruturados; o Data Lake armazena dados brutos variados, enquanto o Data Warehouse organiza dados estruturados.",
+        "os arquivos JSON e XML pertencem à categoria de dados não estruturados por não residirem em tabelas SQL, exigindo conversão manual integral antes de qualquer armazenamento em Data Lake.",
+        "o Data Warehouse dispensa modelagem prévia (schema-on-read) e prioriza dados não estruturados de redes sociais, enquanto o Data Lake exige esquema rígido definido antes da ingestão (schema-on-write).",
+        "peças em PDF, áudios e e-mails classificam-se como dados estruturados sempre que estiverem gravados em pastas organizadas por ano e setor em servidor de arquivos corporativo da instituição."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Dados estruturados seguem esquema tabular rígido (ex.: bancos relacionais); semiestruturados não estão em tabelas fixas, mas trazem tags/chaves autodescritivas (JSON, XML); não estruturados carecem de esquema formal (PDFs, áudios, imagens, e-mails). O Data Warehouse consolida dados estruturados e tratados com esquema na escrita (schema-on-write) para BI; o Data Lake retém dados brutos em formatos variados com esquema na leitura (schema-on-read).",
+        "pegadinha": "Troca frequente de banca: schema-on-write = Data Warehouse; schema-on-read = Data Lake. Organizar PDFs em pastas de rede não transforma o conteúdo interno em dado estruturado.",
+        "resumo": "SQL = estruturado | JSON/XML = semiestruturado | PDF/áudio/e-mail = não estruturado | DW = schema-on-write | Data Lake = bruto, schema-on-read."
+      }
+    },
+    {
+      "id": "dia-030",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Ciclo de vida e governança de dados",
+      "eixo": "Governança, tratamento, qualidade e análise de dados",
+      "banca": "FCC",
+      "enunciado": "No âmbito da governança de dados públicos e da conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD), o gerenciamento adequado do ciclo de vida dos dados determina que",
+      "alternativas": [
+        "a coleta deve privilegiar a captura máxima de atributos pessoais ainda que sem finalidade atual definida, facilitando eventuais cruzamentos exploratórios futuros autorizados apenas pelo setor de tecnologia.",
+        "dados pessoais encerrada sua finalidade devem ser conservados indefinidamente em servidores ativos de produção como boa prática de governança, dispensando políticas formais de retenção ou eliminação.",
+        "o ciclo de vida encerra-se na etapa de compartilhamento interno entre departamentos, uma vez que arquivamento e descarte seguro são atribuições exclusivas de bibliotecas históricas e não da governança.",
+        "a exclusão de registros em bases governadas pode ser realizada de modo ad hoc por qualquer usuário final, sem registro de auditoria nem verificação de prazos legais ou obrigações regulatórias de guarda.",
+        "o dado deve ser governado da coleta ao descarte, com políticas de retenção que eliminem dados ao término da finalidade — ressalvadas hipóteses legais de conservação — garantindo segurança e rastreabilidade."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "O ciclo de vida de dados abrange criação/coleta, armazenamento, uso, compartilhamento, arquivamento e descarte/eliminação segura. Alinhada aos princípios da finalidade e necessidade (LGPD, art. 6º) e às regras de término de tratamento (arts. 15 e 16), a política de retenção deve determinar a eliminação dos dados após o fim da finalidade, ressalvadas hipóteses legais de conservação (cumprimento de obrigação legal/regulatória, estudo por órgão de pesquisa com anonimização, uso exclusivo anonimizado etc.).",
+        "pegadinha": "Coletar 'tudo por garantia' viola o princípio da necessidade (minimização); guardar para sempre sem base legal viola os arts. 15 e 16 da LGPD; apagar sem verificar tabela de temporalidade/obrigação legal gera perda probatória.",
+        "resumo": "Ciclo de vida (coleta → descarte): minimização na coleta, segurança no uso/compartilhamento, retenção conforme lei e eliminação segura ao fim da finalidade."
+      }
+    },
+    {
+      "id": "dia-031",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Visualização de dados e gráficos gerenciais",
+      "eixo": "Visualização, KPIs e planilhas eletrônicas",
+      "banca": "FCC",
+      "enunciado": "Um painel gerencial deve apresentar: (1) a evolução mensal de processos julgados ao longo de 24 meses; (2) a comparação do volume de contratos entre 8 diretorias; e (3) a relação entre tempo médio de tramitação e número de anexos por processo. Além disso, o gestor quer evitar distorções perceptuais. A escolha adequada consiste em usar, respectivamente, gráficos de",
+      "alternativas": [
+        "pizza, linhas e barras horizontais, podendo o eixo vertical de gráficos de barras começar em qualquer patamar elevado para ressaltar diferenças decimais mínimas entre as diretorias avaliadas.",
+        "barras empilhadas, pizza com 8 fatias semelhantes e radar tridimensional, pois efeitos de perspectiva em 3D facilitam a comparação exata de grandezas numéricas em reuniões executivas.",
+        "linhas para a série temporal, barras para comparar as 8 diretorias e dispersão para investigar a relação entre variáveis, mantendo o eixo vertical das barras iniciado em zero para evitar distorção.",
+        "dispersão para acompanhar a série mensal, área sobreposta para listar as 8 diretorias e pizza para medir correlação numérica entre duas variáveis contínuas em bases administrativas extensas.",
+        "histograma para a evolução de 24 meses, pizza para comparar valores absolutos independentes entre diretorias e barras verticais com eixo truncado para ampliar visualmente pequenas oscilações."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "Boas práticas de visualização de dados: gráfico de linhas evidencia tendências em séries temporais contínuas; barras/colunas comparam categorias discretas (iniciando o eixo Y em zero para preservar a proporcionalidade dos comprimentos); gráfico de dispersão (scatter plot) revela correlação ou padrões entre duas variáveis numéricas contínuas.",
+        "pegadinha": "Evite gráficos de pizza para muitas categorias (>4–5) ou comparações próximas, evite efeitos 3D (que distorcem áreas/ângulos) e nunca trunque o eixo Y em gráficos de barras.",
+        "resumo": "Tempo → Linhas | Categorias → Barras (eixo Y em 0) | Correlação entre 2 numéricas → Dispersão | Parte-todo simples → Pizza (poucas fatias)."
+      }
+    },
+    {
+      "id": "dia-032",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Indicadores de desempenho (KPIs)",
+      "eixo": "Visualização, KPIs e planilhas eletrônicas",
+      "banca": "FCC",
+      "enunciado": "A direção administrativa de uma procuradoria acompanha o número bruto diário de e-mails enviados pela equipe, mas decidiu estruturar verdadeiros Indicadores-Chave de Desempenho (KPIs) para monitorar a meta de redução do tempo de instrução de processos licitatórios. A característica que diferencia corretamente um KPI gerencial de uma mera métrica operacional isolada é que o KPI",
+      "alternativas": [
+        "corresponde a qualquer contagem volumétrica coletada automaticamente pelo sistema, dispensando vínculo com objetivos estratégicos, meta de referência ou definição formal de periodicidade de apuração.",
+        "substitui a necessidade de metas institucionais claras e de responsável designado, pois sua função principal é registrar o maior volume possível de eventos operacionais brutos em um único painel visual.",
+        "limita-se a medir insumos financeiros já liquidados no exercício anterior, impedindo o monitoramento de metas de eficiência, qualidade de entrega ou prazos médios durante a execução corrente.",
+        "está vinculado a objetivo estratégico relevante e conta com fórmula de cálculo definida, meta, periodicidade, fonte confiável e responsável pelo acompanhamento e pelas ações corretivas.",
+        "deve permanecer invariável mesmo quando ocorrem mudanças profundas no planejamento estratégico do órgão, sendo proibido revisar fórmulas ou metas para preservar séries históricas antigas."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Todo KPI é uma métrica, mas nem toda métrica é um KPI. Enquanto métricas operacionais medem qualquer evento ou atividade isolada (ex.: e-mails enviados), KPIs estão diretamente alinhados a objetivos estratégicos e precisam de ficha técnica clara: fórmula objetiva, unidade de medida, meta, periodicidade, fonte de dados confiável e responsável.",
+        "pegadinha": "Volume bruto de atividade (métrica de vaidade ou operacional) não indica necessariamente desempenho nem alcance de objetivo estratégico.",
+        "resumo": "Métrica = contagem/medida qualquer; KPI = indicador ligado a objetivo estratégico, com fórmula, meta, periodicidade, fonte e responsável."
+      }
+    },
+    {
+      "id": "dia-033",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Transformação digital no setor público",
+      "eixo": "Transformação digital e automação",
+      "banca": "FCC",
+      "enunciado": "No planejamento de modernização de serviços públicos, é comum distinguir digitização, digitalização e transformação digital. Sob a ótica da Administração Pública centrada no cidadão e do princípio once-only (apresentação única de dados), caracteriza corretamente a transformação digital",
+      "alternativas": [
+        "escanear processos em papel para armazená-los em formato PDF estático no computador da repartição, mantendo exatamente o mesmo fluxo burocrático presencial e as mesmas etapas de carimbo.",
+        "redesenhar o serviço público de ponta a ponta com foco no usuário, integrando bases governamentais interoperáveis para eliminar exigências redundantes e redefinir o modo de entrega de valor.",
+        "substituir formulários impressos por arquivos editáveis enviados por e-mail ao servidor, exigindo que o cidadão reapresente a cada pedido documentos já constantes de cadastros oficiais do Estado.",
+        "adquirir novos equipamentos de informática e licenças em nuvem para os servidores internos sem alterar regras de atendimento, indicadores de desempenho ou a jornada de acesso do cidadão.",
+        "restringir o atendimento ao canal de aplicativo móvel próprio, extinguindo imediatamente alternativas assistidas para pessoas sem acesso digital em nome da máxima automação administrativa."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "Digitização é apenas converter o suporte analógico para digital (papel → PDF). Digitalização usa tecnologia para automatizar ou otimizar processos existentes sem mudar profundamente o modelo de serviço. Transformação digital redesenha o serviço e a cultura organizacional com foco no cidadão, integrando sistemas por interoperabilidade e aplicando o princípio once-only (o Estado não deve exigir novamente dados que já possui em suas bases).",
+        "pegadinha": "Atenção à armadilha clássica: escanear papel = digitização (não transformação digital). Além disso, transformação digital inclusiva preserva acessibilidade e não exclui vulneráveis digitais.",
+        "resumo": "Digitização = papel→PDF | Digitalização = automatizar processo atual | Transformação digital = redesenho centrado no cidadão + interoperabilidade + once-only."
+      }
+    },
+    {
+      "id": "dia-034",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Assinaturas eletrônicas (Lei nº 14.063/2020)",
+      "eixo": "Transformação digital e automação",
+      "banca": "FCC",
+      "enunciado": "A Lei nº 14.063/2020 classifica as assinaturas eletrônicas em interações com entes públicos em três níveis: simples, avançada e qualificada. A característica distintiva que separa corretamente esses níveis estabelece que a assinatura",
+      "alternativas": [
+        "qualificada dispensa certificado digital e se limita a vincular o signatário por login simples com senha cadastrada, sendo admitida em todas as transações imobiliárias e atos normativos estaduais.",
+        "simples permite detectar qualquer modificação posterior no conteúdo do documento assinado e requer validação biométrica associada a certificado emitido pela Infraestrutura de Chaves Públicas Brasileira.",
+        "avançada exige obrigatoriamente certificado digital emitido no padrão da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), enquanto a qualificada utiliza apenas token de e-mail institucional.",
+        "simples possui exatamente o mesmo grau de robustez criptográfica e presunção legal que a assinatura qualificada, diferenciando-se apenas pela interface gráfica usada no portal do órgão público.",
+        "avançada garante vínculo unívoco e detecção de alteração posterior sem exigir ICP-Brasil, enquanto a qualificada utiliza certificado digital emitido no âmbito da ICP-Brasil (art. 4º, II e III)."
+      ],
+      "correta": 4,
+      "explicacao": {
+        "base": "Lei nº 14.063/2020, art. 4º: (I) Simples — identifica o signatário e anexa/associa dados em formato eletrônico (baixo risco); (II) Avançada — usa certificados não emitidos pela ICP-Brasil ou outro meio admitido pelas partes, mas assegura vínculo unívoco ao signatário, controle exclusivo dos dados e detecção de alteração posterior (ex.: assinatura Gov.br prata/ouro); (III) Qualificada — utiliza certificado digital emitido nos termos da MP nº 2.200-2/2001 (ICP-Brasil), maior nível de segurança.",
+        "pegadinha": "Não confunda avançada com qualificada: a diferença decisiva é o uso obrigatório de certificado ICP-Brasil na QUALIFICADA (art. 4º, III). A avançada já tem integridade e vínculo unívoco, porém sem exigir ICP-Brasil.",
+        "resumo": "Lei 14.063/2020: Simples (identifica/anexa) | Avançada (vínculo unívoco + detecta alteração, sem ICP-Brasil) | Qualificada (certificado ICP-Brasil)."
+      }
+    },
+    {
+      "id": "dia-035",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Aprendizado de máquina: tarefas e paradigmas",
+      "eixo": "IA, aprendizado de máquina, IA generativa e prompts",
+      "banca": "FCC",
+      "enunciado": "Uma equipe de dados de uma procuradoria desenvolve três projetos com aprendizado de máquina: (1) estimar em reais o valor provável de condenação em uma ação judicial usando casos históricos rotulados; (2) agrupar petições sem rótulos prévios por semelhança de assunto; e (3) prever se um recurso administrativo será 'deferido' ou 'indeferido' com base em exemplos anteriores já julgados. Os tipos de tarefa correspondentes são, respectivamente,",
+      "alternativas": [
+        "regressão (supervisionado), clusterização (não supervisionado) e classificação (supervisionado), pois 1 prevê valor numérico contínuo, 2 encontra grupos sem rótulos e 3 atribui classe discreta.",
+        "classificação (supervisionado), regressão (não supervisionado) e aprendizado por reforço, dado que valores financeiros em reais configuram classes finitas e agrupamentos exigem rótulos prévios.",
+        "clusterização (não supervisionado), classificação (supervisionado) e regressão (não supervisionado), visto que deferimento ou indeferimento representam variáveis numéricas contínuas no modelo.",
+        "aprendizado por reforço, regressão (supervisionado) e clusterização (não supervisionado), porque qualquer previsão baseada em histórico judicial depende de sistema de recompensas em tempo real.",
+        "classificação (não supervisionado), aprendizado por reforço e regressão (supervisionado), uma vez que tanto o agrupamento temático quanto a previsão de deferimento dispensam dados históricos rotulados."
+      ],
+      "correta": 0,
+      "explicacao": {
+        "base": "No aprendizado supervisionado (dados rotulados): regressão prevê saída numérica contínua (ex.: valor em reais de condenação); classificação prevê categoria discreta (ex.: deferido/indeferido). No aprendizado não supervisionado (sem rótulos): clusterização/agrupamento descobre grupos semelhantes. Já no aprendizado por reforço, um agente aprende uma política de ações por tentativa, erro e recompensas/penalidades.",
+        "pegadinha": "Regressão = número contínuo (supervisionado); Classificação = rótulo/classe (supervisionado); Clusterização = agrupamento sem rótulo (não supervisionado).",
+        "resumo": "ML: valor contínuo (rotulado) = Regressão | categoria (rotulado) = Classificação | grupos (sem rótulo) = Clusterização | recompensa = Reforço."
+      }
+    },
+    {
+      "id": "dia-036",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "IA generativa: alucinações e mitigação",
+      "eixo": "IA, aprendizado de máquina, IA generativa e prompts",
+      "banca": "FCC",
+      "enunciado": "Ao solicitar a um grande modelo de linguagem (LLM) de uso geral o resumo de uma lei estadual recente, o sistema gera uma resposta fluida citando um artigo e um prazo inexistentes. Esse fenômeno é conhecido como 'alucinação', e sua explicação técnica aliada às práticas recomendadas de mitigação no setor público envolve",
+      "alternativas": [
+        "falha elétrica de armazenamento no disco rígido do usuário, solucionada integralmente pelo aumento do parâmetro temperatura para valores máximos que tornam o modelo mais criativo e determinístico.",
+        "erro deliberado de tradução causado exclusivamente por prompts curtos, bastando usar o modelo sem fontes oficiais desde que a solicitação inclua a instrução genérica de nunca errar citações legais.",
+        "comportamento decorrente da predição probabilística de tokens em vez de consulta factual garantida, mitigado por RAG com base oficial, temperatura baixa, verificação de fontes e revisão humana.",
+        "garantia implícita de que o LLM consulta em tempo real todas as leis vigentes publicadas no Diário Oficial, ocorrendo alucinação apenas quando a rede de internet corporativa oscila na consulta.",
+        "limitação exclusiva de sistemas baseados em planilhas e bancos SQL, inexistente em modelos generativos modernos treinados com bilhões de parâmetros sobre grandes acervos textuais da internet."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "LLMs operam gerando estatisticamente o próximo token mais provável com base em padrões de treinamento, e não verificando fatos em uma base jurídica estruturada — daí poderem produzir respostas plausíveis porém falsas ('alucinações'). No setor público, mitiga-se esse risco com RAG (Retrieval-Augmented Generation) ancorado em normas oficiais atualizadas, redução da temperatura (menor aleatoriedade), exigência de citação verificável do trecho-fonte e revisão humana obrigatória.",
+        "pegadinha": "Aumentar a temperatura AUMENTA a aleatoriedade/criatividade e o risco de alucinação — para rigor técnico/jurídico, deve-se REDUZIR a temperatura. E pedir 'não erre' no prompt não elimina a alucinação.",
+        "resumo": "Alucinação em LLM = predição probabilística de tokens; mitigar com RAG (base oficial) + temperatura baixa + checagem de fonte + revisão humana."
+      }
+    },
+    {
+      "id": "dia-037",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Engenharia de prompts: estratégias",
+      "eixo": "IA, aprendizado de máquina, IA generativa e prompts",
+      "banca": "FCC",
+      "enunciado": "Um analista testa três instruções distintas em uma IA generativa para classificar e analisar processos: na primeira, dá apenas o comando direto sem exemplos; na segunda, fornece três exemplos completos de entrada e saída esperada antes do novo caso; na terceira, solicita que o modelo decomponha a análise em etapas lógicas intermediárias antes de concluir. Essas técnicas correspondem, respectivamente, a",
+      "alternativas": [
+        "chain-of-thought, zero-shot e fine-tuning, pois fornecer exemplos de entrada e saída na janela de prompt altera permanentemente os pesos internos do modelo generativo de linguagem utilizado.",
+        "few-shot, RAG e zero-shot, uma vez que a inclusão de exemplos dentro da própria pergunta dispensa qualquer janela de contexto e conecta automaticamente o modelo a bases vetoriais externas.",
+        "zero-shot, chain-of-thought e few-shot, considerando que pedir raciocínio passo a passo consiste exatamente em treinar o modelo com múltiplos pares rotulados de pergunta e resposta desejada.",
+        "zero-shot, few-shot e chain-of-thought, técnicas de engenharia de prompts que orientam a geração em tempo de inferência sem exigir novo treinamento nem alteração dos parâmetros do modelo.",
+        "fine-tuning supervisionado, few-shot e embedding semântico, já que a ausência de exemplos no primeiro comando representa o processo clássico de ajuste fino de redes neurais profundas."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Zero-shot: instrução direta sem exemplos prévios. Few-shot: inclusão de alguns exemplos de entrada/saída no prompt para demonstrar padrão e formato (in-context learning). Chain-of-thought (cadeia de pensamento): instruir o modelo a explicitar o raciocínio em etapas intermediárias antes da resposta final, reduzindo erros em tarefas lógicas ou de conferência de requisitos. Nenhuma dessas técnicas altera os pesos do modelo (isso seria fine-tuning).",
+        "pegadinha": "Não confunda few-shot/in-context learning (exemplos temporários no prompt) com fine-tuning (retreinamento que altera pesos do modelo) nem com RAG (recuperação de documentos externos).",
+        "resumo": "Prompts: sem exemplo = zero-shot | com exemplos = few-shot | passo a passo = chain-of-thought (tudo em inferência, sem alterar pesos)."
+      }
+    },
+    {
+      "id": "dia-038",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Supervisão humana e viés de automação em IA",
+      "eixo": "Uso responsável de IA, segurança da informação e LGPD",
+      "banca": "FCC",
+      "enunciado": "Quando servidores passam a aprovar minutas e triagens geradas por um sistema de IA sem conferência crítica — por confiarem excessivamente na aparência técnica da recomendação automatizada — ocorre o fenômeno conhecido como viés de automação (automation bias). Na governança responsável de IA no setor público, o enfrentamento desse risco exige",
+      "alternativas": [
+        "transferir integralmente ao fornecedor do software a responsabilidade administrativa e disciplinar pelos atos expedidos pelo órgão, liberando o servidor do dever legal de motivar a decisão adotada.",
+        "supervisão humana efetiva (human-in-the-loop) com capacitação crítica, rastreabilidade das fontes usadas e manutenção da responsabilidade e do dever de motivação do agente público decisor.",
+        "ocultar dos servidores que a minuta foi sugerida por sistema automatizado e remover indicações de grau de incerteza para evitar desconforto psicológico ou excesso de revisões durante o expediente.",
+        "substituir a revisão humana de mérito por uma segunda chamada automática ao mesmo modelo de linguagem com temperatura mais alta, presumindo validade jurídica quando as duas saídas coincidirem.",
+        "impedir o servidor de discordar da recomendação algorítmica sem prévia autorização da chefia superior, assegurando padronização absoluta e celeridade na tramitação dos processos administrativos."
+      ],
+      "correta": 1,
+      "explicacao": {
+        "base": "O viés de automação (automation bias) é a tendência humana de aceitar acriticamente sugestões de sistemas automatizados, ignorando sinais contraditórios. No setor público, a adoção responsável exige supervisão humana real e qualificada (human-in-the-loop) — não mera chancela mecânica ('carimbador') —, transparência sobre limitações e incertezas do modelo, preservação do dever de motivação dos atos e responsabilidade indelegável do agente público competente.",
+        "pegadinha": "Human-in-the-loop não significa apenas 'ter um humano clicando em OK'; significa dar tempo, capacitação, contexto e autonomia real para contestar e corrigir a saída da IA.",
+        "resumo": "Viés de automação = aceitação acrítica da IA; antídoto = supervisão humana efetiva (human-in-the-loop) + motivação + responsabilidade do agente."
+      }
+    },
+    {
+      "id": "dia-039",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "Segurança da informação: controles e resiliência",
+      "eixo": "Uso responsável de IA, segurança da informação e LGPD",
+      "banca": "FCC",
+      "enunciado": "Para fortalecer a proteção de sistemas institucionais contra comprometimento de contas e ataques de ransomware que criptografam arquivos em rede, constitui combinação correta de controles de segurança e resiliência",
+      "alternativas": [
+        "adotar autenticação multifator combinada com o mesmo fator repetido duas vezes (duas senhas distintas), conceder privilégio de administrador a todos os servidores e manter cópia única em pasta de rede.",
+        "substituir a política de backups externos por espelhamento síncrono imediato em segundo disco conectado ao mesmo servidor principal, garantindo que exclusões e criptografias sejam replicadas na hora.",
+        "exigir senhas curtas trocadas semanalmente sem segundo fator de verificação, manter contas inativas habilitadas para consulta histórica e armazenar cópias de segurança apenas em pen drives compartilhados.",
+        "aplicar autenticação multifator (fatores distintos), princípio do menor privilégio e regra de backup 3-2-1 com pelo menos uma cópia offline ou imutável e testes periódicos de restauração.",
+        "aplicar princípio do maior privilégio para agilizar o atendimento entre equipes, desabilitar registros de log que consomem espaço em disco e testar restauração apenas após a ocorrência de um incidente."
+      ],
+      "correta": 3,
+      "explicacao": {
+        "base": "Boas práticas essenciais: (1) MFA (autenticação multifator) exige combinação de categorias DISTINTAS (algo que você sabe + algo que você tem + algo que você é); (2) Princípio do menor privilégio concede apenas as permissões estritamente necessárias à função; (3) Regra de backup 3-2-1: 3 cópias dos dados, em 2 tipos de mídia diferentes, com 1 cópia fora do local (offsite) — idealmente offline/imutável contra ransomware — e testes periódicos de restauração.",
+        "pegadinha": "Duas senhas NÃO são autenticação multifator (são o mesmo fator: conhecimento). E espelhamento síncrono (RAID) não é backup contra ransomware, pois replica a criptografia imediatamente.",
+        "resumo": "MFA (fatores distintos) + menor privilégio + Backup 3-2-1 (3 cópias, 2 mídias, 1 externa/imutável) + teste periódico de restore."
+      }
+    },
+    {
+      "id": "dia-040",
+      "disciplina": "Governança de Dados e IA",
+      "topico": "LGPD: anonimização vs. pseudonimização",
+      "eixo": "Uso responsável de IA, segurança da informação e LGPD",
+      "banca": "FCC",
+      "enunciado": "Uma procuradoria substituiu os nomes e CPFs dos cidadãos em uma planilha estatística por códigos aleatórios (ex.: 'ID_4821'), mantendo em outro servidor seguro a tabela de correspondência que permite religar cada código à pessoa natural. À luz da Lei nº 13.709/2018 (LGPD, arts. 5º, XI, 12 e 13, § 4º), o dado resultante dessa técnica é classificado como",
+      "alternativas": [
+        "dado anonimizado, deixando de ser considerado dado pessoal para todos os efeitos da LGPD, ainda que a chave de reversão seja mantida sob controle exclusivo do próprio controlador em servidor separado.",
+        "dado público irrestrito, pois a simples ocultação do nome civil na planilha estatística autoriza a divulgação imediata em portais abertos sem análise de risco de reidentificação indireta pelos titulares.",
+        "dado pseudonimizado, que continua sujeito à LGPD como dado pessoal por permitir associação direta ou indireta ao indivíduo mediante uso da informação adicional mantida separadamente pelo controlador.",
+        "dado sensível automaticamente desclassificado para fins de pesquisa, dispensando a adoção de medidas técnicas de controle de acesso ou de registro das operações de tratamento realizadas na base.",
+        "dado anônimo definitivo perante a legislação federal, desde que o controlador declare formalmente a intenção de não reutilizar a tabela de correspondência nos cinco anos seguintes ao processamento."
+      ],
+      "correta": 2,
+      "explicacao": {
+        "base": "LGPD, arts. 5º, XI, 12 e 13, § 4º. Dado anonimizado é aquele relativo a titular que não possa ser identificado considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento — só então deixa de ser dado pessoal (salvo se reversível). Já a pseudonimização (art. 13, § 4º) impede a associação direta ou indireta sem informação adicional mantida separadamente em ambiente controlado e seguro; como é reversível, o dado pseudonimizado CONTINUA sendo dado pessoal.",
+        "pegadinha": "Trocar nome/CPF por código ('ID_4821') mantendo tabela de correspondência é PSEUDONIMIZAÇÃO (não anonimização!) — segue protegido pela LGPD.",
+        "resumo": "LGPD: Anonimizado = irreversível por meios razoáveis (fora da LGPD) | Pseudonimizado = reversível com chave separada (ainda é dado pessoal)."
       }
     }
   ]

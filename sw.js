@@ -4,8 +4,8 @@
    quanto em subdiretórios do GitHub Pages (usuario.github.io/repo/).
    ========================================================= */
 
-const CACHE_SHELL = 'cq-shell-v5';
-const CACHE_DATA = 'cq-data-v5';
+const CACHE_SHELL = 'cq-shell-v6';
+const CACHE_DATA = 'cq-data-v6';
 
 const SHELL_FILES = [
   './',

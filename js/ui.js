@@ -25,6 +25,7 @@ import {
   contarViagem,
   contarFlashcardsRevisao,
   contarOrigens,
+  calcularLimiteSimuladoMs,
 } from './engine.js';
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
@@ -55,10 +56,11 @@ export function formatarTempo(ms) {
   return `${m}:${String(s).padStart(2, '0')}`;
 }
 
-function classeTaxa(taxa, meta) {
+function classeTaxa(taxa, meta, notaMinima = null) {
   if (taxa == null) return '';
+  const piso = notaMinima != null && notaMinima < meta ? notaMinima : Math.max(0, meta - 20);
   if (taxa >= meta) return 'ok';
-  if (taxa >= meta - 20) return 'mid';
+  if (taxa >= piso) return 'mid';
   return 'low';
 }
 
@@ -137,7 +139,7 @@ export function renderTreinar({ edital, indice, quantidade, simuladoQtd = 25, fi
   const barraOrigem = orig.reais > 0
     ? `<div class="origin-bar" role="group" aria-label="Filtrar origem das questões">
         <button class="origin-pill" data-action="filtro-origem" data-v="todas" aria-pressed="${filtroEfetivo === 'todas'}">Todas (${orig.total})</button>
-        <button class="origin-pill" data-action="filtro-origem" data-v="real" aria-pressed="${filtroEfetivo === 'real'}">Reais FCC (${orig.reais})</button>
+        <button class="origin-pill" data-action="filtro-origem" data-v="real" aria-pressed="${filtroEfetivo === 'real'}">Reais ${esc(edital.banca || 'FCC')} (${orig.reais})</button>
         <button class="origin-pill" data-action="filtro-origem" data-v="inedita" aria-pressed="${filtroEfetivo === 'inedita'}">Lei Seca / Inéd. (${orig.ineditas})</button>
       </div>`
     : '';
@@ -156,7 +158,7 @@ export function renderTreinar({ edital, indice, quantidade, simuladoQtd = 25, fi
     : '';
 
   const pills = [];
-  if (prev.vencidas) pills.push(`<span>${prev.vencidas} revisão${prev.vencidas > 1 ? 'ões' : ''} vencida${prev.vencidas > 1 ? 's' : ''}</span>`);
+  if (prev.vencidas) pills.push(`<span>${prev.vencidas} ${prev.vencidas > 1 ? 'revisões vencidas' : 'revisão vencida'}</span>`);
   if (prev.erradas) pills.push(`<span>${prev.erradas} erro${prev.erradas > 1 ? 's' : ''} anterior${prev.erradas > 1 ? 'es' : ''}</span>`);
   if (prev.novasP1) pills.push(`<span>${prev.novasP1} nova${prev.novasP1 > 1 ? 's' : ''} prioridade 1</span>`);
   if (prev.outras) pills.push(`<span>${prev.outras} complementar${prev.outras > 1 ? 'es' : ''}</span>`);
@@ -169,8 +171,16 @@ export function renderTreinar({ edital, indice, quantidade, simuladoQtd = 25, fi
 
   const dispSim = filtroEfetivo === 'real' ? orig.reais : filtroEfetivo === 'inedita' ? orig.ineditas : orig.total;
   const qtdSimEfetiva = Math.min(simuladoQtd, dispSim);
-  const minSim = Math.round(qtdSimEfetiva * 2.4);
+  const minSim = Math.round(calcularLimiteSimuladoMs(edital, qtdSimEfetiva) / 60000);
   const tempoSimTxt = minSim >= 60 ? `${Math.floor(minSim / 60)}h${minSim % 60 ? String(minSim % 60).padStart(2, '0') : ''}` : `${minSim} min`;
+  const pctG = Math.round(((edital.simulado && edital.simulado.proporcaoGerais) || 0.4) * 100);
+  const pctE = 100 - pctG;
+  const margem = edital.simulado && edital.simulado.margemCartaoMin;
+  const margemTxt = margem && qtdSimEfetiva >= 100 ? ` (${margem} min livres p/ cartão-resposta)` : '';
+  const minDisc = edital.notaMinima ?? edital.notaCorte;
+  const discSub = edital.notaMinima != null && edital.notaMinima < edital.notaCorte
+    ? `Temas FCC + correção IA na régua oficial (mín. ${minDisc} · meta ${edital.notaCorte}/100)`
+    : `Temas FCC + correção IA na régua de corte ${minDisc}/100`;
 
   return `
   <header class="page-head">
@@ -215,7 +225,7 @@ export function renderTreinar({ edital, indice, quantidade, simuladoQtd = 25, fi
     <div class="sim-card-top">
       <div>
         <strong>Modo Simulado (${qtdSimEfetiva}q · ${tempoSimTxt})</strong>
-        <p class="note">30% Gerais + 70% Específicas, cronômetro regressivo, gabarito só no final e auto-save.</p>
+        <p class="note">${pctG}% Gerais + ${pctE}% Específicas${margemTxt}, cronômetro regressivo, gabarito só no final e auto-save.</p>
       </div>
     </div>
     <div class="sim-sizes" role="group" aria-label="Tamanho do simulado">
@@ -230,10 +240,10 @@ export function renderTreinar({ edital, indice, quantidade, simuladoQtd = 25, fi
 
   <h2 class="section-title">Outros modos de estudo</h2>
   <div class="shortcuts">
-    <button class="shortcut" data-action="erros" ${st.erradas + st.favoritas ? '' : 'disabled'}>
+    <button class="shortcut" data-action="erros" ${st.paraRevisar ? '' : 'disabled'}>
       <span class="ico err">${ICON.redo}</span>
       <span class="txt"><strong>Revisar meus erros</strong><small>${st.erradas ? 'Questões erradas e chutes' : 'Nenhum erro registrado ainda'}${st.favoritas ? ' + marcadas' : ''}</small></span>
-      <span class="count">${st.erradas + st.favoritas}</span>
+      <span class="count">${st.paraRevisar}</span>
     </button>
     <button class="shortcut" data-action="viagem" ${viagem ? '' : 'disabled'}>
       <span class="ico info">${ICON.bus}</span>
@@ -248,22 +258,22 @@ export function renderTreinar({ edital, indice, quantidade, simuladoQtd = 25, fi
     ${edital.discursivas && edital.discursivas.length ? `
     <button class="shortcut" data-action="discursiva">
       <span class="ico">${ICON.pen}</span>
-      <span class="txt"><strong>Treino de Discursiva (Redação FCC)</strong><small>Temas reais FCC + correção por IA na régua de corte 70/100</small></span>
+      <span class="txt"><strong>Treino de Discursiva (Redação FCC)</strong><small>${discSub}</small></span>
       <span class="count">${edital.discursivas.length}</span>
     </button>` : ''}
   </div>
 
-  <p class="footer-note">${st.total} questões no banco${orig.reais ? ` (${orig.reais} reais FCC)` : ''} · ${st.respondidas} resolvidas${st.ritmoSeg ? ` · ~${st.ritmoSeg}s/q` : ''}</p>
+  <p class="footer-note">${st.total} questões no banco${orig.reais ? ` (${orig.reais} reais ${esc(edital.banca || 'FCC')})` : ''} · ${st.respondidas} resolvidas${st.ritmoSeg ? ` · ~${st.ritmoSeg}s/q` : ''}</p>
   `;
 }
 
 /* ---------------- Aba Trilha ---------------- */
 
-function drawerTopicos(m, meta) {
+function drawerTopicos(m, meta, notaMinima = null) {
   const tops = statsTopicos(m);
   const linhas = tops
     .map((t) => {
-      const cls = classeTaxa(t.taxa, meta);
+      const cls = classeTaxa(t.taxa, meta, notaMinima);
       return `
       <div class="topic-item">
         <div class="topic-info">
@@ -285,9 +295,9 @@ function drawerTopicos(m, meta) {
   </div>`;
 }
 
-function cardModulo(m, meta, aberto) {
+function cardModulo(m, meta, aberto, notaMinima = null) {
   const s = statsModulo(m);
-  const cls = classeTaxa(s.taxa, meta);
+  const cls = classeTaxa(s.taxa, meta, notaMinima);
   const cobertura = s.total ? Math.round((s.respondidas / s.total) * 100) : 0;
   const vazio = !s.total;
   const qtdTopicos = statsTopicos(m).length;
@@ -326,13 +336,14 @@ function cardModulo(m, meta, aberto) {
         <span>Raio-X por tópico (${qtdTopicos}) e gerar lote IA</span>
         <span>${aberto ? '▴' : '▾'}</span>
       </button>
-      ${aberto ? drawerTopicos(m, meta) : ''}
+      ${aberto ? drawerTopicos(m, meta, notaMinima) : ''}
     ` : ''}
   </div>`;
 }
 
 export function renderTrilha({ edital, modulosAbertos = new Set() }) {
   const meta = edital.notaCorte;
+  const notaMinima = edital.notaMinima;
   const grupos = edital.grupos.length ? edital.grupos : ['Conhecimentos Gerais', 'Conhecimentos Específicos'];
   const blocos = grupos
     .map((g) => {
@@ -341,7 +352,7 @@ export function renderTrilha({ edital, modulosAbertos = new Set() }) {
       const total = mods.reduce((a, m) => a + m.questoes.length, 0);
       return `
       <div class="group-head"><h2 class="section-title">${esc(g)}</h2><small>${mods.length} módulos · ${total} questões</small></div>
-      ${mods.map((m) => cardModulo(m, meta, modulosAbertos.has(m.id))).join('')}`;
+      ${mods.map((m) => cardModulo(m, meta, modulosAbertos.has(m.id), notaMinima)).join('')}`;
     })
     .join('');
 
@@ -353,7 +364,7 @@ export function renderTrilha({ edital, modulosAbertos = new Set() }) {
     </div>
   </header>
   ${avisosCarga(edital)}
-  <p class="legend"><span><i></i>meta de ${meta}% de acerto</span><span>barra fina = cobertura</span></p>
+  <p class="legend"><span><i></i>meta de ${meta}% de acerto${notaMinima != null && notaMinima < meta ? ` (mín. edital ${notaMinima}%)` : ''}</span><span>barra fina = cobertura</span></p>
   ${blocos || '<div class="empty"><strong>Nenhum módulo neste edital</strong>Verifique o arquivo do edital.</div>'}
   `;
 }
@@ -380,7 +391,8 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
   const pct = (n) => (st.total ? (n / st.total) * 100 : 0);
   const hist = historicoDias(14);
   const max = Math.max(1, ...hist.map((d) => d.respondidas));
-  const cls = classeTaxa(st.taxa, edital.notaCorte);
+  const cls = classeTaxa(st.taxa, edital.notaCorte, edital.notaMinima);
+  const temPiso = edital.notaMinima != null && edital.notaMinima < edital.notaCorte;
 
   const blocoSimulados = simulados.length
     ? `<section class="card">
@@ -390,7 +402,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
             .slice(-5)
             .reverse()
             .map((sim) => {
-              const sCls = classeTaxa(sim.taxa, edital.notaCorte);
+              const sCls = classeTaxa(sim.taxa, edital.notaCorte, edital.notaMinima);
               const ritmo = sim.total ? Math.max(1, Math.round((sim.tempoTotalMs || 0) / sim.total / 1000)) : 0;
               return `<div class="sim-row">
                 <span><b>${dataBR(sim.data)}</b> · ${sim.acertos}/${sim.total} · ${ritmo}s/q</span>
@@ -412,7 +424,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
 
   <div class="metrics">
     <div class="metric"><div class="val">${st.respondidas}<small style="font-size:14px;color:var(--muted);font-weight:600"> /${st.total}</small></div><div class="lbl">questões resolvidas<br>${st.tentativas} respostas${st.ritmoSeg ? ` · ~${st.ritmoSeg}s/q` : ''}</div></div>
-    <div class="metric"><div class="val ${cls === 'ok' ? 'ok' : cls === 'low' ? 'low' : ''}">${st.taxa == null ? '—' : st.taxa + '%'}</div><div class="lbl">taxa média de acerto<br>meta: ${edital.notaCorte}%</div></div>
+    <div class="metric"><div class="val ${cls === 'ok' ? 'ok' : cls === 'low' ? 'low' : ''}">${st.taxa == null ? '—' : st.taxa + '%'}</div><div class="lbl">taxa média de acerto<br>meta: ${edital.notaCorte}%${temPiso ? ` (mín. ${edital.notaMinima}%)` : ''}</div></div>
     <div class="metric"><div class="val">${streak}</div><div class="lbl">${streak === 1 ? 'dia seguido' : 'dias seguidos'} de estudo</div></div>
     <div class="metric"><div class="val">${dominadas}<small style="font-size:14px;color:var(--muted);font-weight:600"> vs ${pendentes}</small></div><div class="lbl">dominadas vs pendentes de revisão</div></div>
   </div>
@@ -464,7 +476,7 @@ export function renderProgresso({ edital, indice, tema, swAtivo }) {
         ${indice.editais.map((e) => `<option value="${esc(e.id)}" ${e.id === edital.id ? 'selected' : ''}>${esc(e.nome)}</option>`).join('')}
       </select>
     </div>
-    <p class="note">Banca ${esc(edital.banca)} · ${edital.dataProva ? `prova em ${dataBR(edital.dataProva)}` : 'data da prova a definir'} · meta ${edital.notaCorte}%.</p>
+    <p class="note">Banca ${esc(edital.banca)} · ${edital.dataProva ? `prova em ${dataBR(edital.dataProva)}` : 'data da prova a definir'} · meta ${edital.notaCorte}%${temPiso ? ` (mín. edital ${edital.notaMinima}%)` : ''}.</p>
   </section>
 
   <h2 class="section-title">Aparência</h2>
@@ -557,8 +569,9 @@ export function renderQuestao(sessao) {
   if (sim && sessao.limiteMs > 0) {
     const decorrido = (sessao.tempoDecorridoBaseMs || 0) + (Date.now() - sessao.inicio);
     const restante = Math.max(0, sessao.limiteMs - decorrido);
+    const limWarn = Math.min(10 * 60 * 1000, Math.round(sessao.limiteMs * 0.2));
     timerTxt = formatarTempo(restante);
-    timerWarn = restante <= 10 * 60 * 1000;
+    timerWarn = restante <= limWarn;
   } else {
     timerTxt = formatarTempo(Date.now() - sessao.questaoInicio);
   }
@@ -631,7 +644,8 @@ export function renderQuestao(sessao) {
       <div class="qfoot-inner">
         ${sessao.idx > 0
           ? `<button class="btn fav" data-action="anterior" aria-label="Questão anterior">${ICON.back}</button>`
-          : `<button class="btn fav" data-action="fav" aria-pressed="${fav}" aria-label="${fav ? 'Remover de Revisar' : 'Marcar para revisar'}">${ICON.star}</button>`}
+          : ''}
+        <button class="btn fav" data-action="fav" aria-pressed="${fav}" aria-label="${fav ? 'Remover de Revisar' : 'Marcar para revisar'}">${ICON.star}</button>
         <button class="btn ${ultima ? 'btn-primary' : ''} btn-lg next" data-action="${ultima ? 'finalizar-sim' : 'proxima'}">
           ${ultima ? `Finalizar (${respondidasSim}/${total})` : 'Próxima'} ${ultima ? ICON.check : ICON.arrow}
         </button>
@@ -707,14 +721,23 @@ function renderDetalheQuestaoSimulado(sessao, idx) {
 export function renderResumo(sessao, edital) {
   const respondidas = sessao.respostas.filter((r) => r && !r.pulada);
   const acertos = respondidas.filter((r) => r.acertou).length;
-  const pct = respondidas.length ? Math.round((acertos / respondidas.length) * 100) : 0;
+  const denom = sessao.modoSimulado ? sessao.itens.length : respondidas.length;
+  const pct = denom ? Math.round((acertos / denom) * 100) : 0;
   const puladas = sessao.respostas.filter((r) => r && r.pulada).length;
   const revisao = sessao.paraRevisao.size;
   const meta = edital.notaCorte;
-  const cor = !respondidas.length ? 'var(--muted)' : pct >= meta ? 'var(--ok-border)' : pct >= meta - 20 ? '#eab308' : 'var(--err-border)';
-  const titulo = !respondidas.length
+  const temPiso = edital.notaMinima != null && edital.notaMinima < meta;
+  const minima = temPiso ? edital.notaMinima : Math.max(0, meta - 20);
+  const cor = !denom ? 'var(--muted)' : pct >= meta ? 'var(--ok-border)' : pct >= minima ? '#eab308' : 'var(--err-border)';
+  const titulo = !denom
     ? 'Sessão encerrada'
-    : pct >= 90 ? 'Excelente! ' : pct >= meta ? 'Acima da meta! ' : pct >= meta - 20 ? 'Quase lá! ' : 'Bora revisar! ';
+    : pct >= 90
+      ? 'Excelente!'
+      : pct >= meta
+        ? 'Acima da meta!'
+        : pct >= minima
+          ? (temPiso ? 'Habilitado, abaixo da meta!' : 'Quase lá!')
+          : (temPiso ? 'Abaixo do corte eliminatório!' : 'Bora revisar!');
 
   const tempoSessao = sessao.tempoTotalMs || ((sessao.tempoDecorridoBaseMs || 0) + (Date.now() - sessao.inicio));
   const segPorQ = respondidas.length ? Math.max(1, Math.round(tempoSessao / respondidas.length / 1000)) : null;
@@ -733,7 +756,7 @@ export function renderResumo(sessao, edital) {
     const linhasMod = [...porMod.values()]
       .map((b) => {
         const p = Math.round((b.acertos / b.total) * 100);
-        const cls = classeTaxa(p, meta);
+        const cls = classeTaxa(p, meta, edital.notaMinima);
         return `<div class="sim-row"><span>${esc(b.nome)} (${b.acertos}/${b.total})</span><b class="rate ${cls}">${p}%</b></div>`;
       })
       .join('');
@@ -769,14 +792,14 @@ export function renderResumo(sessao, edital) {
   return `
   <section class="summary view-summary">
     <div class="ring" style="--p:${pct};--c:${cor}" role="img" aria-label="${pct}% de acerto">
-      <div><strong>${respondidas.length ? pct + '%' : '—'}</strong><span>de acerto</span></div>
+      <div><strong>${denom ? pct + '%' : '—'}</strong><span>de acerto</span></div>
     </div>
     <h1>${titulo}</h1>
-    <p class="sub">${esc(sessao.titulo)} · meta ${meta}%${segPorQ ? ` · ritmo ~${segPorQ}s/q` : ''}</p>
+    <p class="sub">${esc(sessao.titulo)} · meta ${meta}%${temPiso ? ` (mín. ${edital.notaMinima}%)` : ''}${segPorQ ? ` · ritmo ~${segPorQ}s/q` : ''}</p>
     ${!sessao.modoSimulado ? `<div class="dots" aria-hidden="true">${dots}</div>` : ''}
 
     <div class="metrics">
-      <div class="metric"><div class="val">${acertos}/${respondidas.length}</div><div class="lbl">acertos${puladas ? ` · ${puladas} em branco` : ''}</div></div>
+      <div class="metric"><div class="val">${acertos}/${denom}</div><div class="lbl">acertos${puladas ? ` · ${puladas} em branco` : ''}</div></div>
       <div class="metric"><div class="val">${revisao}</div><div class="lbl">${revisao === 1 ? 'entrou' : 'entraram'} para revisão<br>tempo total: ${formatarTempo(tempoSessao)}</div></div>
     </div>
 
@@ -799,7 +822,7 @@ export function renderFlashcards(fc) {
       <div class="ring" style="--p:${fc.cards.length ? Math.round((fc.lembrados / fc.cards.length) * 100) : 100};--c:var(--primary)">
         <div><strong>${fc.lembrados}/${fc.cards.length}</strong><span>lembradas</span></div>
       </div>
-      <h1>Revisão relâmpago concluída! </h1>
+      <h1>Revisão relâmpago concluída!</h1>
       <p class="sub">${fc.revisar ? `${fc.revisar} marcada${fc.revisar > 1 ? 's' : ''} para continuar na fila de revisão.` : 'Todas as regras de bolso revisadas com sucesso.'}</p>
       <div class="actions">
         <button class="btn btn-primary btn-lg btn-block" data-action="flashcards">${ICON.cards} Revisar outro lote</button>
@@ -866,6 +889,8 @@ export function renderDiscursiva({ edital, idx = 0 }) {
     return `<div class="empty"><strong>Nenhum tema discursivo carregado</strong><button class="btn" data-action="sair" style="margin-top:16px">Voltar</button></div>`;
   }
   const t = temas[Math.min(idx, temas.length - 1)];
+  const minimo = edital.notaMinima ?? edital.notaCorte;
+  const meta = edital.notaCorte;
   const rascunho = getRascunhoDiscursiva(t.id);
   const palavras = rascunho.trim() ? rascunho.trim().split(/\s+/).length : 0;
   const linhasEst = Math.round(palavras / 10);
@@ -874,7 +899,7 @@ export function renderDiscursiva({ edital, idx = 0 }) {
   <header class="qhead">
     <div class="qhead-row">
       <span class="qcount">${idx + 1}/${temas.length}</span>
-      <span class="qdisc">Discursiva FCC · corte ${edital.notaCorte}/100</span>
+      <span class="qdisc">Discursiva FCC · ${meta > minimo ? `mín. ${minimo} · meta ${meta}/100` : `corte ${minimo}/100`}</span>
       <button class="icon-btn" data-action="sair" aria-label="Sair">${ICON.close}</button>
     </div>
   </header>
@@ -883,7 +908,7 @@ export function renderDiscursiva({ edital, idx = 0 }) {
     <div class="field" style="margin-bottom:14px">
       <label for="disc-select">Tema</label>
       <select id="disc-select" class="select" data-change="disc-tema">
-        ${temas.map((x, i) => `<option value="${i}" ${i === idx ? 'selected' : ''}>${x.origem === 'real' ? '' : ''}${esc(x.titulo)} (${esc(x.orgao || 'FCC')}${x.ano ? ' ' + x.ano : ''})</option>`).join('')}
+        ${temas.map((x, i) => `<option value="${i}" ${i === idx ? 'selected' : ''}>${esc(x.titulo)} (${esc(x.orgao || 'FCC')}${x.ano ? ' ' + x.ano : ''})</option>`).join('')}
       </select>
     </div>
 
@@ -895,7 +920,7 @@ export function renderDiscursiva({ edital, idx = 0 }) {
       <h2 style="font-size:18px;line-height:1.3">${esc(t.titulo)}</h2>
       ${t.textoMotivador ? `<p class="texto-apoio-body" style="padding:10px 12px;background:var(--surface-2);border-radius:10px">${esc(t.textoMotivador)}</p>` : ''}
       <p style="font-weight:700;font-size:15px">${esc(t.comando)}</p>
-      <p class="note">Régua FCC: Conteúdo (40 pts) + Estrutura/Coesão (30 pts) + Expressão/Norma Culta (30 pts). Mínimo eliminatório: <b>${edital.notaCorte}/100</b>.</p>
+      <p class="note">Régua oficial (Edital 06/2026): <b>Tema (70 pts)</b> — Recorte (20) + Interpretação crítica (20) + Progressão (30) · <b>Norma-Padrão (30 pts)</b> — Vocabulário (8) + Coesão (16) + Morfossintaxe (6). Mínimo eliminatório: <b>${minimo}/100</b>${meta > minimo ? ` · Meta Top 20: <b>${meta}/100</b>` : ''}.</p>
     </section>
 
     <section class="card stack" style="margin-top:12px">

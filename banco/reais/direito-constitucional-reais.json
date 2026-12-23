@@ -8,6 +8,7 @@
       "id": "real-sefazba19-p1-q11",
       "disciplina": "Direito Constitucional",
       "topico": "Organização do Estado – Repartição de Competências",
+      "eixo": "Organização político-administrativa do Estado",
       "banca": "FCC",
       "origem": "real",
       "orgao": "SEFAZ-BA",
@@ -29,129 +30,10 @@
       }
     },
     {
-      "id": "real-sefazba19-p1-q12",
-      "disciplina": "Direito Constitucional",
-      "topico": "Organização do Estado – Intervenção Federal e Estadual",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "SEFAZ-BA",
-      "ano": 2019,
-      "cargo": "Auditor Fiscal",
-      "enunciado": "À luz da Constituição Federal, a não aplicação do mínimo exigido nas ações e serviços públicos de saúde enseja a decretação de intervenção da",
-      "alternativas": [
-        "União nos Estados e dos Estados nos Municípios, dispensada, em ambos os casos, a apreciação pelo órgão legislativo respectivo.",
-        "União nos Estados, dependendo do provimento, pelo Supremo Tribunal Federal, de representação do Procurador-Geral da República; e dos Estados nos Municípios, dependendo do provimento, pelo Tribunal de Justiça, de representação do Procurador-Geral de Justiça.",
-        "União nos Estados, dependendo do provimento, pelo Supremo Tribunal Federal, de representação do Procurador-Geral da República; e dos Estados nos Municípios, sujeita à apreciação da Assembleia Legislativa.",
-        "União nos Estados, dependendo do provimento, pelo Supremo Tribunal Federal, de representação do Procurador-Geral da República; e dos Estados nos Municípios, dispensada a apreciação pela Assembleia Legislativa.",
-        "União nos Estados, dispensada a apreciação pelo Congresso Nacional; e dos Estados nos Municípios, dependendo do provimento, pelo Tribunal de Justiça, de representação do Procurador-Geral de Justiça."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "Na intervenção da União nos Estados, a aplicação do mínimo exigido em educação e saúde é princípio constitucional sensível (art. 34, VII, \"e\", CF); logo, depende de provimento pelo STF de representação do PGR (art. 36, III), sendo dispensada a apreciação pelo Congresso Nacional (art. 36, § 3º). Já na intervenção dos Estados nos Municípios, a não aplicação do mínimo exigido em educação e saúde está no art. 35, III (e NÃO no inciso IV, que trata da representação ao TJ). Portanto, é decretada pelo Governador e submetida à apreciação da Assembleia Legislativa no prazo de 24 horas (art. 36, § 1º).",
-        "pegadinha": "Achar que o procedimento é simétrico nos dois casos (B) ou que dispensa a Assembleia Legislativa na intervenção estadual (D).",
-        "resumo": "Mínimo da saúde: União→Estado = art. 34, VII, \"e\" (ADI interventiva no STF pelo PGR); Estado→Município = art. 35, III (sujeita à apreciação da Assembleia Legislativa)."
-      }
-    },
-    {
-      "id": "real-sefazba19-p1-q14",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Judiciário – Competência do STJ",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "SEFAZ-BA",
-      "ano": 2019,
-      "cargo": "Auditor Fiscal",
-      "enunciado": "Competirá originariamente ao Superior Tribunal de Justiça processar e julgar",
-      "alternativas": [
-        "o habeas data contra ato do Tribunal de Contas da União que tenha negado ao impetrante a possibilidade de retificação de dados constantes a seu respeito na lista de licitantes inidôneos mantida pela corte de contas.",
-        "a ação popular ajuizada em face de desembargador Presidente de Tribunal de Justiça visando à anulação de contrato celebrado pelo Tribunal com suposto prejuízo ao erário.",
-        "a ação civil pública visando à responsabilização de Governador de Estado por supostos danos causados por obra viária estadual ao meio ambiente.",
-        "o mandado de segurança contra ato de Ministro de Estado que tenha negado ao impetrante acesso a processo administrativo no qual lhe seja imputada a prática de ilícito em procedimento licitatório.",
-        "o habeas corpus em que seja paciente membro de Tribunal Superior denunciado pela prática de infração penal comum."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "Nos termos do art. 105, I, \"b\", da CF/88, compete originariamente ao STJ processar e julgar os mandados de segurança e os habeas data contra ato de Ministro de Estado, dos Comandantes da Marinha, do Exército e da Aeronáutica ou do próprio Tribunal. Erros: A — habeas data contra ato do TCU compete ao STF (art. 102, I, \"d\"); B e C — não há foro por prerrogativa de função em ação popular nem em ação civil pública (1º grau); E — habeas corpus sendo paciente membro de Tribunal Superior compete ao STF (art. 102, I, \"d\" e \"b\").",
-        "pegadinha": "Achar que desembargador ou governador têm foro originário no STJ em ações de natureza cível (ação popular e ação civil pública).",
-        "resumo": "STJ julga originariamente MS e HD contra ato de Ministro de Estado (art. 105, I, \"b\", CF); não há foro privilegiado em ação popular ou ACP."
-      }
-    },
-    {
-      "id": "real-sefazba19-p1-q15",
-      "disciplina": "Direito Constitucional",
-      "topico": "Processo Legislativo – Emenda à Constituição",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "SEFAZ-BA",
-      "ano": 2019,
-      "cargo": "Auditor Fiscal",
-      "enunciado": "Considere o relato a seguir:\n\nProposta de emenda à Constituição, de iniciativa de Assembleias Legislativas de 14 Estados da Federação, tendo se manifestado cada qual pela maioria absoluta de seus membros, tem por objeto a alteração das regras de repartição de receitas tributárias no que respeita aos percentuais do produto da arrecadação de impostos da União pertencentes aos Estados, sem prejudicar o montante da receita cabível à União ou afetar os percentuais pertencentes aos Municípios. A proposta é discutida e aprovada em dois turnos, em cada Casa do Congresso Nacional, pelo voto, a cada vez, de dois terços dos seus membros.\n\nÀ luz das regras constitucionais do processo legislativo, a referida proposta",
-      "alternativas": [
-        "foi aprovada como emenda à Constituição e será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem, não padecendo de vício no respectivo processo legislativo.",
-        "padece de vício de procedimento, por não ter sido aprovada pelo quorum mínimo necessário em cada uma das Casas do Congresso Nacional, ainda que tenha observado o número de votações exigidas pela Constituição.",
-        "versa sobre matéria que não pode ser objeto de deliberação por meio de proposta de emenda à Constituição.",
-        "padece de vício de iniciativa, por não terem sido observadas as condições necessárias à propositura por Assembleias Legislativas.",
-        "será submetida à sanção do Presidente da República que, no prazo de 15 dias úteis, poderá vetá-la, no todo ou em parte, por motivo de inconstitucionalidade ou contrariedade ao interesse público."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "Todos os requisitos do art. 60 da CF/88 foram cumpridos: (1) iniciativa de mais da metade das Assembleias Legislativas — 14 de 27 unidades federativas (art. 60, III), manifestando-se cada uma pela maioria absoluta (que supera a maioria relativa exigida); (2) não há violação à cláusula pétrea da forma federativa, pois altera percentuais sem abolir autonomia federativa; (3) discussão e votação em dois turnos em cada Casa, com 2/3 dos membros (2/3 ≈ 66,7% supera o mínimo de 3/5 = 60%, art. 60, § 2º); (4) promulgação pelas Mesas da Câmara e do Senado, sem sanção/veto presidencial (art. 60, § 3º).",
-        "pegadinha": "Achar que \"maioria absoluta\" ou \"dois terços\" violam a CF — na verdade, quem alcança maioria absoluta e 2/3 ultrapassa os mínimos exigidos (maioria relativa e 3/5).",
-        "resumo": "PEC: mais da metade das Assembleias (14+) por maioria relativa, 2 turnos em cada Casa por 3/5 (2/3 atende), promulgada pelas Mesas da CD e do SF (sem sanção)."
-      }
-    },
-    {
-      "id": "real-sefazba19-p1-q16",
-      "disciplina": "Direito Constitucional",
-      "topico": "Controle de Constitucionalidade",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "SEFAZ-BA",
-      "ano": 2019,
-      "cargo": "Auditor Fiscal",
-      "enunciado": "Considere o relato: Proposta de emenda à Constituição, de iniciativa de Assembleias Legislativas de 14 Estados, alterando regras de repartição de receitas tributárias entre a União e os Estados, foi aprovada pelo Congresso Nacional, promulgada e publicada como emenda à Constituição Federal.\n\nO Governador de determinado Estado cuja Assembleia Legislativa não subscreveu a proposta à época em que apresentada pretende questionar sua constitucionalidade enquanto ainda vigente e eficaz. Nessa hipótese, à luz da Constituição Federal, considerados apenas os aspectos referentes a objeto, legitimidade e competência para o controle, a emenda à Constituição, em tese,",
-      "alternativas": [
-        "poderá ser objeto de ação direta de inconstitucionalidade, perante o Supremo Tribunal Federal, embora não possua o Governador do Estado legitimidade para sua propositura.",
-        "poderá ser objeto de ação direta de inconstitucionalidade, proposta pelo Governador do Estado, perante o Supremo Tribunal Federal.",
-        "poderá ser objeto de arguição de descumprimento de preceito fundamental, proposta pelo Governador do Estado, perante o Supremo Tribunal Federal.",
-        "poderá ser objeto de arguição de descumprimento de preceito fundamental, perante o Supremo Tribunal Federal, embora não possua o Governador do Estado legitimidade para sua propositura.",
-        "não poderá ser objeto de controle de constitucionalidade concentrado."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "Emenda à Constituição Federal é fruto do poder constituinte derivado reformador e, por isso, pode ser objeto de ADI perante o STF (art. 102, I, \"a\", CF), por eventual afronta às cláusulas pétreas ou ao processo legislativo constitucional. O Governador de Estado é legitimado ativo (art. 103, V, CF), e há pertinência temática evidente por envolver repartição de receitas tributárias pertencentes aos Estados. Não cabe ADPF (C e D) pelo princípio da subsidiariedade, já que a ADI é meio eficaz para impugnar a emenda vigente.",
-        "pegadinha": "Achar que Emenda Constitucional não se submete a ADI (E) ou optar por ADPF esquecendo a subsidiariedade (C).",
-        "resumo": "EC federal pode ser objeto de ADI no STF; Governador tem legitimidade (art. 103, V, CF), presente a pertinência temática."
-      }
-    },
-    {
-      "id": "real-sefazba19-p1-q18",
-      "disciplina": "Direito Constitucional",
-      "topico": "Funções Essenciais à Justiça – Ministério Público",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "SEFAZ-BA",
-      "ano": 2019,
-      "cargo": "Auditor Fiscal",
-      "enunciado": "Considere as seguintes situações:\n\nI. membro de Ministério Público estadual, em exercício há dois anos e meio, é aprovado em concurso público para professor de Universidade pública federal;\nII. membro do Ministério Público Federal, em exercício há três anos, pretende candidatar-se a mandato eletivo estadual.\n\nÀ luz da Constituição Federal,",
-      "alternativas": [
-        "tanto o membro de Ministério Público estadual quanto o membro do Ministério Público Federal estão habilitados a exercer cumulativamente com suas funções as de magistério público e mandato eletivo, respectivamente.",
-        "tanto o membro de Ministério Público estadual quanto o membro do Ministério Público Federal estão impedidos de exercer cumulativamente com suas funções as de magistério público e mandato eletivo, respectivamente, sob pena de perda do cargo por sentença judicial transitada em julgado.",
-        "o membro de Ministério Público estadual poderá cumular o exercício de sua função com a de magistério; o membro do Ministério Público Federal não poderá sequer filiar-se a partido político, enquanto estiver no exercício da função, faltando-lhe, portanto, condição de elegibilidade para candidatar-se.",
-        "o membro de Ministério Público estadual não poderá cumular o exercício de sua função com a de magistério; o membro do Ministério Público Federal poderá filiar-se a partido político, mas não poderá pleitear mandato eletivo, enquanto estiver no exercício de sua função.",
-        "o membro de Ministério Público estadual poderá cumular o exercício de sua função com a de magistério; o membro do Ministério Público Federal poderá filiar-se a partido político e candidatar-se a mandato eletivo, devendo, no entanto, afastar-se do exercício de sua função, se eleito."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "Nos termos do art. 128, § 5º, II, \"d\", da CF/88, é vedado aos membros do MP exercer, ainda que em disponibilidade, qualquer outra função pública, SALVO UMA DE MAGISTÉRIO (permitindo ao membro do MP estadual acumular com o cargo de professor universitário). Já pelo art. 128, § 5º, II, \"e\", da CF/88 (redação dada pela EC nº 45/2004), é absolutamente vedado ao membro do MP exercer atividade político-partidária — logo, não pode sequer filiar-se a partido político enquanto em exercício (faltando-lhe a condição de elegibilidade do art. 14, § 3º, V, da CF).",
-        "pegadinha": "Lembrar da redação original de 1988 (que dizia \"salvo exceções previstas na lei\") e esquecer que a EC 45/2004 tornou absoluta a vedação de atividade político-partidária para membros do MP.",
-        "resumo": "Membro do MP pode acumular UMA função de magistério (art. 128, § 5º, II, \"d\"), mas tem vedação absoluta à atividade político-partidária (\"e\")."
-      }
-    },
-    {
       "id": "real-sefazba19-p1-q20",
       "disciplina": "Direito Constitucional",
       "topico": "Organização do Estado – Competência Material dos Estados",
+      "eixo": "Organização político-administrativa do Estado",
       "banca": "FCC",
       "origem": "real",
       "orgao": "SEFAZ-BA",
@@ -173,33 +55,10 @@
       }
     },
     {
-      "id": "real-tjba23-q21",
-      "disciplina": "Direito Constitucional",
-      "topico": "Partidos Políticos",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TJ-BA",
-      "ano": 2023,
-      "cargo": "Téc. Jud. Escrevente",
-      "enunciado": "Suponha-se que, preenchidos todos os requisitos, seja criado um novo partido político chamado \"Partido dos Voluntários\". Em conformidade com a Constituição Federal de 1988, o \"Partido dos Voluntários\" deve, após adquirir personalidade jurídica, na forma da lei civil, registrar seu estatuto no",
-      "alternativas": [
-        "Tribunal Superior Eleitoral, observando, dentre outros preceitos, a prestação de contas ao Supremo Tribunal Federal.",
-        "Tribunal Superior Eleitoral, observando, dentre outros preceitos, a prestação de contas à Justiça Eleitoral.",
-        "Supremo Tribunal Federal, observando, dentre outros preceitos, a prestação de contas à Justiça Eleitoral.",
-        "Supremo Tribunal Federal, observando, dentre outros preceitos, a prestação de contas ao Conselho Nacional de Justiça.",
-        "Superior Tribunal de Justiça, observando, dentre outros preceitos, a prestação de contas ao Conselho Nacional de Justiça."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "Pelo art. 17, § 2º e inciso III, da CF/88, os partidos políticos, após adquirirem personalidade jurídica na forma da lei civil, registrarão seus estatutos no TSE e devem prestar contas à Justiça Eleitoral.",
-        "pegadinha": "Trocar TSE por STF/STJ ou deslocar a prestação de contas da Justiça Eleitoral para o STF ou CNJ.",
-        "resumo": "Partido registra estatuto no TSE e presta contas à Justiça Eleitoral (art. 17 CF)."
-      }
-    },
-    {
       "id": "real-tjba23-q22",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos e Garantias Fundamentais — Inviolabilidade de Domicílio",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -224,6 +83,7 @@
       "id": "real-tjba23-q23",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos Sociais dos Trabalhadores",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -248,6 +108,7 @@
       "id": "real-tjba23-q24",
       "disciplina": "Direito Constitucional",
       "topico": "Nacionalidade — Cargos Privativos de Brasileiro Nato",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -269,57 +130,10 @@
       }
     },
     {
-      "id": "real-tjba23-q25",
-      "disciplina": "Direito Constitucional",
-      "topico": "Direitos Políticos — Alistamento e Voto",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TJ-BA",
-      "ano": 2023,
-      "cargo": "Téc. Jud. Escrevente",
-      "enunciado": "Juliana é brasileira naturalizada, advogada e tem 38 anos de idade; Cacilda é brasileira nata, aposentada e tem 73 anos de idade; Mônica é brasileira nata, analfabeta e tem 30 anos de idade; Pietro é italiano, empresário e tem 45 anos de idade; Carlos é brasileiro nato, estudante e tem 17 anos de idade. Todos residem no Brasil. Nas situações descritas, considerando apenas as informações fornecidas, em conformidade com a Constituição Federal de 1988, o voto é",
-      "alternativas": [
-        "facultativo para Juliana, Cacilda e Carlos; e Mônica e Pietro não podem alistar-se como eleitores.",
-        "facultativo para Juliana e Cacilda; e Mônica, Pietro e Carlos não podem alistar-se como eleitores.",
-        "obrigatório para Juliana, Cacilda e Carlos; e facultativo para Mônica e Pietro.",
-        "obrigatório para Juliana e Cacilda; facultativo para Mônica e Pietro; e Carlos não pode alistar-se como eleitor.",
-        "obrigatório para Juliana; facultativo para Cacilda, Mônica e Carlos; e Pietro não pode alistar-se como eleitor."
-      ],
-      "correta": 4,
-      "explicacao": {
-        "base": "Pelo art. 14, §§ 1º e 2º, da CF/88, o voto é obrigatório para maiores de 18 anos alfabetizados até 70 anos (Juliana, mesmo naturalizada), facultativo para analfabetos (Mônica), maiores de 70 (Cacilda) e jovens de 16 a 18 (Carlos); estrangeiros (Pietro) são inalistáveis.",
-        "pegadinha": "Confundir analfabeto com inalistável (ele pode votar, mas é inelegível) ou achar que naturalizado tem voto facultativo.",
-        "resumo": "Obrigatório 18-70 alfabetizados; facultativo analfabetos, >70 e 16-18; estrangeiros não se alistam."
-      }
-    },
-    {
-      "id": "real-tjba23-q26",
-      "disciplina": "Direito Constitucional",
-      "topico": "Processo Legislativo — Emenda Constitucional",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TJ-BA",
-      "ano": 2023,
-      "cargo": "Téc. Jud. Escrevente",
-      "enunciado": "A Constituição Federal de 1988, dentre outras hipóteses previstas no próprio texto constitucional, poderá ser emendada por proposta",
-      "alternativas": [
-        "do Presidente da República, sendo a proposta discutida e votada em cada Casa do Congresso Nacional, em três turnos, considerando-se aprovada se obtiver, nos três, dois quintos dos votos dos respectivos membros, vedada a emenda na vigência de intervenção federal, de estado de defesa ou de estado de sítio.",
-        "de um terço, no mínimo, dos membros do Congresso Nacional, sendo a proposta discutida e votada em cada uma de suas Casas, em dois turnos, considerando-se aprovada se obtiver, em ambos, a maioria absoluta dos votos dos respectivos membros, permitida a emenda na vigência de intervenção federal, de estado de defesa ou de estado de sítio, desde que autorizado pelo Presidente da República.",
-        "do Presidente da República, sendo a proposta discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros, vedada a emenda na vigência de intervenção federal, de estado de defesa ou de estado de sítio.",
-        "de um terço, no mínimo, dos membros do Congresso Nacional, sendo a proposta discutida e votada em cada uma de suas Casas, em três turnos, considerando-se aprovada se obtiver, nos três, dois quintos dos votos dos respectivos membros, vedada a emenda na vigência de intervenção federal, de estado de defesa ou de estado de sítio.",
-        "do Presidente da República, sendo a proposta discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros, permitida a emenda na vigência de intervenção federal, de estado de defesa ou de estado de sítio, desde que autorizado pelo Supremo Tribunal Federal."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "De acordo com o art. 60, II, §§ 1º e 2º, da CF/88, a PEC pode ser proposta pelo Presidente da República, é votada em cada Casa em dois turnos por 3/5 dos membros e não pode ser aprovada na vigência de intervenção federal, estado de defesa ou estado de sítio.",
-        "pegadinha": "Inverter '2 turnos e 3/5' para '3 turnos e 2/5' ou criar autorização excepcional do STF/Presidente durante estados de exceção.",
-        "resumo": "PEC: 2 turnos em cada Casa, 3/5 dos membros, vedada em intervenção/defesa/sítio."
-      }
-    },
-    {
       "id": "real-tjba23-q27",
       "disciplina": "Direito Constitucional",
       "topico": "Servidores Públicos — Readaptação (EC 103/2019)",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -341,57 +155,10 @@
       }
     },
     {
-      "id": "real-tjba23-q28",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Judiciário — STF e Controle de Constitucionalidade",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TJ-BA",
-      "ano": 2023,
-      "cargo": "Téc. Jud. Escrevente",
-      "enunciado": "Em conformidade com a Constituição Federal de 1988, o Supremo Tribunal Federal possui competência para processar e julgar, originariamente, a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual, que poderá ser proposta, dentre outros legitimados,",
-      "alternativas": [
-        "pelo Conselho Nacional de Justiça, devendo o Presidente da República ser previamente ouvido.",
-        "pelo Advogado-Geral da União, devendo o Presidente da República ser previamente ouvido.",
-        "pelo Conselho Estadual da Ordem dos Advogados do Brasil, devendo o Procurador-Geral da República ser previamente ouvido.",
-        "pela Mesa da Câmara dos Deputados, devendo o Procurador-Geral da República ser previamente ouvido.",
-        "pelo presidente do Superior Tribunal de Justiça, devendo o Procurador-Geral da República ser previamente ouvido."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "Nos termos do art. 103, III e § 1º, da CF/88, a Mesa da Câmara dos Deputados é legitimada a propor ADI, e o Procurador-Geral da República deve ser previamente ouvido nas ações de inconstitucionalidade.",
-        "pegadinha": "Colocar o Conselho Estadual da OAB (o legitimado é o Conselho Federal da OAB), AGU, CNJ ou Presidente do STJ como legitimados.",
-        "resumo": "Mesa da Câmara pode propor ADI; PGR é previamente ouvido (art. 103 CF)."
-      }
-    },
-    {
-      "id": "real-tjba23-q29",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Judiciário — Composição do STJ (EC 122/2022)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TJ-BA",
-      "ano": 2023,
-      "cargo": "Téc. Jud. Escrevente",
-      "enunciado": "Alexandre é advogado e tem 33 anos de idade; Rodrigo é membro do Ministério Público Estadual e tem 37 anos de idade; Rosimeire é juíza de um Tribunal Regional Federal e tem 65 anos de idade. Considerando que todos são brasileiros e têm notável saber jurídico, bem como reputação ilibada, em conformidade com a Constituição Federal de 1988, preenchidos os demais requisitos, podem compor o Superior Tribunal de Justiça",
-      "alternativas": [
-        "Rodrigo e Rosimeire, apenas.",
-        "Rodrigo, apenas.",
-        "Alexandre e Rosimeire, apenas.",
-        "Alexandre, Rodrigo e Rosimeire.",
-        "Alexandre, apenas."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "Após a EC nº 122/2022, o art. 104, parágrafo único, da CF/88 exige idade superior a 35 e inferior a 70 anos para Ministros do STJ. Assim, Rodrigo (37 anos) e Rosimeire (65 anos) preenchem o requisito, mas Alexandre (33 anos) não.",
-        "pegadinha": "Aplicar a regra antiga (limite de 65 anos) eliminaria incorretamente Rosimeire e levaria à letra B.",
-        "resumo": "Com a EC 122/2022, ministros do STJ devem ter mais de 35 e menos de 70 anos."
-      }
-    },
-    {
       "id": "real-tjba23-q30",
       "disciplina": "Direito Constitucional",
       "topico": "Princípios Fundamentais — Relações Internacionais",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TJ-BA",
@@ -416,6 +183,7 @@
       "id": "real-trf4-25-cnt-q19",
       "disciplina": "Direito Constitucional",
       "topico": "Administração Pública na CF/88 – Mandato Eletivo (Art. 38)",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRF-4",
@@ -437,81 +205,10 @@
       }
     },
     {
-      "id": "real-trf4-25-tec-q17",
-      "disciplina": "Direito Constitucional",
-      "topico": "Ordem social — Meio ambiente (Art. 225 CF/88)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRF-4",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "O artigo 225 da Constituição da República consagra, em seu texto, o princípio do desenvolvimento sustentável. Visando a assegurar tal princípio, o texto constitucional prevê",
-      "alternativas": [
-        "a competência exclusiva dos Municípios para o licenciamento de atividades potencialmente poluidoras em áreas urbanas.",
-        "tratamento fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono.",
-        "a competência exclusiva dos Estados para fiscalizar e controlar a produção e comercialização de substâncias que comportem risco para a vida e o meio ambiente.",
-        "a responsabilidade civil subjetiva para danos causados ao meio ambiente.",
-        "a vedação absoluta de atividade econômicas em espaços territoriais protegidos."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "O art. 225, § 1º, VIII, da CF/88 (incluído pela EC nº 132/2023) incumbe ao Poder Público manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar, assegurando-lhes tributação inferior à incidente sobre os combustíveis fósseis.",
-        "pegadinha": "A responsabilidade civil ambiental é objetiva (risco integral), não subjetiva (D); a proteção ambiental é competência comum, não exclusiva de Estados ou Municípios (A e C); e não há vedação absoluta de atividades econômicas em áreas protegidas (E).",
-        "resumo": "CF/88, art. 225, § 1º, VIII (EC 132/2023): regime fiscal favorecido para biocombustíveis e hidrogênio de baixa emissão de carbono."
-      }
-    },
-    {
-      "id": "real-trf4-25-tec-q30",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Judiciário — Tribunais Regionais Federais (Art. 107 CF/88)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRF-4",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Alício é brasileiro nato, tem 62 anos de idade e é membro do Ministério Público Estadual, com mais de dez anos de carreira. Thábata é brasileira naturalizada, advogada, tem 71 anos de idade e mais de vinte anos de atividade profissional. Joyce é brasileira nata, tem 40 anos de idade e é juíza federal com três anos de exercício. Com base apenas nas informações fornecidas, nestas situações, quanto à possibilidade de compor um Tribunal Regional Federal,",
-      "alternativas": [
-        "apenas Joyce poderá compô-lo.",
-        "apenas Alício poderá compô-lo.",
-        "apenas Alício e Joyce poderão compô-lo.",
-        "nenhum deles poderá compô-lo.",
-        "Alício, Thábata e Joyce poderão compô-lo."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "Segundo o art. 107 da CF/88 (redação da EC nº 122/2022), os TRFs compõem-se de brasileiros com mais de 30 e menos de 70 anos, sendo 1/5 dentre advogados com mais de 10 anos de atividade e membros do Ministério Público Federal (não Estadual) com mais de 10 anos de carreira, e os demais mediante promoção de juízes federais com mais de 5 anos de exercício. Assim, Alício não atende (é do MP Estadual), Thábata ultrapassa o limite máximo de idade (71 anos) e Joyce tem apenas 3 anos de exercício.",
-        "pegadinha": "Misturar MP Estadual com MP Federal, ignorar o teto etário de 70 anos (EC 122/2022) e esquecer o requisito de mais de 5 anos de exercício para promoção de juiz federal.",
-        "resumo": "TRF (art. 107 CF): >30 e <70 anos; quinto = advogados ou MPF (>10 anos); promoção = juízes federais (>5 anos)."
-      }
-    },
-    {
-      "id": "real-trf4-25-tec-q31",
-      "disciplina": "Direito Constitucional",
-      "topico": "Sistema Tributário Nacional — Limitações ao poder de tributar (Art. 151 CF/88)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRF-4",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Com relação à limitação do poder de tributar, é vedado à União",
-      "alternativas": [
-        "instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, não sendo admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento socioeconômico entre as diferentes regiões do País.",
-        "instituir impostos sobre entidades religiosas e templos de qualquer culto, exceto suas organizações assistenciais e beneficentes, e também sobre operações relativas a títulos ou valores mobiliários.",
-        "tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes.",
-        "instituir empréstimos compulsórios, ainda que para atender a despesas extraordinárias, decorrentes de calamidade pública, sendo-lhe também vedada a instituição de isenções de tributos da competência dos Estados.",
-        "instituir taxas, em razão do exercício do poder de polícia ou pela utilização potencial de serviços públicos específicos e divisíveis, postos à disposição do contribuinte, e também instituir isenções de tributos da competência dos Municípios."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "Reprodução literal do art. 151, II, da CF/88: é vedado à União tributar a renda das obrigações da dívida pública dos Estados, do DF e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas próprias obrigações e agentes.",
-        "pegadinha": "Em (A), a CF admite expressamente incentivos fiscais regionais (art. 151, I); em (B), a EC 132/2023 incluiu expressamente as organizações assistenciais e beneficentes das entidades religiosas na imunidade do art. 150, VI, 'b'.",
-        "resumo": "Art. 151, II, CF/88: a União não pode tributar títulos/remunerações estaduais, distritais ou municipais acima do nível dos seus próprios."
-      }
-    },
-    {
       "id": "real-trf4-25-tec-q32",
       "disciplina": "Direito Constitucional",
       "topico": "Nacionalidade e cargos privativos de brasileiro nato (Art. 12 CF/88)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRF-4",
@@ -533,129 +230,10 @@
       }
     },
     {
-      "id": "real-trf4-25-tec-q33",
-      "disciplina": "Direito Constitucional",
-      "topico": "Direitos políticos — Desincompatibilização e inelegibilidades (Art. 14 CF/88)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRF-4",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Nivaldo, 31 anos de idade, é Prefeito do Município \"Y\", situado no Estado \"Z\", eleito em 2024, e pretende se candidatar a Governador do Estado \"Z\" nas eleições de 2026. Nina, brasileira, analfabeta, 23 anos de idade, vendedora de pipoca, vizinha de Nivaldo, é bastante conhecida no bairro e já declarou, expressa e informalmente, que irá votar em Nivaldo para Governador do Estado e irá se candidatar a Deputada Estadual nas mesmas eleições. Considerando apenas as informações fornecidas, nessa situação, Nivaldo",
-      "alternativas": [
-        "poderá se candidatar ao cargo que pretende, desde que renuncie ao seu mandato de Prefeito até seis meses antes do pleito e Nina, apesar de ser a ela facultativo o alistamento eleitoral e o voto e ser ela elegível para outros cargos, não poderá se candidatar ao cargo pretendido, pois não possui a idade mínima para tanto.",
-        "poderá se candidatar ao cargo que pretende, desde que renuncie ao seu mandato de Prefeito até seis meses antes do pleito e Nina, apesar de ser a ela facultativo o alistamento eleitoral e o voto, não poderá se candidatar ao cargo pretendido, pois é inelegível.",
-        "poderá se candidatar ao cargo que pretende, desde que renuncie ao seu mandato de Prefeito até quatro meses antes do pleito e Nina, para quem o alistamento eleitoral e o voto são facultativos, é elegível, podendo se candidatar ao cargo pretendido.",
-        "não poderá se candidatar ao cargo que pretende, pois já titular de mandato eletivo, devendo cumprir seu mandato até o final e Nina, para quem o alistamento eleitoral e o voto são facultativos, é elegível, podendo se candidatar ao cargo pretendido.",
-        "não poderá se candidatar ao cargo que pretende, pois já titular de mandato eletivo, devendo cumprir seu mandato até o final, e Nina, apesar de ser a ela facultativo o alistamento eleitoral e o voto, não poderá se candidatar ao cargo pretendido, pois é inelegível."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "Pelo art. 14, § 3º, VI, 'b', a idade mínima para Governador é 30 anos (Nivaldo tem 31), e pelo art. 14, § 6º, para concorrer a outro cargo, o Prefeito deve renunciar ao respectivo mandato até seis meses antes do pleito. Quanto a Nina, o alistamento e o voto são facultativos para analfabetos (art. 14, § 1º, II, 'a'), mas os analfabetos são absolutamente inelegíveis (art. 14, § 4º).",
-        "pegadinha": "Em (A), a idade mínima para Deputado Estadual é 21 anos (Nina tem 23), mas ela é inelegível em razão do analfabetismo, não da idade.",
-        "resumo": "Prefeito para outro cargo: renúncia até 6 meses antes (art. 14, § 6º). Analfabeto: vota facultativamente, mas é inelegível (art. 14, § 4º)."
-      }
-    },
-    {
-      "id": "real-trf4-25-tec-q34",
-      "disciplina": "Direito Constitucional",
-      "topico": "Ordem social — Meio ambiente (Art. 225, §§ 2º a 4º CF/88)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRF-4",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Com relação ao meio ambiente, considere:\nI. Aquele que explorar recursos minerais fica obrigado a recuperar o meio ambiente degradado, de acordo com a solução técnica exigida pelo órgão público competente, na forma da lei.\nII. As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas apenas se não houver ou se não for cumprida a obrigação de reparar os danos causados.\nIII. A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional e sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.\nEstá correto o que se afirma em",
-      "alternativas": [
-        "II e III, apenas.",
-        "I e II, apenas.",
-        "I, II e III.",
-        "I e III, apenas.",
-        "III, apenas."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "Item I correto (art. 225, § 2º, CF/88). Item II incorreto, pois o art. 225, § 3º, prevê que as sanções penais e administrativas aplicam-se independentemente da obrigação de reparar os danos causados (tríplice responsabilização independente). Item III correto (art. 225, § 4º, CF/88).",
-        "pegadinha": "Trocar 'independentemente da obrigação de reparar os danos' por 'apenas se não houver ou não for cumprida' no item II.",
-        "resumo": "Art. 225 CF: exploração mineral obriga recuperação (§ 2º); sanções penais/adm. independem da reparação civil (§ 3º); biomas citados são patrimônio nacional (§ 4º)."
-      }
-    },
-    {
-      "id": "real-trt5-22-ajaa-q34",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Executivo – Responsabilidade do Presidente da República",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Analista Adm.",
-      "enunciado": "Arnaldo, Presidente da República, praticou um crime de homicídio doloso dentro das dependências do Palácio do Planalto, tendo como vítima o Ministro da Economia, seu inimigo político de longa data. Diante do que dispõe a Constituição Federal, pela prática do crime referido, Arnaldo deve ser julgado",
-      "alternativas": [
-        "pelo Superior Tribunal de Justiça, órgão competente para processar e julgar as autoridades de governo nos casos de crimes comuns e de responsabilidade.",
-        "pelo Senado Federal, após admissão pela Câmara dos Deputados, sob a presidência do presidente do Supremo Tribunal Federal.",
-        "pelo Supremo Tribunal Federal, órgão competente para processar e julgar o Presidente da República em infração penal comum.",
-        "pela Câmara dos Deputados, órgão competente para julgar os membros do Poder Executivo Federal por crimes de responsabilidade que tenham relação com o exercício do mandato.",
-        "pelo Tribunal do Júri, órgão com previsão constitucional, cuja competência é o julgamento dos crimes dolosos contra a vida."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "Nos termos dos arts. 86 e 102, I, \"b\", da CF/88, admitida a acusação por 2/3 da Câmara dos Deputados, o Presidente da República é submetido a julgamento perante o SUPREMO TRIBUNAL FEDERAL nas infrações penais comuns (como homicídio doloso), prevalecendo o foro constitucional sobre o Tribunal do Júri (Súmula Vinculante 45 reforça que a competência do Júri só prevalece sobre foro estabelecido exclusivamente por Constituição Estadual, não pela CF).",
-        "pegadinha": "Marcar Tribunal do Júri (E) por se tratar de homicídio doloso ou Senado Federal (B, competente apenas para crime de responsabilidade).",
-        "resumo": "Presidente da República em crime comum (inclusive doloso contra a vida) → julgado pelo STF (art. 86 e art. 102, I, b)."
-      }
-    },
-    {
-      "id": "real-trt5-22-ajaa-q35",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Judiciário – Competência do STJ",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Analista Adm.",
-      "enunciado": "Nos termos da Constituição Federal, é competência do Superior Tribunal de Justiça",
-      "alternativas": [
-        "julgar, originariamente, os mandados de segurança contra ato do Comandante do Exército.",
-        "processar e julgar as ações contra o Conselho Nacional de Justiça.",
-        "processar e julgar, originariamente, litígio entre Estado estrangeiro ou organismo internacional e a União, os Estados, o Distrito Federal ou os Territórios.",
-        "julgar, mediante recurso ordinário, as causas decididas em única ou última instância, quando a decisão recorrida julgar válida lei local contestada em face de lei federal.",
-        "processar e julgar extradição solicitada por Estado estrangeiro."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "Nos termos do art. 105, I, \"b\", da CF/88, compete ao STJ processar e julgar originariamente os mandados de segurança e os habeas data contra ato de Ministro de Estado, dos Comandantes da Marinha, do Exército e da Aeronáutica ou do próprio Tribunal. As alternativas B, C, D (recurso extraordinário, art. 102, III, \"d\") e E são competências do STF (art. 102).",
-        "pegadinha": "Confundir as listas de competência originária do STF (art. 102) e do STJ (art. 105), especialmente Comandantes das Forças Armadas (STJ) e lei local contestada em face de lei federal (STF via RE).",
-        "resumo": "Art. 105, I, b, CF: MS contra ato de Ministro de Estado ou Comandante das Forças Armadas é competência originária do STJ."
-      }
-    },
-    {
-      "id": "real-trt5-22-ajaa-q36",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Executivo – Competências Delegáveis do Presidente da República",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Analista Adm.",
-      "enunciado": "Dentre as competências do Presidente da República que podem ser delegadas a autoridades referidas no texto constitucional está a de",
-      "alternativas": [
-        "celebrar tratados, convenções e atos internacionais, sujeitos a referendo do Congresso Nacional.",
-        "conferir condecorações e distinções honoríficas.",
-        "nomear os magistrados, nos casos previstos na Constituição, e o Advogado-Geral da União.",
-        "conceder indulto e comutar penas, com audiência, se necessário, dos órgãos instituídos em lei.",
-        "manter relações com Estados estrangeiros e acreditar seus representantes diplomáticos."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "O parágrafo único do art. 84 da CF/88 autoriza o Presidente da República a delegar aos Ministros de Estado, ao PGR ou ao AGU apenas as atribuições dos incisos VI (decreto autônomo), XII (conceder indulto e comutar penas) e XXV, primeira parte (prover cargos públicos federais). Todas as demais são indelegáveis.",
-        "pegadinha": "Lembrar do mnemônico \"6, 12, 25 (1ª parte)\" — apenas prover (não extinguir) cargos, decreto autônomo e indulto/comutação são delegáveis.",
-        "resumo": "Art. 84, p.u., CF: só são delegáveis VI (decreto autônomo), XII (indulto/comutação) e XXV 1ª parte (prover cargos)."
-      }
-    },
-    {
       "id": "real-trt5-22-ajaa-q37",
       "disciplina": "Direito Constitucional",
       "topico": "Remédios Constitucionais – Direito de Certidão",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -680,6 +258,7 @@
       "id": "real-trt5-22-ajaa-q38",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos e Garantias Fundamentais (Art. 5º)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -704,6 +283,7 @@
       "id": "real-trt5-22-ajaa-q39",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos Fundamentais – Liberdade de Associação",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -728,6 +308,7 @@
       "id": "real-trt5-22-tec-q21",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos Sociais",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -752,6 +333,7 @@
       "id": "real-trt5-22-tec-q22",
       "disciplina": "Direito Constitucional",
       "topico": "Organização do Estado – Repartição de Competências",
+      "eixo": "Organização político-administrativa do Estado",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -776,6 +358,7 @@
       "id": "real-trt5-22-tec-q23",
       "disciplina": "Direito Constitucional",
       "topico": "Administração Pública – Servidor em Mandato Eletivo",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -800,6 +383,7 @@
       "id": "real-trt5-22-tec-q24",
       "disciplina": "Direito Constitucional",
       "topico": "Administração Pública – Remuneração dos Servidores",
+      "eixo": "Administração Pública e servidores públicos",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-5",
@@ -821,153 +405,10 @@
       }
     },
     {
-      "id": "real-trt5-22-tec-q25",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Judiciário – Órgãos",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Téc. Adm.",
-      "enunciado": "O Poder Judiciário tem composição definida no texto da Constituição Federal, em que são elencados os órgãos que o integram, dentre os quais estão:",
-      "alternativas": [
-        "o Supremo Tribunal Federal, o Superior Tribunal de Justiça e o Conselho Nacional do Ministério Público.",
-        "o Tribunal Superior do Trabalho, o Conselho Nacional de Justiça e os Tribunais e Juízes Eleitorais.",
-        "os Tribunais Regionais Federais e Juízes Federais, os Tribunais e Juízes Eleitorais e a Advocacia-Geral da União.",
-        "os Tribunais e Juízes dos Estados e do Distrito Federal, os Tribunais e Juízes do Trabalho e a Defensoria Pública.",
-        "o Conselho Nacional de Justiça, o Conselho Nacional do Ministério Público e a Procuradoria-Geral da República."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "O art. 92 da CF/88 elenca os órgãos do Poder Judiciário, incluindo o CNJ (I-A), o TST (II-A) e os Tribunais e Juízes Eleitorais (V). CNMP, AGU, Defensoria Pública e PGR integram as Funções Essenciais à Justiça, não o Poder Judiciário.",
-        "pegadinha": "Misturar órgãos das Funções Essenciais à Justiça (CNMP, AGU, Defensoria Pública, PGR) na lista do art. 92.",
-        "resumo": "CNJ integra o Poder Judiciário (art. 92); CNMP, MP, AGU e Defensoria são Funções Essenciais à Justiça."
-      }
-    },
-    {
-      "id": "real-trt5-22-tec-q26",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Judiciário – Tribunais Regionais do Trabalho",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Considere as seguintes afirmações em relação aos Tribunais Regionais do Trabalho, tendo por base as disposições constitucionais respectivas:\n\nI. são compostos de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade.\nII. deverão funcionar descentralizadamente, servindo-se para esse fim de equipamentos públicos e comunitários situados nos limites territoriais da respectiva jurisdição.\nIII. instalarão a justiça itinerante, constituindo para tanto Câmaras Regionais, a fim de assegurar o pleno acesso à justiça dos jurisdicionados da respectiva região.\nIV. entre os juízes que os compõem, um quinto será de advogados com mais de dez anos de atividade profissional e membros do Ministério Público do Trabalho com mais de dez anos de efetivo exercício, e os demais serão juízes do trabalho, promovidos por antiguidade e merecimento, alternadamente.\n\nEstá correto o que consta APENAS de",
-      "alternativas": [
-        "I e IV.",
-        "II e IV.",
-        "I, II e III.",
-        "I, III e IV.",
-        "II e III."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "I e IV reproduzem o art. 115, caput e incisos I e II, da CF/88 (nota: a prova foi aplicada em 2022; posteriormente a EC 122/2022 alterou o limite máximo de idade de 65 para 70 anos, já cobrado no item I). Os itens II e III inverteram os parágrafos do art. 115: a justiça itinerante é que se serve de equipamentos públicos e comunitários (§1º), e o funcionamento descentralizado é que PODERÁ (facultativo) constituir Câmaras Regionais (§2º).",
-        "pegadinha": "Trocar os mecanismos dos §§1º e 2º do art. 115 (itinerante x descentralizado) e usar \"deverão\" no lugar de \"poderão\".",
-        "resumo": "Art. 115: mínimo 7 juízes (>30 e <70 anos), quinto constitucional; itinerante usa equipamentos públicos (§1º); descentralizado pode criar Câmaras Regionais (§2º)."
-      }
-    },
-    {
-      "id": "real-trt5-22-tec-q27",
-      "disciplina": "Direito Constitucional",
-      "topico": "Aplicabilidade e Eficácia das Normas Constitucionais",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Ao disciplinar o direito de greve dos servidores públicos, a Constituição Federal estabeleceu, expressamente, que “será exercido nos termos e nos limites definidos em lei específica”. Quanto à sua capacidade de produção de efeitos, cuida-se de norma constitucional de eficácia",
-      "alternativas": [
-        "limitada.",
-        "contida.",
-        "plena.",
-        "programática.",
-        "restringível."
-      ],
-      "correta": 0,
-      "explicacao": {
-        "base": "Conforme jurisprudência consolidada do STF e doutrina clássica (José Afonso da Silva), o art. 37, VII, da CF/88 é norma constitucional de eficácia limitada (de princípio institutivo), pois depende de lei específica para produzir plenamente seus efeitos (daí a edição de mandados de injunção pelo STF aplicando a Lei 7.783/89 por analogia).",
-        "pegadinha": "Ver a expressão \"nos termos e nos limites definidos em lei\" e marcar \"eficácia contida\" (B) por associação automática à palavra \"limites\".",
-        "resumo": "Direito de greve do servidor público (art. 37, VII) = norma de eficácia limitada."
-      }
-    },
-    {
-      "id": "real-trt5-22-tec-q28",
-      "disciplina": "Direito Constitucional",
-      "topico": "Processo Legislativo – Emenda Constitucional",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Em conformidade com a Constituição Federal, a proposta de Emenda Constitucional de iniciativa do Presidente da República será discutida e votada em",
-      "alternativas": [
-        "cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, maioria absoluta dos respectivos membros.",
-        "sessão unicameral, em dois turnos, considerando-se aprovada se obtiver três quintos dos votos dos respectivos membros do Congresso Nacional.",
-        "cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros.",
-        "sessão unicameral, em turno único, considerando-se aprovada se obtiver dois terços dos votos dos membros do Congresso Nacional.",
-        "cada Casa do Congresso Nacional, em turno único, considerando-se aprovada se obtiver a maioria absoluta dos votos dos respectivos membros."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "Nos termos do art. 60, §2º, da CF/88, a proposta de emenda à Constituição será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros.",
-        "pegadinha": "Trocar 3/5 por 2/3 ou maioria absoluta, ou falar em sessão unicameral (que só existiu na revisão constitucional do art. 3º do ADCT).",
-        "resumo": "PEC (art. 60, §2º): cada Casa, 2 turnos, 3/5 dos votos dos respectivos membros."
-      }
-    },
-    {
-      "id": "real-trt5-22-tec-q29",
-      "disciplina": "Direito Constitucional",
-      "topico": "Direitos Políticos – Perda e Suspensão",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Téc. Adm.",
-      "enunciado": "A Constituição Federal veda a cassação de direitos políticos, porém admite sua perda ou suspensão em determinados casos, dentre os quais,",
-      "alternativas": [
-        "improbidade administrativa e cancelamento da naturalização, por decisão administrativa definitiva.",
-        "condenação criminal transitada em julgado, enquanto durarem seus efeitos, e cancelamento da naturalização, por sentença judicial transitada em julgado.",
-        "incapacidade civil absoluta e recusa de cumprir obrigação legal a todos imposta, por motivo de convicção científica ou política.",
-        "cancelamento da naturalização, por sentença judicial transitada em julgado, e incapacidade civil relativa, enquanto durarem os seus efeitos.",
-        "cancelamento da naturalização, por decisão administrativa definitiva, e recusa de cumprir obrigação legal a todos imposta, por motivo de convicção religiosa ou filosófica."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "O art. 15 da CF/88 prevê taxativamente: I – cancelamento da naturalização por sentença transitada em julgado; II – incapacidade civil absoluta; III – condenação criminal transitada em julgado, enquanto durarem seus efeitos; IV – recusa de cumprir obrigação a todos imposta ou prestação alternativa (art. 5º, VIII); V – improbidade administrativa.",
-        "pegadinha": "Trocar \"sentença transitada em julgado\" por \"decisão administrativa definitiva\" (A, E), \"absoluta\" por \"relativa\" (D), ou omitir a recusa à prestação alternativa (C).",
-        "resumo": "Art. 15, CF: cancelamento de naturalização só por sentença transitada em julgado; condenação criminal transitada em julgado suspende direitos políticos."
-      }
-    },
-    {
-      "id": "real-trt5-22-tec-q30",
-      "disciplina": "Direito Constitucional",
-      "topico": "Funções Essenciais à Justiça – Ministério Público",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-5",
-      "ano": 2022,
-      "cargo": "Téc. Adm.",
-      "enunciado": "O Ministério Público, como instituição permanente e essencial à Justiça, tem suas funções institucionais definidas na Constituição Federal, podendo-se destacar, entre outras, a função de",
-      "alternativas": [
-        "promover, privativamente, a ação civil pública para proteção de interesses difusos e coletivos.",
-        "promover o inquérito civil para a proteção das vítimas de crimes.",
-        "propor ao Poder Judiciário a criação e extinção de seus cargos.",
-        "zelar pelo efetivo respeito dos Poderes Públicos e dos serviços de relevância pública aos direitos assegurados na Constituição Federal, promovendo as medidas necessárias à sua garantia.",
-        "exercer a representação judicial e a consultoria jurídica de entidades públicas."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "Literalidade do art. 129, II, da CF/88. Erros: A — a ação penal pública é privativa, mas a ação civil pública NÃO é privativa do MP (art. 129, §1º); B — inquérito civil visa à proteção do patrimônio público/social, meio ambiente e interesses difusos/coletivos (art. 129, III); C — propõe ao Poder Legislativo (art. 127, §2º); E — vedado expressamente pelo art. 129, IX.",
-        "pegadinha": "Na alternativa A, atribuir \"privativamente\" à ação civil pública (só a ação PENAL pública é privativa do MP).",
-        "resumo": "Art. 129, II, CF: MP zela pelo respeito dos Poderes Públicos e serviços de relevância pública aos direitos constitucionais."
-      }
-    },
-    {
       "id": "real-trt6-25-ajaa-q23",
       "disciplina": "Direito Constitucional",
       "topico": "Tratados Internacionais de Direitos Humanos (Art. 5º, §3º, CF)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -992,6 +433,7 @@
       "id": "real-trt6-25-ajaa-q31",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos Sociais — Associação Sindical (Art. 8º, CF)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1016,6 +458,7 @@
       "id": "real-trt6-25-ajaa-q32",
       "disciplina": "Direito Constitucional",
       "topico": "Remédios Constitucionais — Ação Popular (Art. 5º, LXXIII)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1037,105 +480,10 @@
       }
     },
     {
-      "id": "real-trt6-25-ajaa-q33",
-      "disciplina": "Direito Constitucional",
-      "topico": "Ministério Público — Procurador-Geral da República (Art. 128)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Analista Adm.",
-      "enunciado": "Considere a Constituição Federal de 1988. Felisberto é Procurador-Geral da República, tendo ingressado na carreira do Ministério Público há 20 anos. Com base nas informações fornecidas, Felisberto é chefe do Ministério Público",
-      "alternativas": [
-        "Federal, apenas, podendo ser destituído por iniciativa do Presidente da República, devendo essa destituição ser precedida de autorização da maioria absoluta do Congresso Nacional.",
-        "da União, podendo ser destituído por iniciativa do Presidente da República, devendo essa destituição ser precedida de autorização da maioria absoluta do Senado Federal.",
-        "Federal, apenas, não podendo ser destituído, tendo em vista ter adquirido a garantia da vitaliciedade.",
-        "da União, podendo ser destituído por iniciativa da maioria absoluta do Congresso Nacional, devendo essa destituição ser precedida de autorização do Presidente da República.",
-        "Estadual, podendo ser destituído por deliberação da maioria relativa do Poder Legislativo, na forma que dispuser a lei ordinária respectiva."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "Art. 128, §1º e §2º, CF/88: o Ministério Público da União (que abrange MPF, MPT, MPM e MPDFT) tem por chefe o Procurador-Geral da República; sua destituição por iniciativa do Presidente da República deverá ser precedida de autorização da maioria absoluta do Senado Federal.",
-        "pegadinha": "A FCC tenta confundir 'Ministério Público da União' com 'Ministério Público Federal, apenas' e 'Senado Federal' com 'Congresso Nacional'.",
-        "resumo": "PGR = chefe do MPU; nomeação e destituição passam pela maioria absoluta do Senado Federal."
-      }
-    },
-    {
-      "id": "real-trt6-25-ajaa-q34",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Judiciário — Tribunais Regionais do Trabalho (Art. 115)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Analista Adm.",
-      "enunciado": "Considere a Constituição Federal de 1988. Os Tribunais Regionais do Trabalho",
-      "alternativas": [
-        "são órgãos da Justiça do Trabalho, sendo que um terço de sua composição é formada por advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público Federal com mais de dez anos de efetivo exercício.",
-        "instalarão a justiça itinerante, para que sejam feitas audiências, servindo-se de equipamentos públicos e comunitários, sendo vedada a realização das demais funções de atividade jurisdicional.",
-        "compõem-se de, no mínimo, onze juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de sessenta e cinco anos de idade.",
-        "poderão funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo.",
-        "compõem-se de, no mínimo, vinte e sete Ministros, escolhidos dentre brasileiros com mais de trinta e menos de sessenta e cinco anos de idade, nomeados pelo Presidente da República após aprovação pela maioria absoluta do Congresso Nacional."
-      ],
-      "correta": 3,
-      "explicacao": {
-        "base": "Art. 115, §2º, CF/88: os Tribunais Regionais do Trabalho poderão funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo.",
-        "pegadinha": "(A) erra a fração (é 1/5, não 1/3) e o MP (MPT, não MPF); (B) restringe a justiça itinerante (o §1º abrange audiências e demais funções da atividade jurisdicional); (C) erra o mínimo (7 juízes, não 11) e a faixa etária atualizada pela EC 122/2022 (<70 anos); (E) descreve o TST (com Senado, não Congresso).",
-        "resumo": "TRT (art. 115 CF): mínimo 7 juízes, quinto constitucional (advogados + MPT), justiça itinerante e Câmaras regionais."
-      }
-    },
-    {
-      "id": "real-trt6-25-ajaa-q35",
-      "disciplina": "Direito Constitucional",
-      "topico": "Direitos Políticos — Reeleição e Desincompatibilização (Art. 14)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Analista Adm.",
-      "enunciado": "Considere a Constituição Federal de 1988. Adalgisa, 35 anos de idade, está exercendo seu primeiro mandato como Governadora do Estado X, desde 2022, e deseja, em 2026, ser candidata à reeleição. Mário, 40 anos, vizinho de Adalgisa e vencedor das eleições em 2024 para a Prefeitura do Município Y, onde reside, manifestou interesse em também se candidatar, em 2026, ao Governo do Estado X. Com base apenas nas informações fornecidas, Adalgisa",
-      "alternativas": [
-        "não poderá ser reeleita e Mário, para concorrer ao cargo que almeja, deverá renunciar ao seu mandato até seis meses antes do pleito.",
-        "poderá ser reeleita para um único período subsequente e Mário não poderá se candidatar ao cargo que almeja, ainda que renuncie ao seu mandato de Prefeito.",
-        "poderá ser reeleita para um único período subsequente e Mário, para concorrer ao cargo que almeja, deverá renunciar ao seu mandato até seis meses antes do pleito.",
-        "não poderá ser reeleita e Mário não poderá se candidatar ao cargo que almeja, ainda que renuncie ao seu mandato de Prefeito, podendo apenas se candidatar à reeleição por um único período subsequente.",
-        "poderá ser reeleita para um único período subsequente e Mário poderá concorrer ao cargo que almeja independentemente de renunciar ao seu mandato."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "Art. 14, §5º, CF/88: o Presidente, os Governadores e os Prefeitos podem ser reeleitos para um único período subsequente (Adalgisa pode concorrer à reeleição sem renunciar). Art. 14, §6º, CF/88: para concorrerem a OUTROS cargos, os Chefes do Executivo devem renunciar aos respectivos mandatos até seis meses antes do pleito (Mário precisa renunciar ao cargo de Prefeito até 6 meses antes).",
-        "pegadinha": "Misturar a regra da reeleição (não exige renúncia) com a regra de desincompatibilização para outro cargo (exige renúncia até 6 meses antes).",
-        "resumo": "Chefe do Executivo: mesmo cargo = reeleição por 1 período sem renúncia; outro cargo = renúncia até 6 meses antes do pleito."
-      }
-    },
-    {
-      "id": "real-trt6-25-ajaa-q36",
-      "disciplina": "Direito Constitucional",
-      "topico": "Processo Legislativo — Emendas à Constituição (Art. 60)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Analista Adm.",
-      "enunciado": "Considere a Constituição Federal de 1988. Com relação às emendas à Constituição,",
-      "alternativas": [
-        "podem ser propostas por metade, no mínimo, dos membros da Câmara dos Deputados e do Senado Federal.",
-        "a matéria constante de proposta de emenda rejeitada pode, como regra, ser objeto de nova proposta na mesma sessão legislativa.",
-        "serão elas promulgadas pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem.",
-        "somente a matéria constante de proposta de emenda havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa.",
-        "poderá ser objeto de deliberação a proposta de emenda tendente a abolir o voto periódico, mas não para abolir o voto direto, secreto e universal."
-      ],
-      "correta": 2,
-      "explicacao": {
-        "base": "Art. 60, §3º, CF/88: a emenda à Constituição será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem (não há sanção nem veto presidencial).",
-        "pegadinha": "(A) é 1/3 (não metade) da Câmara OU do Senado (art. 60, I); (B) e (D) contrariam o art. 60, §5º (tanto rejeitada quanto havida por prejudicada não pode ser reapresentada na mesma sessão legislativa); (E) o voto direto, secreto, universal e PERIÓDICO é cláusula pétrea (art. 60, §4º, II).",
-        "resumo": "EC: iniciativa de 1/3 da CD ou SF; aprovação 2 turnos × 3/5; promulgação pelas Mesas da CD e do SF."
-      }
-    },
-    {
       "id": "real-trt6-25-tec-q31",
       "disciplina": "Direito Constitucional",
       "topico": "Nacionalidade — Cargos Privativos de Brasileiro Nato (Art. 12)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1157,33 +505,10 @@
       }
     },
     {
-      "id": "real-trt6-25-tec-q32",
-      "disciplina": "Direito Constitucional",
-      "topico": "Direitos Políticos — Alistamento, Voto e Elegibilidade (Art. 14)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Considere a Constituição Federal de 1988. Thais, brasileira, é estudante de direito e tem 19 anos de idade. Seu pai, Arnaldo, brasileiro, é analfabeto, tem 50 anos de idade e trabalha como auxiliar de obra. Sua avó, Cacilda, brasileira, é professora aposentada e tem 65 anos de idade. Considerando apenas as informações fornecidas, sabendo-se que todos gostariam de entrar para a vida política: para Thais, o alistamento e o voto são",
-      "alternativas": [
-        "facultativos e ela pode ser eleita Vereadora nas eleições municipais; para Arnaldo, o alistamento e o voto são proibidos e ele não pode ser eleito para nenhum cargo eletivo; e para Cacilda, o alistamento e o voto são obrigatórios e ela pode ser eleita, dentre outros cargos, Presidente da República nas eleições gerais.",
-        "obrigatórios e ela pode ser eleita Vereadora nas eleições municipais; para Arnaldo, o alistamento e o voto são facultativos e ele não pode ser eleito para nenhum cargo eletivo; e para Cacilda, o alistamento e o voto são obrigatórios e ela pode ser eleita, dentre outros cargos, Presidente da República nas eleições gerais.",
-        "obrigatórios e ela não pode ser eleita para nenhum cargo eletivo; para Arnaldo, o alistamento e o voto são facultativos e ele pode ser eleito, dentre outros cargos, Governador de Estado nas eleições gerais; e para Cacilda, o alistamento e o voto são facultativos e ela não pode ser eleita para nenhum cargo eletivo.",
-        "facultativos e ela não pode ser eleita para nenhum cargo eletivo; para Arnaldo, o alistamento e o voto são facultativos e ele pode ser eleito, dentre outros cargos, Governador de Estado nas eleições gerais; e para Cacilda, o alistamento e o voto são facultativos e ela pode ser eleita, dentre outros cargos, Presidente da República nas eleições gerais.",
-        "obrigatórios e ela pode ser eleita Vereadora nas eleições municipais; para Arnaldo, o alistamento e o voto são proibidos e ele não pode ser eleito para nenhum cargo eletivo; e para Cacilda, o alistamento e o voto são facultativos e ela pode ser eleita, dentre outros cargos, Presidente da República nas eleições gerais."
-      ],
-      "correta": 1,
-      "explicacao": {
-        "base": "Art. 14 da CF/88: Thais (19 anos) tem alistamento/voto obrigatórios (maiores de 18) e idade mínima para Vereadora (18 anos). Arnaldo (analfabeto) tem alistamento/voto facultativos (§1º, II, 'a'), mas é inelegível para qualquer cargo (§4º). Cacilda (65 anos) ainda tem voto obrigatório (facultativo apenas para maiores de 70 anos) e preenche a idade mínima de 35 anos para Presidente da República.",
-        "pegadinha": "Duas pegadinhas clássicas: analfabeto tem voto FACULTATIVO (não proibido), mas é INELEGÍVEL; e voto facultativo por idade começa aos 70 anos (com 65 anos ainda é obrigatório).",
-        "resumo": "Obrigatório: 18 a 70 anos; Facultativo: analfabetos, >70 e 16-17 anos; Inelegíveis: inalistáveis e analfabetos."
-      }
-    },
-    {
       "id": "real-trt6-25-tec-q33",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos Fundamentais — Requisição Administrativa (Art. 5º, XXV)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1208,6 +533,7 @@
       "id": "real-trt6-25-tec-q34",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos Sociais — Aposentado e Estabilidade Sindical (Art. 8º)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",
@@ -1229,57 +555,10 @@
       }
     },
     {
-      "id": "real-trt6-25-tec-q35",
-      "disciplina": "Direito Constitucional",
-      "topico": "Partidos Políticos — Fidelidade Partidária (Art. 17, §6º, EC 111/2021)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Considere a Constituição Federal de 1988. Joana, Deputada Estadual eleita nas últimas eleições gerais pelo partido \"Para Frente Mulheres − PFM\", pretende se desligar desse partido. Se Joana se desligar do partido \"PFM\",",
-      "alternativas": [
-        "não perderá, em nenhuma situação, o mandato, computada a migração de partido para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão.",
-        "perderá o mandato, ainda que haja anuência do referido partido, salvo no caso das hipóteses de justa causa estabelecidas em lei, computada, nessa situação, a migração de partido para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão.",
-        "não perderá, em nenhuma situação, o mandato, não computada a migração de partido para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão.",
-        "perderá o mandato, salvo no caso de anuência do referido partido ou de outras hipóteses de justa causa estabelecidas em lei, computada, em qualquer caso, a migração de partido para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão.",
-        "perderá o mandato, salvo no caso de anuência do referido partido ou de outras hipóteses de justa causa estabelecidas em lei, não computada, em qualquer caso, a migração de partido para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão."
-      ],
-      "correta": 4,
-      "explicacao": {
-        "base": "Art. 17, §6º, da CF/88 (incluído pela EC nº 111/2021): os Deputados Federais, os Deputados Estaduais, os Deputados Distritais e os Vereadores que se desligarem do partido pelo qual tenham sido eleitos perderão o mandato, salvo nos casos de anuência do partido ou de outras hipóteses de justa causa estabelecidas em lei, NÃO computada, em qualquer caso, a migração de partido para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão.",
-        "pegadinha": "A letra (D) difere de (E) por apenas uma palavra: 'computada' em vez de 'não computada'.",
-        "resumo": "EC 111/2021 (art. 17, §6º, CF): cargos proporcionais perdem o mandato ao sair do partido (salvo anuência/justa causa), e a migração nunca conta para fundo partidário/tempo de TV."
-      }
-    },
-    {
-      "id": "real-trt6-25-tec-q36",
-      "disciplina": "Direito Constitucional",
-      "topico": "Poder Judiciário — Composição dos TRTs (Art. 115, EC 122/2022)",
-      "banca": "FCC",
-      "origem": "real",
-      "orgao": "TRT-6",
-      "ano": 2025,
-      "cargo": "Téc. Adm.",
-      "enunciado": "Considere a Constituição Federal de 1988. Os Tribunais Regionais do Trabalho compõem-se de, no mínimo,",
-      "alternativas": [
-        "onze juízes recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de sessenta e cinco anos de idade.",
-        "vinte e sete juízes recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade.",
-        "vinte e sete juízes recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e cinco e menos de sessenta e cinco anos de idade.",
-        "onze juízes recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade.",
-        "sete juízes recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade."
-      ],
-      "correta": 4,
-      "explicacao": {
-        "base": "Art. 115, caput, da CF/88 (com a redação da EC nº 122/2022): os Tribunais Regionais do Trabalho compõem-se de, no mínimo, SETE juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de SETENTA anos de idade.",
-        "pegadinha": "A EC 122/2022 elevou a idade máxima de 65 para 70 anos; além disso, os distratores misturam a composição do STF (11) e do TST (27).",
-        "resumo": "TRT (art. 115, CF): mínimo 7 juízes, idade > 30 e < 70 anos (pós-EC 122/2022)."
-      }
-    },
-    {
       "id": "real-trt6-25-tec-q50",
       "disciplina": "Direito Constitucional",
       "topico": "Direitos Sociais dos Trabalhadores (Art. 7º, CF)",
+      "eixo": "Princípios, direitos individuais, sociais e nacionalidade",
       "banca": "FCC",
       "origem": "real",
       "orgao": "TRT-6",

@@ -47,6 +47,7 @@ function normalizarQuestao(q, modulo) {
     id: q.id,
     disciplina: q.disciplina || modulo.nome,
     topico: q.topico || modulo.nomeCurto,
+    eixo: q.eixo || q.topico || modulo.nomeCurto,
     banca: q.banca || '',
     origem,
     orgao: q.orgao || '',
@@ -146,6 +147,10 @@ export async function carregarEdital(entrada) {
   const porId = new Map();
   for (const m of modulos) for (const q of m.questoes) porId.set(q.id, { q, m });
 
+  const simCfg = perfil.simulado || {};
+  const propG = Number(simCfg.proporcaoGerais);
+  const minQ = Number(simCfg.minPorQuestao);
+
   return {
     id: perfil.id || entrada.id,
     nome: perfil.nome || entrada.nome,
@@ -153,11 +158,22 @@ export async function carregarEdital(entrada) {
     banca: perfil.banca || '',
     dataProva: perfil.dataProva || null,
     notaCorte: Number(perfil.notaCorte) || 70,
+    notaMinima: perfil.notaMinima != null ? Number(perfil.notaMinima) : null,
+    simulado: {
+      proporcaoGerais: propG > 0 && propG < 1 ? propG : 0.4,
+      minPorQuestao: minQ > 0 ? minQ : 2.1,
+      margemCartaoMin: Number(simCfg.margemCartaoMin) || 0,
+    },
     grupos: perfil.grupos || [...new Set(modulos.map((m) => m.grupo))],
     modulos,
     discursivas,
     porId,
   };
+}
+
+export function calcularLimiteSimuladoMs(edital, quantidade) {
+  const minPorQ = (edital && edital.simulado && edital.simulado.minPorQuestao) || 2.1;
+  return Math.round(quantidade * minPorQ * 60 * 1000);
 }
 
 /* ---------------- Filtro de origem ---------------- */
@@ -204,7 +220,7 @@ export function statsModulo(modulo, hoje = hojeISO()) {
 export function statsTopicos(modulo, hoje = hojeISO()) {
   const mapa = new Map();
   for (const q of modulo.questoes) {
-    const chave = q.topico || modulo.nomeCurto;
+    const chave = q.eixo || q.topico || modulo.nomeCurto;
     if (!mapa.has(chave)) {
       mapa.set(chave, { topico: chave, total: 0, reais: 0, respondidas: 0, tentativas: 0, acertos: 0, vencidas: 0, erradas: 0, taxa: null });
     }
@@ -223,10 +239,14 @@ export function statsTopicos(modulo, hoje = hojeISO()) {
     ...t,
     taxa: t.tentativas ? Math.round((t.acertos / t.tentativas) * 100) : null,
   }));
+  const ordem = new Map((modulo.topicos || []).map((t, i) => [t, i]));
   lista.sort((a, b) => {
     const ta = a.taxa == null ? 999 : a.taxa;
     const tb = b.taxa == null ? 999 : b.taxa;
-    return ta - tb || b.total - a.total;
+    if (ta !== tb) return ta - tb;
+    const oa = ordem.has(a.topico) ? ordem.get(a.topico) : 999;
+    const ob = ordem.has(b.topico) ? ordem.get(b.topico) : 999;
+    return oa - ob || b.total - a.total;
   });
   return lista;
 }
@@ -243,6 +263,7 @@ export function statsEdital(edital) {
     erradas: 0,
     dominadas: 0,
     favoritas: 0,
+    paraRevisar: 0,
     novasP1: 0,
     notas: 0,
     tempoTotalMs: 0,
@@ -263,6 +284,7 @@ export function statsEdital(edital) {
     for (const q of m.questoes) {
       const p = getProgresso(q.id);
       if (p && p.favorita) t.favoritas += 1;
+      if (p && (p.ultimoStatus === 'errou' || p.chutou || p.favorita)) t.paraRevisar += 1;
       if (p && p.nota && p.nota.trim()) t.notas += 1;
       if (p && p.tempoTotalMs > 0 && p.tentativas > 0) {
         t.tempoTotalMs += p.tempoTotalMs;
@@ -367,8 +389,8 @@ function camadasPadrao(itens, { novasTodasPrioridades = false } = {}) {
 }
 
 /**
- * Monta um simulado equilibrado: ~30% Conhecimentos Gerais e ~70% Conhecimentos Específicos
- * (como na prova real da PGE-BA: 100 questões em 4h = 2,4 min/questão).
+ * Monta um simulado equilibrado conforme a proporção configurada no edital
+ * (ex.: PGE-BA = 40% Conhecimentos Gerais e 60% Conhecimentos Específicos).
  */
 function selecionarSimulado(edital, quantidade, filtroOrigem) {
   const gerais = itensDe(
@@ -388,7 +410,8 @@ function selecionarSimulado(edital, quantidade, filtroOrigem) {
   };
 
   if (gerais.length && especificos.length && quantidade >= 10) {
-    const alvoGerais = Math.min(gerais.length, Math.round(quantidade * 0.3));
+    const propGerais = (edital.simulado && edital.simulado.proporcaoGerais) || 0.4;
+    const alvoGerais = Math.min(gerais.length, Math.round(quantidade * propGerais));
     const alvoEspec = Math.min(especificos.length, quantidade - alvoGerais);
     const selG = ordenarSim(gerais).slice(0, alvoGerais);
     const selE = ordenarSim(especificos).slice(0, alvoEspec);
@@ -439,7 +462,7 @@ export function montarSessao(edital, { tipo, quantidade = 10, moduloId, topico, 
     }
     case 'topico': {
       const m = edital.modulos.find((x) => x.id === moduloId);
-      itens = m ? itensDe([m], filtroOrigem).filter((it) => it.q.topico === topico) : [];
+      itens = m ? itensDe([m], filtroOrigem).filter((it) => (it.q.eixo || it.q.topico) === topico || it.q.topico === topico) : [];
       camadas = camadasPadrao(itens, { novasTodasPrioridades: true });
       titulo = topico || (m ? m.nomeCurto : 'Tópico');
       selecionados = preencher(camadas, quantidade).map(({ q, m }) => ({ q, m }));
@@ -462,8 +485,8 @@ export function montarSessao(edital, { tipo, quantidade = 10, moduloId, topico, 
     }
   }
 
-  // Simulado segue a régua real da PGE-BA: 100q em 4h (= 2,4 min/questão)
-  const limiteMs = modoSimulado ? Math.round(selecionados.length * 2.4 * 60 * 1000) : 0;
+  // Simulado segue o ritmo configurado no edital (ex.: PGE-BA = 100q em 3h30 = 2,1 min/q)
+  const limiteMs = modoSimulado ? calcularLimiteSimuladoMs(edital, selecionados.length) : 0;
 
   return {
     tipo,
@@ -483,6 +506,7 @@ export function montarSessao(edital, { tipo, quantidade = 10, moduloId, topico, 
     finalizada: false,
     revisandoIdx: null,
     limiteMs,
+    tempoEsgotadoAvisado: false,
     tempoDecorridoBaseMs: 0,
     inicio: Date.now(),
     questaoInicio: Date.now(),
@@ -524,7 +548,8 @@ export function restaurarSessaoSimulado(edital, salvo) {
     paraRevisao: new Set(),
     finalizada: false,
     revisandoIdx: null,
-    limiteMs: Number(salvo.limiteMs) || Math.round(itens.length * 2.4 * 60 * 1000),
+    limiteMs: Number(salvo.limiteMs) || calcularLimiteSimuladoMs(edital, itens.length),
+    tempoEsgotadoAvisado: false,
     tempoDecorridoBaseMs: Number(salvo.decorridoMs) || 0,
     inicio: Date.now(),
     questaoInicio: Date.now(),
@@ -589,8 +614,9 @@ export function contarFlashcardsRevisao(edital) {
 export function previaExpressa(edital, quantidade, filtroOrigem = 'todas') {
   const itens = itensDe(edital.modulos, filtroOrigem);
   const hoje = hojeISO();
-  const [venc, err, novasP1] = camadasPadrao(itens);
-  const sel = preencher(camadasPadrao(itens), quantidade);
+  const camadas = camadasPadrao(itens);
+  const [venc, err, novasP1] = camadas;
+  const sel = preencher(camadas, quantidade);
   const ids = (arr) => new Set(arr.map((x) => x.q.id));
   const sv = ids(venc), se = ids(err), sn = ids(novasP1);
   let v = 0, e = 0, n = 0, o = 0;

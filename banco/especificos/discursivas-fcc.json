@@ -60,6 +60,66 @@
       "comando": "Redija um texto dissertativo-argumentativo refletindo sobre o equilíbrio entre legalidade estrita, controle interno e eficiência na entrega de serviços públicos ao cidadão.",
       "linhasMin": 20,
       "linhasMax": 30
+    },
+    {
+      "id": "disc-fcc-memoria-esquecimento",
+      "titulo": "Memória coletiva, registro perpétuo digital e esquecimento",
+      "orgao": "PGE-BA (treino — interesse geral)",
+      "ano": 2026,
+      "banca": "FCC",
+      "origem": "inedita",
+      "textoMotivador": "Durante quase toda a história humana, esquecer era um processo natural que atenuava erros passados e permitia o recomeço pessoal e social. Na era dos arquivos digitais permanentes, porém, cada gesto, opinião ou equívoco pode ser indexado indefinidamente e recuperado a qualquer momento, criando uma tensão entre a preservação da memória coletiva e o direito à reconstrução da própria trajetória.",
+      "comando": "Redija um texto dissertativo-argumentativo no qual você analise os efeitos da permanência ilimitada de registros digitais sobre a vida individual e a memória coletiva, discutindo se há um lugar legítimo para o esquecimento na sociedade contemporânea.",
+      "linhasMin": 20,
+      "linhasMax": 30
+    },
+    {
+      "id": "disc-fcc-trabalho-tempo",
+      "titulo": "Hiperconectividade, produtividade e o sentido do tempo livre",
+      "orgao": "PGE-BA (treino — interesse geral)",
+      "ano": 2026,
+      "banca": "FCC",
+      "origem": "inedita",
+      "textoMotivador": "Os avanços tecnológicos prometeram liberar as pessoas das tarefas repetitivas e multiplicar o tempo dedicado ao descanso, ao convívio e à cultura. Paradoxalmente, a cultura da disponibilidade permanente e da medição incessante do desempenho transformou até as horas de folga em extensão da produtividade, produzindo uma sensação difusa de exaustão mesmo quando o corpo não executa esforço físico.",
+      "comando": "Redija um texto dissertativo-argumentativo examinando em que medida a hiperconectividade e a valorização irrestrita da produtividade redefinem nossa relação com o trabalho e com o tempo livre.",
+      "linhasMin": 20,
+      "linhasMax": 30
+    },
+    {
+      "id": "disc-fcc-cidade-espaco-publico",
+      "titulo": "Espaços públicos, isolamento urbano e convivência democrática",
+      "orgao": "PGE-BA (treino — interesse geral)",
+      "ano": 2026,
+      "banca": "FCC",
+      "origem": "inedita",
+      "textoMotivador": "Praças, calçadas, bibliotecas e parques não servem apenas à circulação ou ao lazer: são territórios onde pessoas de origens e visões diferentes se encontram involuntariamente e aprendem a compartilhar regras comuns. Quando o medo, a desigualdade e o consumo substituem esses lugares por ambientes fechados e homogêneos, o convívio cotidiano cede espaço à indiferença e à suspeita mútua.",
+      "comando": "Redija um texto dissertativo-argumentativo refletindo sobre o papel dos espaços públicos na qualidade da vida urbana e no fortalecimento da convivência plural em uma sociedade democrática.",
+      "linhasMin": 20,
+      "linhasMax": 30
+    },
+    {
+      "id": "disc-fcc-linguagem-polarizacao",
+      "titulo": "Velocidade da informação, simplificação do discurso e crise da escuta",
+      "orgao": "PGE-BA (treino — interesse geral)",
+      "ano": 2026,
+      "banca": "FCC",
+      "origem": "inedita",
+      "textoMotivador": "Em ambientes digitais guiados pela urgência e pelo engajamento imediato, frases curtas, certezas absolutas e reações emotivas circulam com mais rapidez do que argumentos matizados e análises pacientes. Quando o debate público premia a indignação em vez da nuance, divergências legítimas deixam de ser tratadas como pontos de vista em diálogo e passam a soar como enfrentamentos entre inimigos.",
+      "comando": "Redija um texto dissertativo-argumentativo discutindo como a velocidade e a simplificação do discurso afetam a capacidade de escuta e a qualidade do debate público contemporâneo.",
+      "linhasMin": 20,
+      "linhasMax": 30
+    },
+    {
+      "id": "disc-fcc-progresso-natureza",
+      "titulo": "Limites do progresso técnico e responsabilidade intergeracional",
+      "orgao": "PGE-BA (treino — interesse geral)",
+      "ano": 2026,
+      "banca": "FCC",
+      "origem": "inedita",
+      "textoMotivador": "Durante séculos, o progresso foi medido quase exclusivamente pela capacidade humana de explorar recursos naturais e ampliar a produção material. Diante de eventos climáticos extremos e da degradação acelerada de ecossistemas, torna-se cada vez mais difícil separar o bem-estar presente das consequências legadas a gerações que ainda não podem participar das decisões tomadas hoje.",
+      "comando": "Redija um texto dissertativo-argumentativo analisando os limites da noção tradicional de progresso e o alcance de nossa responsabilidade moral e coletiva diante das gerações futuras.",
+      "linhasMin": 20,
+      "linhasMax": 30
     }
   ]
 }

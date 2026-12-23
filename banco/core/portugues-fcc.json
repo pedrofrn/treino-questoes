@@ -7,6 +7,7 @@
       "id": "pt-001",
       "disciplina": "Língua Portuguesa",
       "topico": "Crase",
+      "eixo": "Pontuação e crase",
       "banca": "FCC",
       "enunciado": "O sinal indicativo de crase está empregado corretamente em:",
       "alternativas": [
@@ -27,6 +28,7 @@
       "id": "pt-002",
       "disciplina": "Língua Portuguesa",
       "topico": "Concordância verbal",
+      "eixo": "Concordância e regência",
       "banca": "FCC",
       "enunciado": "Está correta a concordância verbal em:",
       "alternativas": [
@@ -47,6 +49,7 @@
       "id": "pt-003",
       "disciplina": "Língua Portuguesa",
       "topico": "Regência",
+      "eixo": "Concordância e regência",
       "banca": "FCC",
       "enunciado": "Está correta, segundo a norma-padrão, a regência verbal em:",
       "alternativas": [
@@ -67,6 +70,7 @@
       "id": "pt-004",
       "disciplina": "Língua Portuguesa",
       "topico": "Pontuação",
+      "eixo": "Pontuação e crase",
       "banca": "FCC",
       "enunciado": "Está plenamente adequada a pontuação do seguinte período:",
       "alternativas": [
@@ -87,6 +91,7 @@
       "id": "pt-005",
       "disciplina": "Língua Portuguesa",
       "topico": "Reescrita de frases",
+      "eixo": "Coesão, reescrita e interpretação",
       "banca": "FCC",
       "enunciado": "Mantendo-se o sentido e a correção, o trecho “Embora o sistema tenha sido modernizado, os atrasos persistem” pode ser reescrito como:",
       "alternativas": [
@@ -107,6 +112,7 @@
       "id": "pt-006",
       "disciplina": "Língua Portuguesa",
       "topico": "Concordância nominal",
+      "eixo": "Concordância e regência",
       "banca": "FCC",
       "enunciado": "Está correta a redação do que se encontra em:",
       "alternativas": [
@@ -127,6 +133,7 @@
       "id": "pt-007",
       "disciplina": "Língua Portuguesa",
       "topico": "Ortografia oficial",
+      "eixo": "Ortografia e acentuação gráfica",
       "banca": "FCC",
       "enunciado": "Assinale a alternativa em que todas as palavras estão grafadas corretamente, conforme a ortografia oficial.",
       "alternativas": [
@@ -147,6 +154,7 @@
       "id": "pt-008",
       "disciplina": "Língua Portuguesa",
       "topico": "Acentuação gráfica",
+      "eixo": "Ortografia e acentuação gráfica",
       "banca": "FCC",
       "enunciado": "De acordo com o Acordo Ortográfico vigente, todas as palavras estão corretamente acentuadas em:",
       "alternativas": [
@@ -167,6 +175,7 @@
       "id": "pt-009",
       "disciplina": "Língua Portuguesa",
       "topico": "Pontuação",
+      "eixo": "Pontuação e crase",
       "banca": "FCC",
       "enunciado": "Em relação ao emprego dos sinais de pontuação, está plenamente correta a frase:",
       "alternativas": [
@@ -187,6 +196,7 @@
       "id": "pt-010",
       "disciplina": "Língua Portuguesa",
       "topico": "Crase",
+      "eixo": "Pontuação e crase",
       "banca": "FCC",
       "enunciado": "O emprego do sinal indicativo de crase está correto em:",
       "alternativas": [
@@ -207,6 +217,7 @@
       "id": "pt-011",
       "disciplina": "Língua Portuguesa",
       "topico": "Classes de palavras",
+      "eixo": "Verbos, vozes verbais e pronomes",
       "banca": "FCC",
       "enunciado": "No trecho “O parecer que o analista elaborou esclareceu que o contrato era válido”, as duas ocorrências da palavra “que” exercem, respectivamente, a função de:",
       "alternativas": [
@@ -227,6 +238,7 @@
       "id": "pt-012",
       "disciplina": "Língua Portuguesa",
       "topico": "Emprego de tempos e modos verbais",
+      "eixo": "Verbos, vozes verbais e pronomes",
       "banca": "FCC",
       "enunciado": "Está correta a flexão e a correlação dos tempos e modos verbais em:",
       "alternativas": [
@@ -247,6 +259,7 @@
       "id": "pt-013",
       "disciplina": "Língua Portuguesa",
       "topico": "Vozes do verbo",
+      "eixo": "Verbos, vozes verbais e pronomes",
       "banca": "FCC",
       "enunciado": "Transpondo-se para a voz passiva analítica a frase “Os analistas haviam revisado os contratos administrativos”, obtém-se corretamente:",
       "alternativas": [
@@ -267,6 +280,7 @@
       "id": "pt-014",
       "disciplina": "Língua Portuguesa",
       "topico": "Vozes do verbo",
+      "eixo": "Verbos, vozes verbais e pronomes",
       "banca": "FCC",
       "enunciado": "A frase que admite transposição para a voz passiva é:",
       "alternativas": [
@@ -287,6 +301,7 @@
       "id": "pt-015",
       "disciplina": "Língua Portuguesa",
       "topico": "Colocação pronominal",
+      "eixo": "Verbos, vozes verbais e pronomes",
       "banca": "FCC",
       "enunciado": "De acordo com a norma-padrão, a colocação do pronome oblíquo átono está correta em:",
       "alternativas": [
@@ -307,6 +322,7 @@
       "id": "pt-016",
       "disciplina": "Língua Portuguesa",
       "topico": "Emprego de pronomes",
+      "eixo": "Verbos, vozes verbais e pronomes",
       "banca": "FCC",
       "enunciado": "O emprego do pronome relativo está inteiramente adequado à norma-padrão em:",
       "alternativas": [
@@ -327,6 +343,7 @@
       "id": "pt-017",
       "disciplina": "Língua Portuguesa",
       "topico": "Coesão e coerência",
+      "eixo": "Coesão, reescrita e interpretação",
       "banca": "FCC",
       "enunciado": "No período “O orçamento foi reduzido; ___, o órgão manteve a qualidade do atendimento”, mantém-se a relação de sentido adversativa ao preencher a lacuna com:",
       "alternativas": [
@@ -347,6 +364,7 @@
       "id": "pt-018",
       "disciplina": "Língua Portuguesa",
       "topico": "Concordância verbal",
+      "eixo": "Concordância e regência",
       "banca": "FCC",
       "enunciado": "Quanto à concordância verbal, está em conformidade com a norma-padrão:",
       "alternativas": [
@@ -367,6 +385,7 @@
       "id": "pt-019",
       "disciplina": "Língua Portuguesa",
       "topico": "Regência nominal e verbal",
+      "eixo": "Concordância e regência",
       "banca": "FCC",
       "enunciado": "Está inteiramente correta, segundo a norma-padrão, a regência empregada em:",
       "alternativas": [
@@ -387,6 +406,7 @@
       "id": "pt-020",
       "disciplina": "Língua Portuguesa",
       "topico": "Coordenação e subordinação",
+      "eixo": "Coesão, reescrita e interpretação",
       "banca": "FCC",
       "enunciado": "Em “O servidor organizou os arquivos digitais a fim de que a auditoria transcorresse sem atrasos”, a oração “a fim de que a auditoria transcorresse sem atrasos” expressa ideia de:",
       "alternativas": [
@@ -407,6 +427,7 @@
       "id": "pt-021",
       "disciplina": "Língua Portuguesa",
       "topico": "Reescrita de frases",
+      "eixo": "Coesão, reescrita e interpretação",
       "banca": "FCC",
       "enunciado": "Mantendo-se o sentido original e a correção gramatical, a frase “Como houve queda de energia, a audiência foi suspensa” pode ser reescrita como:",
       "alternativas": [
@@ -427,6 +448,7 @@
       "id": "pt-022",
       "disciplina": "Língua Portuguesa",
       "topico": "Interpretação, tipos e gêneros textuais",
+      "eixo": "Coesão, reescrita e interpretação",
       "banca": "FCC",
       "enunciado": "Leia: “Verifique o número do processo no protocolo eletrônico, anexe os comprovantes em formato PDF e clique em ‘Enviar’ para concluir o peticionamento.” Quanto à tipologia textual, esse trecho é predominantemente:",
       "alternativas": [
@@ -447,6 +469,7 @@
       "id": "pt-023",
       "disciplina": "Língua Portuguesa",
       "topico": "Discurso direto e indireto",
+      "eixo": "Verbos, vozes verbais e pronomes",
       "banca": "FCC",
       "enunciado": "Passando para o discurso indireto a fala — O coordenador afirmou: “Enviarei este relatório amanhã” —, obtém-se corretamente:",
       "alternativas": [
@@ -467,6 +490,7 @@
       "id": "pt-024",
       "disciplina": "Língua Portuguesa",
       "topico": "Redação oficial",
+      "eixo": "Redação oficial",
       "banca": "FCC",
       "enunciado": "Com base no Manual de Redação da Presidência da República, assinale a afirmação correta sobre comunicações oficiais.",
       "alternativas": [

@@ -7,6 +7,7 @@
       "id": "afo-001",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Estágios da despesa (Lei 4.320/1964)",
+      "eixo": "Receita, despesa, créditos adicionais, RAP e DEA",
       "banca": "FCC",
       "enunciado": "Sobre os estágios da despesa pública previstos na Lei nº 4.320/1964, é correto afirmar:",
       "alternativas": [
@@ -27,6 +28,7 @@
       "id": "afo-002",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "LRF – Despesa com pessoal (LC 101/2000)",
+      "eixo": "LRF (LC 101/2000) e fiscalização orçamentária",
       "banca": "FCC",
       "enunciado": "Nos termos da Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal), a despesa total com pessoal dos Estados, em cada período de apuração, não poderá exceder",
       "alternativas": [
@@ -47,6 +49,7 @@
       "id": "afo-003",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Regime contábil (MCASP)",
+      "eixo": "CASP: regimes, naturezas, PCASP e patrimônio público",
       "banca": "FCC",
       "enunciado": "De acordo com o Manual de Contabilidade Aplicada ao Setor Público (MCASP), sob o enfoque patrimonial, as variações patrimoniais aumentativas e diminutivas devem ser reconhecidas",
       "alternativas": [
@@ -67,6 +70,7 @@
       "id": "afo-004",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Exercício financeiro e regime orçamentário (Lei 4.320/1964)",
+      "eixo": "Lei 4.320/1964, PPA/LDO/LOA, ciclo e princípios",
       "banca": "FCC",
       "enunciado": "De acordo com os arts. 34 e 35 da Lei nº 4.320/1964, o exercício financeiro",
       "alternativas": [
@@ -87,6 +91,7 @@
       "id": "afo-005",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Orçamento público – Espécies",
+      "eixo": "Lei 4.320/1964, PPA/LDO/LOA, ciclo e princípios",
       "banca": "FCC",
       "enunciado": "A técnica orçamentária que exige a revisão crítica de todos os programas e despesas a cada novo exercício, partindo da estaca zero sem tomar automaticamente como base os gastos do ano anterior, e a técnica que vincula o orçamento ao planejamento governamental mediante objetivos, metas e programas denominam-se, respectivamente,",
       "alternativas": [
@@ -107,6 +112,7 @@
       "id": "afo-006",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "PPA, LDO e LOA (CF/1988 e LRF)",
+      "eixo": "Lei 4.320/1964, PPA/LDO/LOA, ciclo e princípios",
       "banca": "FCC",
       "enunciado": "Nos termos do art. 165 da Constituição Federal e da Lei de Responsabilidade Fiscal (LC nº 101/2000), a Lei de Diretrizes Orçamentárias (LDO)",
       "alternativas": [
@@ -127,6 +133,7 @@
       "id": "afo-007",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Ciclo orçamentário e emendas (CF/1988)",
+      "eixo": "Lei 4.320/1964, PPA/LDO/LOA, ciclo e princípios",
       "banca": "FCC",
       "enunciado": "Segundo o art. 166, § 3º, da Constituição Federal, as emendas parlamentares ao projeto de lei do orçamento anual somente podem ser aprovadas caso",
       "alternativas": [
@@ -147,6 +154,7 @@
       "id": "afo-008",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Princípios orçamentários",
+      "eixo": "Lei 4.320/1964, PPA/LDO/LOA, ciclo e princípios",
       "banca": "FCC",
       "enunciado": "Sobre os princípios orçamentários previstos na Constituição Federal e na Lei nº 4.320/1964, é correto afirmar que",
       "alternativas": [
@@ -167,6 +175,7 @@
       "id": "afo-009",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Receita pública – Classificação",
+      "eixo": "Receita, despesa, créditos adicionais, RAP e DEA",
       "banca": "FCC",
       "enunciado": "Segundo a Lei nº 4.320/1964 e a doutrina de Direito Financeiro, classificam-se como receita derivada e como receita orçamentária de capital, respectivamente,",
       "alternativas": [
@@ -187,6 +196,7 @@
       "id": "afo-010",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Receita pública – Estágios",
+      "eixo": "Receita, despesa, créditos adicionais, RAP e DEA",
       "banca": "FCC",
       "enunciado": "A respeito dos estágios da receita pública previstos na Lei nº 4.320/1964 e no Manual de Contabilidade Aplicada ao Setor Público (MCASP), assinale a alternativa correta.",
       "alternativas": [
@@ -207,6 +217,7 @@
       "id": "afo-011",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Despesa pública – Classificação (Lei 4.320/1964)",
+      "eixo": "Receita, despesa, créditos adicionais, RAP e DEA",
       "banca": "FCC",
       "enunciado": "De acordo com a classificação econômica da despesa pública prevista na Lei nº 4.320/1964, a aquisição pelo Estado da Bahia de um edifício já construído e em plena utilização para sediar uma unidade administrativa classifica-se como",
       "alternativas": [
@@ -227,6 +238,7 @@
       "id": "afo-012",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Créditos adicionais – Espécies e vigência",
+      "eixo": "Receita, despesa, créditos adicionais, RAP e DEA",
       "banca": "FCC",
       "enunciado": "Sobre os créditos adicionais disciplinados pela Constituição Federal e pela Lei nº 4.320/1964, é correto afirmar que",
       "alternativas": [
@@ -247,6 +259,7 @@
       "id": "afo-013",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Créditos adicionais – Fontes de recursos (Art. 43)",
+      "eixo": "Receita, despesa, créditos adicionais, RAP e DEA",
       "banca": "FCC",
       "enunciado": "Conforme o art. 43 da Lei nº 4.320/1964, a abertura dos créditos suplementares e especiais depende da existência de recursos disponíveis para ocorrer à despesa e será precedida de exposição justificativa. Consideram-se recursos disponíveis para esse fim, desde que não comprometidos,",
       "alternativas": [
@@ -267,6 +280,7 @@
       "id": "afo-014",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "Empenho, Restos a Pagar e DEA (Lei 4.320/1964)",
+      "eixo": "Receita, despesa, créditos adicionais, RAP e DEA",
       "banca": "FCC",
       "enunciado": "Em relação às modalidades de empenho, aos restos a pagar e às despesas de exercícios anteriores (DEA), conforme a Lei nº 4.320/1964, é correto afirmar:",
       "alternativas": [
@@ -287,6 +301,7 @@
       "id": "afo-015",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "LRF – Renúncia de receita, art. 42 e regra de ouro",
+      "eixo": "LRF (LC 101/2000) e fiscalização orçamentária",
       "banca": "FCC",
       "enunciado": "De acordo com a Lei de Responsabilidade Fiscal (LC nº 101/2000) e a Constituição Federal, assinale a alternativa correta sobre gestão fiscal responsável.",
       "alternativas": [
@@ -307,6 +322,7 @@
       "id": "afo-016",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "LRF – RREO/RGF e Controle Interno/Externo",
+      "eixo": "LRF (LC 101/2000) e fiscalização orçamentária",
       "banca": "FCC",
       "enunciado": "No tocante aos relatórios de transparência da Lei de Responsabilidade Fiscal e ao sistema constitucional de controle dos orçamentos (arts. 70 a 74 da CF), é correto afirmar que",
       "alternativas": [
@@ -327,6 +343,7 @@
       "id": "afo-017",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Conceito, objeto e campo de aplicação",
+      "eixo": "CASP: regimes, naturezas, PCASP e patrimônio público",
       "banca": "FCC",
       "enunciado": "Conforme a NBC TSP Estrutura Conceitual e o Manual de Contabilidade Aplicada ao Setor Público (MCASP), o objeto e o campo de aplicação da Contabilidade Aplicada ao Setor Público (CASP) caracterizam-se pelo seguinte:",
       "alternativas": [
@@ -347,6 +364,7 @@
       "id": "afo-018",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Naturezas de informação e estrutura do PCASP",
+      "eixo": "CASP: regimes, naturezas, PCASP e patrimônio público",
       "banca": "FCC",
       "enunciado": "No Plano de Contas Aplicado ao Setor Público (PCASP), as contas contábeis estão estruturadas em oito classes, agrupadas segundo três naturezas de informação. Assinale a correspondência correta entre classes e naturezas de informação.",
       "alternativas": [
@@ -367,6 +385,7 @@
       "id": "afo-019",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Regras de lançamentos no PCASP",
+      "eixo": "CASP: regimes, naturezas, PCASP e patrimônio público",
       "banca": "FCC",
       "enunciado": "De acordo com a metodologia do Plano de Contas Aplicado ao Setor Público (PCASP), ao registrar contabilmente o pagamento de uma despesa orçamentária regularmente liquidada,",
       "alternativas": [
@@ -387,6 +406,7 @@
       "id": "afo-020",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Patrimônio público (Ativo, Passivo e PL)",
+      "eixo": "CASP: regimes, naturezas, PCASP e patrimônio público",
       "banca": "FCC",
       "enunciado": "De acordo com a NBC TSP Estrutura Conceitual e o MCASP, no contexto do patrimônio público,",
       "alternativas": [
@@ -407,6 +427,7 @@
       "id": "afo-021",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Variações patrimoniais (VPA e VPD)",
+      "eixo": "CASP: regimes, naturezas, PCASP e patrimônio público",
       "banca": "FCC",
       "enunciado": "Considere dois fatos ocorridos em órgão público estadual durante o exercício financeiro: I. Compra à vista de equipamentos de informática para uso administrativo. II. Registro mensal da depreciação desses equipamentos. Sob o enfoque patrimonial do MCASP, os fatos I e II representam, respectivamente,",
       "alternativas": [
@@ -427,6 +448,7 @@
       "id": "afo-022",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Regime de adiantamento (Suprimento de fundos)",
+      "eixo": "Adiantamento, encerramento e Demonstrações Contábeis",
       "banca": "FCC",
       "enunciado": "De acordo com os arts. 68 e 69 da Lei nº 4.320/1964, relativamente ao regime de adiantamento (suprimento de fundos), é correto afirmar que",
       "alternativas": [
@@ -447,6 +469,7 @@
       "id": "afo-023",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Encerramento do exercício",
+      "eixo": "Adiantamento, encerramento e Demonstrações Contábeis",
       "banca": "FCC",
       "enunciado": "Sobre os procedimentos contábeis de encerramento do exercício financeiro no setor público, conforme o MCASP e a Lei nº 4.320/1964,",
       "alternativas": [
@@ -467,6 +490,7 @@
       "id": "afo-024",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Balanço Orçamentário",
+      "eixo": "Adiantamento, encerramento e Demonstrações Contábeis",
       "banca": "FCC",
       "enunciado": "De acordo com o art. 102 da Lei nº 4.320/1964 e o MCASP, o Balanço Orçamentário",
       "alternativas": [
@@ -487,6 +511,7 @@
       "id": "afo-025",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Balanço Financeiro",
+      "eixo": "Adiantamento, encerramento e Demonstrações Contábeis",
       "banca": "FCC",
       "enunciado": "À luz do art. 103 da Lei nº 4.320/1964 e do MCASP, no Balanço Financeiro de determinado exercício, a inscrição de Restos a Pagar do próprio exercício e o pagamento de Restos a Pagar inscritos em exercícios anteriores devem ser evidenciados, respectivamente, como",
       "alternativas": [
@@ -507,6 +532,7 @@
       "id": "afo-026",
       "disciplina": "AFO e Contabilidade Pública",
       "topico": "CASP – Balanço Patrimonial e DVP",
+      "eixo": "Adiantamento, encerramento e Demonstrações Contábeis",
       "banca": "FCC",
       "enunciado": "Considere os dados extraídos das demonstrações contábeis de um ente público estadual ao final do exercício (em R$ milhões): Ativo Financeiro = 120; Ativo Permanente = 380; Passivo Financeiro = 95; Passivo Permanente = 250; Variações Patrimoniais Aumentativas (VPA) = 410; Variações Patrimoniais Diminutivas (VPD) = 385. Com base na Lei nº 4.320/1964 e no MCASP, o superávit financeiro apurado no Balanço Patrimonial e o resultado patrimonial apurado na Demonstração das Variações Patrimoniais (DVP) são, respectivamente,",
       "alternativas": [

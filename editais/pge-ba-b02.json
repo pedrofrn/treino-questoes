@@ -4,7 +4,13 @@
   "nomeCurto": "PGE-BA · Apoio Adm. (B02)",
   "banca": "FCC",
   "dataProva": "2027-04-25",
-  "notaCorte": 70,
+  "notaCorte": 85,
+  "notaMinima": 70,
+  "simulado": {
+    "proporcaoGerais": 0.4,
+    "minPorQuestao": 2.1,
+    "margemCartaoMin": 30
+  },
   "discursivas": "banco/especificos/discursivas-fcc.json",
   "grupos": [
     "Conhecimentos Gerais",
@@ -160,8 +166,9 @@
       "topicos": [
         "Estatuto dos Servidores da BA (Lei 6.677/1994)",
         "Processo Administrativo da BA (Lei 12.209/2011)",
-        "Licitações BA (Lei 14.634/2023 e Decretos 22.885/22.886)",
-        "RPPS BA (Lei 11.357/2009) e LAI BA (Lei 12.618/2012)",
+        "Licitações BA (Lei 14.634/2023 e Decretos 22.885/24 e 22.886/24)",
+        "RPPS BA (Lei 11.357/2009)",
+        "LAI BA (Lei 12.618/2012 e Decreto 24.375/2026) e LGPD BA (Decreto 24.105/2025)",
         "Lei Orgânica da PGE-BA (LC 59/2025)"
       ]
     },
